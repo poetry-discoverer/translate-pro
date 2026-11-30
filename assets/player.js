@@ -33,8 +33,8 @@ function sv(s){ save(s); refreshHeader(); }
 let idx=Math.min((st().steps[LID]||0),S.length-1); if(idx>=S.length-1) idx=0; // finished lessons restart
 try{ const hm=location.hash.match(/^#s=(\d+)/); if(hm) idx=Math.max(0,Math.min(+hm[1],S.length-1)); }catch(e){}
 const QC=new URLSearchParams(location.search).get('card'); const PEEK=QC!==null&&/^\d+$/.test(QC); if(PEEK) idx=Math.min(+QC,S.length-1);
-/*parts*/
-const PARTS=(function(){ const n=S.length; if(n<=48) return [[0,n]]; const k=Math.ceil(n/40); const sec=[]; S.forEach((x,i)=>{ if(x.t==='section'&&i>0) sec.push(i); });
+/*parts: translate-pro splits at about 20-25 cards (Adab only splits above 48)*/
+const PARTS=(function(){ const n=S.length; if(n<=34) return [[0,n]]; const k=Math.ceil(n/25); const sec=[]; S.forEach((x,i)=>{ if(x.t==='section'&&i>0) sec.push(i); });
   const cuts=[0]; for(let i=1;i<k;i++){ const ideal=Math.round(i*n/k); let best=-1,bd=1e9; sec.forEach(c=>{ if(c-cuts[cuts.length-1]>=12&&n-c>=12&&Math.abs(c-ideal)<bd){ bd=Math.abs(c-ideal); best=c; } }); if(best>0&&best>cuts[cuts.length-1]) cuts.push(best); }
   return cuts.map((c,i)=>[c,i+1<cuts.length?cuts[i+1]:n]); })();
 window.__parts=PARTS; const NP=PARTS.length; function partOf(i){ for(let k=0;k<NP;k++) if(i<PARTS[k][1]) return k; return NP-1; }
