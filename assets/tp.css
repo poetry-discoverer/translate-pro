@@ -114,3 +114,18 @@ details.fl>.fl-row{background:#fff;border:2px solid var(--line);border-radius:14
 .overall .ov-n .ov-c{white-space:nowrap}
 .overall .ov-n i.ov-dot{font-style:normal;opacity:.5}
 .overall>div:first-child{gap:12px;align-items:center}
+/* level hero: symmetric spacing, content centered vertically in the block */
+html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-top:26px!important;padding-bottom:26px!important;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.lesson-head:not(#lhead)>.emoji{line-height:1;margin:0}
+.lesson-head:not(#lhead) h1{padding-bottom:0!important;margin:8px 0!important}
+.lesson-head:not(#lhead) .tags{margin-top:6px!important}
+.lesson-head .tag .ov-c{white-space:nowrap}
+/* compact progress card on home */
+.hero .overall{padding:9px 14px!important;border-radius:16px!important;box-shadow:none!important;max-width:420px}
+.hero .overall>div:first-child{font-size:.82rem;margin-bottom:6px!important}
+.hero .overall .bar{height:6px!important}
+.lesson-head:not(#lhead)>.emoji{height:auto!important;min-height:0!important;padding:0!important;margin:0 0 2px!important;display:block}
+.lesson-head:not(#lhead)>.emoji .em{display:inline-block;vertical-align:middle}
+.lesson-head:not(#lhead) h1{margin:0 0 8px!important}
+html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-top:30px!important;padding-bottom:30px!important}
+.lesson-head .tag .ov-c{margin-inline-end:4px}
