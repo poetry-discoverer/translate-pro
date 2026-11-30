@@ -24,6 +24,6 @@ _fp=R+'/factory/lesson_files.json'
 if os.path.exists(_fp): files=json.load(open(_fp,encoding='utf-8')).get(d['id'],[])
 if files:
     rows=''.join(f'<div class="fl-row"><div class="fl-t">{html.escape(f["label"])}<small class="en" dir="ltr">{html.escape(f.get("en",""))}</small></div><a class="fl-b" href="../pdf/{f["file"]}" target="_blank" rel="noopener">👁 معاينة</a><a class="fl-b dl" href="../pdf/{f["file"]}" download>⬇ تحميل</a></div>' for f in files)
-    H=H.replace('<div class="navrow">','<details class="appendix fl" open><summary>📎 ملحقات الدرس</summary>'+rows+'</details>\n<div class="navrow">',1)
+    H=H.replace('<div id="player"','<details class="fl"><summary><span class="em">☰</span> ملحقات الدرس</summary>'+rows+'</details>\n\n<div id="player"',1)
 a=H.find('window.STEPS=')+13;b=H.find(';</script>',a);H=H[:a]+js+H[b:]
 os.makedirs(R+'/lessons',exist_ok=True); open(f'{R}/lessons/{LID}.html','w',encoding='utf-8').write(H); print('built',LID)
