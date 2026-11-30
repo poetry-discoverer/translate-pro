@@ -106,3 +106,11 @@ details.fl>.fl-row{background:#fff;border:2px solid var(--line);border-radius:14
 .homebtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;min-height:60px;margin:28px 0 24px;border-radius:22px;border:2px solid #dbe6e8;background:#fff;color:#3d5f66!important;font-weight:800;font-size:1.05rem;text-decoration:none}
 .homebtn .em{font-size:1.2rem}
 .bsm-credit,.sal-credit{display:none!important}
+/* home: gap between search and progress card; clean progress text */
+.hero .tpsearch{margin-bottom:22px!important}
+.hero .overall{margin-top:0!important;clear:both}
+.overall .ov-n{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;direction:rtl}
+.overall .ov-n bdi{unicode-bidi:isolate}
+.overall .ov-n .ov-c{white-space:nowrap}
+.overall .ov-n i.ov-dot{font-style:normal;opacity:.5}
+.overall>div:first-child{gap:12px;align-items:center}

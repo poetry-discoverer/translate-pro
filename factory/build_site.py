@@ -145,7 +145,7 @@ body=f'''<section class="hero"><div class="mascot" aria-hidden="true"><img src="
 <p>{TAG_AR}. من الصفر لحد مترجم محترف، خطوة بخطوة.</p>
 <div class="tpsearch"><input id="tpsearch" type="search" placeholder="ابحث…  Search" autocomplete="off" aria-label="بحث"><div id="tpresults" class="tpresults" hidden></div></div>
 <!-- placement test button parked (SHOW_PLACEMENT=False) -->
-<div class="overall fade" data-overall="{_ov}"><div style="display:flex;justify-content:space-between;font-weight:900;margin-bottom:8px"><span>تقدمك</span><span><span data-count>0 من {len(_ovl)}</span> · <span data-pct>0%</span></span></div><div class="bar"><i></i></div></div></section>
+<div class="overall fade" data-overall="{_ov}"><div style="display:flex;justify-content:space-between;font-weight:900;margin-bottom:8px"><span>تقدمك</span><span class="ov-n"><span class="ov-c" dir="rtl" data-count><bdi>0</bdi> من <bdi>{len(_ovl)}</bdi></span><i class="ov-dot">·</i><bdi data-pct>0%</bdi></span></div><div class="bar"><i></i></div></div></section>
 <section class="tracks">
 {level_cards()}
 <a class="card fade" href="glossary.html" style="text-decoration:none;color:inherit"><div class="icon c-blue"><span class="em">📖</span></div><div><h2>قاموس المصطلحات</h2><div class="sub en" dir="ltr">Translation glossary</div></div></a>

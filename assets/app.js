@@ -76,7 +76,7 @@ function refreshHeader(){
     const pct = ids.length ? Math.round(done/ids.length*100) : 0;
     const bar = el.querySelector('.bar>i'); if(bar) bar.style.width = pct+'%';
     const lab = el.querySelector('[data-pct]'); if(lab) lab.textContent = pct+'%';
-    const cnt = el.querySelector('[data-count]'); if(cnt) cnt.textContent = done+' من '+ids.length;
+    const cnt = el.querySelector('[data-count]'); if(cnt){ if(cnt.classList.contains('ov-c')) cnt.innerHTML='<bdi>'+done+'</bdi> من <bdi>'+ids.length+'</bdi>'; else cnt.textContent = done+' من '+ids.length; }
   });
 }
 
