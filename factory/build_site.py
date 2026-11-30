@@ -166,9 +166,9 @@ _lp=os.path.join(ROOT,'factory','lessons.json')
 if os.path.exists(_lp): LESSONS=json.load(open(_lp,encoding='utf-8'))   # [{"id":"f-01","level":"foundation","title":"...","emoji":"📘"}]
 for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1):
     b=f'''<div class="lesson-head fade in"><div class="emoji"><span class="em">{ic}</span></div><h1>{ar} <span class="en" dir="ltr">{en}</span></h1>
-<div class="tags"><span class="tag en" dir="ltr">{cefr}</span><span class="tag">المستوى {i}</span><span class="tag"><span class="ov-c" dir="rtl" data-count><bdi>0</bdi> من <bdi>0</bdi></span> درس</span></div></div>
-<p style="text-align:center">{da}</p><p class="en" dir="ltr" style="text-align:center">{de}</p>
-<div class="overall" data-overall=""><div class="bar"><i></i></div></div>
+<div class="tags"><span class="tag en" dir="ltr">{cefr}</span><span class="tag">المستوى {i}</span><span class="tag"><span class="ov-c" dir="rtl" data-count><bdi>0</bdi> من <bdi>0</bdi></span> درس</span></div>
+<p class="lh-ar">{da}</p><p class="en lh-en" dir="ltr">{de}</p></div>
+<div class="overall fade" data-overall=""><div style="display:flex;justify-content:space-between;font-weight:900;margin-bottom:8px"><span>تقدمك</span><span class="ov-n"><span class="ov-c" dir="rtl" data-count><bdi>0</bdi> من <bdi>0</bdi></span><i class="ov-dot">·</i><bdi data-pct>0%</bdi></span></div><div class="bar"><i></i></div></div>
 <div class="path">{{NODES}}<div class="tp-empty"{{HID}}><div class="em" style="font-size:3rem">🛠️</div><h2>الدروس بتتجهّز</h2><p class="en" dir="ltr">Lessons are being prepared for this level.</p><p>تقدر تعرف مستواك الأول من اختبار تحديد المستوى.</p></div></div>
 <div class="navrow"><a class="btn ghost" href="index.html"><span class="em">→</span> الرئيسية</a>{'<a class="btn ghost" href="track-'+LEVELS[i][0]+'.html">المستوى التالي <span class="em">←</span></a>' if i<4 else ''}</div>'''
     mine=[l for l in LESSONS if l['level']==k]
@@ -188,7 +188,7 @@ for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1):
     if _pr or mine: nodes=''.join(_out)
     ids=','.join('tp-'+l['id'] for l in mine)+(','+','.join('tp-'+u['id'] for u in _pr) if _pr else '')
     ids=ids.strip(',')
-    b=b.replace('{NODES}',nodes).replace('{HID}',' hidden' if (mine or _pr) else '').replace('data-overall=""','data-overall="'+ids+'"').replace('<bdi>0</bdi> من <bdi>0</bdi></span> درس','<bdi>0</bdi> من <bdi>'+str(len(mine)+len(_pr))+'</bdi></span> درس')
+    b=b.replace('{NODES}',nodes).replace('{HID}',' hidden' if (mine or _pr) else '').replace('data-overall=""','data-overall="'+ids+'"').replace('<bdi>0</bdi> من <bdi>0</bdi></span><i class="ov-dot">','<bdi>0</bdi> من <bdi>'+str(len(mine)+len(_pr))+'</bdi></span><i class="ov-dot">').replace('<bdi>0</bdi> من <bdi>0</bdi></span> درس','<bdi>0</bdi> من <bdi>'+str(len(mine)+len(_pr))+'</bdi></span> درس')
     page(f'track-{k}.html',ar+' '+en,b)
 
 # ---------- glossary

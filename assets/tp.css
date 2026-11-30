@@ -147,3 +147,11 @@ html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-t
 .pl-fb.fb1 .fb-t{font-size:.84rem!important;margin:2px 0 0!important}
 .pl-fb.fb1 .fb-note{font-size:.7rem;color:#888;margin-top:4px}
 .pl-fb.fb1 .pl-next{margin-top:8px!important;padding:11px 14px!important}
+/* level page: paragraph lives inside the hero, centred; labelled progress card */
+.lesson-head .lh-ar,.lesson-head .lh-en{display:block!important;text-align:center!important;margin:8px auto 0!important;max-width:34em;border:0!important;background:none!important;padding:0!important;color:rgba(255,255,255,.92)!important}
+.lesson-head .lh-en{font-size:.84rem;font-weight:500;opacity:.9;margin-top:4px!important;unicode-bidi:isolate}
+.lesson-head .lh-ar{font-size:.9rem;line-height:1.8}
+.lesson-head .lh-en bdi{white-space:normal!important}
+.wrap>.overall{margin-top:12px!important;padding:9px 14px!important;border-radius:16px!important;box-shadow:none!important;max-width:420px}
+.wrap>.overall>div:first-child{font-size:.82rem}
+.wrap>.overall .bar{height:6px!important}
