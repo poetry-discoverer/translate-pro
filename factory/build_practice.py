@@ -3,7 +3,7 @@ import json,os,html,subprocess,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E=html.escape
 def build(page,head_ok=None):
-    P=json.load(open(R+'/factory/practice.json',encoding='utf-8'))
+    P=__import__('pubfilter').load_practice(R)
     for u in P:
         d=json.load(open(R+'/factory/'+u['file'],encoding='utf-8'))
         qz=R+'/factory/_quiz_'+u['id']+'.json'

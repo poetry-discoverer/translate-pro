@@ -1233,3 +1233,137 @@ r.parentNode.insertBefore(d,r);return true}
 function cur(){var m=document.querySelector('#plmeta .pm-n');var P=window.__parts||[[0,(window.STEPS||[]).length]];if(!m)return;var x=(m.textContent.match(/(\d+)\s+\S+\s+(\d+)/)||[]);if(!x[1])return;var X=+x[1],N=+x[2],st=0;for(var k=0;k<P.length;k++){var _sg=(window.STEPS||[]).slice(P[k][0],P[k][1]);var _n2=_sg.filter(function(x){return x.t!=='end'}).length;if(P[k][1]-P[k][0]===N||_n2===N){st=P[k][0];break}}var i=st+X-1;var a=document.querySelector('#azg .cur');if(a&&+a.dataset.i===i)return;if(a)a.classList.remove('cur');var b=document.querySelector('#azg button[data-i="'+i+'"]');if(b){b.classList.add('cur');var c=b.parentNode;c.scrollLeft=b.offsetLeft-c.clientWidth/2}}
 var t=setInterval(function(){ready();cur()},300)})();}
 
+
+/* font/zoom settings: A- / A+ / reset on the home page, remembered, applied on every page */
+(function(){try{
+var K='tp_site_zoom',z=Math.min(1.4,parseFloat(localStorage.getItem(K))||1);
+function ap(){document.documentElement.style.zoom=z===1?'':String(z)}
+ap();
+function init(){var p=location.pathname,home=/\/(index\.html)?$/.test(p)&&!/\/lessons\//.test(p);
+var tb=document.querySelector('.topbar .wrap');if(!tb||document.getElementById('zbtn'))return;
+var b=document.createElement('button');b.id='zbtn';b.type='button';b.textContent='\u2699\uFE0F Aa';b.className='pill';b.setAttribute('aria-label','\u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A');
+b.setAttribute('style','white-space:nowrap;flex:none;cursor:pointer;font:inherit;font-weight:800;font-size:.9rem');
+var pn=document.createElement('div');pn.id='zpanel';pn.hidden=true;
+pn.setAttribute('style','flex:1 1 100%;order:9;display:none;gap:8px;align-items:center;justify-content:center;padding:8px 0;flex-wrap:wrap');
+function mk(t,f){var x=document.createElement('button');x.type='button';x.textContent=t;x.setAttribute('style','min-width:56px;padding:8px 14px;border-radius:12px;border:2px solid #cfe7ea;background:#fff;font:inherit;font-weight:800;font-size:1.05rem;cursor:pointer');x.addEventListener('click',function(){f();z=Math.round(Math.max(.8,Math.min(1.4,z))*100)/100;try{localStorage.setItem(K,String(z))}catch(e){/* storage blocked or full: keep going without saving */}ap();lb.textContent=Math.round(z*100)+'%'});return x}
+var lb=document.createElement('span');lb.style.cssText='font-weight:800;min-width:48px;text-align:center';lb.textContent=Math.round(z*100)+'%';
+pn.appendChild(mk('A\u2212',function(){z-=.1}));pn.appendChild(lb);pn.appendChild(mk('A+',function(){z+=.1}));pn.appendChild(mk('\u21BA \u0627\u0644\u0623\u0635\u0644',function(){z=1}));
+b.addEventListener('click',function(){var o=pn.style.display==='none';pn.style.display=o?'flex':'none'});
+var st=document.querySelector('.topbar .stats');(st||tb).appendChild(b);tb.appendChild(pn)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){setTimeout(init,220)});else setTimeout(init,220);
+}catch(e){}})();
+
+
+
+/* home button at the bottom of every page except home */
+;(function(){try{
+function go(){
+ if(document.body.hasAttribute('data-home')||document.getElementById('homebtn'))return;
+ var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0]; if(!sc)return;
+ var base=sc.getAttribute('src').replace(/assets\/app\.js.*$/,'');
+ var p=location.pathname; if(/\/(index\.html)?$/.test(p)&&!/\/lessons\//.test(p))return;
+ var m=document.querySelector('main'); if(!m)return; if(m.querySelector('a[href$="index.html"]:not(#homebtn)'))return;
+ var a=document.createElement('a'); a.id='homebtn'; a.className='homebtn'; a.href=base+'index.html';
+ a.innerHTML='<span class="em">\u2192</span> \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629';
+ m.appendChild(a);
+}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',go);else go();
+}catch(e){}})();
+
+/* Adab audio layer: basmala on entry, alhamdulillah on completion/exit/home, salawat on files, clip guard, salawat loop */
+/* basmala-on-entry + credit */
+(function(){try{
+var base='';try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+var p=location.pathname;
+function credit(){var f=document.querySelector('.footer');if(!f||f.querySelector('.bsm-credit'))return;var c=document.createElement('div');c.className='bsm-credit';c.setAttribute('style','margin-top:6px;font-size:.8rem;opacity:.75');c.textContent='\u0628\u0633\u0645\u0644\u0629 \u0628\u0635\u0648\u062A \u0645\u0634\u0627\u0631\u064A \u0627\u0644\u0639\u0641\u0627\u0633\u064A - everyayah.com';f.appendChild(c)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',credit);else credit();
+if(!/(\/|index\.html|offline\.html|studied\.html|progress\.html|review\.html|exam\.html|exams\.html|glossary\.html|track-[^\/]*\.html|module[^\/]*\.html|lessons\/[^\/]*\.html)$/.test(p))return;
+var EV=['pointerdown','touchstart','keydown','click'];
+function run(){if(window.__wlcSplash)return;var MAIN=/(\/|index\.html|track-[^\/]*\.html|modules[^\/]*\.html)$/.test(p);var a=new Audio(base+(MAIN?'basmala.mp3':'salawat.mp3'));a.preload='auto';var done=false;
+function off(){done=true;EV.forEach(function(t){document.removeEventListener(t,go,true)})}
+function go(){if(done)return;var q;try{q=a.play()}catch(e){off();return}if(q&&q.then)q.then(off).catch(function(){});else off()}
+function arm(){EV.forEach(function(t){document.addEventListener(t,go,true)})}
+var q;try{q=a.play()}catch(e){q=null}
+if(q&&q.then){q.then(function(){done=true}).catch(arm)}else if(!q){arm()}}
+setTimeout(run,60);
+}catch(e){}})();
+
+/* alhamdulillah-on-completion (Alafasy, ignores mute, silent on failure) */
+(function(){try{
+var base='';try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+var last=0,aud=null;
+function hamd(){try{var n=Date.now();if(n-last<9000)return;last=n;if(!aud){aud=new Audio(base+'alhamdulillah.mp3');aud.preload='auto'}aud.currentTime=0;var q=aud.play();if(q&&q.catch)q.catch(function(){})}catch(e){}}
+window.__hamd=hamd;
+function hit(nd){try{if(!nd||nd.nodeType!==1)return false;
+if(nd.id==='plfin'||(nd.querySelector&&nd.querySelector('#plfin')))return true;
+var s=nd.querySelectorAll?nd.querySelectorAll('div[style*="font-size:64px"]'):[];
+for(var i=0;i<s.length;i++){if(/%/.test(s[i].textContent))return true}
+if(nd.getAttribute&&/font-size:64px/.test(nd.getAttribute('style')||'')&&/%/.test(nd.textContent))return true}catch(e){}return false}
+function start(){try{
+new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var a=ms[i].addedNodes;for(var j=0;j<a.length;j++){if(hit(a[j])){hamd();return}}}}).observe(document.body,{childList:true,subtree:true});
+document.addEventListener('click',function(e){try{var t=e.target;if(t&&t.closest&&(t.closest('#plfin')||t.closest('[data-complete]')))hamd()}catch(x){}},true);
+}catch(e){}}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',start);else start();
+function cr(){var c=document.querySelector('.bsm-credit');if(c&&c.textContent.indexOf('\u0627\u0644\u062D\u0645\u062F')<0)c.textContent='\u0627\u0644\u0628\u0633\u0645\u0644\u0629 \u0648\u00AB\u0627\u0644\u062D\u0645\u062F \u0644\u0644\u0647 \u0631\u0628 \u0627\u0644\u0639\u0627\u0644\u0645\u064A\u0646\u00BB \u0628\u0635\u0648\u062A \u0645\u0634\u0627\u0631\u064A \u0627\u0644\u0639\u0641\u0627\u0633\u064A - everyayah.com'}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){setTimeout(cr,0)});else setTimeout(cr,0);
+}catch(e){}})();
+
+/* alhamdulillah-on-exit (best effort: mobile browsers may block audio once hidden) */
+(function(){try{
+var base='';try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+var ex=null,fired=0;
+var lk=0;['click','pointerdown','touchstart','keydown'].forEach(function(ev){document.addEventListener(ev,function(){lk=Date.now()},true)});
+function go(){try{var n=Date.now();if(n-lk<3000)return;if(n-fired<4000)return;fired=n;if(!ex){ex=new Audio(base+'alhamdulillah.mp3')}ex.currentTime=0;var q=ex.play();if(q&&q.catch)q.catch(function(){})}catch(e){}}
+function pre(){try{if(!ex){ex=new Audio(base+'alhamdulillah.mp3');ex.preload='auto';ex.load()}}catch(e){}}
+setTimeout(pre,1500);
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')go()});
+}catch(e){}})();
+
+/* salawat on PDF open/download and external links (plays on the click itself, never blocks navigation) */
+(function(){try{
+var base='';try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+var a=null,t0=0;
+function sal(){try{var n=Date.now();if(n-t0<1500)return;t0=n;if(!a){a=new Audio(base+'salawat.mp3');a.preload='auto'}a.currentTime=0;var q=a.play();if(q&&q.catch)q.catch(function(){})}catch(e){}}
+document.addEventListener('click',function(e){try{var l=e.target&&e.target.closest&&e.target.closest('a[href]');if(!l)return;var h=l.getAttribute('href')||'';if(/^(#|javascript:|mailto:|tel:)/i.test(h))return;var u=new URL(l.href,location.href);
+var ext=u.origin!==location.origin;var file=/\.(pdf|xlsx|zip)(\?|#|$)/i.test(u.pathname)||/viewer|docs\.google\.com/.test(u.href);
+if(ext||file)sal()}catch(x){}},true);
+function cr(){var f=document.querySelector('.footer');if(!f||f.querySelector('.sal-credit'))return;var c=document.createElement('div');c.className='sal-credit';c.setAttribute('style','margin-top:4px;font-size:.8rem;opacity:.75');c.textContent='\u0627\u0644\u0635\u0644\u0627\u0629 \u0639\u0644\u0649 \u0627\u0644\u0646\u0628\u064A - archive.org';f.appendChild(c)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(){setTimeout(cr,50)});else setTimeout(cr,50);
+}catch(e){}})();
+
+/* alhamdulillah on return to home (flag survives the navigation; home page plays it instead of the basmala) */
+(function(){try{
+var base='';try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+var root=new URL(base+'../',location.href).pathname;
+function isHome(p){return p===root||p===root+'index.html'}
+var onHome=isHome(location.pathname);
+if(onHome){var fl=null;try{fl=sessionStorage.getItem('hamdHome');sessionStorage.removeItem('hamdHome')}catch(e){/* storage blocked or full: keep going without saving */}
+if(fl&&Date.now()-(+fl)<15000){window.__wlcSplash=true;var go=function(){try{var a=new Audio(base+'alhamdulillah.mp3');var q=a.play();if(q&&q.catch)q.catch(function(){arm()})}catch(e){}};
+var EVS=['pointerdown','touchstart','keydown','click'],armed=false;
+function arm(){if(armed)return;armed=true;var f=function(){EVS.forEach(function(t){document.removeEventListener(t,f,true)});try{new Audio(base+'alhamdulillah.mp3').play().catch(function(){})}catch(e){}};EVS.forEach(function(t){document.addEventListener(t,f,true)})}
+go()}}
+else document.addEventListener('click',function(e){try{var l=e.target&&e.target.closest&&e.target.closest('a[href]');if(!l)return;var u=new URL(l.href,location.href);if(u.origin===location.origin&&isHome(u.pathname)&&!l.hasAttribute('download')&&l.target!=='_blank'){try{sessionStorage.setItem('hamdHome',String(Date.now()))}catch(x){/* storage blocked or full: keep going without saving */}}}catch(x){}},true);
+}catch(e){}})();
+
+/* clip queue guard: our four clips never overlap; a clip requested while another plays is skipped (basmala->salawat chains run on 'ended') */
+(function(){try{var P=HTMLMediaElement.prototype,op=P.play,cur=null;
+P.play=function(){try{var s=this.currentSrc||this.src||'';if(!/\/(praise-\d+|basmala|salawat|alhamdulillah|welcome-\d)\.mp3/.test(s)&&!this.__nc){var V=window.__voices=window.__voices||[];if(V.indexOf(this)<0)V.push(this);V.forEach(function(x){if(x!==this&&!x.paused){try{x.pause()}catch(e){}}},this);try{[].forEach.call(document.querySelectorAll('audio'),function(x){if(x!==this&&!x.paused)try{x.pause()}catch(e){}},this)}catch(e){}}if(/\/praise-\d+\.mp3/.test(s)){var LC=window.__lastClip;if((cur&&!cur.ended&&!cur.paused&&cur.currentTime>0)||(LC&&Date.now()-LC.t<1200)||(window.__praiseCur&&window.__praiseCur!==this&&!window.__praiseCur.ended&&!window.__praiseCur.paused)){return Promise.resolve()}window.__praiseCur=this}if(/\/(basmala|salawat|alhamdulillah)\.mp3/.test(s)){
+if(cur&&cur!==this&&!cur.ended&&!cur.paused&&cur.currentTime>0){return Promise.resolve()}
+var nm=(s.match(/\/(basmala|salawat|alhamdulillah)\.mp3/)||[])[1],L=window.__lastClip;
+if(nm==='alhamdulillah'&&L&&(L.n==='basmala'||L.n==='salawat')&&Date.now()-L.t<8000){return Promise.resolve()}
+window.__lastClip={n:nm,t:Date.now()};if(!this.__lt){this.__lt=1;this.addEventListener('ended',function(){window.__lastClip={n:nm,t:Date.now()}})}
+cur=this;if(/\/(basmala|alhamdulillah)\.mp3/.test(s)&&!this.__ch&&!this.__nc){this.__ch=1;var base=s.replace(/[^\/]*$/,'');this.addEventListener('ended',function(){try{var z=new Audio(base+'salawat.mp3');var q=z.play();if(q&&q.catch)q.catch(function(){})}catch(e){}})}}}catch(e){}return op.apply(this,arguments)}}catch(e){}})();
+
+/* salawat loop: while no audio is playing (lesson audio, clips or page with no audio), play the short salawat every 60 seconds. Lesson audio that is playing is never interrupted. Goes through the single clip queue. */
+(function(){try{if(window.__salLoop)return;window.__salLoop=1;
+var P=HTMLMediaElement.prototype,prev=P.play,on=[],base='';
+try{var sc=[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];base=sc.src.replace(/app\.js.*$/,'')}catch(e){}
+if(!base)return;
+function rm(e){var i=on.indexOf(e);if(i>-1)on.splice(i,1)}
+function add(e){if(on.indexOf(e)<0)on.push(e)}
+P.play=function(){var e=this;try{if(!e.__sl){e.__sl=1;['pause','ended','emptied','error'].forEach(function(n){e.addEventListener(n,function(){rm(e)})});['playing'].forEach(function(n){e.addEventListener(n,function(){add(e)})})}}catch(x){}return prev.apply(this,arguments)};
+function busy(){for(var i=on.length-1;i>=0;i--){var e=on[i];if(!e||e.paused||e.ended)on.splice(i,1)}return on.length>0}
+var z=null;
+setInterval(function(){try{if(document.visibilityState==='hidden')return;if(busy())return;if(!z){z=new Audio(base+'salawat.mp3');z.preload='auto'}z.currentTime=0;var q=z.play();if(q&&q.catch)q.catch(function(){})}catch(e){}},30000);
+}catch(e){}})();
+

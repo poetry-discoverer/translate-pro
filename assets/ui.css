@@ -1387,10 +1387,10 @@ header.topbar .stats>.pill,header.topbar .stats>button.pill,header.topbar #zbtn,
 /* home track cards: Arabic title on the right, English name on the left */
 .card h2.ct{display:flex!important;align-items:baseline;justify-content:space-between;gap:10px;width:100%}
 .card h2.ct .ct-ar{flex:1 1 auto;min-width:0}
-.card h2.ct .ct-en{flex:0 0 auto;font-family:'Nunito',system-ui,sans-serif;font-size:.78rem;font-weight:800;color:#85a4a8;white-space:nowrap;text-align:left}
+.card h2.ct .ct-en{flex:0 0 auto;font-family:'Inter',system-ui,sans-serif;font-size:.78rem;font-weight:800;color:#85a4a8;white-space:nowrap;text-align:left}
 .card>span:nth-child(2){flex:1 1 auto;min-width:0}
 /*h1-en*/
-h1 .h1-en{display:block;font-family:'Nunito',system-ui,sans-serif;font-size:.62em;font-weight:800;color:#85a4a8;margin-top:4px;line-height:1.2}
+h1 .h1-en{display:block;font-family:'Inter',system-ui,sans-serif;font-size:.62em;font-weight:800;color:#85a4a8;margin-top:4px;line-height:1.2}
 /*pl-listen*/
 .pl-listen{display:block;width:100%;margin:0 0 12px;padding:12px 14px;border-radius:14px;border:1px solid #c8eef3;background:#eefafc;color:#37909c;font:inherit;font-weight:900;font-size:1rem;cursor:pointer}
 .pl-listen:active{transform:scale(.985)}
@@ -1440,7 +1440,7 @@ h1 .h1-en{display:block;font-family:'Nunito',system-ui,sans-serif;font-size:.62e
 /* Arabic headline: site indigo, site font, no gold bevel */
 #wlc h2,#wlc p,#wlc .wen{opacity:1!important}
 #wlc h2{
-  font-family:'Thmanyah Sans','Nunito',system-ui,sans-serif!important;
+  font-family:'Inter','Thmanyah Sans',system-ui,sans-serif!important;
   font-size:1.5rem!important;font-weight:900!important;line-height:1.5!important;
   margin:0 0 8px!important;padding:0!important;
   text-shadow:none!important;transform:none!important;
@@ -1459,7 +1459,7 @@ h1 .h1-en{display:block;font-family:'Nunito',system-ui,sans-serif;font-size:.62e
 }
 /* the Arabic body lines */
 #wlc p{
-  font-family:'Thmanyah Sans','Nunito',system-ui,sans-serif!important;
+  font-family:'Inter','Thmanyah Sans',system-ui,sans-serif!important;
   font-size:1.06rem!important;font-weight:800!important;line-height:1.6!important;
   color:#2d4245!important;
   text-shadow:none!important;transform:none!important;
@@ -1471,7 +1471,7 @@ h1 .h1-en{display:block;font-family:'Nunito',system-ui,sans-serif;font-size:.62e
   border:0!important;border-radius:16px!important;
   background:linear-gradient(180deg,#5ac8d6,#4bb6c4)!important;
   color:#fff!important;
-  font-family:'Thmanyah Sans','Nunito',system-ui,sans-serif!important;
+  font-family:'Inter','Thmanyah Sans',system-ui,sans-serif!important;
   font-weight:900!important;font-size:1rem!important;
   padding:14px 32px!important;
   box-shadow:0 4px 0 #3da1ae,0 12px 24px rgba(47,132,143,.20)!important;
@@ -1482,7 +1482,7 @@ h1 .h1-en{display:block;font-family:'Nunito',system-ui,sans-serif;font-size:.62e
 /* skip hint */
 #wlc .sk{
   color:#869da0!important;
-  font-family:'Thmanyah Sans','Nunito',system-ui,sans-serif!important;
+  font-family:'Inter','Thmanyah Sans',system-ui,sans-serif!important;
   font-size:.72rem!important;opacity:.95!important;bottom:18px!important;
 }
 

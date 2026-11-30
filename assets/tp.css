@@ -96,9 +96,13 @@ details.fl>.fl-row{background:#fff;border:2px solid var(--line);border-radius:14
 .pr-show{width:100%}.pr-reveal{margin-top:12px}.pr-model,.pr-weak{border-radius:14px;padding:10px 12px;margin:8px 0}.pr-model{background:#eaf8f0;border:1px solid #b8e3c8}.pr-weak{background:#fff1f0;border:1px solid #f1c3c0}
 .pr-lab{font-weight:900;font-size:.9rem;color:#0a5a63;margin-bottom:4px}.pr-t{font-size:1.02rem;line-height:1.8}.pr-why{font-size:.88rem;color:#42525c;margin-top:4px}.pr-errs{margin:6px 18px 0;font-size:.88rem;line-height:1.7}.pr-notes{font-size:.9rem;line-height:1.8;margin:8px 0}
 .pr-score{background:#f3f9fa;border-radius:14px;padding:10px 12px}.pr-score label{display:block;margin:6px 0;font-size:.95rem}.pr-sc{width:84px;font:inherit;border:2px solid var(--line);border-radius:10px;padding:4px 8px;margin-inline-start:6px}.pr-res{font-weight:900;margin-top:6px}.pr-res.ok{color:#18794e}.pr-res.no{color:#b3261e}
-.nn{font-weight:900;font-size:1.7rem;line-height:1;font-family:'Nunito','Thmanyah Sans',sans-serif}
-.node-label small{font-family:'Nunito','Thmanyah Sans','Noto Color Emoji',sans-serif}
+.nn{font-weight:900;font-size:1.7rem;line-height:1;font-family:'Inter','Thmanyah Sans',sans-serif}
+.node-label small{font-family:'Inter','Thmanyah Sans','Noto Color Emoji',sans-serif}
 :root{--css-ok:1}
 .node-label small{unicode-bidi:plaintext;text-align:start}
 .card>div,.card>span{min-width:0}.card .en,.card .sub{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 .card>div:not(.meta):not(.icon){flex:1 1 0;min-width:0}.card .sub.en{width:auto;display:block;overflow:hidden}
+.bi-oa{display:block;margin-top:4px}.bi-qa{margin-top:6px}
+.homebtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;min-height:60px;margin:28px 0 24px;border-radius:22px;border:2px solid #dbe6e8;background:#fff;color:#3d5f66!important;font-weight:800;font-size:1.05rem;text-decoration:none}
+.homebtn .em{font-size:1.2rem}
+.bsm-credit,.sal-credit{display:none!important}

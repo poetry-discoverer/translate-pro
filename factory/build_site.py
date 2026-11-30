@@ -139,7 +139,7 @@ def level_cards():
 
 # ---------- index
 body=f'''<section class="hero"><div class="mascot" aria-hidden="true"><img src="assets/icons/logo-128.png" alt="" width="112" height="112"></div>
-<h1>{BRAND_AR}</h1><p class="en" dir="ltr" style="font-weight:800">{BRAND_EN} · Professional Arabic ⇄ English translation</p>
+<h1>{BRAND_AR}</h1><p class="en" dir="ltr">{BRAND_EN} · Professional Arabic ⇄ English translation</p>
 <p>{TAG_AR}. من الصفر لحد مترجم محترف، خطوة بخطوة.</p>
 <div class="tpsearch"><input id="tpsearch" type="search" placeholder="ابحث…  Search" autocomplete="off" aria-label="بحث"><div id="tpresults" class="tpresults" hidden></div></div>
 <!-- placement test button parked (SHOW_PLACEMENT=False) -->
@@ -171,7 +171,7 @@ for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1):
     mine=[l for l in LESSONS if l['level']==k]
     nodes=''.join(f'<div class="node-row fade in"><a class="node" data-id="tp-{l["id"]}" href="lessons/tp-{l["id"]}.html" aria-label="{E(l["title"])}"><span class="em">{l.get("emoji","📘")}</span></a><div class="node-label">{E(l["title"])}<small>{E(l.get("sub",""))}</small></div></div>' for l in mine)
     try:
-        _pr=[u for u in json.load(open(os.path.join(ROOT,'factory','practice.json'),encoding='utf-8')) if u['level']==k]
+        _pr=[u for u in __import__('pubfilter').load_practice(ROOT) if u['level']==k]
     except Exception: _pr=[]
     _ids=[l['id'] for l in mine]
     def _pn(u): return f'<div class="node-row fade in"><a class="node" data-id="tp-{u["id"]}" href="practice-{u["id"]}.html" aria-label="{E(u["title_ar"])}"><span class="em">📝</span></a><div class="node-label">{E(u["title_ar"])}<small>{E(u["title_en"])} · {E(u["sub"])}</small></div></div>'
@@ -248,7 +248,7 @@ pass  # placement test parked
 try:
     import importlib.util as _iu
     _sp=_iu.spec_from_file_location('build_practice',os.path.join(ROOT,'factory','build_practice.py')); _bp=_iu.module_from_spec(_sp); _sp.loader.exec_module(_bp); _bp.build(page)
-    _PR=json.load(open(os.path.join(ROOT,'factory','practice.json'),encoding='utf-8'))
+    _PR=__import__('pubfilter').load_practice(ROOT)
     for u in _PR: idx.append({'t':u['title_en'],'a':u['title_ar'],'d':u['sub'],'u':f'practice-{u["id"]}.html','k':'تدريب'})
 except FileNotFoundError: _PR=[]
 idx.append({'t':'Settings','a':'الإعدادات','d':'حجم الخط الصوت كود التقدم','u':'settings.html','k':'إعدادات'})
@@ -260,7 +260,7 @@ man={'name':BRAND_AR+' · '+BRAND_EN,'short_name':BRAND_AR,'id':'./','start_url'
 open(os.path.join(ROOT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps(man,ensure_ascii=False,indent=1))
 # ---------- sw
 exec(open(os.path.join(ROOT,'factory','build_adab_pages.py'),encoding='utf-8').read())
-shell=['./','index.html','progress.html','how-to.html','offline.html','review.html','studied.html','exam.html','assets/bank.js','assets/exams.js','assets/qz.js','assets/titles.js']+[f'practice-{u["id"]}.html' for u in _PR]+['assets/practice.js']+['placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/ui.css','assets/header.css','assets/fonts/playfair-700i.woff2','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/nunito-400.woff2','assets/fonts/nunito-700.woff2','assets/fonts/nunito-800.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
+shell=['./','index.html','progress.html','how-to.html','offline.html','review.html','studied.html','exam.html','assets/bank.js','assets/basmala.mp3','assets/salawat.mp3','assets/alhamdulillah.mp3','assets/exams.js','assets/qz.js','assets/titles.js']+[f'practice-{u["id"]}.html' for u in _PR]+['assets/practice.js']+['placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/ui.css','assets/header.css','assets/fonts/playfair-700i.woff2','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/inter-400.woff2','assets/fonts/inter-600.woff2','assets/fonts/inter-700.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
 sw='''// Translate Pro service worker. Private to this site: registered only from /translate-pro/ with its own scope.
 const V='translate-pro-v1', OFFLINE='translate-pro-offline';
 const SHELL=%s;
