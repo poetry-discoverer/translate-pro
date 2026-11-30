@@ -33,5 +33,26 @@
   "title": "الدرس 5: التكافؤ وأشهر أخطاء المبتدئين",
   "sub": "Equivalence and common beginner mistakes",
   "emoji": "🎯"
+ },
+ {
+  "id": "f-06",
+  "level": "foundation",
+  "title": "الدرس 6: تركيب الجملة وترتيب الكلمات",
+  "sub": "Sentence structure and word order",
+  "emoji": "🧱"
+ },
+ {
+  "id": "f-07",
+  "level": "foundation",
+  "title": "الدرس 7: الأزمنة: الماضي والمضارع التام والماضي التام",
+  "sub": "Tenses: past, present perfect, past perfect",
+  "emoji": "⏪"
+ },
+ {
+  "id": "f-08",
+  "level": "foundation",
+  "title": "الدرس 8: بقية الأزمنة: المضارع والمستمر والمستقبل",
+  "sub": "Tenses: present, continuous, future",
+  "emoji": "⏩"
  }
 ]

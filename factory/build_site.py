@@ -1,3 +1,4 @@
+import re
 # run from site root: python3 factory/build_site.py   (regenerates the static shell pages)
 import json, html, os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -242,6 +243,10 @@ page('settings.html','الإعدادات',b,js)
 
 # ---------- 404
 page('404.html','الصفحة مش موجودة','<div class="tp-empty" style="margin-top:40px"><div class="em" style="font-size:3rem">🧭</div><h2>الصفحة مش موجودة</h2><p class="en" dir="ltr">Page not found</p><a class="btn" href="index.html">الرئيسية</a></div>')
+_f=os.path.join(ROOT,'404.html'); _t=open(_f,encoding='utf-8').read()
+_t=_t.replace('data-base=""','data-base="/translate-pro/"')
+_t=re.sub(r'(href|src)="(?!https?:|/|#|data:|mailto:)([^"]*)"',lambda m:m.group(1)+'="/translate-pro/'+m.group(2)+'"',_t)
+open(_f,'w',encoding='utf-8').write(_t)
 
 # ---------- search index
 idx=[]
