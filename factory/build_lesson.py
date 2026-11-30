@@ -19,7 +19,7 @@ T=open(R+'/factory/lesson_template.html',encoding='utf-8').read()
 st=list(d['steps'])
 import re as _re
 for _x in st:
-    if _x.get('t')=='end' and _x.get('teaser'): _x['teaser']=_re.sub(r'\s*\(L1-[A-Z]*\d+\)','',_x['teaser'])
+    if _x.get('t')=='end' and _x.get('teaser'): _x['teaser']=_re.sub(r'\s*\((?:<span[^>]*>)?L1-[A-Z]*\d+(?:</span>)?\)','',_x['teaser'])
 if not st or st[-1].get('t')!='end': st.append({'t':'end','h':'','teaser':d.get('teaser',''),'extra':''})
 for i,x in enumerate(st): x['i']=i
 js=json.dumps(st,ensure_ascii=False).replace('</','<\\/')

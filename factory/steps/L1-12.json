@@ -1,0 +1,449 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">حروف الجر (<span class=\"en\">prepositions</span>) والأفعال المركبة (<span class=\"en\">phrasal verbs</span>) من أكتر حاجات بتفضح المترجم المبتدئ. السبب: العربي والإنجليزي ما بيستخدموش نفس حرف الجر مع نفس الفعل. النهاردة هنتعلم القواعد وبعدين نجرب على جمل حقيقية.</div>",
+  "n": 1,
+  "a": "L1-12-C001",
+  "x": "b2efdbf2",
+  "en": "Today: prepositions and phrasal verbs. They are a common trap because the two languages do not match.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "الجزء ١: ليه حرف الجر مشكلة؟",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">مفيش حرف جر بيقابل حرف جر في كل الجمل. شوف:</div><div class=\"li\">يعتمد <b>على</b> = <span class=\"en\">depend <b>on</b></span>.</div><div class=\"li\">مهتم <b>بـ</b> = <span class=\"en\">interested <b>in</b></span>.</div><div class=\"li\">خائف <b>من</b> = <span class=\"en\">afraid <b>of</b></span>.</div><div class=\"li\">ماهر <b>في</b> = <span class=\"en\">good <b>at</b></span>.</div><div class=\"u\">يعني \"في\" ممكن تبقى <span class=\"en\">in</span> أو <span class=\"en\">at</span> أو <span class=\"en\">on</span> حسب الكلمة. الحل: احفظ الفعل مع حرفه كوحدة.</div>",
+  "n": 6,
+  "a": "L1-12-C002",
+  "x": "ae9136a9",
+  "en": "No one-to-one match. Learn the verb with its preposition as one unit.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أفعال إنجليزية تأخذ مفعولاً مباشراً (من غير حرف جر)، رغم إن العربي ممكن يحط حرف جر:</div><div class=\"li\">ناقش الموضوع = <span class=\"en\">discuss the topic</span> (مش <span class=\"en\">discuss about</span>).</div><div class=\"li\">دخل الغرفة = <span class=\"en\">enter the room</span> (مش <span class=\"en\">enter to</span>).</div><div class=\"li\">تزوج فلانة = <span class=\"en\">marry her</span> (مش <span class=\"en\">marry with</span>). لكن <span class=\"en\">get married to</span>.</div><div class=\"li\">وصف = <span class=\"en\">describe it</span>.</div>",
+  "n": 5,
+  "a": "L1-12-C003",
+  "x": "d27a6eb0",
+  "en": "Some English verbs take no preposition: discuss, enter, marry, describe.",
+  "i": 3
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أفعال إنجليزية لازم تحفظ حرف الجر معها. مثال للمقارنة: \"انتظر الحافلة\" بالعربي من غير حرف جر، وبالإنجليزي <span class=\"en\">wait for</span>:</div><div class=\"li\">انتظر الحافلة = <span class=\"en\">wait <b>for</b> the bus</span>.</div><div class=\"li\">بحث عن = <span class=\"en\">look <b>for</b></span> / <span class=\"en\">search <b>for</b></span>.</div><div class=\"li\">استمع إلى = <span class=\"en\">listen <b>to</b></span>.</div><div class=\"li\">نظر إلى = <span class=\"en\">look <b>at</b></span>.</div><div class=\"u\">ما تنساش <span class=\"en\">for</span> مع <span class=\"en\">wait</span>.</div>",
+  "n": 6,
+  "a": "L1-12-C004",
+  "x": "4e69c0f9",
+  "en": "Other verbs need a preposition: wait for, listen to, look at.",
+  "i": 4
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q01",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct sentence.</div><div class=\"bi-qa\">اختار الجملة الصح:</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">We discussed about the plan.</span><span class=\"bi-oa\">ناقشنا عن الخطة (صيغة فيها حرف جر)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">We discussed the plan.</span><span class=\"bi-oa\">ناقشنا الخطة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">We discussed on the plan.</span><span class=\"bi-oa\">ناقشنا على الخطة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">We discussed to the plan.</span><span class=\"bi-oa\">ناقشنا إلى الخطة</span>"
+  ],
+  "ans": 1,
+  "why": "<span class=\"en\">discuss</span> بتاخد المفعول مباشرة.",
+  "ex": [
+   "غلط: discuss about شائعة عند الطلبة.",
+   "صح.",
+   "غلط.",
+   "غلط."
+  ],
+  "i": 5
+ },
+ {
+  "t": "section",
+  "h": "الجزء ٢: الزمان والمكان: <span class=\"en\">at / on / in</span>",
+  "n": 1,
+  "i": 6
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">للزمن:</div><div class=\"li\"><span class=\"en\">at</span>: ساعة محددة: <span class=\"en\">at 8 o'clock, at night, at noon</span>.</div><div class=\"li\"><span class=\"en\">on</span>: أيام وتواريخ: <span class=\"en\">on Friday, on 5 May</span>.</div><div class=\"li\"><span class=\"en\">in</span>: شهور وسنين وفترات: <span class=\"en\">in July, in 2020, in the morning</span>.</div><div class=\"u\">والعربي يقول \"في\" في كل ده! لازم تفرق.</div>",
+  "n": 5,
+  "a": "L1-12-C005",
+  "x": "eb4f8663",
+  "en": "Time: at = clock, on = days and dates, in = months, years, parts of the day.",
+  "i": 7
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">للمكان:</div><div class=\"li\"><span class=\"en\">in</span>: جوه حاجة أو مدينة: <span class=\"en\">in Cairo, in the room</span>.</div><div class=\"li\"><span class=\"en\">on</span>: على سطح: <span class=\"en\">on the table, on the wall</span>.</div><div class=\"li\"><span class=\"en\">at</span>: نقطة معينة: <span class=\"en\">at the station, at the door, at work</span>.</div><div class=\"u\">وعند الوصول: <span class=\"en\">arrive at the station</span> و <span class=\"en\">arrive in Cairo</span>.</div>",
+  "n": 5,
+  "a": "L1-12-C006",
+  "x": "bd014c6e",
+  "en": "Place: in = inside or city, on = surface, at = point.",
+  "i": 8
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q02",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best preposition: \"The meeting is ___ Monday.\"</div><div class=\"bi-qa\">الاجتماع ___ الاثنين:</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">in</span><span class=\"bi-oa\">في (in)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">at</span><span class=\"bi-oa\">عند (at)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">on</span><span class=\"bi-oa\">يوم (on)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">by</span><span class=\"bi-oa\">بواسطة (by)</span>"
+  ],
+  "ans": 2,
+  "why": "<span class=\"en\">on Monday</span>: الأيام مع <span class=\"en\">on</span>.",
+  "ex": [
+   "غلط.",
+   "غلط: at للساعة.",
+   "صح.",
+   "غلط."
+  ],
+  "i": 9
+ },
+ {
+  "t": "tf",
+  "qid": "L1-12-Q03",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: We say \"in Friday\".</div><div class=\"bi-qa\">صح ولا غلط: بنقول <span class=\"en\">in Friday</span>.</div>",
+  "ans": false,
+  "why": "غلط. الصح <span class=\"en\">on Friday</span>.",
+  "ex": [
+   "غلط، on Friday.",
+   "صح: الجملة غلط."
+  ],
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 10
+ },
+ {
+  "t": "section",
+  "h": "الجزء ٣: الأفعال المركبة (<span class=\"en\">phrasal verbs</span>)",
+  "n": 1,
+  "i": 11
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الـ <span class=\"en\">phrasal verb</span> = فعل + أداة صغيرة (<span class=\"en\">particle</span>) زي <span class=\"en\">up, off, out, on, in</span>. الأداة بتغير المعنى تماماً:</div><div class=\"li\"><span class=\"en\">give up</span> = يستسلم / يقلع عن.</div><div class=\"li\"><span class=\"en\">look after</span> = يعتني بـ.</div><div class=\"li\"><span class=\"en\">look up</span> = يبحث عن (في قاموس).</div><div class=\"li\"><span class=\"en\">put off</span> = يؤجل.</div><div class=\"li\"><span class=\"en\">find out</span> = يكتشف / يعرف.</div><div class=\"u\">المعنى مش حاصل جمع الكلمتين، فاحفظه كوحدة.</div>",
+  "n": 7,
+  "a": "L1-12-C007",
+  "x": "42f51bde",
+  "en": "A phrasal verb is verb + small word. The meaning changes.",
+  "i": 12
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أمثلة في جمل:</div><div class=\"li\"><span class=\"en\">She gave up smoking.</span> أقلعت عن التدخين.</div><div class=\"li\"><span class=\"en\">I looked up the word in a dictionary.</span> بحثت عن الكلمة في القاموس.</div><div class=\"li\"><span class=\"en\">Can you look after my cat?</span> ينفع تاخد بالك من القطة؟</div><div class=\"li\"><span class=\"en\">They put off the meeting.</span> أجّلوا الاجتماع.</div>",
+  "n": 5,
+  "a": "L1-12-C008",
+  "x": "06cf2d2c",
+  "en": "Examples in sentences.",
+  "i": 13
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أفعال تانية: <span class=\"en\">turn on / turn off</span> (يشغل / يطفي)، <span class=\"en\">take off</span> (تقلع الطيارة أو يخلع)، <span class=\"en\">carry on</span> (يواصل)، <span class=\"en\">run out of</span> (ينفد منه)، <span class=\"en\">call off</span> (يلغي)، <span class=\"en\">come across</span> (يصادف).</div><div class=\"li\"><span class=\"en\">We ran out of milk.</span> خلص منا اللبن.</div><div class=\"li\"><span class=\"en\">The match was called off.</span> الماتش اتلغى.</div>",
+  "n": 3,
+  "a": "L1-12-C009",
+  "x": "df16093d",
+  "en": "More phrasal verbs.",
+  "i": 14
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q04",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">\"We have to ___ the meeting until next week.\" (postpone)</div><div class=\"bi-qa\">نريد تأجيل الاجتماع:</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">put off</span><span class=\"bi-oa\">يؤجل (put off)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">put on</span><span class=\"bi-oa\">يلبس أو يشغل (put on)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">put up</span><span class=\"bi-oa\">يرفع أو يستضيف (put up)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">put out</span><span class=\"bi-oa\">يطفئ (put out)</span>"
+  ],
+  "ans": 0,
+  "why": "<span class=\"en\">put off</span> = يؤجل.",
+  "ex": [
+   "صح.",
+   "غلط: put on = يلبس أو يشغل.",
+   "غلط: put up = يرفع أو يستضيف.",
+   "غلط: put out = يطفئ."
+  ],
+  "i": 15
+ },
+ {
+  "t": "section",
+  "h": "الجزء ٤: ترتيب الأفعال المركبة والمفعول",
+  "n": 1,
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">فيه نوعين: منفصلة (<span class=\"en\">separable</span>) وغير منفصلة (<span class=\"en\">inseparable</span>).</div><div class=\"li\">منفصلة: ينفع نحط المفعول في النص: <span class=\"en\">turn the light off</span> أو <span class=\"en\">turn off the light</span>.</div><div class=\"li\">لكن مع الضمير لازم في النص: <span class=\"en\">turn it off</span> (مش <span class=\"en\">turn off it</span>).</div><div class=\"li\">غير منفصلة: <span class=\"en\">look after the baby</span> و <span class=\"en\">look after her</span>.</div>",
+  "n": 4,
+  "a": "L1-12-C010",
+  "x": "9e45a12e",
+  "en": "Separable verbs: pronouns go in the middle. Inseparable verbs stay together.",
+  "i": 17
+ },
+ {
+  "t": "tf",
+  "qid": "L1-12-Q05",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: \"Turn off it\" is correct.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">Turn off it</span> جملة صح.</div>",
+  "ans": false,
+  "why": "غلط. مع الضمير: <span class=\"en\">Turn it off.</span>",
+  "ex": [
+   "غلط، turn it off.",
+   "صح إن الجملة غلط."
+  ],
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 18
+ },
+ {
+  "t": "section",
+  "h": "الجزء ٥: حروف جر أخرى مهمة",
+  "n": 1,
+  "i": 19
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">وسائل المواصلات: <span class=\"en\">by bus, by car, by train</span> (بالحافلة، بالسيارة، بالقطار) لكن <span class=\"en\">on foot</span> (مشياً) و<span class=\"en\">in my car</span> (في عربيتي).</div><div class=\"li\"><span class=\"en\">I go to work by bus.</span> أروح الشغل بالأتوبيس.</div><div class=\"li\"><span class=\"en\">She came on foot.</span> جت ماشية.</div><div class=\"u\">لاحظ: <span class=\"en\">by</span> مع الوسيلة من غير <span class=\"en\">the</span>.</div>",
+  "n": 4,
+  "a": "L1-12-C011",
+  "x": "61636705",
+  "en": "Transport: by + vehicle, but on foot.",
+  "i": 20
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">for</span> و<span class=\"en\">since</span>: كلاهما بالعربي \"منذ\" أو \"لمدة\":</div><div class=\"li\"><span class=\"en\">for</span> + مدة: <span class=\"en\">for two hours</span> (لمدة ساعتين).</div><div class=\"li\"><span class=\"en\">I have lived here for five years.</span> أعيش هنا من خمس سنين.</div><div class=\"li\"><span class=\"en\">since</span> + نقطة بداية: <span class=\"en\">since 2020, since Monday</span> (منذ ٢٠٢٠، منذ الاثنين).</div><div class=\"li\"><span class=\"en\">I have lived here since 2019.</span> أعيش هنا منذ ٢٠١٩.</div><div class=\"u\">(زمن present perfect اتشرح في <span class=\"en\">L1-07</span>.)</div>",
+  "n": 6,
+  "a": "L1-12-C012",
+  "x": "0e744a45",
+  "en": "for = a period. since = a starting point.",
+  "i": 21
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q06",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">\"I have worked here ___ 2018.\"</div><div class=\"bi-qa\">أعمل هنا ___ ٢٠١٨:</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">for</span><span class=\"bi-oa\">لمدة (for)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">since</span><span class=\"bi-oa\">منذ (since)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">at</span><span class=\"bi-oa\">عند (at)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">on</span><span class=\"bi-oa\">يوم (on)</span>"
+  ],
+  "ans": 1,
+  "why": "<span class=\"en\">since</span> + نقطة بداية.",
+  "ex": [
+   "غلط: for مع مدة.",
+   "صح.",
+   "غلط.",
+   "غلط."
+  ],
+  "i": 22
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">عربي إلى إنجليزي:</div><div class=\"li\">\"يعتمد النجاح على التدريب\" = <span class=\"en\">Success depends on practice.</span></div><div class=\"li\">\"هي خائفة من الظلام\" = <span class=\"en\">She is afraid of the dark.</span></div><div class=\"li\">\"وصل القطار إلى المحطة\" = <span class=\"en\">The train arrived at the station.</span></div><div class=\"li\">\"انتظرنا الطبيب\" = <span class=\"en\">We waited for the doctor.</span>وحرف الجر بيتحدد بالفعل، مش بالمعنى العربي.</div>",
+  "n": 5,
+  "a": "L1-12-C013",
+  "x": "f31dda81",
+  "en": "Arabic to English pairs.",
+  "i": 23
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">إنجليزي إلى عربي:</div><div class=\"li\"><span class=\"en\">He is married to a doctor.</span> هو متزوج من طبيب/طبيبة (حسب السياق).</div><div class=\"li\"><span class=\"en\">I am looking forward to the trip.</span> أتطلع إلى الرحلة. (انتبه: بعد <span class=\"en\">looking forward to</span> اسم أو <span class=\"en\">-ing</span>: <span class=\"en\">looking forward to meeting you</span>.)</div><div class=\"li\"><span class=\"en\">They ran out of time.</span> نفد منهم الوقت.</div><div class=\"li\"><span class=\"en\">The meeting was called off.</span> أُلغي الاجتماع.</div><div class=\"li\"><span class=\"en\">We came across an old photo.</span> صادفنا صورة قديمة.</div>",
+  "n": 6,
+  "a": "L1-12-C014",
+  "x": "f3301707",
+  "en": "English to Arabic pairs.",
+  "i": 24
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">حرفي مقابل جيد:</div><div class=\"li\">غلط: <span class=\"en\">I am interested with music.</span> الصح: <span class=\"en\">I am interested in music.</span> (مهتم بالموسيقى).</div><div class=\"li\">إنجليزي إلى عربي: <span class=\"en\">I looked up the word.</span> الحرفي الغلط: \"نظرت لأعلى الكلمة\". الصح: \"بحثت عن الكلمة في القاموس\".</div><div class=\"u\">الفعل المركب بيترجم بالمعنى مش بترجمة كل كلمة لوحدها.</div>",
+  "n": 4,
+  "a": "L1-12-C015",
+  "x": "7d820b18",
+  "en": "Bad literal vs good.",
+  "i": 25
+ },
+ {
+  "t": "section",
+  "h": "الجزء ٦: الترجمة للعربي",
+  "n": 1,
+  "i": 26
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">كتير من الـ <span class=\"en\">phrasal verbs</span> ليها فعل عربي واحد: <span class=\"en\">put off</span> = أجّل، <span class=\"en\">find out</span> = اكتشف، <span class=\"en\">carry on</span> = واصل. وبعضها ليه فعل إنجليزي رسمي بنفس المعنى: <span class=\"en\">postpone, discover, continue</span>. الأفعال المركبة غالباً غير رسمية، فلو النص رسمي (عقد أو بحث) اختار المرادف الرسمي في الترجمة العربية الفصحى.</div>",
+  "n": 1,
+  "a": "L1-12-C016",
+  "x": "6006ca94",
+  "en": "Phrasal verbs are usually informal. Choose the Arabic register to match.",
+  "i": 27
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">حذر: نفس الفعل المركب ممكن يترجم بمعانٍ مختلفة:</div><div class=\"li\"><span class=\"en\">take off</span>: <span class=\"en\">The plane took off.</span> أقلعت الطائرة. / <span class=\"en\">Take off your shoes.</span> اخلع حذاءك.</div><div class=\"li\"><span class=\"en\">get up</span> = يقوم من النوم أو الكرسي.</div><div class=\"u\">لازم تقرأ الجملة قبل ما تختار المعنى.</div>",
+  "n": 4,
+  "a": "L1-12-C017",
+  "x": "9acc6a9b",
+  "en": "The same phrasal verb can have different meanings.",
+  "i": 28
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q07",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">\"Please look ___ the report before the meeting.\" (examine)</div><div class=\"bi-qa\">راجع التقرير قبل الاجتماع: <span class=\"en\" dir=\"ltr\">Please look ___ the report</span></div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">over</span><span class=\"bi-oa\">يراجع (over)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">after</span><span class=\"bi-oa\">يعتني (after)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">out</span><span class=\"bi-oa\">ينتبه (out)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">down</span><span class=\"bi-oa\">ينظر لأسفل (down)</span>"
+  ],
+  "ans": 0,
+  "why": "<span class=\"en\">look over</span> = يراجع. <span class=\"en\">look after</span> = يعتني.",
+  "ex": [
+   "صح.",
+   "غلط: look after = يعتني بـ.",
+   "غلط: look out = انتبه.",
+   "غلط: look down = ينظر لأسفل."
+  ],
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">عيادة بجمل: غلط ← صح</div><div class=\"li\"><span class=\"en\">We discussed about the budget.</span> ← <span class=\"en\">We discussed the budget.</span></div><div class=\"li\"><span class=\"en\">She is good in English.</span> ← <span class=\"en\">good at English.</span></div><div class=\"li\"><span class=\"en\">He arrived to Cairo.</span> ← <span class=\"en\">He arrived in Cairo.</span></div><div class=\"li\"><span class=\"en\">I am waiting you.</span> ← <span class=\"en\">I am waiting for you.</span></div><div class=\"li\"><span class=\"en\">Switch off it.</span> ← <span class=\"en\">Switch it off.</span></div>",
+  "n": 6,
+  "a": "L1-12-C018",
+  "x": "547db34a",
+  "en": "Wrong to right sentence pairs.",
+  "i": 30
+ },
+ {
+  "t": "mc",
+  "qid": "L1-12-Q08",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct sentence.</div><div class=\"bi-qa\">اختار الجملة الصح:</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">He arrived to the airport at 6.</span><span class=\"bi-oa\">وصل إلى المطار (arrived to)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">He arrived at the airport at 6.</span><span class=\"bi-oa\">وصل إلى المطار الساعة ٦ (arrived at ... at 6)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">He arrived in the airport on 6.</span><span class=\"bi-oa\">وصل داخل المطار يوم ٦ (in ... on 6)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">He arrived at the airport in 6.</span><span class=\"bi-oa\">وصل إلى المطار بعد ٦ (in 6)</span>"
+  ],
+  "ans": 1,
+  "why": "<span class=\"en\">arrived at the airport at 6</span> = وصل إلى المطار الساعة ٦. الإنجليزي يحتاج <span class=\"en\">at</span> بعد <span class=\"en\">arrive</span> حتى لو العربي بيقول \"إلى\" (مش <span class=\"en\">arrived to</span>).",
+  "ex": [
+   "غلط: arrive to.",
+   "صح.",
+   "غلط.",
+   "غلط: in 6 غير صحيحة للساعة."
+  ],
+  "i": 31
+ },
+ {
+  "t": "section",
+  "h": "عيادة الأخطاء (<span class=\"en\">Error clinic</span>)",
+  "n": 1,
+  "i": 32
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أخطاء شائعة:</div><div class=\"li\"><span class=\"en\">discuss about</span> بدل <span class=\"en\">discuss</span>.</div><div class=\"li\"><span class=\"en\">I am interested to music</span> بدل <span class=\"en\">interested in</span>.</div><div class=\"li\"><span class=\"en\">wait the bus</span> بدل <span class=\"en\">wait for</span>.</div><div class=\"li\"><span class=\"en\">in Monday</span> بدل <span class=\"en\">on Monday</span>.</div><div class=\"li\"><span class=\"en\">turn off it</span> بدل <span class=\"en\">turn it off</span>.</div><div class=\"u\">راجع ترجمتك على القائمة.</div>",
+  "n": 7,
+  "a": "L1-12-C019",
+  "x": "65b8815f",
+  "en": "Common errors.",
+  "i": 33
+ },
+ {
+  "t": "section",
+  "h": "تدريب ترجمة وفقرة تطبيقية",
+  "n": 1,
+  "i": 34
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ترجم: \"نحن ننتظر رد العميل منذ الاثنين.\" و <span class=\"en\">She is good at maths and interested in science.</span></div><div class=\"u\">وفقرة: \"أجّلنا الاجتماع لأن المدير تأخر. انتظرناه ساعة ثم قررنا أن نواصل العمل.\"</div>",
+  "n": 2,
+  "a": "L1-12-C020",
+  "x": "ab53d9c6",
+  "en": "Try before continuing.",
+  "i": 35
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">النموذج:</div><div class=\"li\"><span class=\"en\">We have been waiting for the client's reply since Monday.</span></div><div class=\"li\">هي ماهرة في الرياضيات ومهتمة بالعلوم.</div><div class=\"li\"><span class=\"en\">We put off the meeting because the manager was late. We waited for him for an hour, then decided to carry on with the work.</span></div><div class=\"u\">لاحظ: <span class=\"en\">since Monday</span> (منذ) و <span class=\"en\">for an hour</span> (لمدة).</div>",
+  "n": 5,
+  "a": "L1-12-C021",
+  "x": "6aacff26",
+  "en": "Model answers.",
+  "i": 36
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">كلمات الدرس (<span class=\"en\">terms</span>):</div><div class=\"li\"><span class=\"en\">preposition</span>: حرف جر.</div><div class=\"li\"><span class=\"en\">phrasal verb</span>: فعل مركب.</div><div class=\"li\"><span class=\"en\">particle</span>: أداة الفعل المركب.</div><div class=\"li\"><span class=\"en\">separable</span>: منفصل.</div><div class=\"li\"><span class=\"en\">inseparable</span>: غير منفصل.</div>",
+  "n": 6,
+  "a": "L1-12-C022",
+  "x": "b12bcf70",
+  "en": "Terms of this lesson.",
+  "i": 37
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ترجم: \"تزوج مها\" و \"ناقش الخطة\" بدون حروف جر زائدة.",
+  "a": "<span class=\"en\">He married Maha.</span> <span class=\"en\">He discussed the plan.</span>",
+  "n": 1,
+  "i": 38
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اكتب جملة بـ <span class=\"en\">give up</span> وترجمها.",
+  "a": "<span class=\"en\">He gave up smoking.</span> أقلع عن التدخين.",
+  "n": 1,
+  "i": 39
+ },
+ {
+  "t": "write",
+  "q": "قارن بين <span class=\"en\">at</span> و <span class=\"en\">in</span> و <span class=\"en\">on</span> في الزمن بمثال لكل واحد. (٣-٤ جمل)",
+  "key": "L1-12:40",
+  "a": "<div class=\"u\"><span class=\"en\">at</span> للساعة: <span class=\"en\">at 8</span>. <span class=\"en\">on</span> للأيام والتواريخ: <span class=\"en\">on Friday</span>. <span class=\"en\">in</span> للشهور والسنين: <span class=\"en\">in July</span>. والعربي يستخدم \"في\" للثلاثة، فنحتاج نحفظ القاعدة.</div>",
+  "n": 1,
+  "h": "",
+  "i": 40
+ },
+ {
+  "t": "write",
+  "q": "قارن بين <span class=\"en\">look after</span> و <span class=\"en\">look up</span> و <span class=\"en\">look for</span> بمعنى كل واحد ومثال. (٣-٤ جمل)",
+  "key": "L1-12:41",
+  "a": "<div class=\"u\"><span class=\"en\">look after</span> = يعتني: <span class=\"en\">look after a child</span>. <span class=\"en\">look up</span> = يبحث في مرجع: <span class=\"en\">look up a word</span>. <span class=\"en\">look for</span> = يبحث عن شيء ضايع: <span class=\"en\">look for keys</span>.</div>",
+  "n": 1,
+  "h": "",
+  "i": 41
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "⏳ الدرس الجاي (<span class=\"en\">L1-13</span>): أدوات الربط وعلامات الترقيم.",
+  "extra": "المراجع (بالاسم فقط): فرحان، <span class=\"en\">Practical Steps to Translation</span>؛ حاتم، <span class=\"en\">Practical Guide</span>. صياغة جديدة.",
+  "i": 42
+ }
+]

@@ -54,5 +54,47 @@
   "title": "الدرس 8: بقية الأزمنة: المضارع والمستمر والمستقبل",
   "sub": "Tenses: present, continuous, future",
   "emoji": "⏩"
+ },
+ {
+  "id": "f-09",
+  "level": "foundation",
+  "title": "الدرس 9: الأفعال المساعدة وصيغ الفعل",
+  "sub": "Modal verbs and verb forms",
+  "emoji": "🔑"
+ },
+ {
+  "id": "f-10",
+  "level": "foundation",
+  "title": "الدرس 10: المبني للمجهول",
+  "sub": "Passive voice",
+  "emoji": "🔄"
+ },
+ {
+  "id": "f-11",
+  "level": "foundation",
+  "title": "الدرس 11: أدوات التعريف والجمع والتذكير والتأنيث والمطابقة",
+  "sub": "Articles, plurals, gender and agreement",
+  "emoji": "🧩"
+ },
+ {
+  "id": "f-12",
+  "level": "foundation",
+  "title": "الدرس 12: حروف الجر والـ phrasal verbs",
+  "sub": "Prepositions and phrasal verbs",
+  "emoji": "🔗"
+ },
+ {
+  "id": "f-13",
+  "level": "foundation",
+  "title": "الدرس 13: أدوات الربط وعلامات الترقيم",
+  "sub": "Connectors and punctuation",
+  "emoji": "✍️"
+ },
+ {
+  "id": "f-14",
+  "level": "foundation",
+  "title": "الدرس 14: التصاحب اللفظي",
+  "sub": "Collocations",
+  "emoji": "🤝"
  }
 ]
