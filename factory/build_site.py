@@ -138,12 +138,14 @@ def level_cards():
     return '\n'.join(out)
 
 # ---------- index
+_ovl=['tp-'+x['id'] for x in json.load(open(os.path.join(ROOT,'factory','lessons.json'),encoding='utf-8'))]
+_ov=','.join(_ovl)
 body=f'''<section class="hero"><div class="mascot" aria-hidden="true"><img src="assets/icons/logo-128.png" alt="" width="112" height="112"></div>
 <h1>{BRAND_AR}</h1><p class="en" dir="ltr">{BRAND_EN} · Professional Arabic ⇄ English translation</p>
 <p>{TAG_AR}. من الصفر لحد مترجم محترف، خطوة بخطوة.</p>
 <div class="tpsearch"><input id="tpsearch" type="search" placeholder="ابحث…  Search" autocomplete="off" aria-label="بحث"><div id="tpresults" class="tpresults" hidden></div></div>
 <!-- placement test button parked (SHOW_PLACEMENT=False) -->
-<div class="overall" data-overall=""><div class="bar"><i></i></div></div></section>
+<div class="overall fade" data-overall="{_ov}"><div style="display:flex;justify-content:space-between;font-weight:900;margin-bottom:8px"><span>تقدمك</span><span><span data-count>0 من {len(_ovl)}</span> · <span data-pct>0%</span></span></div><div class="bar"><i></i></div></div></section>
 <section class="tracks">
 {level_cards()}
 <a class="card fade" href="glossary.html" style="text-decoration:none;color:inherit"><div class="icon c-blue"><span class="em">📖</span></div><div><h2>قاموس المصطلحات</h2><div class="sub en" dir="ltr">Translation glossary</div></div></a>
