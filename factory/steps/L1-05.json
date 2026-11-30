@@ -1,682 +1,682 @@
 [
- {
-  "t": "learn",
-  "h": "<div class=\"lead\">في الدرس ده هتعرف كلمة مهمة جداً: التكافؤ (equivalence). وهتشوف ٧ أخطاء بيقع فيها كل مبتدئ تقريباً، وهتتعلم تصلحها بأمثلة حقيقية.</div>",
-  "n": 1,
-  "i": 0,
-  "a": "L1-05-C001",
-  "x": "d8f80536",
-  "en": "Learn equivalence and the seven classic beginner mistakes."
- },
- {
-  "t": "section",
-  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 1: جرّب الأول: ٣ ترجمات، أنهي أقرب؟",
-  "n": 1,
-  "i": 1
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">شوف الجملة العربي: \"أنا باشتغل في مكتبة.\" وجرب ترجمتين:</div><div class=\"u\">(أ) <span class=\"en\">I work in a library.</span></div><div class=\"u\">(ب) <span class=\"en\">I work in a bookshop.</span></div><div class=\"u\">الاتنين ممكن يكونوا صح! كلمة \"مكتبة\" بالعربي بتعني مكان بنستعير منه كتب (library) ومكان بنشتري منه كتب (bookshop). الإنجليزي فرّق بينهم. المترجم لازم يعرف أنهي مقصود من السياق.</div>",
-  "n": 4,
-  "i": 2,
-  "a": "L1-05-C002",
-  "x": "d2d14159",
-  "en": "One Arabic word can need two English words. Read the context."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q01",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">'أنا باشتغل في مكتبة وببيع الكتب.' Choose the best English.</div><div class=\"bi-qa\">\"أنا باشتغل في مكتبة وببيع كتب للزبائن.\" اختار أحسن ترجمة.</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I work in a bookshop and sell books to customers.</span><span class=\"bi-oa\">أنا باشتغل في محل كتب وببيع كتب للزبائن.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I work in a library and sell books to customers.</span><span class=\"bi-oa\">أنا باشتغل في مكتبة عامة وببيع كتب للزبائن.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I work in a book and sell customers.</span><span class=\"bi-oa\">أنا باشتغل في كتاب وببيع زبائن.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I work on a library of customers.</span><span class=\"bi-oa\">أنا باشتغل على مكتبة زبائن.</span>"
-  ],
-  "ans": 0,
-  "why": "السياق (بيع) بيحدد.",
-  "ex": [
-   "صح: البيع للزبائن = bookshop.",
-   "غلط: المكتبة العامة (library) بتعير، مبتبيعش.",
-   "غلط: مش مفهومة.",
-   "غلط: مش مفهومة."
-  ],
-  "i": 3,
-  "q0": "\"أنا باشتغل في مكتبة وببيع كتب للزبائن.\" اختار أحسن ترجمة.",
-  "o0": [
-   "أنا باشتغل في محل كتب وببيع كتب للزبائن.",
-   "أنا باشتغل في مكتبة عامة وببيع كتب للزبائن.",
-   "أنا باشتغل في كتاب وببيع زبائن.",
-   "أنا باشتغل على مكتبة زبائن."
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"lead\">التكافؤ (equivalence) معناه \"المقابل المناسب\"، مش \"نفس الشيء بالظبط\". مفيش لغتين متطابقتين، فبنبحث عن أقرب مقابل في المعنى والاستخدام.</div><div class=\"u\">مثال: <span class=\"en\">Good morning</span> = \"صباح الخير\". مقابل مناسب في الموقف، رغم إن الكلمات مش واحدة تماماً.</div>",
-  "n": 2,
-  "i": 4,
-  "a": "L1-05-C003",
-  "x": "1d264c5f",
-  "en": "Equivalence means the closest suitable match, not identical words."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q02",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Equivalence means...</div><div class=\"bi-qa\">معنى <span class=\"en\">equivalence</span> هو...</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">The closest suitable match in the target language</span><span class=\"bi-oa\">أقرب مقابل مناسب في لغة الهدف</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The same words exactly</span><span class=\"bi-oa\">نفس الكلمات بالظبط</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">A long explanation</span><span class=\"bi-oa\">شرح طويل</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">A dictionary</span><span class=\"bi-oa\">قاموس</span>"
-  ],
-  "ans": 0,
-  "why": "equivalence = أقرب مقابل.",
-  "ex": [
-   "صح: ده التعريف.",
-   "غلط: مستحيل بين لغتين.",
-   "غلط: مش ده المقصود.",
-   "غلط: القاموس أداة مش تعريف."
-  ],
-  "i": 5,
-  "q0": "معنى <span class=\"en\">equivalence</span> هو...",
-  "o0": [
-   "أقرب مقابل مناسب في لغة الهدف",
-   "نفس الكلمات بالظبط",
-   "شرح طويل",
-   "قاموس"
-  ]
- },
- {
-  "t": "section",
-  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 2: مستويات التكافؤ",
-  "n": 1,
-  "i": 6
- },
- {
-  "t": "learn",
-  "h": "<div class=\"lead\">التكافؤ بيحصل على مستويات، من الصغير للكبير:</div><div class=\"li\">مستوى الكلمة: <span class=\"en\">tree</span> = شجرة.</div><div class=\"li\">مستوى العبارة الجاهزة (فوق الكلمة): <span class=\"en\">Take care!</span> = \"خلي بالك من نفسك!\"، مش \"خذ رعاية\" حرفي.</div><div class=\"li\">مستوى التركيب: <span class=\"en\">The weather is nice</span> ← \"الجو جميل\" (العربي من غير فعل is).</div><div class=\"li\">مستوى النص: الروابط والترتيب.</div><div class=\"li\">مستوى الاستخدام: الأدب والغرض، زي <span class=\"en\">Would you mind...?</span> = \"لو سمحت...\"</div>",
-  "n": 6,
-  "i": 7,
-  "a": "L1-05-C004",
-  "x": "2548bcb8",
-  "en": "Equivalence works at word, phrase, grammar, text, and use levels."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q03",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic is the natural equivalent of 'Take care!' when a friend leaves?</div><div class=\"bi-qa\">أنهي عربي هو المقابل الطبيعي لـ <span class=\"en\">Take care!</span> لما صاحبك يمشي؟</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Look after yourself!</span><span class=\"bi-oa\">خلي بالك من نفسك!</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Take a care!</span><span class=\"bi-oa\">خذ رعاية!</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Be careful of danger!</span><span class=\"bi-oa\">احذر الخطر!</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Do not care!</span><span class=\"bi-oa\">ما تهتمش!</span>"
-  ],
-  "ans": 0,
-  "why": "في الوداع بنقول: خلي بالك من نفسك.",
-  "ex": [
-   "صح: عبارة جاهزة بتتقال عند الوداع.",
-   "غلط: حرفية وغير طبيعية.",
-   "غلط: ده تحذير، مش وداع.",
-   "غلط: معنى عكسي."
-  ],
-  "i": 8,
-  "q0": "أنهي عربي هو المقابل الطبيعي لـ <span class=\"en\">Take care!</span> لما صاحبك يمشي؟",
-  "o0": [
-   "خلي بالك من نفسك!",
-   "خذ رعاية!",
-   "احذر الخطر!",
-   "ما تهتمش!"
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">اختبار قاعدة: \"لازم أحط is في الإنجليزي لما العربي ما فيهوش فعل.\" جرب على أمثلة:</div><div class=\"li\">\"الجو جميل.\" → <span class=\"en\">The weather is nice.</span> ✅</div><div class=\"li\">\"أنا طالب.\" → <span class=\"en\">I am a student.</span> ✅ (لاحظ كمان إضافة a)</div><div class=\"li\">\"هذا كتاب.\" → <span class=\"en\">This is a book.</span> ✅</div><div class=\"u\">القاعدة بتنجح هنا. بس مش دايماً: \"أنا باشتغل.\" فيها فعل (باشتغل)، فمفيش is: <span class=\"en\">I work.</span></div>",
-  "n": 5,
-  "i": 9,
-  "a": "L1-05-C005",
-  "x": "698e8608",
-  "en": "A rule test: add is only if Arabic has no verb."
- },
- {
-  "t": "tf",
-  "qid": "L1-05-Q04",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the verb 'is' is always needed when translating an Arabic sentence into English.</div><div class=\"bi-qa\">صح ولا غلط: لازم نضيف <span class=\"en\">is</span> في كل جملة عربي بنترجمها لإنجليزي.</div>",
-  "ans": false,
-  "why": "غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work.",
-  "n": 1,
-  "i": 10,
-  "ex": [
-   "غلط: غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work.",
-   "صح: غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work."
-  ],
-  "q0": "صح ولا غلط: لازم نضيف <span class=\"en\">is</span> في كل جملة عربي بنترجمها لإنجليزي.",
-  "tfo": [
-   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
-  ]
- },
- {
-  "t": "section",
-  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 3: ٧ أخطاء كلاسيكية للمبتدئين",
-  "n": 1,
-  "i": 11
- },
- {
-  "t": "learn",
-  "h": "<div class=\"lead\">الخطأ ١: ترجمة كلمة بكلمة. شوف \"فلان معاه ضغط\" → <span class=\"en\">He has pressure</span> (غلط). الصح حسب المعنى: <span class=\"en\">He has high blood pressure</span> أو <span class=\"en\">He is under pressure</span> (مضغوط). المعنى بيحدد.</div><div class=\"u\">الخطأ ٢: أول معنى في القاموس. مثال: <span class=\"en\">I want to book a table</span>. لو أخدت book = كتاب، تقول \"عايز كتاب ترابيزة\" (مش منطقي). Book هنا فعل: يحجز.</div>",
-  "n": 2,
-  "i": 12,
-  "a": "L1-05-C006",
-  "x": "7154074c",
-  "en": "Mistake 1: word by word. Mistake 2: first dictionary meaning."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q05",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'I want to book a table for two.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">I want to book a table for two.</span></div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I want to reserve a table for two.</span><span class=\"bi-oa\">عايز أحجز طاولة لاتنين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I want a table book for two.</span><span class=\"bi-oa\">عايز كتاب طاولة لاتنين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I want to buy a book for two.</span><span class=\"bi-oa\">عايز أشتري كتاب لاتنين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I want a table two books.</span><span class=\"bi-oa\">عايز طاولة اتنين كتب.</span>"
-  ],
-  "ans": 0,
-  "why": "book (فعل) = يحجز.",
-  "ex": [
-   "صح: book هنا بمعنى يحجز.",
-   "غلط: أخدت book كاسم.",
-   "غلط: مفيش كتاب في الجملة.",
-   "غلط: غير منطقية."
-  ],
-  "i": 13,
-  "q0": "ترجم: <span class=\"en\">I want to book a table for two.</span>",
-  "o0": [
-   "عايز أحجز طاولة لاتنين.",
-   "عايز كتاب طاولة لاتنين.",
-   "عايز أشتري كتاب لاتنين.",
-   "عايز طاولة اتنين كتب."
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">الخطأ ٣: الأصدقاء الخادعين (<span class=\"en\">false friends</span>). كلمات شكلها أو استخدامها يشبه كلمة عربي بس معناها مختلف:</div><div class=\"li\"><span class=\"en\">sensible</span> = عاقل ومعقول. مش \"حساس\" (ده <span class=\"en\">sensitive</span>).</div><div class=\"li\"><span class=\"en\">actually</span> = في الحقيقة. مش \"حالياً\" (ده <span class=\"en\">currently</span>).</div><div class=\"li\"><span class=\"en\">eventually</span> = في النهاية، بعد وقت. مش \"ربما\" (ده <span class=\"en\">maybe</span> أو <span class=\"en\">possibly</span>).</div><div class=\"li\"><span class=\"en\">library</span> = مكتبة عامة. والمكتبة اللي بتبيع كتب = <span class=\"en\">bookshop</span>.</div>",
-  "n": 5,
-  "i": 14,
-  "a": "L1-05-C007",
-  "x": "30d8388c",
-  "en": "False friends look similar but mean different things."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q06",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'Actually, I don't agree.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">Actually, I don't agree.</span></div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">In fact, I do not agree.</span><span class=\"bi-oa\">في الحقيقة، أنا مش موافق.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Currently, I do not agree.</span><span class=\"bi-oa\">حالياً، أنا مش موافق.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Really, I agree.</span><span class=\"bi-oa\">فعلاً، أنا موافق.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Finally, I do not agree.</span><span class=\"bi-oa\">أخيراً، أنا مش موافق.</span>"
-  ],
-  "ans": 0,
-  "why": "actually ≠ حالياً.",
-  "ex": [
-   "صح: actually = في الحقيقة.",
-   "غلط: currently هي حالياً، وده false friend.",
-   "غلط: عكس المعنى.",
-   "غلط: finally غير actually."
-  ],
-  "i": 15,
-  "q0": "ترجم: <span class=\"en\">Actually, I don't agree.</span>",
-  "o0": [
-   "في الحقيقة، أنا مش موافق.",
-   "حالياً، أنا مش موافق.",
-   "فعلاً، أنا موافق.",
-   "أخيراً، أنا مش موافق."
-  ]
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q07",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He is a sensible person.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He is a sensible person.</span></div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">He is a wise and reasonable person.</span><span class=\"bi-oa\">هو شخص عاقل ومعقول.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He is a sensitive person.</span><span class=\"bi-oa\">هو شخص حساس.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He is an emotional person.</span><span class=\"bi-oa\">هو شخص عاطفي.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He is a sick person.</span><span class=\"bi-oa\">هو شخص مريض.</span>"
-  ],
-  "ans": 0,
-  "why": "sensible ≠ حساس.",
-  "ex": [
-   "صح: sensible = عاقل.",
-   "غلط: ده sensitive.",
-   "غلط: معنى مختلف.",
-   "غلط: مفيش علاقة."
-  ],
-  "i": 16,
-  "q0": "ترجم: <span class=\"en\">He is a sensible person.</span>",
-  "o0": [
-   "هو شخص عاقل ومعقول.",
-   "هو شخص حساس.",
-   "هو شخص عاطفي.",
-   "هو شخص مريض."
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">الخطأ ٤: ترتيب الجملة العربي في الإنجليزي. \"ذهب أحمد إلى المدرسة أمس.\" ترجمة غلط: <span class=\"en\">Went Ahmed to school yesterday.</span> الصح: <span class=\"en\">Ahmed went to school yesterday.</span> (الإنجليزي: فاعل ثم فعل). التفاصيل في L1-06.</div><div class=\"u\">الخطأ ٥: نسيان عناصر الإنجليزي الإجبارية، زي <span class=\"en\">a</span> أو <span class=\"en\">the</span> أو <span class=\"en\">is</span>. \"هو مدرس.\" → <span class=\"en\">He is a teacher.</span> (مش <span class=\"en\">He teacher</span>). التفاصيل في L1-11.</div>",
-  "n": 2,
-  "i": 17,
-  "a": "L1-05-C008",
-  "x": "a431eaea",
-  "en": "Mistake 4: Arabic word order. Mistake 5: missing is, a, the."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q08",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English sentence has the correct order for: 'ذهب أحمد إلى المدرسة أمس.'?</div><div class=\"bi-qa\">أنهي جملة إنجليزي ترتيبها صح لـ \"ذهب أحمد إلى المدرسة أمس.\"؟</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Ahmed went to school yesterday.</span><span class=\"bi-oa\">أحمد راح المدرسة امبارح.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Went Ahmed to school yesterday.</span><span class=\"bi-oa\">راح أحمد المدرسة امبارح (بترتيب إنجليزي غلط).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Yesterday school went Ahmed to.</span><span class=\"bi-oa\">امبارح مدرسة راح أحمد إلى.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">To school Ahmed yesterday went.</span><span class=\"bi-oa\">إلى المدرسة أحمد امبارح راح.</span>"
-  ],
-  "ans": 0,
-  "why": "فاعل + فعل.",
-  "ex": [
-   "صح: فاعل ثم فعل.",
-   "غلط: الفعل قبل الفاعل (ترتيب عربي).",
-   "غلط: ترتيب غير منظم.",
-   "غلط: الفعل في آخر الجملة."
-  ],
-  "i": 18,
-  "q0": "أنهي جملة إنجليزي ترتيبها صح لـ \"ذهب أحمد إلى المدرسة أمس.\"؟",
-  "o0": [
-   "أحمد راح المدرسة امبارح.",
-   "راح أحمد المدرسة امبارح (بترتيب إنجليزي غلط).",
-   "امبارح مدرسة راح أحمد إلى.",
-   "إلى المدرسة أحمد امبارح راح."
-  ]
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q09",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct English for: 'هو مدرس.'</div><div class=\"bi-qa\">اختار الإنجليزي الصح لـ \"هو مدرس.\"</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">He is a teacher.</span><span class=\"bi-oa\">هو مدرس.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He teacher.</span><span class=\"bi-oa\">هو مدرس (من غير is و a).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He is teacher.</span><span class=\"bi-oa\">هو مدرس (من غير a).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He a teacher.</span><span class=\"bi-oa\">هو مدرس (من غير is).</span>"
-  ],
-  "ans": 0,
-  "why": "is + a.",
-  "ex": [
-   "صح: فيها is و a.",
-   "غلط: ناقصة is و a.",
-   "غلط: ناقصة a.",
-   "غلط: ناقصة is."
-  ],
-  "i": 19,
-  "q0": "اختار الإنجليزي الصح لـ \"هو مدرس.\"",
-  "o0": [
-   "هو مدرس.",
-   "هو مدرس (من غير is و a).",
-   "هو مدرس (من غير a).",
-   "هو مدرس (من غير is)."
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">الخطأ ٦: تضيف أو تحذف معلومة. أرقام، أسماء، تواريخ. مثال: \"٣/٤/٢٠٢٥\" ممكن تتقرا ٣ أبريل أو ٤ مارس. الحل: اكتب <span class=\"en\">3 April 2025</span> بالاسم الكامل بعد ما تتأكد من الأصل.</div><div class=\"u\">الخطأ ٧: ما تراجعش. اقرا ترجمتك تاني وابحث عن: كلمة ناقصة، رقم غلط، جملة مش طبيعية، وتأكد من الأسماء.</div><div class=\"u\">طريقة سريعة: اقرا الترجمة بصوت عالي من غير ما تبص على الأصل. لو حسيت إنها \"مترجمة\"، عدّلها.</div>",
-  "n": 3,
-  "i": 20,
-  "a": "L1-05-C009",
-  "x": "edb4f5f1",
-  "en": "Mistake 6: wrong numbers and dates. Mistake 7: no checking."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q10",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">An Arabic text says '٣/٤/٢٠٢٥' with no more clues. Best action?</div><div class=\"bi-qa\">نص عربي فيه \"٣/٤/٢٠٢٥\" ومفيش أي إشارة. أحسن تصرف؟</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Check which date format the source uses, then write the month name in English</span><span class=\"bi-oa\">اتأكد من نظام التاريخ في الأصل واكتب اسم الشهر</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Write 3/4/2025 and hope</span><span class=\"bi-oa\">اكتبه زي ما هو وبس</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Use 4 March always</span><span class=\"bi-oa\">اكتب ٤ مارس دايماً</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Delete the date</span><span class=\"bi-oa\">احذف التاريخ</span>"
-  ],
-  "ans": 0,
-  "why": "الأرقام والتواريخ محتاجة تأكد.",
-  "ex": [
-   "صح: ده بيمنع اللبس.",
-   "غلط: ممكن يتفهم غلط.",
-   "غلط: تخمين.",
-   "غلط: ده حذف معلومة."
-  ],
-  "i": 21,
-  "q0": "نص عربي فيه \"٣/٤/٢٠٢٥\" ومفيش أي إشارة. أحسن تصرف؟",
-  "o0": [
-   "اتأكد من نظام التاريخ في الأصل واكتب اسم الشهر",
-   "اكتبه زي ما هو وبس",
-   "اكتب ٤ مارس دايماً",
-   "احذف التاريخ"
-  ]
- },
- {
-  "t": "tf",
-  "qid": "L1-05-Q11",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: you do not need to proofread a short translation.</div><div class=\"bi-qa\">صح ولا غلط: مش محتاج تراجع ترجمة قصيرة.</div>",
-  "ans": false,
-  "why": "غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة.",
-  "n": 1,
-  "i": 22,
-  "ex": [
-   "غلط: غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة.",
-   "صح: غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة."
-  ],
-  "q0": "صح ولا غلط: مش محتاج تراجع ترجمة قصيرة.",
-  "tfo": [
-   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
-  ]
- },
- {
-  "t": "section",
-  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 4: تدريب إنجليزي > عربي",
-  "n": 1,
-  "i": 23
- },
- {
-  "t": "learn",
-  "h": "<div class=\"lead\">تدريب في الاتجاه العكسي. جملتين فيهم أفخاخ:</div><div class=\"li\"><span class=\"en\">He eventually agreed.</span> → \"وافق في النهاية.\" (مش \"وافق ربما\").</div><div class=\"li\"><span class=\"en\">I borrowed a book from the library.</span> → \"استعرت كتاباً من المكتبة.\" (مكتبة عامة، مش محل).</div><div class=\"u\">وفيه فخ في النحو: \"أسكن في القاهرة منذ خمس سنوات.\" → <span class=\"en\">I have lived in Cairo for five years.</span> لو قلت <span class=\"en\">I live in Cairo since five years</span> تبقى غلط. (التفاصيل في L1-07).</div>",
-  "n": 4,
-  "i": 24,
-  "a": "L1-05-C010",
-  "x": "0b5e91c3",
-  "en": "Practice English to Arabic: eventually, library, and a tense trap."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q12",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He eventually agreed.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He eventually agreed.</span></div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">He agreed in the end.</span><span class=\"bi-oa\">وافق في النهاية.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He agreed maybe.</span><span class=\"bi-oa\">وافق ربما.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He agreed currently.</span><span class=\"bi-oa\">وافق حالياً.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He agreed at once.</span><span class=\"bi-oa\">وافق فوراً.</span>"
-  ],
-  "ans": 0,
-  "why": "eventually ≠ ربما.",
-  "ex": [
-   "صح: eventually = في النهاية.",
-   "غلط: eventually مش ربما.",
-   "غلط: غلط.",
-   "غلط: عكس الفكرة، eventually معناها بعد وقت."
-  ],
-  "i": 25,
-  "q0": "ترجم: <span class=\"en\">He eventually agreed.</span>",
-  "o0": [
-   "وافق في النهاية.",
-   "وافق ربما.",
-   "وافق حالياً.",
-   "وافق فوراً."
-  ]
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q13",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English is correct for 'أسكن في القاهرة منذ خمس سنوات.'?</div><div class=\"bi-qa\">أنهي إنجليزي صح لـ \"أسكن في القاهرة منذ خمس سنوات.\"؟</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I have lived in Cairo for five years.</span><span class=\"bi-oa\">أنا عشت في القاهرة خمس سنين وما زلت.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I live in Cairo since five years.</span><span class=\"bi-oa\">أنا أعيش في القاهرة منذ خمس سنوات (تركيب غلط).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I am living in Cairo before five years.</span><span class=\"bi-oa\">أنا عايش في القاهرة قبل خمس سنوات.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I lived Cairo for five years.</span><span class=\"bi-oa\">عشت القاهرة خمس سنوات.</span>"
-  ],
-  "ans": 0,
-  "why": "منذ + مدة = have + for.",
-  "ex": [
-   "صح: present perfect مع for.",
-   "غلط: since مع نقطة زمن، مش مدة.",
-   "غلط: غلط.",
-   "غلط: ناقصة in وبتبقى ماضي منتهي."
-  ],
-  "i": 26,
-  "q0": "أنهي إنجليزي صح لـ \"أسكن في القاهرة منذ خمس سنوات.\"؟",
-  "o0": [
-   "أنا عشت في القاهرة خمس سنين وما زلت.",
-   "أنا أعيش في القاهرة منذ خمس سنوات (تركيب غلط).",
-   "أنا عايش في القاهرة قبل خمس سنوات.",
-   "عشت القاهرة خمس سنوات."
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">فخ آخر: كلمة <span class=\"en\">information</span>. بالعربي \"المعلومات\" جمع. بالإنجليزي <span class=\"en\">information</span> مش بتتجمع ومعاها فعل مفرد: <span class=\"en\">This information is useful.</span> مش <span class=\"en\">informations are</span>.</div><div class=\"u\">وكلمة <span class=\"en\">people</span> جمع: <span class=\"en\">People are happy.</span> مش <span class=\"en\">People is</span>.</div>",
-  "n": 2,
-  "i": 27,
-  "a": "L1-05-C011",
-  "x": "a6fb8620",
-  "en": "Information is singular. People is plural."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q14",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct English: 'هذه المعلومات مفيدة.'</div><div class=\"bi-qa\">اختار الإنجليزي الصح: \"هذه المعلومات مفيدة.\"</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">This information is useful.</span><span class=\"bi-oa\">المعلومة دي مفيدة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">These informations are useful.</span><span class=\"bi-oa\">المعلومات دي (informations) مفيدة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">This informations is useful.</span><span class=\"bi-oa\">المعلومة دي مفيدة (informations).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">These information is useful.</span><span class=\"bi-oa\">المعلومات دي مفيدة (these + is).</span>"
-  ],
-  "ans": 0,
-  "why": "information مفرد.",
-  "ex": [
-   "صح: information مفرد وغير معدود.",
-   "غلط: information ما بتتجمعش.",
-   "غلط: s زيادة.",
-   "غلط: these مع جمع بس information مفرد."
-  ],
-  "i": 28,
-  "q0": "اختار الإنجليزي الصح: \"هذه المعلومات مفيدة.\"",
-  "o0": [
-   "المعلومة دي مفيدة.",
-   "المعلومات دي (informations) مفيدة.",
-   "المعلومة دي مفيدة (informations).",
-   "المعلومات دي مفيدة (these + is)."
-  ]
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q15",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'I borrowed a book from the library.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">I borrowed a book from the library.</span></div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I bought a book from the shop.</span><span class=\"bi-oa\">اشتريت كتاباً من المكتبة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I borrowed a book from the library.</span><span class=\"bi-oa\">استعرت كتاباً من المكتبة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I lent a book to the library.</span><span class=\"bi-oa\">أقرضت كتاباً للمكتبة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I sold a book in the library.</span><span class=\"bi-oa\">بعت كتاباً في المكتبة.</span>"
-  ],
-  "ans": 1,
-  "why": "borrowed = استعرت.",
-  "ex": [
-   "غلط: borrowed مش اشتريت.",
-   "صح: borrowed = استعرت، وlibrary مكتبة عامة.",
-   "غلط: الاتجاه عكسي.",
-   "غلط: غلط."
-  ],
-  "i": 29,
-  "q0": "ترجم: <span class=\"en\">I borrowed a book from the library.</span>",
-  "o0": [
-   "اشتريت كتاباً من المكتبة.",
-   "استعرت كتاباً من المكتبة.",
-   "أقرضت كتاباً للمكتبة.",
-   "بعت كتاباً في المكتبة."
-  ]
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q16",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English for: 'هو يدّعي أنه طبيب.'</div><div class=\"bi-qa\">اختار أحسن إنجليزي لـ \"هو يدّعي أنه طبيب.\"</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">He claims to be a doctor.</span><span class=\"bi-oa\">هو يدّعي إنه دكتور.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He pretends to be a doctor.</span><span class=\"bi-oa\">هو بيمثّل إنه دكتور.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He claim to be a doctor.</span><span class=\"bi-oa\">هو يدّعي دكتور (غلط نحو).</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He asks to be a doctor.</span><span class=\"bi-oa\">هو بيطلب يبقى دكتور.</span>"
-  ],
-  "ans": 0,
-  "why": "claim ≠ pretend. الأولى ادعاء، التانية تمثيل.",
-  "ex": [
-   "صح: claim بتنقل الادعاء من غير ما تحكم عليه.",
-   "غلط: pretend فيها تمثيل وكذب واضح، أقوى من يدّعي.",
-   "غلط: ناقصة s مع he.",
-   "غلط: معنى مختلف."
-  ],
-  "i": 30,
-  "q0": "اختار أحسن إنجليزي لـ \"هو يدّعي أنه طبيب.\"",
-  "o0": [
-   "هو يدّعي إنه دكتور.",
-   "هو بيمثّل إنه دكتور.",
-   "هو يدّعي دكتور (غلط نحو).",
-   "هو بيطلب يبقى دكتور."
-  ]
- },
- {
-  "t": "tf",
-  "qid": "L1-05-Q17",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'informations' is a correct English plural.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">informations</span> جمع صح بالإنجليزي.</div>",
-  "ans": false,
-  "why": "غلط. information غير معدودة.",
-  "n": 1,
-  "i": 31,
-  "ex": [
-   "غلط: غلط. information غير معدودة.",
-   "صح: غلط. information غير معدودة."
-  ],
-  "q0": "صح ولا غلط: <span class=\"en\">informations</span> جمع صح بالإنجليزي.",
-  "tfo": [
-   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
-  ]
- },
- {
-  "t": "section",
-  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 5: عيادة الأخطاء وتطبيق",
-  "n": 1,
-  "i": 32
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">صلّح الترجمة دي: الأصل: \"في الحقيقة، المدير إنسان عاقل، والمكتبة فتحت أخيراً.\"</div><div class=\"u\">ترجمة غلط: <span class=\"en\">Currently, the manager is a sensitive person and the library finally opened.</span></div><div class=\"u\">مشاكل: <span class=\"en\">currently</span> غلط (الصح <span class=\"en\">actually</span> أو <span class=\"en\">in fact</span>)، <span class=\"en\">sensitive</span> غلط (الصح <span class=\"en\">sensible</span>)، <span class=\"en\">library</span> ممكن تكون غلط (لو بتبيع كتب، <span class=\"en\">bookshop</span>).</div><div class=\"u\">الصح: <span class=\"en\">Actually, the manager is a sensible person, and the bookshop finally opened.</span></div>",
-  "n": 4,
-  "i": 33,
-  "a": "L1-05-C012",
-  "x": "bf29adae",
-  "en": "Fix a sentence with three errors."
- },
- {
-  "t": "mc",
-  "qid": "L1-05-Q18",
-  "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">How many errors are in: 'Currently, the manager is a sensitive person' (meaning: In fact, the manager is sensible)?</div><div class=\"bi-qa\">كام خطأ في الجملة: <span class=\"en\">Currently, the manager is a sensitive person</span> (والمقصود: في الحقيقة المدير عاقل)؟</div>",
-  "nq": 1,
-  "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Two</span><span class=\"bi-oa\">اتنين</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">None</span><span class=\"bi-oa\">ولا واحد</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">One</span><span class=\"bi-oa\">واحد</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Three</span><span class=\"bi-oa\">تلاتة</span>"
-  ],
-  "ans": 0,
-  "why": "currently و sensitive.",
-  "ex": [
-   "صح: currently و sensitive.",
-   "غلط: فيها غلطتين.",
-   "غلط: فيها غلطتين.",
-   "غلط: فيها غلطتين، مفيش تالتة."
-  ],
-  "i": 34,
-  "q0": "كام خطأ في الجملة: <span class=\"en\">Currently, the manager is a sensitive person</span> (والمقصود: في الحقيقة المدير عاقل)؟",
-  "o0": [
-   "اتنين",
-   "ولا واحد",
-   "واحد",
-   "تلاتة"
-  ]
- },
- {
-  "t": "learn",
-  "h": "<div class=\"u\">جدول سريع للأخطاء السبعة: ١ كلمة بكلمة. ٢ أول معنى. ٣ false friends. ٤ ترتيب عربي. ٥ عناصر ناقصة (is/a). ٦ إضافة أو حذف معلومة. ٧ ما تراجعش.</div><div class=\"u\">لما تقرا ترجمتك، اسأل: أنهي من السبعة؟</div>",
-  "n": 2,
-  "i": 35,
-  "a": "L1-05-C013",
-  "x": "09210ad5",
-  "en": "Summary of the seven mistakes."
- },
- {
-  "t": "recall",
-  "h": "",
-  "q": "اذكر ٣ من الأخطاء السبعة.",
-  "a": "كلمة بكلمة، أول معنى في القاموس، false friends، ترتيب عربي، عناصر ناقصة، إضافة أو حذف، عدم المراجعة (أي ٣).",
-  "n": 1,
-  "i": 36
- },
- {
-  "t": "recall",
-  "h": "",
-  "q": "إيه الفرق بين <span class=\"en\">sensible</span> و <span class=\"en\">sensitive</span>؟",
-  "a": "<span class=\"en\">sensible</span> = عاقل ومعقول، و<span class=\"en\">sensitive</span> = حساس.",
-  "n": 1,
-  "i": 37
- },
- {
-  "t": "write",
-  "q": "اشرح بمثال إيه هو الـ <span class=\"en\">false friend</span> وإزاي تتجنبه. (٣-٤ جمل)",
-  "key": "L1-05:1",
-  "a": "<div class=\"u\">الـ <span class=\"en\">false friend</span> كلمة شكلها أو استخدامها يشبه كلمة عربي بس معناها مختلف. مثال: <span class=\"en\">actually</span> معناها \"في الحقيقة\"، مش \"حالياً\".</div><div class=\"u\">عشان أتجنبه، مش بفترض إن الكلمة نفس معنى العربي، وبراجع القاموس والمثال في جملة.</div>",
-  "n": 1,
-  "i": 38,
-  "h": ""
- },
- {
-  "t": "write",
-  "q": "صلّح الترجمة وفسر: <span class=\"en\">He teacher</span> لـ \"هو مدرس\". (٣-٤ جمل)",
-  "key": "L1-05:2",
-  "a": "<div class=\"u\">الجملة ناقصة <span class=\"en\">is</span> و<span class=\"en\">a</span>. الصح <span class=\"en\">He is a teacher.</span></div><div class=\"u\">الإنجليزي لازم فيه فعل (is) وأداة نكرة (a) قبل المهنة، بينما العربي مش محتاجهم.</div>",
-  "n": 1,
-  "i": 39,
-  "h": ""
- },
- {
-  "t": "end",
-  "h": "",
-  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-06): تركيب الجملة وترتيب الكلمات. الجملة الفعلية والاسمية.",
-  "extra": "",
-  "i": 40
- }
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">في الدرس ده هتعرف كلمة مهمة جداً: التكافؤ (equivalence). وهتشوف ٧ أخطاء بيقع فيها كل مبتدئ تقريباً، وهتتعلم تصلحها بأمثلة حقيقية.</div>",
+    "n": 1,
+    "i": 0,
+    "a": "L1-05-C001",
+    "x": "d8f80536",
+    "en": "Learn equivalence and the seven classic beginner mistakes."
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 1: جرّب الأول: ٣ ترجمات، أنهي أقرب؟",
+    "n": 1,
+    "i": 1
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">شوف الجملة العربي: \"أنا باشتغل في مكتبة.\" وجرب ترجمتين:</div><div class=\"u\">(أ) <span class=\"en\">I work in a library.</span></div><div class=\"u\">(ب) <span class=\"en\">I work in a bookshop.</span></div><div class=\"u\">الاتنين ممكن يكونوا صح! كلمة \"مكتبة\" بالعربي بتعني مكان بنستعير منه كتب (library) ومكان بنشتري منه كتب (bookshop). الإنجليزي فرّق بينهم. المترجم لازم يعرف أنهي مقصود من السياق.</div>",
+    "n": 4,
+    "i": 2,
+    "a": "L1-05-C002",
+    "x": "d2d14159",
+    "en": "One Arabic word can need two English words. Read the context."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q01",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">'أنا باشتغل في مكتبة وببيع الكتب.' Choose the best English.</div><div class=\"bi-qa\">\"أنا باشتغل في مكتبة وببيع كتب للزبائن.\" اختار أحسن ترجمة.</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I work in a bookshop and sell books to customers.</span><span class=\"bi-oa\">أنا باشتغل في محل كتب وببيع كتب للزبائن.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I work in a library and sell books to customers.</span><span class=\"bi-oa\">أنا باشتغل في مكتبة عامة وببيع كتب للزبائن.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I work in a book and sell customers.</span><span class=\"bi-oa\">أنا باشتغل في كتاب وببيع زبائن.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I work on a library of customers.</span><span class=\"bi-oa\">أنا باشتغل على مكتبة زبائن.</span>"
+    ],
+    "ans": 0,
+    "why": "السياق (بيع) بيحدد.",
+    "ex": [
+      "صح: البيع للزبائن = bookshop.",
+      "غلط: المكتبة العامة (library) بتعير، مبتبيعش.",
+      "غلط: مش مفهومة.",
+      "غلط: مش مفهومة."
+    ],
+    "i": 3,
+    "q0": "\"أنا باشتغل في مكتبة وببيع كتب للزبائن.\" اختار أحسن ترجمة.",
+    "o0": [
+      "أنا باشتغل في محل كتب وببيع كتب للزبائن.",
+      "أنا باشتغل في مكتبة عامة وببيع كتب للزبائن.",
+      "أنا باشتغل في كتاب وببيع زبائن.",
+      "أنا باشتغل على مكتبة زبائن."
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">التكافؤ (equivalence) معناه \"المقابل المناسب\"، مش \"نفس الشيء بالظبط\". مفيش لغتين متطابقتين، فبنبحث عن أقرب مقابل في المعنى والاستخدام.</div><div class=\"u\">مثال: <span class=\"en\">Good morning</span> = \"صباح الخير\". مقابل مناسب في الموقف، رغم إن الكلمات مش واحدة تماماً.</div>",
+    "n": 2,
+    "i": 4,
+    "a": "L1-05-C003",
+    "x": "1d264c5f",
+    "en": "Equivalence means the closest suitable match, not identical words."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q02",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Equivalence means...</div><div class=\"bi-qa\">معنى <span class=\"en\">equivalence</span> هو...</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">The closest suitable match in the target language</span><span class=\"bi-oa\">أقرب مقابل مناسب في لغة الهدف</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">The same words exactly</span><span class=\"bi-oa\">نفس الكلمات بالظبط</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">A long explanation</span><span class=\"bi-oa\">شرح طويل</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">A dictionary</span><span class=\"bi-oa\">قاموس</span>"
+    ],
+    "ans": 0,
+    "why": "equivalence = أقرب مقابل.",
+    "ex": [
+      "صح: ده التعريف.",
+      "غلط: مستحيل بين لغتين.",
+      "غلط: مش ده المقصود.",
+      "غلط: القاموس أداة مش تعريف."
+    ],
+    "i": 5,
+    "q0": "معنى <span class=\"en\">equivalence</span> هو...",
+    "o0": [
+      "أقرب مقابل مناسب في لغة الهدف",
+      "نفس الكلمات بالظبط",
+      "شرح طويل",
+      "قاموس"
+    ]
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 2: مستويات التكافؤ",
+    "n": 1,
+    "i": 6
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">التكافؤ بيحصل على مستويات، من الصغير للكبير:</div><div class=\"li\">مستوى الكلمة: <span class=\"en\">tree</span> = شجرة.</div><div class=\"li\">مستوى العبارة الجاهزة (فوق الكلمة): <span class=\"en\">Take care!</span> = \"خلي بالك من نفسك!\"، مش \"خذ رعاية\" حرفي.</div><div class=\"li\">مستوى التركيب: <span class=\"en\">The weather is nice</span> ← \"الجو جميل\" (العربي من غير فعل is).</div><div class=\"li\">مستوى النص: الروابط والترتيب.</div><div class=\"li\">مستوى الاستخدام: الأدب والغرض، زي <span class=\"en\">Would you mind...?</span> = \"لو سمحت...\"</div>",
+    "n": 6,
+    "i": 7,
+    "a": "L1-05-C004",
+    "x": "2548bcb8",
+    "en": "Equivalence works at word, phrase, grammar, text, and use levels."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q03",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic is the natural equivalent of 'Take care!' when a friend leaves?</div><div class=\"bi-qa\">أنهي عربي هو المقابل الطبيعي لـ <span class=\"en\">Take care!</span> لما صاحبك يمشي؟</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Look after yourself!</span><span class=\"bi-oa\">خلي بالك من نفسك!</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Take a care!</span><span class=\"bi-oa\">خذ رعاية!</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Be careful of danger!</span><span class=\"bi-oa\">احذر الخطر!</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Do not care!</span><span class=\"bi-oa\">ما تهتمش!</span>"
+    ],
+    "ans": 0,
+    "why": "في الوداع بنقول: خلي بالك من نفسك.",
+    "ex": [
+      "صح: عبارة جاهزة بتتقال عند الوداع.",
+      "غلط: حرفية وغير طبيعية.",
+      "غلط: ده تحذير، مش وداع.",
+      "غلط: معنى عكسي."
+    ],
+    "i": 8,
+    "q0": "أنهي عربي هو المقابل الطبيعي لـ <span class=\"en\">Take care!</span> لما صاحبك يمشي؟",
+    "o0": [
+      "خلي بالك من نفسك!",
+      "خذ رعاية!",
+      "احذر الخطر!",
+      "ما تهتمش!"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">اختبار قاعدة: \"لازم أحط is في الإنجليزي لما العربي ما فيهوش فعل.\" جرب على أمثلة:</div><div class=\"li\">\"الجو جميل.\" → <span class=\"en\">The weather is nice.</span> ✅</div><div class=\"li\">\"أنا طالب.\" → <span class=\"en\">I am a student.</span> ✅ (لاحظ كمان إضافة a)</div><div class=\"li\">\"هذا كتاب.\" → <span class=\"en\">This is a book.</span> ✅</div><div class=\"u\">القاعدة بتنجح هنا. بس مش دايماً: \"أنا باشتغل.\" فيها فعل (باشتغل)، فمفيش is: <span class=\"en\">I work.</span></div>",
+    "n": 5,
+    "i": 9,
+    "a": "L1-05-C005",
+    "x": "698e8608",
+    "en": "A rule test: add is only if Arabic has no verb."
+  },
+  {
+    "t": "tf",
+    "qid": "L1-05-Q04",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the verb 'is' is always needed when translating an Arabic sentence into English.</div><div class=\"bi-qa\">صح ولا غلط: لازم نضيف <span class=\"en\">is</span> في كل جملة عربي بنترجمها لإنجليزي.</div>",
+    "ans": false,
+    "why": "غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work.",
+    "n": 1,
+    "i": 10,
+    "ex": [
+      "غلط: غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work.",
+      "صح: غلط. لو العربي فيه فعل زي \"أشتغل\" فمفيش is: I work."
+    ],
+    "q0": "صح ولا غلط: لازم نضيف <span class=\"en\">is</span> في كل جملة عربي بنترجمها لإنجليزي.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ]
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 3: ٧ أخطاء كلاسيكية للمبتدئين",
+    "n": 1,
+    "i": 11
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">الخطأ ١: ترجمة كلمة بكلمة. شوف \"فلان معاه ضغط\" → <span class=\"en\">He has pressure</span> (غلط). الصح حسب المعنى: <span class=\"en\">He has high blood pressure</span> أو <span class=\"en\">He is under pressure</span> (مضغوط). المعنى بيحدد.</div><div class=\"u\">الخطأ ٢: أول معنى في القاموس. مثال: <span class=\"en\">I want to book a table</span>. لو أخدت book = كتاب، تقول \"عايز كتاب ترابيزة\" (مش منطقي). Book هنا فعل: يحجز.</div>",
+    "n": 2,
+    "i": 12,
+    "a": "L1-05-C006",
+    "x": "7154074c",
+    "en": "Mistake 1: word by word. Mistake 2: first dictionary meaning."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q05",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'I want to book a table for two.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">I want to book a table for two.</span></div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I want to reserve a table for two.</span><span class=\"bi-oa\">عايز أحجز طاولة لاتنين.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I want a table book for two.</span><span class=\"bi-oa\">عايز كتاب طاولة لاتنين.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I want to buy a book for two.</span><span class=\"bi-oa\">عايز أشتري كتاب لاتنين.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I want a table two books.</span><span class=\"bi-oa\">عايز طاولة اتنين كتب.</span>"
+    ],
+    "ans": 0,
+    "why": "book (فعل) = يحجز.",
+    "ex": [
+      "صح: book هنا بمعنى يحجز.",
+      "غلط: أخدت book كاسم.",
+      "غلط: مفيش كتاب في الجملة.",
+      "غلط: غير منطقية."
+    ],
+    "i": 13,
+    "q0": "ترجم: <span class=\"en\">I want to book a table for two.</span>",
+    "o0": [
+      "عايز أحجز طاولة لاتنين.",
+      "عايز كتاب طاولة لاتنين.",
+      "عايز أشتري كتاب لاتنين.",
+      "عايز طاولة اتنين كتب."
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الخطأ ٣: الأصدقاء الخادعين (<span class=\"en\">false friends</span>). كلمات شكلها أو استخدامها يشبه كلمة عربي بس معناها مختلف:</div><div class=\"li\"><span class=\"en\">sensible</span> = عاقل ومعقول. مش \"حساس\" (ده <span class=\"en\">sensitive</span>).</div><div class=\"li\"><span class=\"en\">actually</span> = في الحقيقة. مش \"حالياً\" (ده <span class=\"en\">currently</span>).</div><div class=\"li\"><span class=\"en\">eventually</span> = في النهاية، بعد وقت. مش \"ربما\" (ده <span class=\"en\">maybe</span> أو <span class=\"en\">possibly</span>).</div><div class=\"li\"><span class=\"en\">library</span> = المكان اللي بتستعير منه كتب. و <span class=\"en\">bookshop</span> = المكان اللي بتشتري منه كتب. الاتنين بالعربي \"مكتبة\".</div>",
+    "n": 5,
+    "i": 14,
+    "a": "L1-05-C007",
+    "x": "30d8388c",
+    "en": "False friends look similar but mean different things."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q06",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'Actually, I don't agree.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">Actually, I don't agree.</span></div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">In fact, I do not agree.</span><span class=\"bi-oa\">في الحقيقة، أنا مش موافق.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Currently, I do not agree.</span><span class=\"bi-oa\">حالياً، أنا مش موافق.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Really, I agree.</span><span class=\"bi-oa\">فعلاً، أنا موافق.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Finally, I do not agree.</span><span class=\"bi-oa\">أخيراً، أنا مش موافق.</span>"
+    ],
+    "ans": 0,
+    "why": "actually ≠ حالياً.",
+    "ex": [
+      "صح: actually = في الحقيقة.",
+      "غلط: currently هي حالياً، وده false friend.",
+      "غلط: عكس المعنى.",
+      "غلط: finally غير actually."
+    ],
+    "i": 15,
+    "q0": "ترجم: <span class=\"en\">Actually, I don't agree.</span>",
+    "o0": [
+      "في الحقيقة، أنا مش موافق.",
+      "حالياً، أنا مش موافق.",
+      "فعلاً، أنا موافق.",
+      "أخيراً، أنا مش موافق."
+    ]
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q07",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He is a sensible person.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He is a sensible person.</span></div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He is a wise and reasonable person.</span><span class=\"bi-oa\">هو شخص عاقل ومعقول.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He is a sensitive person.</span><span class=\"bi-oa\">هو شخص حساس.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He is an emotional person.</span><span class=\"bi-oa\">هو شخص عاطفي.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He is a sick person.</span><span class=\"bi-oa\">هو شخص مريض.</span>"
+    ],
+    "ans": 0,
+    "why": "sensible ≠ حساس.",
+    "ex": [
+      "صح: sensible = عاقل.",
+      "غلط: ده sensitive.",
+      "غلط: معنى مختلف.",
+      "غلط: مفيش علاقة."
+    ],
+    "i": 16,
+    "q0": "ترجم: <span class=\"en\">He is a sensible person.</span>",
+    "o0": [
+      "هو شخص عاقل ومعقول.",
+      "هو شخص حساس.",
+      "هو شخص عاطفي.",
+      "هو شخص مريض."
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الخطأ ٤: ترتيب الجملة العربي في الإنجليزي. \"ذهب أحمد إلى المدرسة أمس.\" ترجمة غلط: <span class=\"en\">Went Ahmed to school yesterday.</span> الصح: <span class=\"en\">Ahmed went to school yesterday.</span> (الإنجليزي: فاعل ثم فعل). التفاصيل في L1-06.</div><div class=\"u\">الخطأ ٥: نسيان عناصر الإنجليزي الإجبارية، زي <span class=\"en\">a</span> أو <span class=\"en\">the</span> أو <span class=\"en\">is</span>. \"هو مدرس.\" → <span class=\"en\">He is a teacher.</span> (مش <span class=\"en\">He teacher</span>). التفاصيل في L1-11.</div>",
+    "n": 2,
+    "i": 17,
+    "a": "L1-05-C008",
+    "x": "a431eaea",
+    "en": "Mistake 4: Arabic word order. Mistake 5: missing is, a, the."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q08",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English sentence has the correct order for: 'ذهب أحمد إلى المدرسة أمس.'?</div><div class=\"bi-qa\">أنهي جملة إنجليزي ترتيبها صح لـ \"ذهب أحمد إلى المدرسة أمس.\"؟</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Ahmed went to school yesterday.</span><span class=\"bi-oa\">أحمد راح المدرسة امبارح.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Went Ahmed to school yesterday.</span><span class=\"bi-oa\">راح أحمد المدرسة امبارح.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Yesterday school went Ahmed to.</span><span class=\"bi-oa\">امبارح مدرسة راح أحمد إلى.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">To school Ahmed yesterday went.</span><span class=\"bi-oa\">إلى المدرسة أحمد امبارح راح.</span>"
+    ],
+    "ans": 0,
+    "why": "فاعل + فعل.",
+    "ex": [
+      "صح: فاعل ثم فعل.",
+      "غلط: الفعل قبل الفاعل (ترتيب عربي).",
+      "غلط: ترتيب غير منظم.",
+      "غلط: الفعل في آخر الجملة."
+    ],
+    "i": 18,
+    "q0": "أنهي جملة إنجليزي ترتيبها صح لـ \"ذهب أحمد إلى المدرسة أمس.\"؟",
+    "o0": [
+      "أحمد راح المدرسة امبارح.",
+      "راح أحمد المدرسة امبارح.",
+      "امبارح مدرسة راح أحمد إلى.",
+      "إلى المدرسة أحمد امبارح راح."
+    ]
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q09",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct English for: 'هو مدرس.'</div><div class=\"bi-qa\">اختار الإنجليزي الصح لـ \"هو مدرس.\"</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He is a teacher.</span><span class=\"bi-oa\">هو مدرس.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He teacher.</span><span class=\"bi-oa\">هو مدرس.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He is teacher.</span><span class=\"bi-oa\">هو مدرس.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He a teacher.</span><span class=\"bi-oa\">هو مدرس.</span>"
+    ],
+    "ans": 0,
+    "why": "is + a.",
+    "ex": [
+      "صح: فيها is و a.",
+      "غلط: ناقصة is و a.",
+      "غلط: ناقصة a.",
+      "غلط: ناقصة is."
+    ],
+    "i": 19,
+    "q0": "اختار الإنجليزي الصح لـ \"هو مدرس.\"",
+    "o0": [
+      "هو مدرس.",
+      "هو مدرس.",
+      "هو مدرس.",
+      "هو مدرس."
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الخطأ ٦: تضيف أو تحذف معلومة. أرقام، أسماء، تواريخ. مثال: \"٣/٤/٢٠٢٥\" ممكن تتقرا ٣ أبريل أو ٤ مارس. الحل: اكتب <span class=\"en\">3 April 2025</span> بالاسم الكامل بعد ما تتأكد من الأصل.</div><div class=\"u\">الخطأ ٧: ما تراجعش. اقرا ترجمتك تاني وابحث عن: كلمة ناقصة، رقم غلط، جملة مش طبيعية، وتأكد من الأسماء.</div><div class=\"u\">طريقة سريعة: اقرا الترجمة بصوت عالي من غير ما تبص على الأصل. لو حسيت إنها \"مترجمة\"، عدّلها.</div>",
+    "n": 3,
+    "i": 20,
+    "a": "L1-05-C009",
+    "x": "edb4f5f1",
+    "en": "Mistake 6: wrong numbers and dates. Mistake 7: no checking."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q10",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">An Arabic text says '٣/٤/٢٠٢٥' with no more clues. Best action?</div><div class=\"bi-qa\">نص عربي فيه \"٣/٤/٢٠٢٥\" ومفيش أي إشارة. أحسن تصرف؟</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Check which date format the source uses, then write the month name in English</span><span class=\"bi-oa\">اتأكد من نظام التاريخ في الأصل واكتب اسم الشهر</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Write 3/4/2025 and hope</span><span class=\"bi-oa\">اكتبه زي ما هو وبس</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Use 4 March always</span><span class=\"bi-oa\">اكتب ٤ مارس دايماً</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Delete the date</span><span class=\"bi-oa\">احذف التاريخ</span>"
+    ],
+    "ans": 0,
+    "why": "الأرقام والتواريخ محتاجة تأكد.",
+    "ex": [
+      "صح: ده بيمنع اللبس.",
+      "غلط: ممكن يتفهم غلط.",
+      "غلط: تخمين.",
+      "غلط: ده حذف معلومة."
+    ],
+    "i": 21,
+    "q0": "نص عربي فيه \"٣/٤/٢٠٢٥\" ومفيش أي إشارة. أحسن تصرف؟",
+    "o0": [
+      "اتأكد من نظام التاريخ في الأصل واكتب اسم الشهر",
+      "اكتبه زي ما هو وبس",
+      "اكتب ٤ مارس دايماً",
+      "احذف التاريخ"
+    ]
+  },
+  {
+    "t": "tf",
+    "qid": "L1-05-Q11",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: you do not need to proofread a short translation.</div><div class=\"bi-qa\">صح ولا غلط: مش محتاج تراجع ترجمة قصيرة.</div>",
+    "ans": false,
+    "why": "غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة.",
+    "n": 1,
+    "i": 22,
+    "ex": [
+      "غلط: غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة.",
+      "صح: غلط. الأخطاء الصغيرة (رقم، حرف) ممكن تغير المعنى حتى في جملة قصيرة."
+    ],
+    "q0": "صح ولا غلط: مش محتاج تراجع ترجمة قصيرة.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ]
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 4: تدريب إنجليزي > عربي",
+    "n": 1,
+    "i": 23
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">تدريب في الاتجاه العكسي. جملتين فيهم أفخاخ:</div><div class=\"li\"><span class=\"en\">He eventually agreed.</span> → \"وافق في النهاية.\" (مش \"وافق ربما\").</div><div class=\"li\"><span class=\"en\">I borrowed a book from the library.</span> → \"استعرت كتاباً من المكتبة.\" (مكتبة عامة، مش محل).</div><div class=\"u\">وفيه فخ في النحو: \"أسكن في القاهرة منذ خمس سنوات.\" → <span class=\"en\">I have lived in Cairo for five years.</span> لو قلت <span class=\"en\">I live in Cairo since five years</span> تبقى غلط. (التفاصيل في L1-07).</div>",
+    "n": 4,
+    "i": 24,
+    "a": "L1-05-C010",
+    "x": "0b5e91c3",
+    "en": "Practice English to Arabic: eventually, library, and a tense trap."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q12",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He eventually agreed.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He eventually agreed.</span></div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He agreed in the end.</span><span class=\"bi-oa\">وافق في النهاية.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He agreed maybe.</span><span class=\"bi-oa\">وافق ربما.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He agreed currently.</span><span class=\"bi-oa\">وافق حالياً.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He agreed at once.</span><span class=\"bi-oa\">وافق فوراً.</span>"
+    ],
+    "ans": 0,
+    "why": "eventually ≠ ربما.",
+    "ex": [
+      "صح: eventually = في النهاية.",
+      "غلط: eventually مش ربما.",
+      "غلط: غلط.",
+      "غلط: عكس الفكرة، eventually معناها بعد وقت."
+    ],
+    "i": 25,
+    "q0": "ترجم: <span class=\"en\">He eventually agreed.</span>",
+    "o0": [
+      "وافق في النهاية.",
+      "وافق ربما.",
+      "وافق حالياً.",
+      "وافق فوراً."
+    ]
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q13",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English is correct for 'أسكن في القاهرة منذ خمس سنوات.'?</div><div class=\"bi-qa\">أنهي إنجليزي صح لـ \"أسكن في القاهرة منذ خمس سنوات.\"؟</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I have lived in Cairo for five years.</span><span class=\"bi-oa\">أنا عشت في القاهرة خمس سنين وما زلت.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I live in Cairo since five years.</span><span class=\"bi-oa\">أنا أعيش في القاهرة منذ خمس سنوات.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I am living in Cairo before five years.</span><span class=\"bi-oa\">أنا عايش في القاهرة قبل خمس سنوات.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I lived Cairo for five years.</span><span class=\"bi-oa\">عشت القاهرة خمس سنوات.</span>"
+    ],
+    "ans": 0,
+    "why": "منذ + مدة = have + for.",
+    "ex": [
+      "صح: present perfect مع for.",
+      "غلط: since مع نقطة زمن، مش مدة.",
+      "غلط: غلط.",
+      "غلط: ناقصة in وبتبقى ماضي منتهي."
+    ],
+    "i": 26,
+    "q0": "أنهي إنجليزي صح لـ \"أسكن في القاهرة منذ خمس سنوات.\"؟",
+    "o0": [
+      "أنا عشت في القاهرة خمس سنين وما زلت.",
+      "أنا أعيش في القاهرة منذ خمس سنوات.",
+      "أنا عايش في القاهرة قبل خمس سنوات.",
+      "عشت القاهرة خمس سنوات."
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">فخ آخر: كلمة <span class=\"en\">information</span>. بالعربي \"المعلومات\" جمع. بالإنجليزي <span class=\"en\">information</span> مش بتتجمع ومعاها فعل مفرد: <span class=\"en\">This information is useful.</span> مش <span class=\"en\">informations are</span>.</div><div class=\"u\">وكلمة <span class=\"en\">people</span> جمع: <span class=\"en\">People are happy.</span> مش <span class=\"en\">People is</span>.</div>",
+    "n": 2,
+    "i": 27,
+    "a": "L1-05-C011",
+    "x": "a6fb8620",
+    "en": "Information is singular. People is plural."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q14",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the correct English: 'هذه المعلومات مفيدة.'</div><div class=\"bi-qa\">اختار الإنجليزي الصح: \"هذه المعلومات مفيدة.\"</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">This information is useful.</span><span class=\"bi-oa\">المعلومة دي مفيدة.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">These informations are useful.</span><span class=\"bi-oa\">المعلومات دي (informations) مفيدة.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">This informations is useful.</span><span class=\"bi-oa\">المعلومة دي مفيدة (informations).</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">These information is useful.</span><span class=\"bi-oa\">المعلومات دي مفيدة (these + is).</span>"
+    ],
+    "ans": 0,
+    "why": "information مفرد.",
+    "ex": [
+      "صح: information مفرد وغير معدود.",
+      "غلط: information ما بتتجمعش.",
+      "غلط: s زيادة.",
+      "غلط: these مع جمع بس information مفرد."
+    ],
+    "i": 28,
+    "q0": "اختار الإنجليزي الصح: \"هذه المعلومات مفيدة.\"",
+    "o0": [
+      "المعلومة دي مفيدة.",
+      "المعلومات دي (informations) مفيدة.",
+      "المعلومة دي مفيدة (informations).",
+      "المعلومات دي مفيدة (these + is)."
+    ]
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q15",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'I borrowed a book from the library.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">I borrowed a book from the library.</span></div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I bought a book from the shop.</span><span class=\"bi-oa\">اشتريت كتاباً من المكتبة.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I borrowed a book from the library.</span><span class=\"bi-oa\">استعرت كتاباً من المكتبة.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I lent a book to the library.</span><span class=\"bi-oa\">أقرضت كتاباً للمكتبة.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I sold a book in the library.</span><span class=\"bi-oa\">بعت كتاباً في المكتبة.</span>"
+    ],
+    "ans": 1,
+    "why": "borrowed = استعرت.",
+    "ex": [
+      "غلط: borrowed مش اشتريت.",
+      "صح: borrowed = استعرت، وlibrary مكتبة عامة.",
+      "غلط: الاتجاه عكسي.",
+      "غلط: غلط."
+    ],
+    "i": 29,
+    "q0": "ترجم: <span class=\"en\">I borrowed a book from the library.</span>",
+    "o0": [
+      "اشتريت كتاباً من المكتبة.",
+      "استعرت كتاباً من المكتبة.",
+      "أقرضت كتاباً للمكتبة.",
+      "بعت كتاباً في المكتبة."
+    ]
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q16",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English for: 'هو يدّعي أنه طبيب.'</div><div class=\"bi-qa\">اختار أحسن إنجليزي لـ \"هو يدّعي أنه طبيب.\"</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He claims to be a doctor.</span><span class=\"bi-oa\">هو يدّعي إنه دكتور.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He pretends to be a doctor.</span><span class=\"bi-oa\">هو بيمثّل إنه دكتور.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He claim to be a doctor.</span><span class=\"bi-oa\">هو يدّعي دكتور (غلط نحو).</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He asks to be a doctor.</span><span class=\"bi-oa\">هو بيطلب يبقى دكتور.</span>"
+    ],
+    "ans": 0,
+    "why": "claim ≠ pretend. الأولى ادعاء، التانية تمثيل.",
+    "ex": [
+      "صح: claim بتنقل الادعاء من غير ما تحكم عليه.",
+      "غلط: pretend فيها تمثيل وكذب واضح، أقوى من يدّعي.",
+      "غلط: ناقصة s مع he.",
+      "غلط: معنى مختلف."
+    ],
+    "i": 30,
+    "q0": "اختار أحسن إنجليزي لـ \"هو يدّعي أنه طبيب.\"",
+    "o0": [
+      "هو يدّعي إنه دكتور.",
+      "هو بيمثّل إنه دكتور.",
+      "هو يدّعي دكتور (غلط نحو).",
+      "هو بيطلب يبقى دكتور."
+    ]
+  },
+  {
+    "t": "tf",
+    "qid": "L1-05-Q17",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'informations' is a correct English plural.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">informations</span> جمع صح بالإنجليزي.</div>",
+    "ans": false,
+    "why": "غلط. information غير معدودة.",
+    "n": 1,
+    "i": 31,
+    "ex": [
+      "غلط: غلط. information غير معدودة.",
+      "صح: غلط. information غير معدودة."
+    ],
+    "q0": "صح ولا غلط: <span class=\"en\">informations</span> جمع صح بالإنجليزي.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ]
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 5: عيادة الأخطاء وتطبيق",
+    "n": 1,
+    "i": 32
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">صلّح الترجمة دي: الأصل: \"في الحقيقة، المدير إنسان عاقل، والمكتبة فتحت أخيراً.\"</div><div class=\"u\">ترجمة غلط: <span class=\"en\">Currently, the manager is a sensitive person and the library finally opened.</span></div><div class=\"u\">مشاكل: <span class=\"en\">currently</span> غلط (الصح <span class=\"en\">actually</span> أو <span class=\"en\">in fact</span>)، <span class=\"en\">sensitive</span> غلط (الصح <span class=\"en\">sensible</span>)، <span class=\"en\">library</span> ممكن تكون غلط (لو بتبيع كتب، <span class=\"en\">bookshop</span>).</div><div class=\"u\">الصح: <span class=\"en\">Actually, the manager is a sensible person, and the bookshop finally opened.</span></div>",
+    "n": 4,
+    "i": 33,
+    "a": "L1-05-C012",
+    "x": "bf29adae",
+    "en": "Fix a sentence with three errors."
+  },
+  {
+    "t": "mc",
+    "qid": "L1-05-Q18",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">How many errors are in: 'Currently, the manager is a sensitive person' (meaning: In fact, the manager is sensible)?</div><div class=\"bi-qa\">كام خطأ في الجملة: <span class=\"en\">Currently, the manager is a sensitive person</span> (والمقصود: في الحقيقة المدير عاقل)؟</div>",
+    "nq": 1,
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Two</span><span class=\"bi-oa\">اتنين</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">None</span><span class=\"bi-oa\">ولا واحد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">One</span><span class=\"bi-oa\">واحد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Three</span><span class=\"bi-oa\">تلاتة</span>"
+    ],
+    "ans": 0,
+    "why": "currently و sensitive.",
+    "ex": [
+      "صح: currently و sensitive.",
+      "غلط: فيها غلطتين.",
+      "غلط: فيها غلطتين.",
+      "غلط: فيها غلطتين، مفيش تالتة."
+    ],
+    "i": 34,
+    "q0": "كام خطأ في الجملة: <span class=\"en\">Currently, the manager is a sensitive person</span> (والمقصود: في الحقيقة المدير عاقل)؟",
+    "o0": [
+      "اتنين",
+      "ولا واحد",
+      "واحد",
+      "تلاتة"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">جدول سريع للأخطاء السبعة: ١ كلمة بكلمة. ٢ أول معنى. ٣ false friends. ٤ ترتيب عربي. ٥ عناصر ناقصة (is/a). ٦ إضافة أو حذف معلومة. ٧ ما تراجعش.</div><div class=\"u\">لما تقرا ترجمتك، اسأل: أنهي من السبعة؟</div>",
+    "n": 2,
+    "i": 35,
+    "a": "L1-05-C013",
+    "x": "09210ad5",
+    "en": "Summary of the seven mistakes."
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "اذكر ٣ من الأخطاء السبعة.",
+    "a": "كلمة بكلمة، أول معنى في القاموس، false friends، ترتيب عربي، عناصر ناقصة، إضافة أو حذف، عدم المراجعة (أي ٣).",
+    "n": 1,
+    "i": 36
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "إيه الفرق بين <span class=\"en\">sensible</span> و <span class=\"en\">sensitive</span>؟",
+    "a": "<span class=\"en\">sensible</span> = عاقل ومعقول، و<span class=\"en\">sensitive</span> = حساس.",
+    "n": 1,
+    "i": 37
+  },
+  {
+    "t": "write",
+    "q": "اشرح بمثال إيه هو الـ <span class=\"en\">false friend</span> وإزاي تتجنبه. (٣-٤ جمل)",
+    "key": "L1-05:1",
+    "a": "<div class=\"u\">الـ <span class=\"en\">false friend</span> كلمة شكلها أو استخدامها يشبه كلمة عربي بس معناها مختلف. مثال: <span class=\"en\">actually</span> معناها \"في الحقيقة\"، مش \"حالياً\".</div><div class=\"u\">عشان أتجنبه، مش بفترض إن الكلمة نفس معنى العربي، وبراجع القاموس والمثال في جملة.</div>",
+    "n": 1,
+    "i": 38,
+    "h": ""
+  },
+  {
+    "t": "write",
+    "q": "صلّح الترجمة وفسر: <span class=\"en\">He teacher</span> لـ \"هو مدرس\". (٣-٤ جمل)",
+    "key": "L1-05:2",
+    "a": "<div class=\"u\">الجملة ناقصة <span class=\"en\">is</span> و<span class=\"en\">a</span>. الصح <span class=\"en\">He is a teacher.</span></div><div class=\"u\">الإنجليزي لازم فيه فعل (is) وأداة نكرة (a) قبل المهنة، بينما العربي مش محتاجهم.</div>",
+    "n": 1,
+    "i": 39,
+    "h": ""
+  },
+  {
+    "t": "end",
+    "h": "",
+    "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-06): تركيب الجملة وترتيب الكلمات. الجملة الفعلية والاسمية.",
+    "extra": "",
+    "i": 40
+  }
 ]

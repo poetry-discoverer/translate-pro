@@ -1,0 +1,676 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">وصلنا لآخر درس في المسار. هنا هتتعرف على المشروع النهائي واختبار تحديد المستوى: المطلوب منك بالظبط، وإزاي بيتم التقييم.</div><div class=\"u\">ده مش درس بمعلومات جديدة؛ ده تجميع لكل اللي اتعلمته من AI-01 لحد AI-19 في مهمة واحدة كاملة.</div>",
+  "n": 2,
+  "i": 0,
+  "a": "AI-20-C001",
+  "x": "baa08d7c",
+  "en": "Welcome to the last lesson of the track: what the final project and the placement test ask of you, and how they are scored."
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 1: المشروع النهائي",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المشروع النهائي: مهمتين كاملتين بنصوص عامة من عندنا، واحدة إنجليزي لعربي وواحدة عكسها.</div><div class=\"u\">لكل مهمة تسلم: الـ brief، والطلب اللي استخدمته، والمسودة، والفحص بالأكواد، والنسخة النهائية بعد التحرير، والسجل.</div><div class=\"u\">نفس خطوات ورشة AI-19، بس المرة دي بتمشي فيها لوحدك.</div>",
+  "n": 3,
+  "i": 2,
+  "a": "AI-20-C002",
+  "x": "a22d05d3",
+  "en": "The final project: two complete jobs on public texts we provide, one English to Arabic and one Arabic to English. For each job you submit all six items: brief, prompt, draft, check with codes, edited version, and log."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q01",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which set is a complete final-project submission for one job?</div><div class=\"bi-qa\">أنهي مجموعة تسليم كاملة لمهمة واحدة في المشروع النهائي؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The draft only, with nothing else attached to it</span><span class=\"bi-oa\">المسودة بس من غير أي حاجة تانية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A screenshot of the tool and its menu on screen</span><span class=\"bi-oa\">سكرين شوت من الأداة والقائمة بتاعتها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The source text only, with no draft or other files</span><span class=\"bi-oa\">النص الأصلي بس من غير مسودة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Brief, prompt, draft, coded check, edit, log</span><span class=\"bi-oa\">brief وطلب ومسودة وفحص بالأكواد ونسخة محررة وسجل</span>"
+  ],
+  "ans": 3,
+  "why": "الست عناصر.",
+  "ex": [
+   "غلط: ناقص الفحص والتسجيل.",
+   "غلط: مش تسليم.",
+   "غلط: ده معطى مش شغل.",
+   "صح: الست عناصر كلها."
+  ],
+  "i": 3,
+  "q0": "أنهي مجموعة تسليم كاملة لمهمة واحدة في المشروع النهائي؟",
+  "o0": [
+   "المسودة بس من غير أي حاجة تانية",
+   "سكرين شوت من الأداة والقائمة بتاعتها",
+   "النص الأصلي بس من غير مسودة",
+   "brief وطلب ومسودة وفحص بالأكواد ونسخة محررة وسجل"
+  ]
+ },
+ {
+  "t": "tf",
+  "qid": "AI-20-Q02",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: you may use a confidential client text for the final project if it is interesting.</div><div class=\"bi-qa\">صح ولا غلط: ممكن تستخدم نص عميل سري في المشروع النهائي لو النص حلو.</div>",
+  "ans": false,
+  "why": "غلط. نصوص المشروع عامة ومقدمة من الكورس. قاعدة درس AI-03 ثابتة.",
+  "n": 1,
+  "i": 4,
+  "ex": [
+   "غلط: غلط. نصوص المشروع عامة ومقدمة من الكورس. قاعدة درس AI-03 ثابتة.",
+   "صح: غلط. نصوص المشروع عامة ومقدمة من الكورس. قاعدة درس AI-03 ثابتة."
+  ],
+  "q0": "صح ولا غلط: ممكن تستخدم نص عميل سري في المشروع النهائي لو النص حلو.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 2: تنظيم وقتك",
+  "n": 1,
+  "i": 5
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">ما تعملش المهمة كلها في جلسة واحدة. خطة بسيطة:</div><div class=\"li\">يوم ١: اقرا النص واكتب الـ brief والطلب، واطلع المسودة.</div><div class=\"li\">يوم ٢: افحص جملة بجملة بعين مرتاحة، وسجل الأكواد.</div><div class=\"li\">يوم ٣: حرر وراجع النسخة النهائية وكمّل السجل.</div><div class=\"u\">الفحص بعين مرتاحة بيلاقي أخطاء أكتر.</div>",
+  "n": 5,
+  "i": 6,
+  "a": "AI-20-C003",
+  "x": "c2f96b99",
+  "en": "Plan the project over more than one session: brief and draft on day one, checking with fresh eyes on day two, editing and the log on day three."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q03",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why split the project over more than one session?</div><div class=\"bi-qa\">ليه تقسّم المشروع على أكتر من جلسة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the tool sleeps at night and gets tired</span><span class=\"bi-oa\">لأن الأداة بتنام بالليل وبتتعب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Checking with fresh eyes finds more errors</span><span class=\"bi-oa\">الفحص بعين مرتاحة بيلاقي أخطاء أكتر</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To make the log longer and more serious</span><span class=\"bi-oa\">عشان السجل يطول ويبان أجد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No reason, it is only a rule from the school</span><span class=\"bi-oa\">مفيش سبب، دي قاعدة من المدرسة وبس</span>"
+  ],
+  "ans": 1,
+  "why": "عين مرتاحة.",
+  "ex": [
+   "غلط: مش السبب.",
+   "صح: راحة بتفرق.",
+   "غلط: مش الهدف.",
+   "غلط: في سبب."
+  ],
+  "i": 7,
+  "q0": "ليه تقسّم المشروع على أكتر من جلسة؟",
+  "o0": [
+   "لأن الأداة بتنام بالليل وبتتعب",
+   "الفحص بعين مرتاحة بيلاقي أخطاء أكتر",
+   "عشان السجل يطول ويبان أجد",
+   "مفيش سبب، دي قاعدة من المدرسة وبس"
+  ]
+ },
+ {
+  "t": "tf",
+  "qid": "AI-20-Q04",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the log is optional in the final project.</div><div class=\"bi-qa\">صح ولا غلط: السجل اختياري في المشروع النهائي.</div>",
+  "ans": false,
+  "why": "غلط. السجل واحد من الست عناصر المطلوبة.",
+  "n": 1,
+  "i": 8,
+  "ex": [
+   "غلط: غلط. السجل واحد من الست عناصر المطلوبة.",
+   "صح: غلط. السجل واحد من الست عناصر المطلوبة."
+  ],
+  "q0": "صح ولا غلط: السجل اختياري في المشروع النهائي.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 3: إزاي بيتم التقييم",
+  "n": 1,
+  "i": 9
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">تقييم كل نص بنفس سلّم المستوى الأول المعدّل:</div><div class=\"li\">الدقة: ٤٠ درجة.</div><div class=\"li\">اللغة: ٣٠ درجة.</div><div class=\"li\">المصطلحات والسجل: ٢٠ درجة.</div><div class=\"li\">الميكانيكا (إملاء وترقيم وتنسيق): ١٠ درجات.</div><div class=\"li\">اكتشاف الأخطاء: ملاحظات بس من غير درجات، وما بيدخلش في ٧٠: اللي لقيته، واللي فاتك، والإنذارات الكاذبة.</div><div class=\"u\">النجاح: ٧٠ درجة لكل نص، من غير أي خطأ حرج من غير تصحيح. التقييم بنفسك بمقارنة شغلك بالنموذج، ومفيش تسليم لشخص إلا لو المنصة فيها ده.</div>",
+  "n": 7,
+  "i": 10,
+  "a": "AI-20-C004",
+  "x": "cd08b91b",
+  "en": "Scoring per text, same adapted rubric as Level 1: accuracy 40, language 30, terminology and register 20, mechanics 10, plus error-finding as feedback only, with no points and not part of the 70. Self-check against the model answer; no submission to a person unless the platform provides it. Pass is 70 per text with no uncorrected critical error."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q05",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the pass mark for each text?</div><div class=\"bi-qa\">إيه درجة النجاح لكل نص؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">50 is enough, even with any errors</span><span class=\"bi-oa\">٥٠ كفاية، حتى لو فيه أي أخطاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">100 or nothing, no middle result</span><span class=\"bi-oa\">١٠٠ أو لا شيء، مفيش نتيجة في النص</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">There is no pass mark for any text</span><span class=\"bi-oa\">مفيش درجة نجاح لأي نص</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">70, with no uncorrected critical error</span><span class=\"bi-oa\">٧٠، من غير أي خطأ حرج من غير تصحيح</span>"
+  ],
+  "ans": 3,
+  "why": "٧٠ بلا خطأ حرج.",
+  "ex": [
+   "غلط: أقل من المطلوب.",
+   "غلط: ادعاء مطلق.",
+   "غلط: في درجة.",
+   "صح: ٧٠ وشرط الخطأ الحرج."
+  ],
+  "i": 11,
+  "q0": "إيه درجة النجاح لكل نص؟",
+  "o0": [
+   "٥٠ كفاية، حتى لو فيه أي أخطاء",
+   "١٠٠ أو لا شيء، مفيش نتيجة في النص",
+   "مفيش درجة نجاح لأي نص",
+   "٧٠، من غير أي خطأ حرج من غير تصحيح"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q06",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which error is critical?</div><div class=\"bi-qa\">أنهي خطأ يتحسب حرج؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">A slightly informal word in a casual text</span><span class=\"bi-oa\">كلمة أقل رسمية في نص ودّي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A wider margin on the page of the file</span><span class=\"bi-oa\">هامش أوسع في صفحة الملف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A changed medicine dose in the translation</span><span class=\"bi-oa\">جرعة دواء اتغيرت في الترجمة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A shorter file name for the delivery</span><span class=\"bi-oa\">اسم ملف أقصر للتسليم</span>"
+  ],
+  "ans": 2,
+  "why": "تغيير معنى خطير.",
+  "ex": [
+   "غلط: خطأ بسيط.",
+   "غلط: شكل.",
+   "صح: بيغير معنى خطير.",
+   "غلط: مش ترجمة."
+  ],
+  "i": 12,
+  "q0": "أنهي خطأ يتحسب حرج؟",
+  "o0": [
+   "كلمة أقل رسمية في نص ودّي",
+   "هامش أوسع في صفحة الملف",
+   "جرعة دواء اتغيرت في الترجمة",
+   "اسم ملف أقصر للتسليم"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q07",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What does the error-finding feedback count?</div><div class=\"bi-qa\">ملاحظات اكتشاف الأخطاء بتحسب إيه؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Only the font size used in the whole text file</span><span class=\"bi-oa\">حجم الخط المستخدم في النص بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Found errors, missed errors, false alarms</span><span class=\"bi-oa\">الأخطاء اللي لقيتها واللي فاتتك والإنذارات الكاذبة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only the time taken to finish the whole task</span><span class=\"bi-oa\">الوقت اللي خدته في المهمة بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The number of tools you own at home or at work</span><span class=\"bi-oa\">عدد الأدوات اللي عندك في البيت</span>"
+  ],
+  "ans": 1,
+  "why": "لقيت وفات وإنذار كاذب.",
+  "ex": [
+   "غلط: مش مرتبط.",
+   "صح: تلاتة بنود.",
+   "غلط: ده في السجل.",
+   "غلط: مش معيار."
+  ],
+  "i": 13,
+  "q0": "ملاحظات اكتشاف الأخطاء بتحسب إيه؟",
+  "o0": [
+   "حجم الخط المستخدم في النص بس",
+   "الأخطاء اللي لقيتها واللي فاتتك والإنذارات الكاذبة",
+   "الوقت اللي خدته في المهمة بس",
+   "عدد الأدوات اللي عندك في البيت"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 4: اختبار تحديد المستوى",
+  "n": 1,
+  "i": 14
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">الاختبار فيه ٤ أنواع مهام، في الاتجاهين:</div><div class=\"li\">اكتشف الخطأ: نص وناتج AI مثبّت فيه أخطاء مزروعة، وأنت تعلّم عليها بالأكواد.</div><div class=\"li\">تحرير: نسخة خفيفة وكاملة لنفس المسودة، وتقارنها بالنموذج.</div><div class=\"li\">كتابة طلب: تكتب طلب brief كامل ويتقيّم بقائمة فحص.</div><div class=\"li\">مهمة كاملة قصيرة: ترجم بمساعدة AI أو من غيره، وسجل.</div>",
+  "n": 5,
+  "i": 15,
+  "a": "AI-20-C005",
+  "x": "56eb4113",
+  "en": "The placement test has four task types in both directions: spot the error with codes, light and full post-editing, prompt-writing with a checklist, and a short full job with a log. The test uses samples written by our writers; any real-tool exercise stays optional, free, and ungraded."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q08",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In the spot-the-error task, what do you mark the planted errors with?</div><div class=\"bi-qa\">في مهمة اكتشف الخطأ، بتعلّم على الأخطاء المزروعة بإيه؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Your favorite emoji</span><span class=\"bi-oa\">الإيموجي المفضل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The error codes</span><span class=\"bi-oa\">أكواد الأخطاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A red pen only</span><span class=\"bi-oa\">قلم أحمر بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Nothing, just read</span><span class=\"bi-oa\">ولا حاجة، اقرا بس</span>"
+  ],
+  "ans": 1,
+  "why": "الأكواد.",
+  "ex": [
+   "غلط: مش أكواد.",
+   "صح: MEAN وOMIT وغيرها.",
+   "غلط: التعليم بالأكواد.",
+   "غلط: المطلوب تعليم."
+  ],
+  "i": 16,
+  "q0": "في مهمة اكتشف الخطأ، بتعلّم على الأخطاء المزروعة بإيه؟",
+  "o0": [
+   "الإيموجي المفضل",
+   "أكواد الأخطاء",
+   "قلم أحمر بس",
+   "ولا حاجة، اقرا بس"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q09",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In the post-editing task, what do you compare your versions with?</div><div class=\"bi-qa\">في مهمة التحرير، بتقارن نسختك بإيه؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The model answer</span><span class=\"bi-oa\">الإجابة النموذجية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A friend's social post</span><span class=\"bi-oa\">بوست صاحب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The tool's confidence</span><span class=\"bi-oa\">ثقة الأداة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Nothing</span><span class=\"bi-oa\">ولا حاجة</span>"
+  ],
+  "ans": 0,
+  "why": "النموذج.",
+  "ex": [
+   "صح: مقارنة بالنموذج.",
+   "غلط: مش مرجع.",
+   "غلط: مش مرجع.",
+   "غلط: لازم مقارنة."
+  ],
+  "i": 17,
+  "q0": "في مهمة التحرير، بتقارن نسختك بإيه؟",
+  "o0": [
+   "الإجابة النموذجية",
+   "بوست صاحب",
+   "ثقة الأداة",
+   "ولا حاجة"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q10",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In the prompt-write task, how is your prompt judged?</div><div class=\"bi-qa\">في مهمة كتابة الطلب، طلبك بيتقيّم إزاي؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">By its length only, since a longer text is always better than a short one in every single job, so you only count the words and pages</span><span class=\"bi-oa\">بطوله بس، لأن النص الأطول دايماً أحسن من القصير في أي شغل، فبتعد الكلمات والصفحات</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">By the tool's reply speed and how polite and friendly its tone sounds to you, so you pick the nicest tool</span><span class=\"bi-oa\">بسرعة رد الأداة ونبرتها اللطيفة، فتختار أحلى أداة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">By 7 parts: Task, Reader, Purpose, Register, Glossary (optional), Rules, Output</span><span class=\"bi-oa\">بـ٧ أجزاء: المهمة والقارئ والغرض والسجل وقائمة المصطلحات (اختياري) والقواعد والناتج</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">By luck, hoping that the result is fine in the end, without any list or check, and without reading it again</span><span class=\"bi-oa\">بالحظ، وبتمنى إنها تبقى كويسة من غير أي قائمة أو فحص ومن غير قراءة تانية</span>"
+  ],
+  "ans": 2,
+  "why": "قائمة فحص.",
+  "ex": [
+   "غلط: الطول مش معيار.",
+   "غلط: مش تقييم.",
+   "صح: عناصر القالب.",
+   "غلط: مش تقييم."
+  ],
+  "i": 18,
+  "q0": "في مهمة كتابة الطلب، طلبك بيتقيّم إزاي؟",
+  "o0": [
+   "بطوله بس، لأن النص الأطول دايماً أحسن من القصير في أي شغل، فبتعد الكلمات والصفحات",
+   "بسرعة رد الأداة ونبرتها اللطيفة، فتختار أحلى أداة",
+   "بـ٧ أجزاء: المهمة والقارئ والغرض والسجل وقائمة المصطلحات (اختياري) والقواعد والناتج",
+   "بالحظ، وبتمنى إنها تبقى كويسة من غير أي قائمة أو فحص ومن غير قراءة تانية"
+  ]
+ },
+ {
+  "t": "tf",
+  "qid": "AI-20-Q11",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the placement test requires you to pay for a specific tool.</div><div class=\"bi-qa\">صح ولا غلط: اختبار تحديد المستوى بيتطلب إنك تدفع في أداة معينة.</div>",
+  "ans": false,
+  "why": "غلط. التقييم بيستخدم عينات مكتوبة لينا، وأي تمرين على أداة حقيقية اختياري ومجاني.",
+  "n": 1,
+  "i": 19,
+  "ex": [
+   "غلط: غلط. التقييم بيستخدم عينات مكتوبة لينا، وأي تمرين على أداة حقيقية اختياري ومجاني.",
+   "صح: غلط. التقييم بيستخدم عينات مكتوبة لينا، وأي تمرين على أداة حقيقية اختياري ومجاني."
+  ],
+  "q0": "صح ولا غلط: اختبار تحديد المستوى بيتطلب إنك تدفع في أداة معينة.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 5: مراجعة المسار",
+  "n": 1,
+  "i": 20
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المسار في سطرين:</div><div class=\"li\">الأساس (AI-01 لـ AI-03): إزاي الأدوات بتشتغل، أنواعها، والخصوصية.</div><div class=\"li\">الطلب (AI-04 لـ AI-08): قالب الـ brief prompt والاتجاهين والمصطلحات وسير العمل متعدد الخطوات.</div><div class=\"li\">المراجعة (AI-09 لـ AI-13): الفحص جملة بجملة، أنواع الأخطاء، والتحرير الخفيف والكامل.</div><div class=\"li\">المهام (AI-14 لـ AI-16): الـ AI كمساعد، فحص الـ AI بالـ AI، والتنسيق والملفات.</div><div class=\"li\">الاحتراف (AI-17 وAI-18): تقييم الجودة والسجل الشخصي، والتعامل مع العملاء.</div><div class=\"li\">الورشة (AI-19): مهمة كاملة في الاتجاهين.</div>",
+  "n": 7,
+  "i": 21,
+  "a": "AI-20-C006",
+  "x": "edbb96c1",
+  "en": "A review of the track: foundations, prompting, review and post-editing, assistant tasks and checks, professional skills, and the workshop."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q12",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which lessons cover confidentiality and data?</div><div class=\"bi-qa\">أنهي دروس بتغطي الخصوصية والبيانات؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The workshop lesson only, nothing before it</span><span class=\"bi-oa\">درس الورشة بس، ومفيش قبله حاجة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No lesson in the course covers it</span><span class=\"bi-oa\">مفيش درس في الكورس بيغطيها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The foundations unit, especially AI-03</span><span class=\"bi-oa\">وحدة الأساس، خصوصاً AI-03</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only the placement test at the very end</span><span class=\"bi-oa\">اختبار التحديد اللي في الآخر بس</span>"
+  ],
+  "ans": 2,
+  "why": "AI-03.",
+  "ex": [
+   "غلط: لا، الورشة تطبيق.",
+   "غلط: في درس.",
+   "صح: الخصوصية في الأساس.",
+   "غلط: مش درس."
+  ],
+  "i": 22,
+  "q0": "أنهي دروس بتغطي الخصوصية والبيانات؟",
+  "o0": [
+   "درس الورشة بس، ومفيش قبله حاجة",
+   "مفيش درس في الكورس بيغطيها",
+   "وحدة الأساس، خصوصاً AI-03",
+   "اختبار التحديد اللي في الآخر بس"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q13",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Where did the prompt template with its seven parts first appear?</div><div class=\"bi-qa\">فين ظهر قالب الطلب بأجزائه أول مرة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">In AI-01, the first lesson of the track</span><span class=\"bi-oa\">في AI-01، أول درس في المسار</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">In AI-19, the workshop lesson</span><span class=\"bi-oa\">في AI-19، درس الورشة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">In the prompting unit, starting at AI-04</span><span class=\"bi-oa\">في وحدة الطلب، من AI-04</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Nowhere in the whole course at all</span><span class=\"bi-oa\">ولا مكان في الكورس كله</span>"
+  ],
+  "ans": 2,
+  "why": "AI-04.",
+  "ex": [
+   "غلط: ده أساس.",
+   "غلط: ده تطبيق.",
+   "صح: القالب في AI-04.",
+   "غلط: موجود."
+  ],
+  "i": 23,
+  "q0": "فين ظهر قالب الطلب بأجزائه أول مرة؟",
+  "o0": [
+   "في AI-01، أول درس في المسار",
+   "في AI-19، درس الورشة",
+   "في وحدة الطلب، من AI-04",
+   "ولا مكان في الكورس كله"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q14",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which lessons teach post-editing levels and both directions?</div><div class=\"bi-qa\">أنهي دروس بتعلّم مستويات التحرير والاتجاهين؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">AI-11 to AI-13</span><span class=\"bi-oa\">من AI-11 لـ AI-13</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">AI-01 to AI-03</span><span class=\"bi-oa\">من AI-01 لـ AI-03</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">AI-20 only</span><span class=\"bi-oa\">AI-20 بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">None</span><span class=\"bi-oa\">ولا واحد</span>"
+  ],
+  "ans": 0,
+  "why": "AI-11 لـ AI-13.",
+  "ex": [
+   "صح: التحرير في وحدة المراجعة.",
+   "غلط: ده أساس.",
+   "غلط: ده تقييم.",
+   "غلط: موجودة."
+  ],
+  "i": 24,
+  "q0": "أنهي دروس بتعلّم مستويات التحرير والاتجاهين؟",
+  "o0": [
+   "من AI-11 لـ AI-13",
+   "من AI-01 لـ AI-03",
+   "AI-20 بس",
+   "ولا واحد"
+  ]
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر الست خطوات بالترتيب.",
+  "a": "BRIEF ثم PROMPT ثم DRAFT ثم CHECK ثم EDIT ثم LOG.",
+  "n": 1,
+  "i": 25
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر أكواد الأخطاء التمنية.",
+  "a": "MEAN للمعنى، OMIT للحذف، ADD للإضافة، NAT للطبيعية، TERM للمصطلح، REG للسجل، NUM للأرقام، NAME للأسماء.",
+  "n": 1,
+  "i": 26
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه شرطين النجاح في كل نص؟",
+  "a": "درجة ٧٠ على الأقل، ومن غير أي خطأ حرج من غير تصحيح.",
+  "n": 1,
+  "i": 27
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 6: قبل ما تسلم",
+  "n": 1,
+  "i": 28
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">قائمة أخيرة قبل التسليم:</div><div class=\"li\">اقرا الـ brief تاني: هل النسخة النهائية بتحققه؟</div><div class=\"li\">راجع الأرقام والأسماء والأيام واحد واحد.</div><div class=\"li\">تأكد إن السجل كامل: أخطاء، تعديلات طلب، وقت.</div><div class=\"li\">تأكد إن الست عناصر موجودة لكل مهمة.</div>",
+  "n": 5,
+  "i": 29,
+  "a": "AI-20-C007",
+  "x": "3c97c246",
+  "en": "A final checklist before you submit: re-read the brief, check every number and name, complete the log, and confirm all six items for each job."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q15",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why re-read the brief before submitting?</div><div class=\"bi-qa\">ليه تعيد قراءة الـ brief قبل التسليم؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">To add more pages to the final file</span><span class=\"bi-oa\">عشان تضيف صفحات للملف النهائي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To change the reader of the text later</span><span class=\"bi-oa\">عشان تغير القارئ بتاع النص بعدين</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No reason, it is only a formality</span><span class=\"bi-oa\">مفيش سبب، دي شكليات بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To confirm the final version meets it</span><span class=\"bi-oa\">عشان تتأكد إن النسخة النهائية بتحققه</span>"
+  ],
+  "ans": 3,
+  "why": "المرجع الأخير.",
+  "ex": [
+   "غلط: مش الهدف.",
+   "غلط: القارئ ثابت.",
+   "غلط: في سبب.",
+   "صح: الـ brief هو المرجع."
+  ],
+  "i": 30,
+  "q0": "ليه تعيد قراءة الـ brief قبل التسليم؟",
+  "o0": [
+   "عشان تضيف صفحات للملف النهائي",
+   "عشان تغير القارئ بتاع النص بعدين",
+   "مفيش سبب، دي شكليات بس",
+   "عشان تتأكد إن النسخة النهائية بتحققه"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 7: اختبار سريع",
+  "n": 1,
+  "i": 31
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q16",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">The final project asks for two jobs. Which directions?</div><div class=\"bi-qa\">المشروع النهائي بيطلب مهمتين. في أنهي اتجاه؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">One English to Arabic, one Arabic to English</span><span class=\"bi-oa\">واحدة إنجليزي لعربي وواحدة عكسها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Two jobs, both in the very same direction</span><span class=\"bi-oa\">اتنين، الاتنين في نفس الاتجاه بالظبط</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Any one direction only, whichever you choose</span><span class=\"bi-oa\">أي اتجاه واحد بس، أي واحد تختاره</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No translation at all, only a short quiz</span><span class=\"bi-oa\">مفيش ترجمة خالص، اختبار قصير بس</span>"
+  ],
+  "ans": 0,
+  "why": "الاتجاهين.",
+  "ex": [
+   "صح: الاتجاهين.",
+   "غلط: لازم الاتجاهين.",
+   "غلط: مش كفاية.",
+   "غلط: المشروع ترجمة."
+  ],
+  "i": 32,
+  "q0": "المشروع النهائي بيطلب مهمتين. في أنهي اتجاه؟",
+  "o0": [
+   "واحدة إنجليزي لعربي وواحدة عكسها",
+   "اتنين، الاتنين في نفس الاتجاه بالظبط",
+   "أي اتجاه واحد بس، أي واحد تختاره",
+   "مفيش ترجمة خالص، اختبار قصير بس"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q17",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Your text scored 72 but has one uncorrected critical error. Do you pass?</div><div class=\"bi-qa\">نصك جاب ٧٢ لكن فيه خطأ حرج من غير تصحيح. ناجح؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">No, the critical error must be corrected</span><span class=\"bi-oa\">لا، الخطأ الحرج لازم يتصحح</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Yes, because 72 is above 70</span><span class=\"bi-oa\">أيوه، لأن ٧٢ فوق السبعين</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Yes, if the font looks nice enough</span><span class=\"bi-oa\">أيوه لو الخط شكله حلو كفاية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It depends on the weather that day</span><span class=\"bi-oa\">على حسب الجو في اليوم ده</span>"
+  ],
+  "ans": 0,
+  "why": "الشرطين مع بعض.",
+  "ex": [
+   "صح: الشرطين مع بعض.",
+   "غلط: الشرط التاني واقع.",
+   "غلط: مش معيار.",
+   "غلط: مش جاد."
+  ],
+  "i": 33,
+  "q0": "نصك جاب ٧٢ لكن فيه خطأ حرج من غير تصحيح. ناجح؟",
+  "o0": [
+   "لا، الخطأ الحرج لازم يتصحح",
+   "أيوه، لأن ٧٢ فوق السبعين",
+   "أيوه لو الخط شكله حلو كفاية",
+   "على حسب الجو في اليوم ده"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-20-Q18",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which task type asks you to write a full brief prompt?</div><div class=\"bi-qa\">أنهي نوع مهمة بيطلب منك كتابة طلب brief كامل؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Spot the error</span><span class=\"bi-oa\">اكتشف الخطأ</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Prompt-write</span><span class=\"bi-oa\">كتابة الطلب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Post-edit</span><span class=\"bi-oa\">تحرير</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Reading only</span><span class=\"bi-oa\">قراءة بس</span>"
+  ],
+  "ans": 1,
+  "why": "كتابة الطلب.",
+  "ex": [
+   "غلط: ده تعليم بالأكواد.",
+   "صح: ويتقيّم بقائمة فحص.",
+   "غلط: ده تصحيح مسودة.",
+   "غلط: مش نوع."
+  ],
+  "i": 34,
+  "q0": "أنهي نوع مهمة بيطلب منك كتابة طلب brief كامل؟",
+  "o0": [
+   "اكتشف الخطأ",
+   "كتابة الطلب",
+   "تحرير",
+   "قراءة بس"
+  ]
+ },
+ {
+  "t": "tf",
+  "qid": "AI-20-Q19",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the final project is graded on samples written by our writers, not on live tool accounts.</div><div class=\"bi-qa\">صح ولا غلط: المشروع النهائي بيتقيّم على عينات مكتوبة من كتّابنا، مش على حسابات أدوات حية.</div>",
+  "ans": true,
+  "why": "صح. العينات معلّمة كعينات، وأي استخدام لأداة حقيقية اختياري ومن غير درجة.",
+  "n": 1,
+  "i": 35,
+  "ex": [
+   "صح: صح. العينات معلّمة كعينات، وأي استخدام لأداة حقيقية اختياري ومن غير درجة.",
+   "غلط: صح. العينات معلّمة كعينات، وأي استخدام لأداة حقيقية اختياري ومن غير درجة."
+  ],
+  "q0": "صح ولا غلط: المشروع النهائي بيتقيّم على عينات مكتوبة من كتّابنا، مش على حسابات أدوات حية.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ملخص: المشروع النهائي مهمتان كاملتان في الاتجاهين بنصوص عامة، والتسليم فيه الست عناصر من الـ brief للسجل. النجاح ٧٠ لكل نص من غير خطأ حرج من غير تصحيح، واكتشاف الأخطاء ملاحظات من غير درجات. الاختبار فيه ٤ أنواع مهام في الاتجاهين. نظّم وقتك، وراجع القائمة الأخيرة قبل التسليم. الأدوات وإصداراتها بتتغير بسرعة. راجع الإصدار الحالي وإعداداته قبل الاستخدام. آخر مراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 1,
+  "i": 36,
+  "a": "AI-20-C008",
+  "x": "b83c6baa",
+  "en": "Summary: two full jobs in both directions on public texts, six submission items each, pass 70 per text with no uncorrected critical error. Tools change fast; last checked 30 November 2026."
+ },
+ {
+  "t": "write",
+  "q": "اكتب خطة من ٣ أسطر للمشروع النهائي: إيه اللي هتعمله أولاً وتاني وتالت. (٣-٤ جمل)",
+  "key": "AI-20-W1",
+  "a": "<div class=\"u\">أولاً أقرا النصين وأكتب الـ brief لكل واحد.</div><div class=\"u\">ثانياً أكتب الطلب وأطلع المسودة.</div><div class=\"u\">ثالثاً أفحص بالأكواد وأحرر وأسجل.</div>",
+  "n": 1,
+  "i": 37,
+  "h": ""
+ },
+ {
+  "t": "write",
+  "q": "اشرح بـ٣ جمل ليه اكتشاف الأخطاء ملاحظات منفصلة عن درجة الترجمة. (٣-٤ جمل)",
+  "key": "AI-20-W2",
+  "a": "<div class=\"u\">لأن مهارة إيجاد الأخطاء في ناتج AI مختلفة عن مهارة الترجمة نفسها.</div><div class=\"u\">والفصل بينهم بيبين للطالب نقطته القوية واللي محتاج يشتغل عليها.</div><div class=\"u\">وكده الدرجة ما بتتأثرش بمهارة واحدة بس.</div>",
+  "n": 1,
+  "i": 38,
+  "h": ""
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> كده خلصت مسار الترجمة العامة بالذكاء الاصطناعي. بالتوفيق في المشروع النهائي!",
+  "extra": "",
+  "i": 39
+ }
+]

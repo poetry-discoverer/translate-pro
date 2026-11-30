@@ -1,0 +1,457 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">النهاردة هتتعلم تراجع ترجمتك وتسمّي الأخطاء باسمها.</div><div class=\"u\">لما تعرف نوع الخطأ بتعرف تتجنبه. والمترجم المحترف مش اللي ما بيغلطش، هو اللي بيلاقي غلطه قبل العميل.</div>",
+  "n": 2,
+  "a": "L1-29-C001",
+  "x": "75635196",
+  "en": "Today: how to check a translation and name the errors you find.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🧐</span> مراجعة وتدقيق: الفرق (<span class=\"en\">revision vs proofreading</span>)",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\"><span class=\"en\">Revision</span> (مراجعة): بتقارن الترجمة بالأصل: المعنى، الناقص، الزايد، المصطلحات.</div><div class=\"li\"><span class=\"en\">Proofreading</span> (تدقيق لغوي وشكلي): بتقرا النص النهائي: إملاء، ترقيم، مسافات، تنسيق، ترقيم صفحات.</div><div class=\"u\">الاتنين مهمين، والترتيب: مراجعة الأول، تدقيق في الآخر.</div>",
+  "n": 3,
+  "a": "L1-29-C002",
+  "x": "fad0f246",
+  "en": "Revision compares with the source. Proofreading polishes the final text.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">برنامج الإملاء بيمسك <span class=\"en\">teh</span> بس مش بيمسك <span class=\"en\">form</span> بدل <span class=\"en\">from</span>، لأن الاتنين كلمات صحيحة. وفي العربي: إنّ / أنّ، إلى / الى بدون همزة وكلمات تانية.</div><div class=\"u\">عشان كده لازم تقرا بعينك، وبصوت عالي.</div>",
+  "n": 2,
+  "a": "L1-29-C003",
+  "x": "0aab48bf",
+  "en": "Why spellcheck is not enough.",
+  "i": 3
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🏷️</span> أنواع الأخطاء (<span class=\"en\">error types</span>)",
+  "n": 1,
+  "i": 4
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أنواع الأخطاء الشائعة:</div><div class=\"li\">معنى (<span class=\"en\">mistranslation</span>)  - حذف (<span class=\"en\">omission</span>)  - إضافة (<span class=\"en\">addition</span>)</div><div class=\"li\">مصطلح (<span class=\"en\">terminology</span>)  - قواعد (<span class=\"en\">grammar</span>)</div><div class=\"li\">إملاء وترقيم (<span class=\"en\">spelling / punctuation</span>)  - أسلوب ونبرة (<span class=\"en\">style / register</span>)</div><div class=\"u\">كمان: تنسيق وأرقام وتواريخ. التصنيف ده تعليمي ومبسّط، وجهات الامتحانات ليها تصنيفاتها.</div>",
+  "n": 5,
+  "a": "L1-29-C004",
+  "x": "b98656cd",
+  "en": "Seven common error types.",
+  "i": 5
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خطأ معنى: <span class=\"en\">She actually won the prize.</span></div><div class=\"li\">غلط: فازت بالجائزة حالياً. (actually مش حالياً)</div><div class=\"li\">صح: فازت بالجائزة فعلاً.</div><div class=\"u\">كلمات تضلل (EN>AR): <span class=\"en\">actually</span> فعلاً، <span class=\"en\">eventually</span> في النهاية (مش ربما)، <span class=\"en\">sensible</span> عاقل ومعقول (حساس = <span class=\"en\">sensitive</span>)، <span class=\"en\">library</span> مكتبة للاستعارة والقراءة ولبيع الكتب <span class=\"en\">bookshop</span>. المزيد عن الكلمات المضللة في <span class=\"en\">L1-05</span>.</div>",
+  "n": 4,
+  "a": "L1-29-C005",
+  "x": "d1bfcea5",
+  "en": "Mistranslation example: false friends.",
+  "i": 6
+ },
+ {
+  "qid": "L1-29-Q01",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which translation has a MEANING error? 'She actually won.'</div><div class=\"bi-qa\">أنهي ترجمة فيها خطأ معنى؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">She really won</span><span class=\"bi-oa\">فازت فعلاً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">In fact, she won</span><span class=\"bi-oa\">في الواقع فازت</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">She won currently (wrong)</span><span class=\"bi-oa\">فازت حالياً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">She did win</span><span class=\"bi-oa\">لقد فازت بالفعل</span>"
+  ],
+  "ans": 2,
+  "why": "actually ليست حالياً. حالياً = currently.",
+  "ex": [
+   "مش ده. صح.",
+   "مش ده. صح.",
+   "صح. actually ليست حالياً. حالياً = currently.",
+   "مش ده. صح."
+  ],
+  "i": 7
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">حذف: <span class=\"en\">He bought a car and a bike.</span> ← اشترى سيارة. (فين الدراجة؟)</div><div class=\"u\">إضافة: <span class=\"en\">She is a nurse.</span> ← هي ممرضة ماهرة جداً. (مين قال ماهرة؟)</div><div class=\"u\">فيه فرق بين الحذف المقصود لأسباب أسلوبية (<span class=\"en\">L1-18</span>) والحذف السهوان. السهوان خطأ.</div>",
+  "n": 3,
+  "a": "L1-29-C006",
+  "x": "afb6bbcf",
+  "en": "Omission and addition.",
+  "i": 8
+ },
+ {
+  "qid": "L1-29-Q02",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">'She is a nurse' → 'هي ممرضة ماهرة جداً'. What is it?</div><div class=\"bi-qa\">إيه نوع الخطأ؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Omission</span><span class=\"bi-oa\">حذف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Addition</span><span class=\"bi-oa\">إضافة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Spelling</span><span class=\"bi-oa\">إملاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Punctuation</span><span class=\"bi-oa\">ترقيم</span>"
+  ],
+  "ans": 1,
+  "why": "المترجم أضاف معلومة (ماهرة جداً) مش موجودة في الأصل.",
+  "ex": [
+   "مش ده. مفيش حاجة اتحذفت.",
+   "صح. المترجم أضاف معلومة (ماهرة جداً) مش موجودة في الأصل.",
+   "مش ده. الإملاء سليم.",
+   "مش ده. الترقيم مش المشكلة."
+  ],
+  "i": 9
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه الفرق بين الحذف المقصود والحذف السهوان؟",
+  "a": "المقصود أسلوبي ومبرر، السهوان نسيان وبيعتبر خطأ.",
+  "i": 10
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🔢</span> أرقام وأسماء وتواريخ (<span class=\"en\">numbers, names, dates</span>)",
+  "n": 1,
+  "i": 11
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأرقام: <span class=\"en\">15 days</span> ← ١٥ يوماً (مش خمسين). الفاصلة: <span class=\"en\">2,500</span> في الإنجليزية = ألفين وخمسمية، لكن بعض اللغات تكتب الفاصلة للكسر.</div><div class=\"u\">التاريخ: <span class=\"en\">03/04/2026</span> ممكن ٣ أبريل (الطريقة الشائعة في مصر وبريطانيا) أو ٤ مارس (طريقة أمريكية). لو مش متأكد: اسأل أو اكتب الشهر بالحروف.</div>",
+  "n": 2,
+  "a": "L1-29-C007",
+  "x": "9162f342",
+  "en": "Numbers and dates are high risk.",
+  "i": 12
+ },
+ {
+  "qid": "L1-29-Q03",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 03/04/2026 always means April 3.</div><div class=\"bi-qa\">صح ولا غلط: 03/04/2026 دايماً معناها ٣ أبريل.</div>",
+  "ans": false,
+  "why": "ممكن تعني ٤ مارس في الشكل الأمريكي، فلازم توضح أو تسأل.",
+  "ex": [
+   "الجملة غلط. ممكن تعني ٤ مارس في الشكل الأمريكي، فلازم توضح أو تسأل.",
+   "صح، الجملة غلط. ممكن تعني ٤ مارس في الشكل الأمريكي، فلازم توضح أو تسأل."
+  ],
+  "q0": "صح ولا غلط: 03/04/2026 دايماً معناها ٣ أبريل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 13
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأسماء: اكتب نفس الاسم بنفس الشكل في كل النص. <span class=\"en\">Mohamed</span> / <span class=\"en\">Mohammed</span> / محمد: اتبع شكل العميل أو الجواز. اسم الشركة والمكان ما بتترجمش غالباً بالحروف.</div><div class=\"u\">راجع الأسماء مرتين، لأن غلطة صغيرة في اسم ممكن تعطل ورقة رسمية.</div>",
+  "n": 2,
+  "a": "L1-29-C008",
+  "x": "36d495f2",
+  "en": "Names.",
+  "i": 14
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">✏️</span> قواعد وأسلوب (<span class=\"en\">grammar and style</span>)",
+  "n": 1,
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">قواعد: <span class=\"en\">الطالبات ذهب إلى الجامعة</span> ← الصح: ذهبن. <span class=\"en\">The news are good</span> ← <span class=\"en\">The news is good</span> (news اسم مفرد).</div><div class=\"u\">اتفاق الفعل والفاعل في العدد والنوع من أكتر الأخطاء، خصوصاً بعد جملة طويلة. (التفصيل في <span class=\"en\">L1-11</span>).</div>",
+  "n": 2,
+  "a": "L1-29-C009",
+  "x": "eadaa4ec",
+  "en": "Grammar and agreement errors.",
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أسلوب: <span class=\"en\">Dear Sir, I regret to inform you...</span> ← يا عم، أنا آسف أقولك... خطأ نبرة. الصح: السيد المحترم، يؤسفني إبلاغكم...</div><div class=\"u\">لو النص رسمي، الترجمة رسمية. (النبرة في <span class=\"en\">L1-21</span>).</div>",
+  "n": 2,
+  "a": "L1-29-C010",
+  "x": "4e9cd39d",
+  "en": "Style and register errors.",
+  "i": 17
+ },
+ {
+  "qid": "L1-29-Q04",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is a REGISTER error for a formal letter?</div><div class=\"bi-qa\">أنهي تعتبر خطأ نبرة في خطاب رسمي؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I regret to inform you</span><span class=\"bi-oa\">يؤسفني إبلاغكم</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Hey, sorry to tell you (too casual)</span><span class=\"bi-oa\">يا عم، آسف أقولك</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">We are sorry to inform you</span><span class=\"bi-oa\">نأسف لإبلاغكم</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">We would like to inform you</span><span class=\"bi-oa\">نود إعلامكم</span>"
+  ],
+  "ans": 1,
+  "why": "الخطاب الرسمي يحتاج لغة رسمية.",
+  "ex": [
+   "مش ده. رسمية ومناسبة.",
+   "صح. الخطاب الرسمي يحتاج لغة رسمية.",
+   "مش ده. رسمية.",
+   "مش ده. رسمية."
+  ],
+  "i": 18
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٣ أنواع أخطاء.",
+  "a": "معنى، حذف، إضافة، مصطلح، قواعد، إملاء، أسلوب (أي ٣).",
+  "i": 19
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اشتغل على نسخة بتتبّع التعديلات (<span class=\"en\">track changes</span>) لما تراجع ترجمتك أو ترجمة غيرك. كده تقدر ترجع لأي تعديل، وتوري المراجع اللي اتغير وليه. وبعد القبول، احتفظ بنسخة قبل التعديلات.</div><div class=\"u\">نصيحة: كل تعديل كبير، اكتب له ملاحظة قصيرة: ليه غيرته؟</div>",
+  "n": 2,
+  "a": "L1-29-C011",
+  "x": "777621b3",
+  "en": "Track your changes.",
+  "i": 20
+ },
+ {
+  "qid": "L1-29-Q05",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">'sensitive' in Arabic is closest to...</div><div class=\"bi-qa\">كلمة sensitive أقرب لـ...</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">sensible</span><span class=\"bi-oa\">عاقل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">sensitive</span><span class=\"bi-oa\">حساس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">logical</span><span class=\"bi-oa\">منطقي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">polite</span><span class=\"bi-oa\">مؤدب</span>"
+  ],
+  "ans": 1,
+  "why": "sensitive ← حساس. و sensible ← عاقل أو معقول.",
+  "ex": [
+   "مش ده. ده sensible.",
+   "صح. sensitive ← حساس. و sensible ← عاقل أو معقول.",
+   "مش ده. ده معنى sensible/logical.",
+   "مش ده. ده polite."
+  ],
+  "i": 21
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ترجم: <span class=\"en\">bookshop</span> و<span class=\"en\">library</span>",
+  "a": "bookshop: مكتبة لبيع الكتب. library: مكتبة للاستعارة والقراءة.",
+  "i": 22
+ },
+ {
+  "qid": "L1-29-Q06",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'eventually' means 'possibly'.</div><div class=\"bi-qa\">صح ولا غلط: eventually معناها ممكن.</div>",
+  "ans": false,
+  "why": "eventually معناها في النهاية. ممكن = possibly.",
+  "ex": [
+   "الجملة غلط. eventually معناها في النهاية. ممكن = possibly.",
+   "صح، الجملة غلط. eventually معناها في النهاية. ممكن = possibly."
+  ],
+  "q0": "صح ولا غلط: eventually معناها ممكن.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 23
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🔁</span> طريقة المراجعة (<span class=\"en\">how to revise</span>)",
+  "n": 1,
+  "i": 24
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\">راجع على مرات: معنى، لغة، شكل.</div><div class=\"li\">اقرا بصوت عالي.</div><div class=\"li\">غيّر الشكل: اطبع أو كبّر الخط.</div><div class=\"li\">ابحث عن كل الأرقام والأسماء وراجعها لوحدها.</div><div class=\"li\">خد استراحة قبل التدقيق الأخير.</div>",
+  "n": 5,
+  "a": "L1-29-C012",
+  "x": "f6ef0e39",
+  "en": "Five revision habits.",
+  "i": 25
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">قائمة تحقق:</div><div class=\"li\">كل جملة في الأصل ليها جملة في الترجمة؟</div><div class=\"li\">أضفت معلومة؟</div><div class=\"li\">المصطلحات ثابتة؟</div><div class=\"li\">الأرقام والتواريخ مطابقة؟</div><div class=\"li\">الأسلوب مناسب للقارئ؟</div>",
+  "n": 6,
+  "a": "L1-29-C013",
+  "x": "4997af44",
+  "en": "Self-check list.",
+  "i": 26
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🧪</span> تطبيق: ابحث عن الأخطاء",
+  "n": 1,
+  "i": 27
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأصل: <span class=\"en\">The meeting starts at 9:30 on Monday. Please bring your ID card and two photos.</span></div><div class=\"u\">ترجمة بها أخطاء: يبدأ الاجتماع الساعة ٩ يوم الاثنين. أحضر بطاقة.</div><div class=\"u\">الأخطاء: ٩:٣٠ مش ٩ (رقم)، حُذفت <span class=\"en\">two photos</span> (حذف)، <span class=\"en\">أحضر</span> أمر مباشر (نبرة: الأصل <span class=\"en\">please</span>).</div><div class=\"u\">صح: يبدأ الاجتماع الساعة ٩:٣٠ يوم الاثنين. يُرجى إحضار بطاقة الهوية وصورتين.</div>",
+  "n": 4,
+  "a": "L1-29-C014",
+  "x": "627d437d",
+  "en": "Find the errors.",
+  "i": 28
+ },
+ {
+  "qid": "L1-29-Q07",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which error was NOT in that translation?</div><div class=\"bi-qa\">أنهي خطأ ما كانش في الترجمة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Wrong number</span><span class=\"bi-oa\">رقم غلط</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Omission</span><span class=\"bi-oa\">حذف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Tone</span><span class=\"bi-oa\">نبرة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A wrong place name</span><span class=\"bi-oa\">اسم مكان غلط</span>"
+  ],
+  "ans": 3,
+  "why": "النص ما فيهوش اسم مكان.",
+  "ex": [
+   "مش ده. كان موجود (٩ بدل ٩:٣٠).",
+   "مش ده. كان موجود (صورتين).",
+   "مش ده. كان موجود (أحضر).",
+   "صح. النص ما فيهوش اسم مكان."
+  ],
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لما المراجع يعلّم على غلطة: اقرا الملاحظة، اسأل نفسك هل هو صح؟ لو شايف إن ترجمتك صح، اعرض المصدر (قاموس أو مثال) بأدب. وأحياناً المراجع يفضّل شيء بحكم الذوق مش لأن غلط. ميز بين غلط وتفضيل.</div>",
+  "n": 1,
+  "a": "L1-29-C015",
+  "x": "d494a960",
+  "en": "Receiving feedback.",
+  "i": 30
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ليه نبحث عن الأرقام والأسماء لوحدها في المراجعة؟",
+  "a": "لأن غلطة فيها خطيرة وممكن تفوت وسط القراءة العادية.",
+  "i": 31
+ },
+ {
+  "qid": "L1-29-Q08",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a translator should accept every reviewer comment without checking.</div><div class=\"bi-qa\">صح ولا غلط: المترجم لازم يقبل كل تعليق من المراجع من غير ما يتأكد.</div>",
+  "ans": false,
+  "why": "نتأكد: لو الملاحظة صح نصلح، ولو تفضيل أو شك نعرض مصدراً بأدب.",
+  "ex": [
+   "الجملة غلط. نتأكد: لو الملاحظة صح نصلح، ولو تفضيل أو شك نعرض مصدراً بأدب.",
+   "صح، الجملة غلط. نتأكد: لو الملاحظة صح نصلح، ولو تفضيل أو شك نعرض مصدراً بأدب."
+  ],
+  "q0": "صح ولا غلط: المترجم لازم يقبل كل تعليق من المراجع من غير ما يتأكد.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 32
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأصل: <span class=\"en\">Our office opens at 8:30 a.m. and closes at 4 p.m. Lunch is from 1 to 2.</span> ترجمة الطالب: يفتح مكتبنا الساعة ٨ ويغلق الساعة ٤. الغداء من ١ إلى ٢.</div><div class=\"u\">التعليم: ٨:٣٠ ← ٨ (رقم غلط). a.m./p.m. ناقصة (صباحاً/مساءً أو عصراً). الصح: يفتح مكتبنا الساعة ٨:٣٠ صباحاً ويغلق الساعة ٤ عصراً. فترة الغداء من ١ إلى ٢ ظهراً.</div>",
+  "n": 2,
+  "a": "L1-29-C016",
+  "x": "42b4f789",
+  "en": "Worked case: revise a short paragraph.",
+  "i": 33
+ },
+ {
+  "qid": "L1-29-Q09",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the first error in 'الساعة ٨' for 8:30 a.m.?</div><div class=\"bi-qa\">إيه أول خطأ في الساعة ٨؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Wrong number</span><span class=\"bi-oa\">رقم غلط</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Spelling</span><span class=\"bi-oa\">إملاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Register</span><span class=\"bi-oa\">نبرة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Addition</span><span class=\"bi-oa\">إضافة</span>"
+  ],
+  "ans": 0,
+  "why": "نسي النص ٣٠ دقيقة، وده خطأ رقم.",
+  "ex": [
+   "صح. نسي النص ٣٠ دقيقة، وده خطأ رقم.",
+   "مش ده. الإملاء سليم.",
+   "مش ده. النبرة مناسبة.",
+   "مش ده. مفيش إضافة."
+  ],
+  "i": 34
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">في AR>EN أخطاء شائعة: ١) نسيان a/the. ٢) <span class=\"en\">he go</span> بدل <span class=\"en\">he goes</span>. ٣) ترتيب غير إنجليزي. ٤) ترجمة حرفية (التحية تترجم حسب السياق: Hello أو Peace be upon you too). ٥) جملة طويلة بدون ترقيم.</div><div class=\"u\">مثال: <span class=\"en\">يعمل في شركة</span> ← <span class=\"en\">He works at a company.</span> (مش <span class=\"en\">He work in company.</span>).</div>",
+  "n": 2,
+  "a": "L1-29-C017",
+  "x": "cf6eb12d",
+  "en": "Error clinic: errors in AR>EN.",
+  "i": 35
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "عدد ٣ أخطاء شائعة في الترجمة إلى الإنجليزية.",
+  "a": "نسيان the/a، غلط في الفعل مع he/she، ترتيب غير إنجليزي، ترجمة حرفية.",
+  "i": 36
+ },
+ {
+  "t": "write",
+  "q": "اقرأ الترجمة وحدد نوع كل خطأ: الأصل <span class=\"en\">He has two brothers and one sister.</span> الترجمة: لديه أخوان. (٣ جمل)",
+  "key": "L1-29:1",
+  "a": "<div class=\"u\">الخطأ: حُذفت <span class=\"en\">one sister</span>، فده حذف (omission). وكمان الجملة ناقصة معلومة مهمة عن العدد.</div><div class=\"u\">الصح: لديه أخوان وأخت واحدة.</div>",
+  "h": "",
+  "i": 37
+ },
+ {
+  "t": "write",
+  "q": "اكتب قائمة مراجعة من ٥ بنود لترجمة بريد إلكتروني (٣-٤ جمل)",
+  "key": "L1-29:2",
+  "a": "<div class=\"u\">١. قارنت كل جملة بالأصل. ٢. راجعت الأرقام والتواريخ والأسماء. ٣. وحّدت المصطلحات. ٤. اخترت نبرة تناسب القارئ. ٥. قريت الترجمة بصوت عالي بعد استراحة قصيرة.</div>",
+  "h": "",
+  "i": 38
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\">⏳</span> الدرس الجاي (<span class=\"en\">L1-30</span>): أدوات الترجمة بالحاسوب والترجمة الآلية: استخدامها وحدودها.",
+  "extra": "",
+  "terms": [
+   {
+    "t": "revision",
+    "a": "مراجعة",
+    "e": "Comparing your translation with the source."
+   },
+   {
+    "t": "proofreading",
+    "a": "تدقيق لغوي",
+    "e": "Checking the final text for small errors."
+   },
+   {
+    "t": "omission",
+    "a": "حذف",
+    "e": "Leaving out something from the source."
+   },
+   {
+    "t": "addition",
+    "a": "إضافة",
+    "e": "Adding something not in the source."
+   },
+   {
+    "t": "false friend",
+    "a": "كلمة مضللة",
+    "e": "A word that looks like another word but means something different."
+   }
+  ],
+  "src": "Error categories simplified from public descriptions of professional marking schemes (ATA error categories as benchmark); examples original. Date formats and number conventions to be checked by the reviewer.",
+  "i": 39
+ }
+]

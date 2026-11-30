@@ -1,0 +1,623 @@
+[
+{
+"t": "learn",
+"h": "<div class=\"lead\">الترجمة مش نص بس. في الشغل الحقيقي هتترجم جداول وقوايم وأرقام وتواريخ وترجمة أفلام وملفات وورد وإكسل.</div><div class=\"u\">الأدوات بتبوّظ التنسيق والأرقام كتير. النهاردة هتتعلم تحافظ على الشكل، وتفحص الأرقام والتواريخ، وتتعامل مع الترجمة المرئية (subtitles) والملفات.</div><div class=\"u\">كل النصوص من تأليفنا، وأي ناتج بنكتبه معلّم <span class=\"en\">sample output</span> (مكتوب بإيدينا مش ناتج أداة حقيقية). وما تحطش ملف عميل أو سري في أداة من غير إذن العميل وإعداد آمن (AI-03).</div>",
+"n": 3,
+"i": 0,
+"id": "AI-16-C001",
+"a": "AI-16-C001",
+"x": "7d52e22b",
+"en": "In real work you translate more than plain text: tables, lists, numbers, dates, subtitles and Word or Excel files. Tools often break the format and the numbers. Today you learn to keep the layout, check numbers and dates, and handle subtitles and files. All texts are practice texts we wrote and outputs are samples written by us. Do not paste a private or client file into a tool without the client's permission and a safe setup (AI-03)."
+},
+{
+"t": "section",
+"h": "<span class=\"em\">🗂️</span> صفحة ١: القوايم والجداول (lists and tables)",
+"n": 1,
+"i": 1
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">قبل ما تدّي الأداة جدول أو قايمة، قول لها تحافظ على الشكل.</div><div class=\"li\">اطلب: <span class=\"en\">Translate only the text in each cell. Keep the same number of rows and columns. Do not change numbers, codes or names.</span></div><div class=\"li\">لو عندك أعمدة فيها أكواد أو أرقام منتجات، ما تدّيهاش للأداة أصلاً.</div><div class=\"li\">اطلب نفس الترتيب ونفس عدد العناصر.</div><div class=\"u\">بعد الناتج: عدّ الصفوف والأعمدة. لو العدد مختلف، في حاجة ضاعت.</div>",
+"n": 5,
+"i": 2,
+"id": "AI-16-C002",
+"a": "AI-16-C002",
+"x": "144b1e67",
+"en": "Before you give a table or list to a tool, tell it to keep the layout. Ask it to translate only the text in each cell, keep the same number of rows and columns, and not change numbers, codes or names. Do not give it code or product-number columns at all. After the output, count the rows and columns. If the count is different, something was lost."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q01",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">A table has 12 rows. The output has 11. What should you do?</div><div class=\"bi-qa\">جدول فيه ١٢ صف. الناتج فيه ١١. تعمل إيه؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Accept it, 11 is close.</span><span class=\"bi-oa\">أقبل، ١١ قريبة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Delete a row from the source.</span><span class=\"bi-oa\">أمسح صف من الأصل.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Find the missing row and restore it.</span><span class=\"bi-oa\">ألاقي الصف الناقص وأرجّعه.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Ask the tool to translate faster.</span><span class=\"bi-oa\">أطلب من الأداة تترجم أسرع.</span>"
+],
+"ans": 2,
+"why": "صف ضايع = معلومة ضايعة.",
+"ex": [
+"غلط.",
+"غلط.",
+"صح.",
+"غلط."
+],
+"i": 3,
+"q0": "جدول فيه ١٢ صف. الناتج فيه ١١. تعمل إيه؟",
+"o0": [
+"أقبل، ١١ قريبة.",
+"أمسح صف من الأصل.",
+"ألاقي الصف الناقص وأرجّعه.",
+"أطلب من الأداة تترجم أسرع."
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">القوايم: ثبّت الصيغة.</div><div class=\"li\">لو القايمة بتبدأ بأفعال، خلّي كل البنود أفعال: <span class=\"en\">Open the box. Remove the cover.</span> ← \"افتح الصندوق. انزع الغطاء.\"</div><div class=\"li\">ما تخلطش جمل كاملة مع عبارات في نفس القايمة.</div><div class=\"li\">اتفق على الأسلوب: أمر (\"افتح\") أو مصدر (\"فتح الصندوق\") وخلّيه ثابت.</div><div class=\"u\">الأدوات بتغيّر الصيغة بين بند وبند. ده بيتصلح بالمراجعة.</div>",
+"n": 5,
+"i": 4,
+"id": "AI-16-C003",
+"a": "AI-16-C003",
+"x": "0fb47996",
+"en": "For lists, keep the form the same. If the list starts with verbs, keep every item a verb: Open the box, remove the cover. Do not mix full sentences with short phrases. Choose one style, the command form or the noun form, and keep it. Tools often change the form from item to item. Fix this in review."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q02",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which list is consistent in Arabic?</div><div class=\"bi-qa\">أي قايمة متسقة بالعربي؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Open the box / Remove the cover / Installing the battery</span><span class=\"bi-oa\">افتح الصندوق / انزع الغطاء / تركيب البطارية</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Opening the box / Remove the cover / Installing the battery</span><span class=\"bi-oa\">فتح الصندوق / انزع الغطاء / تركيب البطارية</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Open the box / The cover / Install the battery</span><span class=\"bi-oa\">افتح الصندوق / الغطاء / ركّب البطارية</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Open the box / Remove the cover / Install the battery</span><span class=\"bi-oa\">افتح الصندوق / انزع الغطاء / ركّب البطارية</span>"
+],
+"ans": 3,
+"why": "الثاني: كله أفعال أمر.",
+"ex": [
+"غلط: مخلوط.",
+"غلط: مخلوط.",
+"غلط: ناقص فعل.",
+"صح."
+],
+"i": 5,
+"q0": "أي قايمة متسقة بالعربي؟",
+"o0": [
+"افتح الصندوق / انزع الغطاء / تركيب البطارية",
+"فتح الصندوق / انزع الغطاء / تركيب البطارية",
+"افتح الصندوق / الغطاء / ركّب البطارية",
+"افتح الصندوق / انزع الغطاء / ركّب البطارية"
+]
+},
+{
+"t": "section",
+"h": "<span class=\"em\">🔢</span> صفحة ٢: الأرقام والتواريخ",
+"n": 1,
+"i": 6
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">الأرقام أكتر حاجة بتتغيّر وتتفوّت.</div><div class=\"li\">الأرقام الهندية (٣) والعربية (3): اتفق مع العميل على واحد، وخلّيه ثابت في كل النص.</div><div class=\"li\">الفاصلة العشرية: ممكن <span class=\"en\">3.5</span> أو \"٣٫٥\" أو \"3,5\" حسب البلد. الفاصلة والنقطة بيتبدلوا في بعض الأماكن.</div><div class=\"li\">فاصل الآلاف: <span class=\"en\">1,200</span> أو <span class=\"en\">1.200</span> أو <span class=\"en\">1 200</span>. اقرا السياق قبل ما تحكم.</div><div class=\"li\">رمز العملة والنسبة: موضعهم بيختلف. فحص شخصي دايماً.</div><div class=\"u\">الأداة ممكن تحوّل 1,200 لـ 1.2 من غير ما تقول.</div>",
+"n": 6,
+"i": 7,
+"id": "AI-16-C004",
+"a": "AI-16-C004",
+"x": "70a0b6dc",
+"en": "Numbers change and get lost more than anything. Eastern Arabic digits and Western digits: agree with the client on one and keep it. The decimal mark can be a point or a comma depending on the country, and the thousands mark can be a comma, a point or a space. Read the context before you decide. A tool may turn 1,200 into 1.2 without telling you."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q03",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">The source says <span class=\"en\">1,200 units</span>. Which Arabic output is a serious number error?</div><div class=\"bi-qa\">المصدر بيقول <span class=\"en\">1,200 units</span>. أي ناتج عربي فيه غلط رقم خطير؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">1200 units (Eastern digits)</span><span class=\"bi-oa\">١٢٠٠ وحدة</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">1.2 units</span><span class=\"bi-oa\">١٫٢ وحدة</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">1200 units (Western digits)</span><span class=\"bi-oa\">1200 وحدة</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">One thousand two hundred units (in words)</span><span class=\"bi-oa\">ألف ومئتا وحدة</span>"
+],
+"ans": 1,
+"why": "١٫٢ = واحد فاصلة اتنين، مش ألف ومئتين.",
+"ex": [
+"صح رقمياً.",
+"غلط خطير.",
+"صح رقمياً.",
+"صح رقمياً."
+],
+"i": 8,
+"q0": "المصدر بيقول <span class=\"en\">1,200 units</span>. أي ناتج عربي فيه غلط رقم خطير؟",
+"o0": [
+"١٢٠٠ وحدة",
+"١٫٢ وحدة",
+"1200 وحدة",
+"ألف ومئتا وحدة"
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">التواريخ: انتبه للترتيب والتقويم.</div><div class=\"li\"><span class=\"en\">03/04/2026</span> ممكن تكون ٣ أبريل (يوم/شهر) أو ٤ مارس (شهر/يوم). اسأل العميل لو مش واضح.</div><div class=\"li\">الأفضل تكتب اسم الشهر بالحروف: \"٣ أبريل ٢٠٢٦\".</div><div class=\"li\">التقويم: ميلادي ولا هجري؟ ما تحوّلش من غير ما تتأكد وتقول إنك حوّلت.</div><div class=\"li\">الوقت: <span class=\"en\">3 p.m.</span> = \"٣ مساءً\" أو \"15:00\" حسب العميل.</div><div class=\"u\">التاريخ الغلط ممكن يفوّت موعد مهم أو يوقع عقد.</div>",
+"n": 6,
+"i": 9,
+"id": "AI-16-C005",
+"a": "AI-16-C005",
+"x": "efadccf4",
+"en": "Dates: watch the order and the calendar. 03/04/2026 can be 3 April or 4 March. Ask the client if it is not clear. It is safer to write the month in words. Check whether the date is Gregorian or Hijri, and do not convert without saying so. Time: 3 p.m. can become 3 مساءً or 15:00 depending on the client. A wrong date can cause a missed deadline."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q04",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the safest way to write the date 03/04/2026 in an Arabic translation when you are not sure of the order?</div><div class=\"bi-qa\">أأمن طريقة تكتب بيها التاريخ 03/04/2026 لما مش متأكد من الترتيب؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Write 3 April 2026 and do not ask anyone.</span><span class=\"bi-oa\">٣ أبريل ٢٠٢٦ (بدون سؤال).</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Keep 03/04/2026 as it is and ask the client.</span><span class=\"bi-oa\">٠٣/٠٤/٢٠٢٦ كما هو، وأسأل العميل.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Write 4 March 2026 and do not ask anyone.</span><span class=\"bi-oa\">٤ مارس ٢٠٢٦ (بدون سؤال).</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Delete the date from the translation.</span><span class=\"bi-oa\">أحذف التاريخ من الترجمة.</span>"
+],
+"ans": 1,
+"why": "ابقى على الأصل واسأل، وبعد ما تتأكد من الترتيب اكتب الشهر بالحروف.",
+"ex": [
+"غلط: تخمين.",
+"صح.",
+"غلط: تخمين.",
+"غلط: حذف معلومة."
+],
+"i": 10,
+"q0": "أأمن طريقة تكتب بيها التاريخ 03/04/2026 لما مش متأكد من الترتيب؟",
+"o0": [
+"٣ أبريل ٢٠٢٦ (بدون سؤال).",
+"٠٣/٠٤/٢٠٢٦ كما هو، وأسأل العميل.",
+"٤ مارس ٢٠٢٦ (بدون سؤال).",
+"أحذف التاريخ من الترجمة."
+]
+},
+{
+"t": "recall",
+"h": "",
+"q": "اكتب ٣ حاجات تفحصها في الأرقام والتواريخ.",
+"a": "شكل الأرقام (هندية/عربية)، الفاصلة والنقطة، ترتيب التاريخ والتقويم.",
+"n": 1,
+"i": 11
+},
+{
+"t": "section",
+"h": "<span class=\"em\">🎞️</span> صفحة ٣: الترجمة المرئية (subtitles)",
+"n": 1,
+"i": 12
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">الترجمة المرئية لها قيود الوقت والمساحة.</div><div class=\"li\">السطر قصير: غالباً حوالي ٤٠ حرف، وسطرين على الأكتر (الرقم بيختلف حسب العميل، اسأله).</div><div class=\"li\">الترجمة لازم تتقرا في وقت قصير. اختصر من غير ما تضيّع المعنى (L1-18).</div><div class=\"li\">اكسر السطر عند حد منطقي: ما تفصلش بين الفعل وفاعله.</div><div class=\"li\">متغيّرش أرقام الوقت (00:01:02,500 --> 00:01:05,000).</div><div class=\"u\">لو الأداة أدّت جملة طويلة تعدّي الحد، قصّرها بنفسك.</div>",
+"n": 6,
+"i": 13,
+"id": "AI-16-C006",
+"a": "AI-16-C006",
+"x": "5fc3462c",
+"en": "Subtitles have limits in time and space. A line is usually about 40 characters and there are two lines at most. The number varies by client, so ask. The viewer has little time to read, so shorten without losing the meaning. Break the line at a logical point, and do not separate a verb from its subject. Do not change the timecodes. If the tool gives a long sentence, shorten it yourself."
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">مثال ترجمة مرئية (من تأليفنا).</div><div class=\"u\">الأصل: <span class=\"en\">I told you yesterday that I would call the manager this afternoon.</span></div><div class=\"u\"><span class=\"en\">sample output</span> طويلة: \"أخبرتك أمس بأنني سأتصل بالمدير بعد ظهر اليوم بكل تأكيد.\"</div><div class=\"u\">مختصرة: \"قلتلك أمس إني هكلم المدير بعد الضهر.\" (عامية) أو \"أخبرتك أمس أنني سأتصل بالمدير بعد الظهر.\" (فصحى)</div><div class=\"u\">الاختيار بين العامية والفصحى حسب العميل والفيلم. ما تضيفش \"بكل تأكيد\" لأنها مش في الأصل.</div>",
+"n": 5,
+"i": 14,
+"id": "AI-16-C007",
+"a": "AI-16-C007",
+"x": "e82bd7cc",
+"en": "An example we wrote. The source says: I told you yesterday that I would call the manager this afternoon. The sample output is long and adds 'for sure', which is not in the source. The short versions keep the meaning: one in colloquial Egyptian and one in standard Arabic. The choice depends on the client and the film. Do not add words that are not in the source."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q05",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which change to a subtitle is acceptable?</div><div class=\"bi-qa\">أي تغيير في الترجمة المرئية مقبول؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Change the time numbers to fit the text.</span><span class=\"bi-oa\">تغيير أرقام الوقت عشان تناسب النص.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Add a word that is not in the source for style.</span><span class=\"bi-oa\">إضافة كلمة مش في الأصل للأسلوب.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Shorten a long sentence but keep the meaning.</span><span class=\"bi-oa\">تقصير جملة طويلة مع الحفاظ على المعنى.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Remove a number.</span><span class=\"bi-oa\">حذف رقم.</span>"
+],
+"ans": 2,
+"why": "التقصير مقبول لو المعنى فضل. غير كده لأ.",
+"ex": [
+"غلط: أرقام الوقت لا تتغير.",
+"غلط: إضافة.",
+"صح.",
+"غلط: حذف."
+],
+"i": 15,
+"q0": "أي تغيير في الترجمة المرئية مقبول؟",
+"o0": [
+"تغيير أرقام الوقت عشان تناسب النص.",
+"إضافة كلمة مش في الأصل للأسلوب.",
+"تقصير جملة طويلة مع الحفاظ على المعنى.",
+"حذف رقم."
+]
+},
+{
+"t": "section",
+"h": "<span class=\"em\">📁</span> صفحة ٤: ملفات Word وExcel",
+"n": 1,
+"i": 16
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">في ملفات Word وExcel: ترجم النص بس، مش الملف كله.</div><div class=\"li\">Word: لو الأداة بتبوّظ التنسيق، انسخ النص (فقرة فقرة) في ملف جديد، وارجع التنسيق بعدين.</div><div class=\"li\">Excel: ما تدّيش الأداة ملف فيه معادلات. ترجم الخلايا النصية بس. معادلة اتترجمت = معادلة مبوّظة.</div><div class=\"li\">اتجاه النص (RTL): في Word العربي بيتكتب من اليمين. الأرقام والأقواس وعلامات الترقيم ممكن تتلخبط في الآخر.</div><div class=\"li\">بعد الترجمة افتح الملف وشوف الشكل بعينك قبل ما تبعته.</div><div class=\"u\">التنسيق جزء من المهمة. العميل بيشوف الملف مش النص بس.</div>",
+"n": 6,
+"i": 17,
+"id": "AI-16-C008",
+"a": "AI-16-C008",
+"x": "e3eac730",
+"en": "In Word and Excel files, translate only the text, not the whole file. In Word, if the tool breaks the layout, copy the text paragraph by paragraph into a new file and restore the layout later. In Excel, do not give the tool a file with formulas. Translate only the text cells, because a translated formula stops working. Arabic is written right to left, and numbers, brackets and punctuation can move at line ends. After translating, open the file and look at it before you send it. The client sees the file, not only the text."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q06",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">An Excel file has a column with formulas and a column with English product names. What should you give to the tool?</div><div class=\"bi-qa\">ملف إكسل فيه عمود معادلات وعمود أسماء منتجات بالإنجليزي. تدّي الأداة إيه؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">The whole file with all its formulas.</span><span class=\"bi-oa\">الملف كله بكل معادلاته.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Only the text cells, never the formulas.</span><span class=\"bi-oa\">الخلايا النصية بس، من غير المعادلات.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Only the formula cells and the numbers.</span><span class=\"bi-oa\">خلايا المعادلات والأرقام بس.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Nothing at all, I always translate by hand.</span><span class=\"bi-oa\">ولا حاجة، أنا بترجم بإيدي دايماً.</span>"
+],
+"ans": 1,
+"why": "المعادلة اللي اتترجمت بتبوّظ.",
+"ex": [
+"غلط.",
+"صح.",
+"غلط.",
+"غلط: مبالغة."
+],
+"i": 18,
+"q0": "ملف إكسل فيه عمود معادلات وعمود أسماء منتجات بالإنجليزي. تدّي الأداة إيه؟",
+"o0": [
+"الملف كله بكل معادلاته.",
+"الخلايا النصية بس، من غير المعادلات.",
+"خلايا المعادلات والأرقام بس.",
+"ولا حاجة، أنا بترجم بإيدي دايماً."
+]
+},
+{
+"t": "tf",
+"h": "",
+"qid": "AI-16-Q07",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: in Arabic Word files, punctuation and brackets never need checking after translation.</div><div class=\"bi-qa\">صح ولا غلط: في ملفات وورد العربي، علامات الترقيم والأقواس مش محتاجة مراجعة بعد الترجمة.</div>",
+"ans": false,
+"why": "غلط. الاتجاه (RTL) ممكن يلخبط مكان الأقواس والنقط.",
+"ex": [
+"الجملة غلط. غلط. الاتجاه (RTL) ممكن يلخبط مكان الأقواس والنقط.",
+"صح، الجملة غلط. غلط. الاتجاه (RTL) ممكن يلخبط مكان الأقواس والنقط."
+],
+"i": 19,
+"q0": "صح ولا غلط: في ملفات وورد العربي، علامات الترقيم والأقواس مش محتاجة مراجعة بعد الترجمة.",
+"tfo": [
+"<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">روتين فحص الملف قبل التسليم.</div><div class=\"li\">١) العدد: صفوف، فقرات، بنود قبل وبعد.</div><div class=\"li\">٢) الأرقام والتواريخ: قايمة جنب بعض.</div><div class=\"li\">٣) الأسماء والأكواد: ما اتغيّرتش.</div><div class=\"li\">٤) الشكل: افتح الملف وشوف الاتجاه والخط والأقواس.</div><div class=\"li\">٥) السرية: الملف ما اتبعتش لأداة إلا بإذن العميل وإعداد آمن (AI-03).</div><div class=\"u\">ده روتين قصير بيكلف دقايق وبيوفر مشاكل. اسجّل اللي لقيته في السجل (AI-17).</div>",
+"n": 7,
+"i": 20,
+"id": "AI-16-C009",
+"a": "AI-16-C009",
+"x": "a1ceab9d",
+"en": "A routine before you deliver a file. Count rows, paragraphs and items before and after. Compare lists of numbers and dates. Check that names and codes did not change. Open the file and look at direction, font and brackets. Check that the file was sent to a tool only with the client's permission and a safe setup. It takes a few minutes and saves problems. Write what you found in your log."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q08",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic sentence matches <span class=\"en\">3.5 million</span> best?</div><div class=\"bi-qa\">أي جملة عربية بتطابق <span class=\"en\">3.5 million</span> أكتر؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">3.5 million</span><span class=\"bi-oa\">٣٫٥ مليون</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">35 million</span><span class=\"bi-oa\">٣٥ مليون</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">350 million</span><span class=\"bi-oa\">٣٥٠ مليون</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">3 million and 5</span><span class=\"bi-oa\">٣٠٥ ملايين</span>"
+],
+"ans": 0,
+"why": "٣٫٥ مليون = ثلاثة ملايين ونصف.",
+"ex": [
+"صح.",
+"غلط.",
+"غلط.",
+"غلط."
+],
+"i": 21,
+"q0": "أي جملة عربية بتطابق <span class=\"en\">3.5 million</span> أكتر؟",
+"o0": [
+"٣٫٥ مليون",
+"٣٥ مليون",
+"٣٥٠ مليون",
+"٣٠٥ ملايين"
+]
+},
+{
+"t": "recall",
+"h": "",
+"q": "ليه بنعدّ الصفوف والفقرات بعد ما الأداة تترجم ملف؟",
+"a": "عشان نكتشف أي صف أو فقرة ضاعت أو اتكررت.",
+"n": 1,
+"i": 22
+},
+{
+"t": "tf",
+"h": "",
+"qid": "AI-16-Q09",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: it is fine to add a word like 'definitely' to a subtitle to sound more natural, even if it is not in the source.</div><div class=\"bi-qa\">صح ولا غلط: عادي أضيف كلمة زي 'بكل تأكيد' في الترجمة المرئية عشان تبان طبيعية حتى لو مش في الأصل.</div>",
+"ans": false,
+"why": "غلط. الإضافة تغيّر المعنى وبتاخد مساحة.",
+"ex": [
+"الجملة غلط. غلط. الإضافة تغيّر المعنى وبتاخد مساحة.",
+"صح، الجملة غلط. غلط. الإضافة تغيّر المعنى وبتاخد مساحة."
+],
+"i": 23,
+"q0": "صح ولا غلط: عادي أضيف كلمة زي 'بكل تأكيد' في الترجمة المرئية عشان تبان طبيعية حتى لو مش في الأصل.",
+"tfo": [
+"<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+]
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q10",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">A subtitle line is 70 characters and the client limit is about 40 per line. What do you do?</div><div class=\"bi-qa\">سطر ترجمة مرئية ٧٠ حرف وحد العميل حوالي ٤٠ في السطر. تعمل إيه؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Leave it, because viewers can read fast.</span><span class=\"bi-oa\">أسيبه، لأن المشاهد بيقرا بسرعة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Remove the timecode so it fits better.</span><span class=\"bi-oa\">أشيل التوقيت عشان يناسب أحسن.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Shorten it, or split it into two lines logically.</span><span class=\"bi-oa\">أقصّره، أو أقسمه سطرين بشكل منطقي.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Only make the font size smaller on screen.</span><span class=\"bi-oa\">أصغّر حجم الخط على الشاشة بس.</span>"
+],
+"ans": 2,
+"why": "قصّر أو قسّم بمنطق.",
+"ex": [
+"غلط.",
+"غلط.",
+"صح.",
+"غلط."
+],
+"i": 24,
+"q0": "سطر ترجمة مرئية ٧٠ حرف وحد العميل حوالي ٤٠ في السطر. تعمل إيه؟",
+"o0": [
+"أسيبه، لأن المشاهد بيقرا بسرعة.",
+"أشيل التوقيت عشان يناسب أحسن.",
+"أقصّره، أو أقسمه سطرين بشكل منطقي.",
+"أصغّر حجم الخط على الشاشة بس."
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">الأسماء والأكواد: ما تترجمهاش.</div><div class=\"li\">أسماء الأشخاص والشركات: ابقي على الاسم زي ما هو، واكتبه بالعربي بتهجئة ثابتة لو لازم.</div><div class=\"li\">أكواد المنتجات والأرقام التسلسلية: تفضل زي ما هي.</div><div class=\"li\">لو الأداة ترجمت اسم منتج لكلمة عادية، ارجّعه.</div><div class=\"u\">اعمل قايمة أسماء وأكواد ثابتة قبل الترجمة وحطّها في الطلب (AI-07).</div>",
+"n": 5,
+"i": 25,
+"id": "AI-16-C010",
+"a": "AI-16-C010",
+"x": "532f967c",
+"en": "Names and codes should not be translated. Keep names of people and companies as they are, and write them in Arabic with one fixed spelling if needed. Product codes and serial numbers stay the same. If the tool translated a product name into an ordinary word, put it back. Make a fixed list of names and codes before translating and include it in your prompt."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q11",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the best first step before translating a client's table in a tool?</div><div class=\"bi-qa\">أفضل أول خطوة قبل ترجمة جدول عميل في أداة؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Paste it into the tool at once, to save time.</span><span class=\"bi-oa\">ألصقه في الأداة فوراً، عشان أوفر وقت.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Translate the formulas too, for completeness.</span><span class=\"bi-oa\">أترجم المعادلات كمان، عشان يكتمل.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Delete the numbers so nothing can change.</span><span class=\"bi-oa\">أمسح الأرقام عشان ما يتغيرش حاجة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">Check permission, remove secrets, use a safe setup.</span><span class=\"bi-oa\">أتأكد من الإذن وأشيل السري وأستعمل إعداد آمن.</span>"
+],
+"ans": 3,
+"why": "السرية أول (AI-03).",
+"ex": [
+"غلط.",
+"غلط.",
+"غلط.",
+"صح."
+],
+"i": 26,
+"q0": "أفضل أول خطوة قبل ترجمة جدول عميل في أداة؟",
+"o0": [
+"ألصقه في الأداة فوراً، عشان أوفر وقت.",
+"أترجم المعادلات كمان، عشان يكتمل.",
+"أمسح الأرقام عشان ما يتغيرش حاجة.",
+"أتأكد من الإذن وأشيل السري وأستعمل إعداد آمن."
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">الوحدات والقياسات: ما تحوّلهاش من غير ما تقول.</div><div class=\"li\"><span class=\"en\">5 miles</span> = \"٥ أميال\". لو العميل عايز كيلومتر، حوّل واكتب إنك حوّلت (٥ أميال ≈ ٨ كم).</div><div class=\"li\"><span class=\"en\">°F</span> و<span class=\"en\">°C</span>: °F و°C مقياسين مختلفين، اتأكد من الوحدة.</div><div class=\"li\">الأداة ممكن تحوّل من غير ما تقول، وده خطر في الدوا والأمان.</div><div class=\"li\">الاختصارات: <span class=\"en\">kg, cm, mg</span> تفضل زي ما هي أو تتكتب بالعربي حسب العميل.</div><div class=\"u\">اتفق مع العميل: نحوّل ولا نسيب الوحدة الأصلية؟</div>",
+"n": 6,
+"i": 27,
+"id": "AI-16-C011",
+"a": "AI-16-C011",
+"x": "4b5ad738",
+"en": "Units and measurements: do not convert without saying so. 5 miles is 5 miles in Arabic. If the client wants kilometres, convert and say you did. Fahrenheit and Celsius are two different scales, so check the unit. A tool may convert silently, which is dangerous with medicine and safety texts. Abbreviations like kg, cm and mg stay the same or are written in Arabic, depending on the client. Agree with the client whether to convert."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q12",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">The source says <span class=\"en\">Keep below 40°C</span>. The tool wrote 'أقل من ١٠٤ درجة'. What is the problem?</div><div class=\"bi-qa\">المصدر بيقول <span class=\"en\">Keep below 40°C</span>. الأداة كتبت 'أقل من ١٠٤ درجة'. المشكلة إيه؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Nothing is wrong, it is the same temperature.</span><span class=\"bi-oa\">مفيش مشكلة، هي نفس الحرارة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The number is too small for a limit.</span><span class=\"bi-oa\">الرقم صغير على حد أقصى.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The word أقل is the wrong word here.</span><span class=\"bi-oa\">كلمة أقل مش الكلمة المناسبة هنا.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The unit was silently changed to Fahrenheit.</span><span class=\"bi-oa\">الوحدة اتغيّرت لفهرنهايت من غير إشارة.</span>"
+],
+"ans": 3,
+"why": "٤٠ مئوية = ١٠٤ فهرنهايت. التحويل الصامت بيلخبط القارئ.",
+"ex": [
+"غلط: لازم تذكر الوحدة.",
+"غلط.",
+"غلط.",
+"صح."
+],
+"i": 28,
+"q0": "المصدر بيقول <span class=\"en\">Keep below 40°C</span>. الأداة كتبت 'أقل من ١٠٤ درجة'. المشكلة إيه؟",
+"o0": [
+"مفيش مشكلة، هي نفس الحرارة.",
+"الرقم صغير على حد أقصى.",
+"كلمة أقل مش الكلمة المناسبة هنا.",
+"الوحدة اتغيّرت لفهرنهايت من غير إشارة."
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">العناوين والأسطر الأولى (headings).</div><div class=\"li\">العنوان بيبقى قصير. الأداة ممكن تطوّله أو تحوّله لجملة كاملة.</div><div class=\"li\">حافظ على الأسلوب: عنوان اسمي \"إرشادات الاستخدام\" أحسن من \"كيف تستخدم\" لو الأصل <span class=\"en\">Instructions for use</span>.</div><div class=\"li\">ما تنساش ترقيم العناوين (١، ٢، ٣) ولا ترتيبها.</div><div class=\"u\">قارن عناوين الأصل بعناوين الترجمة واحد واحد.</div>",
+"n": 5,
+"i": 29,
+"id": "AI-16-C012",
+"a": "AI-16-C012",
+"x": "635069e6",
+"en": "Headings are short, and a tool may make them longer or turn them into full sentences. Keep the style: a noun heading is better than a full question if the source is a short noun phrase. Keep the numbering and the order of the headings. Compare the headings of the source and the translation one by one."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q13",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic heading best matches <span class=\"en\">Terms and conditions</span>?</div><div class=\"bi-qa\">أي عنوان عربي أنسب لـ <span class=\"en\">Terms and conditions</span>؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">Terms and conditions</span><span class=\"bi-oa\">الشروط والأحكام</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">What are the terms and conditions of use?</span><span class=\"bi-oa\">ما هي شروط وأحكام الاستخدام؟</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">We explain our terms and conditions to you</span><span class=\"bi-oa\">نشرح لك شروطنا وأحكامنا</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The conditions</span><span class=\"bi-oa\">الشروط</span>"
+],
+"ans": 0,
+"why": "عنوان اسمي قصير مطابق في الشكل والمعنى.",
+"ex": [
+"صح.",
+"غلط: بقى سؤال.",
+"غلط: بقى جملة.",
+"غلط: ناقص كلمة."
+],
+"i": 30,
+"q0": "أي عنوان عربي أنسب لـ <span class=\"en\">Terms and conditions</span>؟",
+"o0": [
+"الشروط والأحكام",
+"ما هي شروط وأحكام الاستخدام؟",
+"نشرح لك شروطنا وأحكامنا",
+"الشروط"
+]
+},
+{
+"t": "section",
+"h": "<span class=\"em\">📋</span> صفحة ٥: تطبيق وعيادة الأخطاء",
+"n": 1,
+"i": 31
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">جدول صغير من تأليفنا.</div><div class=\"u\">الأصل: <span class=\"en\">Item: Cable | Price: 1,250.50 EGP | Delivery: 10/11/2026</span></div><div class=\"u\"><span class=\"en\">sample output</span>: \"البند: كابل | السعر: ١٫٢٥ جنيه | التسليم: ١١ أكتوبر ٢٠٢٦\"</div><div class=\"li\">مشاكل: السعر 1,250.50 اتحوّل لـ ١٫٢٥ (خطأ كبير). والتاريخ 10/11/2026 اتفسّر كـ ١١ أكتوبر وممكن يكون ١٠ نوفمبر.</div><div class=\"li\">الصح: \"السعر: ١٢٥٠٫٥٠ جنيه\" ونسأل العميل عن التاريخ أو نكتب \"١٠/١١/٢٠٢٦\" كما هو.</div><div class=\"u\">ده مثال إن الأرقام والتواريخ أخطر من الكلمات.</div>",
+"n": 6,
+"i": 32,
+"id": "AI-16-C013",
+"a": "AI-16-C013",
+"x": "8cb398fa",
+"en": "A small table we wrote. The source has a price of 1,250.50 EGP and a delivery date of 10/11/2026. The sample output turns the price into 1.25, which is a big error, and reads the date as 11 October when it could be 10 November. The right output keeps 1,250.50 and either keeps the date as written or asks the client. Numbers and dates are riskier than words."
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q14",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Which mistake in the sample output above is the most serious?</div><div class=\"bi-qa\">أي غلط في الناتج التجريبي فوق هو الأخطر؟</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">The price became ١٫٢٥.</span><span class=\"bi-oa\">السعر بقى ١٫٢٥.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The word 'البند'.</span><span class=\"bi-oa\">كلمة 'البند'.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The currency name.</span><span class=\"bi-oa\">اسم العملة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The use of '|'.</span><span class=\"bi-oa\">استعمال '|'.</span>"
+],
+"ans": 0,
+"why": "السعر اتغيّر حوالي ألف مرة.",
+"ex": [
+"صح.",
+"غلط.",
+"غلط.",
+"غلط."
+],
+"i": 33,
+"q0": "أي غلط في الناتج التجريبي فوق هو الأخطر؟",
+"o0": [
+"السعر بقى ١٫٢٥.",
+"كلمة 'البند'.",
+"اسم العملة.",
+"استعمال '|'."
+]
+},
+{
+"t": "mc",
+"h": "",
+"qid": "AI-16-Q15",
+"q": "<div class=\"bi-qe\" dir=\"ltr\">Find the problem: a Word file was translated and the Arabic text appears left-aligned with brackets reversed.</div><div class=\"bi-qa\">لاقي المشكلة: ملف وورد اتترجم والنص العربي ظاهر محاذاة شمال والأقواس معكوسة.</div>",
+"opts": [
+"<span class=\"bi-oe\" dir=\"ltr\">The paragraph direction is not right-to-left.</span><span class=\"bi-oa\">اتجاه الفقرة مش من اليمين لليسار.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The translation itself is wrong everywhere.</span><span class=\"bi-oa\">الترجمة نفسها غلط في كل حتة.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The client changed the file after sending it.</span><span class=\"bi-oa\">العميل غيّر الملف بعد ما بعته.</span>",
+"<span class=\"bi-oe\" dir=\"ltr\">The numbers in the text are too long.</span><span class=\"bi-oa\">الأرقام في النص طويلة.</span>"
+],
+"ans": 0,
+"why": "اتجاه الفقرة (RTL) مضبوط غلط.",
+"ex": [
+"صح.",
+"غلط: النص ممكن يكون صح.",
+"غلط.",
+"غلط."
+],
+"i": 34,
+"q0": "لاقي المشكلة: ملف وورد اتترجم والنص العربي ظاهر محاذاة شمال والأقواس معكوسة.",
+"o0": [
+"اتجاه الفقرة مش من اليمين لليسار.",
+"الترجمة نفسها غلط في كل حتة.",
+"العميل غيّر الملف بعد ما بعته.",
+"الأرقام في النص طويلة."
+]
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">أخطاء شائعة.</div><div class=\"li\">١) إعطاء ملف فيه معادلات للأداة.</div><div class=\"li\">٢) ما تعدّش الصفوف والفقرات بعد الترجمة.</div><div class=\"li\">٣) الأرقام العشرية والآلاف بتتلخبط.</div><div class=\"li\">٤) التاريخ بالترتيب الغلط.</div><div class=\"li\">٥) ترجمة مرئية طويلة وإضافة كلمات.</div><div class=\"li\">٦) نسيان مراجعة الشكل في العربي.</div>",
+"n": 7,
+"i": 35,
+"id": "AI-16-C014",
+"a": "AI-16-C014",
+"x": "d7e7ffee",
+"en": "Common mistakes: giving a file with formulas to a tool, not counting rows and paragraphs after translation, mixing up decimal and thousand marks, a wrong date order, a long subtitle with added words, and forgetting to check the Arabic layout."
+},
+{
+"t": "write",
+"q": "اكتب بنفسك: الأصل <span class=\"en\">Total: 3,400 EGP, due 05/06/2026.</span> إيه اللي تتأكد منه قبل ما تكتب الترجمة؟",
+"key": "AI-16:w1",
+"a": "<div class=\"u\">١) الرقم 3,400 هو ٣٤٠٠ (مش ٣٫٤) ٢) التاريخ 05/06/2026: ٥ يونيو ولا ٦ مايو؟ أسأل العميل أو أبقيه كما هو. ٣) العملة EGP = جنيه مصري.</div>",
+"n": 1,
+"i": 36,
+"h": ""
+},
+{
+"t": "write",
+"q": "اكتب بنفسك: اكتب طلب بالإنجليزي للأداة لترجمة جدول مع الحفاظ على الشكل.",
+"key": "AI-16:w2",
+"a": "<div class=\"u\"><span class=\"en\">Translate only the text in each cell. Keep the same number of rows and columns. Do not change numbers, codes or names.</span></div>",
+"n": 1,
+"i": 37,
+"h": ""
+},
+{
+"t": "learn",
+"h": "<div class=\"lead\">ملخص الدرس.</div><div class=\"li\">الجداول والقوايم: حافظ على الشكل وعدّ الصفوف وثبّت الصيغة.</div><div class=\"li\">الأرقام والتواريخ: اتفق على شكل الأرقام، وانتبه للفاصلة والنقطة وترتيب التاريخ والتقويم.</div><div class=\"li\">الترجمة المرئية: سطر قصير، سطرين، اختصر من غير إضافة، وما تغيّرش أرقام الوقت.</div><div class=\"li\">Word وExcel: ترجم النص بس، من غير معادلات، وراجع الاتجاه والأقواس.</div><div class=\"li\">راجع قبل التسليم وسجّل، ولا تحط ملف سري في أداة.</div><div class=\"li\">آخر مراجعة: ٣٠ نوفمبر ٢٠٢٦. الأدوات بتتغير بسرعة، فاتأكد من الإصدار والإعدادات الحالية قبل الاستعمال.</div>",
+"n": 7,
+"i": 38,
+"id": "AI-16-C015",
+"a": "AI-16-C015",
+"x": "458d5330",
+"en": "Summary. For tables and lists keep the layout, count rows and keep one form. For numbers and dates agree on the digit style and watch decimal marks, thousands marks, date order and calendar. For subtitles keep lines short, shorten without adding, and keep the timecodes. For Word and Excel translate only the text, no formulas, and check direction and brackets. Check before delivery and keep a log. Do not paste a confidential file without the client's permission and a safe setup (AI-03). Last reviewed: 30 Nov 2026. Tools change fast, so check the current version and settings before use."
+},
+{
+"t": "end",
+"h": "",
+"teaser": "<span class=\"em\">⏳</span> الدرس الجاي (AI-17): تقييم الجودة وسجل شخصي، ومتى ما نستعملش الذكاء الاصطناعي.",
+"extra": "",
+"i": 39
+}
+]

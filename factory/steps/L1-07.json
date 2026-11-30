@@ -1,542 +1,542 @@
 [
-{
-"t": "learn",
-"h": "<div class=\"lead\">الدرس ده عن الماضي، وفيه مشكلة كبيرة: العربي عنده شكل واحد للماضي، والإنجليزي عنده تلاتة.</div><div class=\"u\">\"كتب\" في العربي ممكن تبقى <span class=\"en\">wrote</span> أو <span class=\"en\">has written</span> أو <span class=\"en\">had written</span>. المترجم لازم يختار حسب القرائن (كلمات الزمن والسياق). هتتعلم القرائن دي النهاردة، وتجرب كل قاعدة على أمثلة، لأن القاعدة هنا دليل مش قانون صارم.</div>",
-"n": 2,
-"i": 0,
-"id": "L1-07-C001",
-"a": "L1-07-C001",
-"x": "cdaa5092",
-"en": "This lesson is about the past. Arabic has one past form but English has three, so you must use clues. The Arabic word 'كتب' can be wrote, has written or had written. The rules are a guide, not a strict law."
-},
-{
-"t": "section",
-"h": "<span class=\"em\">📄</span> صفحة ١: الماضي البسيط (past simple)",
-"n": 1,
-"i": 1
-},
-{
-"t": "learn",
-"h": "<div class=\"u\">الماضي البسيط (past simple) للحدث اللي خلص في وقت معروف في الماضي:</div><div class=\"li\">\"كتب الرسالة أمس\" = <span class=\"en\">He wrote the letter yesterday.</span></div><div class=\"li\">\"سافرنا إلى الإسكندرية الأسبوع الماضي\" = <span class=\"en\">We travelled to Alexandria last week.</span></div><div class=\"li\">\"وُلد في ١٩٩٠\" = <span class=\"en\">He was born in 1990.</span></div><div class=\"u\">كلمات الزمن اللي بتقولك \"ماضي بسيط\": <span class=\"en\">yesterday, last week, in 2015, two days ago, when I was a child</span>.</div>",
-"n": 5,
-"i": 2,
-"id": "L1-07-C002",
-"a": "L1-07-C002",
-"x": "b8afbffe",
-"en": "Use the past simple for a finished action at a known time. He wrote the letter yesterday. We travelled to Alexandria last week. He was born in 1990. Clue words: yesterday, last week, in 2015, ago."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q01",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"زرنا جدتي أمس\".</div><div class=\"bi-qa\">ترجم: \"زرنا جدتي أمس\".</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">We have visited my grandmother yesterday.</span><span class=\"bi-oa\">زرنا جدتي أمس</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">We visit my grandmother yesterday.</span><span class=\"bi-oa\">نزور جدتي أمس</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">We visited my grandmother yesterday.</span><span class=\"bi-oa\">زرنا جدتي أمس</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">We were visit my grandmother yesterday.</span><span class=\"bi-oa\">كنا نزور جدتي أمس</span>"
-],
-"ans": 2,
-"why": "<span class=\"en\">We visited my grandmother yesterday.</span> أمس = وقت محدد، يعني ماضي بسيط.",
-"ex": [
-"غلط: <span class=\"en\">have visited</span> ما بتجيش مع <span class=\"en\">yesterday</span>.",
-"غلط: <span class=\"en\">visit</span> حاضر.",
-"صح: <span class=\"en\">yesterday</span> + <span class=\"en\">visited</span>.",
-"غلط: <span class=\"en\">were visit</span> تركيب غير موجود."
-],
-"i": 3,
-"q0": "ترجم: \"زرنا جدتي أمس\".",
-"o0": [
-"present perfect + yesterday",
-"حاضر",
-"past simple",
-"were + visit"
-]
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">\"منذ\" عندها ٣ معاني، وده فخ كبير.</div><div class=\"li\">\"وصل منذ ساعة\" = <span class=\"en\">He arrived an hour ago.</span> (منذ + مدة في الماضي = ago)</div><div class=\"li\">\"يسكن هنا منذ ٢٠٢٠\" = <span class=\"en\">He has lived here since 2020.</span> (منذ + نقطة زمن = since)</div><div class=\"li\">\"يسكن هنا منذ سنتين\" = <span class=\"en\">He has lived here for two years.</span> (منذ + مدة لسه مستمرة = for)</div><div class=\"u\">لاحظ: الحدث الأول انتهى (ago + ماضي بسيط). التاني لسه شغال لحد دلوقتي (present perfect).</div>",
-"n": 5,
-"i": 4,
-"id": "L1-07-C003",
-"a": "L1-07-C003",
-"x": "252412f5",
-"en": "The Arabic word 'منذ' can mean ago, since or for. He arrived an hour ago, because the action is finished. He has lived here since 2020, with a point in time. He has lived here for two years, with a length of time that is still going."
-},
-{
-"t": "tf",
-"h": "",
-"qid": "L1-07-Q02",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: \"وصل منذ ساعة\" can be \"He has arrived since an hour\".</div><div class=\"bi-qa\">صح ولا غلط: \"وصل منذ ساعة\" تتترجم <span class=\"en\">He has arrived since an hour</span>.</div>",
-"ans": false,
-"why": "غلط. الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة.",
-"ex": [
-"الجملة غلط. غلط. الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة.",
-"صح، الجملة غلط. غلط. الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة."
-],
-"i": 5,
-"q0": "صح ولا غلط: \"وصل منذ ساعة\" تتترجم <span class=\"en\">He has arrived since an hour</span>.",
-"tfo": [
-"<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
-]
-},
-{
-"t": "recall",
-"h": "",
-"q": "ترجم: \"وُلدت في القاهرة\" و\"غادر منذ خمس دقائق\".",
-"a": "<span class=\"en\">I was born in Cairo.</span> / <span class=\"en\">He left five minutes ago.</span>",
-"n": 1,
-"i": 6
-},
-{
-"t": "section",
-"h": "<span class=\"em\">📄</span> صفحة ٢: المضارع التام (present perfect)",
-"n": 1,
-"i": 7
-},
-{
-"t": "learn",
-"h": "<div class=\"u\">المضارع التام (present perfect) = <span class=\"en\">have / has</span> + التصريف الثالث. بنستعمله لما الحدث في الماضي بس له علاقة بالحاضر.</div><div class=\"li\">نتيجة موجودة دلوقتي: \"فقدت مفاتيحي\" = <span class=\"en\">I have lost my keys.</span> (يعني مش معايا دلوقتي)</div><div class=\"li\">خبرة: \"هل أكلت الكشري من قبل؟\" = <span class=\"en\">Have you ever eaten koshari?</span></div><div class=\"li\">حدث انتهى قريب: \"وصل للتو\" = <span class=\"en\">He has just arrived.</span></div><div class=\"u\">بالعربي في الغالب بنستعمل الماضي العادي: \"فقدتُ\"، \"أكلتَ\"، \"وصل\". وممكن نضيف \"قد\" أو \"لقد\": \"لقد فقدتُ مفاتيحي\".</div>",
-"n": 5,
-"i": 8,
-"id": "L1-07-C004",
-"a": "L1-07-C004",
-"x": "6ccc3986",
-"en": "The present perfect is have or has plus the past participle. Use it for a past action with a link to now: a result, an experience, or something that just happened. I have lost my keys. Have you ever eaten koshari? He has just arrived."
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">كلمات بتقولك \"present perfect\": <span class=\"en\">just, already, yet, ever, never, so far, recently, since, for</span>.</div><div class=\"li\">\"لم يصل بعد\" = <span class=\"en\">He hasn't arrived yet.</span></div><div class=\"li\">\"لقد انتهيتُ بالفعل\" = <span class=\"en\">I have already finished.</span></div><div class=\"li\">\"لم أزر المتحف قط\" = <span class=\"en\">I have never visited the museum.</span></div><div class=\"li\">\"سبق أن زرتُ القاهرة\" = <span class=\"en\">I have visited Cairo before.</span></div><div class=\"u\">بالعامية: \"لسه ما وصلش\" = <span class=\"en\">hasn't arrived yet</span>. \"لسه واصل\" = <span class=\"en\">has just arrived</span>.</div>",
-"n": 6,
-"i": 9,
-"id": "L1-07-C005",
-"a": "L1-07-C005",
-"x": "0ea80533",
-"en": "Some words go with the present perfect: just, already, yet, ever, never, so far, since, for. He hasn't arrived yet. I have already finished. I have never visited the museum. I have visited Cairo before."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q03",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"لم يصل بعد\".</div><div class=\"bi-qa\">ترجم: \"لم يصل بعد\".</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">He didn't arrive after.</span><span class=\"bi-oa\">لم يصل بعد (بعد = لاحقاً)</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He hasn't arrived yet.</span><span class=\"bi-oa\">لم يصل بعد</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He doesn't arrive yet.</span><span class=\"bi-oa\">لا يصل بعد</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He isn't arrived yet.</span><span class=\"bi-oa\">ليس واصلاً بعد</span>"
-],
-"ans": 1,
-"why": "<span class=\"en\">He hasn't arrived yet.</span> <span class=\"en\">yet</span> في النفي والسؤال بتدل على present perfect.",
-"ex": [
-"غلط: <span class=\"en\">after</span> مش \"بعد\" بمعنى \"لسه\".",
-"صح: <span class=\"en\">hasn't</span> + التصريف الثالث + <span class=\"en\">yet</span>.",
-"غلط: الحاضر البسيط ما بيعبرش عن \"لسه ما حصلش\".",
-"غلط: <span class=\"en\">isn't arrived</span> تركيب خطأ، المساعد هو <span class=\"en\">have</span> مش <span class=\"en\">be</span>."
-],
-"i": 10,
-"q0": "ترجم: \"لم يصل بعد\".",
-"o0": [
-"after",
-"present perfect + yet",
-"حاضر",
-"be + arrived"
-]
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\"><span class=\"en\">already</span> و<span class=\"en\">yet</span>: كلمتين صغيرين بيغيروا المعنى.</div><div class=\"li\"><span class=\"en\">already</span> في الجملة المثبتة: \"لقد انتهيتُ بالفعل\" = <span class=\"en\">I have already finished.</span></div><div class=\"li\"><span class=\"en\">yet</span> في النفي والسؤال: \"لم ينتهِ بعد\" = <span class=\"en\">He hasn't finished yet.</span></div><div class=\"li\"><span class=\"en\">Have you finished yet?</span> = \"هل انتهيتَ بعد؟\"</div><div class=\"u\"><span class=\"en\">already</span> بتيجي قبل التصريف الثالث (أو في آخر الجملة)، و<span class=\"en\">yet</span> بتيجي في آخر الجملة.</div>",
-"n": 5,
-"i": 11,
-"id": "L1-07-C006",
-"a": "L1-07-C006",
-"x": "f702d650",
-"en": "Already goes in positive sentences, yet in negatives and questions. I have already finished. Have you finished yet?"
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q04",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate to Arabic: <span class=\"en\">Have you finished yet?</span></div><div class=\"bi-qa\">ترجم للعربي: <span class=\"en\">Have you finished yet?</span></div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">Have you finished yet?</span><span class=\"bi-oa\">هل انتهيتَ بعد؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">Will you finish yet?</span><span class=\"bi-oa\">هل ستنتهي بعد؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">Were you finishing yet?</span><span class=\"bi-oa\">هل كنتَ تنتهي بعد؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">Do you finish yet?</span><span class=\"bi-oa\">هل تنتهي بعد؟</span>"
-],
-"ans": 0,
-"why": "\"هل انتهيتَ بعد؟\" <span class=\"en\">Have you finished yet?</span> = سؤال عن حدث لسه ما اتأكدش (ماضي عربي + بعد).",
-"ex": [
-"صح.",
-"غلط: مستقبل.",
-"غلط: مش المعنى.",
-"غلط: حاضر."
-],
-"i": 12,
-"q0": "ترجم للعربي: <span class=\"en\">Have you finished yet?</span>",
-"o0": [
-"present perfect",
-"مستقبل",
-"كان",
-"مضارع"
-]
-},
-{
-"t": "learn",
-"h": "<div class=\"u\">فخ شهير: <span class=\"en\">gone to</span> و<span class=\"en\">been to</span>.</div><div class=\"li\"><span class=\"en\">She has gone to Alexandria.</span> = راحت الإسكندرية ولسه هناك.</div><div class=\"li\"><span class=\"en\">She has been to Alexandria.</span> = زارت الإسكندرية قبل كده ورجعت.</div><div class=\"u\">يعني بالعربي لازم تضيف التفاصيل: \"ذهبت إلى الإسكندرية (وهي هناك الآن)\" مقابل \"زارت الإسكندرية من قبل\".</div>",
-"n": 4,
-"i": 13,
-"id": "L1-07-C007",
-"a": "L1-07-C007",
-"x": "e0de1451",
-"en": "Be careful with gone to and been to. She has gone to Alexandria means she is still there. She has been to Alexandria means she visited and came back."
-},
-{
-"t": "tf",
-"h": "",
-"qid": "L1-07-Q05",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: \"I have seen him yesterday\" is correct.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">I have seen him yesterday</span> جملة صح.</div>",
-"ans": false,
-"why": "غلط. مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد.",
-"ex": [
-"الجملة غلط. غلط. مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد.",
-"صح، الجملة غلط. غلط. مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد."
-],
-"i": 14,
-"q0": "صح ولا غلط: <span class=\"en\">I have seen him yesterday</span> جملة صح.",
-"tfo": [
-"<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
-]
-},
-{
-"t": "recall",
-"h": "",
-"q": "ترجم: \"لم أزر المتحف قط\" و\"هل ذهبت إلى لندن من قبل؟\"",
-"a": "<span class=\"en\">I have never visited the museum.</span> / <span class=\"en\">Have you ever been to London?</span>",
-"n": 1,
-"i": 15
-},
-{
-"t": "section",
-"h": "<span class=\"em\">📄</span> صفحة ٣: الماضي التام والمستمر (past perfect and past continuous)",
-"n": 1,
-"i": 16
-},
-{
-"t": "learn",
-"h": "<div class=\"u\">الماضي التام (past perfect) = <span class=\"en\">had</span> + التصريف الثالث. للحدث اللي حصل قبل حدث تاني في الماضي.</div><div class=\"li\">\"عندما وصلتُ كان الفيلم قد بدأ\" = <span class=\"en\">When I arrived, the film had started.</span></div><div class=\"li\">\"كان قد كتب الرسالة قبل وصولي\" = <span class=\"en\">He had written the letter before I arrived.</span></div><div class=\"u\">في العربي: <span class=\"en\">كان قد + ماضي</span> (أو \"كان\" + ماضي في العامية: \"كان كتبها\"). مع <span class=\"en\">before</span> و<span class=\"en\">after</span> بنقدر نستعمل الماضي البسيط لو الترتيب واضح: <span class=\"en\">After he left, I called him.</span></div>",
-"n": 4,
-"i": 17,
-"id": "L1-07-C008",
-"a": "L1-07-C008",
-"x": "56ecb508",
-"en": "The past perfect is had plus the past participle. Use it for an action that happened before another past action. When I arrived, the film had started. He had written the letter before I arrived."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q06",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"عندما وصلتُ كان القطار قد غادر\".</div><div class=\"bi-qa\">ترجم: \"عندما وصلتُ كان القطار قد غادر\".</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train left.</span><span class=\"bi-oa\">عندما وصلتُ غادر القطار</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train had left.</span><span class=\"bi-oa\">عندما وصلتُ كان القطار قد غادر</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train has left.</span><span class=\"bi-oa\">عندما وصلتُ غادر القطار للتو</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train was leaving.</span><span class=\"bi-oa\">عندما وصلتُ كان القطار يغادر</span>"
-],
-"ans": 1,
-"why": "<span class=\"en\">When I arrived, the train had left.</span> القطار مشي قبل ما أوصل، فنستعمل <span class=\"en\">had left</span>.",
-"ex": [
-"مش دقيقة: كأنه مشي وقت وصولي بالظبط.",
-"صح: <span class=\"en\">had left</span> = حدث سابق.",
-"غلط: <span class=\"en\">has left</span> حاضر، والجملة في الماضي.",
-"غلط: <span class=\"en\">was leaving</span> معناها كان في طريقه للمشي."
-],
-"i": 18,
-"q0": "ترجم: \"عندما وصلتُ كان القطار قد غادر\".",
-"o0": [
-"past simple",
-"past perfect",
-"present perfect",
-"past continuous"
-]
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">\"كان + مضارع\" = عادة قديمة أو حدث كان شغال.</div><div class=\"li\">\"كان يقرأ عندما اتصلتُ به\" = <span class=\"en\">He was reading when I called.</span> (المستمر في الماضي هنشرحه في L1-08)</div><div class=\"li\">\"كان يلعب كرة كل جمعة\" = <span class=\"en\">He used to play football every Friday.</span> (عادة قديمة)</div><div class=\"u\">نفس التركيب \"كان يكتب\" بيتحول لإنجليزي مختلف على حسب السياق: عادة (<span class=\"en\">used to</span>) أو حدث شغال (<span class=\"en\">was -ing</span>).</div>",
-"n": 4,
-"i": 19,
-"id": "L1-07-C009",
-"a": "L1-07-C009",
-"x": "8e4de31a",
-"en": "In Arabic, 'كان' plus a present verb can show an old habit or an action in progress. He used to play football every Friday. He was reading when I called. The past continuous is explained in lesson L1-08."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q07",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"كان يلعب كرة القدم كل جمعة\".</div><div class=\"bi-qa\">ترجم: \"كان يلعب كرة القدم كل جمعة\".</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">He was playing football every Friday.</span><span class=\"bi-oa\">كان يلعب كرة القدم كل جمعة</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He played football every Friday once.</span><span class=\"bi-oa\">لعب كرة القدم كل جمعة مرة</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He used to play football every Friday.</span><span class=\"bi-oa\">كان يلعب كرة القدم كل جمعة</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">He had played football every Friday.</span><span class=\"bi-oa\">كان قد لعب كرة القدم كل جمعة</span>"
-],
-"ans": 2,
-"why": "<span class=\"en\">He used to play football every Friday.</span> \"كل جمعة\" عادة قديمة، فـ <span class=\"en\">used to</span>.",
-"ex": [
-"غلط: <span class=\"en\">was playing</span> لحدث لحظي مش عادة.",
-"غلط: <span class=\"en\">once</span> بتناقض \"كل جمعة\".",
-"صح.",
-"غلط: <span class=\"en\">had played</span> بتحتاج حدث تاني لازم نربطه بيه."
-],
-"i": 20,
-"q0": "ترجم: \"كان يلعب كرة القدم كل جمعة\".",
-"o0": [
-"غير مألوف",
-"once",
-"used to",
-"had played"
-]
-},
-{
-"t": "recall",
-"h": "",
-"q": "ترجم: \"كنتُ أقرأ عندما اتصل بي\".",
-"a": "<span class=\"en\">I was reading when he called me.</span>",
-"n": 1,
-"i": 21
-},
-{
-"t": "section",
-"h": "<span class=\"em\">📄</span> صفحة ٤: من الإنجليزي للعربي (EN to AR)",
-"n": 1,
-"i": 22
-},
-{
-"t": "learn",
-"h": "<div class=\"u\">لما بتترجم من الإنجليزي للعربي، الماضي العربي بسيط، فمعظم الأزمنة الماضية بتتحول لماضي عربي، بس خد بالك من حالتين:</div><div class=\"li\"><span class=\"en\">I have lost my keys.</span> = \"ضاعت مني مفاتيحي\" أو \"فقدتُ مفاتيحي\" (ماضي عربي).</div><div class=\"li\"><span class=\"en\">By the time I arrived, the film had started.</span> = \"عندما وصلتُ كان الفيلم قد بدأ.\" (نستعمل \"كان قد\" لما نحتاج نوضح الترتيب).</div><div class=\"li\"><span class=\"en\">Have you ever eaten koshari?</span> = \"هل أكلتَ الكشري من قبل؟\"</div>",
-"n": 4,
-"i": 23,
-"id": "L1-07-C010",
-"a": "L1-07-C010",
-"x": "680e3af4",
-"en": "When you translate from English to Arabic, most past tenses become the Arabic past. I have lost my keys. By the time I arrived, the film had started. Have you ever eaten koshari?"
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">الحالة المهمة: present perfect + since/for بتتحول لمضارع عربي!</div><div class=\"li\"><span class=\"en\">I have known him for ten years.</span> = \"أعرفه منذ عشر سنوات.\" (مش \"عرفتُه\")</div><div class=\"li\"><span class=\"en\">She has worked here since 2019.</span> = \"تعمل هنا منذ ٢٠١٩.\"</div><div class=\"li\"><span class=\"en\">They have lived here for a long time.</span> = \"يعيشون هنا منذ زمن طويل.\"</div><div class=\"u\">السبب: الحدث لسه مستمر لحد دلوقتي، والعربي يعبّر عن ده بالمضارع.</div>",
-"n": 5,
-"i": 24,
-"id": "L1-07-C011",
-"a": "L1-07-C011",
-"x": "bc0e5318",
-"en": "Important: the present perfect with since or for becomes an Arabic present verb. I have known him for ten years. She has worked here since 2019. They have lived here for a long time. The action is still going now."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q08",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: <span class=\"en\">I have worked in this company since 2018.</span></div><div class=\"bi-qa\">ترجم: <span class=\"en\">I have worked in this company since 2018.</span></div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">I worked in this company since 2018.</span><span class=\"bi-oa\">عملتُ في هذه الشركة منذ ٢٠١٨.</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I was working in this company since 2018.</span><span class=\"bi-oa\">كنتُ أعمل في هذه الشركة منذ ٢٠١٨.</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I will work in this company since 2018.</span><span class=\"bi-oa\">سأعمل في هذه الشركة منذ ٢٠١٨.</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I work in this company since 2018.</span><span class=\"bi-oa\">أعمل في هذه الشركة منذ ٢٠١٨.</span>"
-],
-"ans": 3,
-"why": "\"أعمل في هذه الشركة منذ ٢٠١٨.\" مستمر لحد دلوقتي، فمضارع عربي.",
-"ex": [
-"غلط: الماضي \"عملتُ\" بيوحي إن الشغل خلص.",
-"غلط: \"كنتُ أعمل\" بتقول إنه ماضٍ منتهي.",
-"غلط: المستقبل ملوش علاقة.",
-"صح."
-],
-"i": 25,
-"q0": "ترجم: <span class=\"en\">I have worked in this company since 2018.</span>",
-"o0": [
-"ماضي",
-"كان + مضارع",
-"مستقبل",
-"مضارع"
-]
-},
-{
-"t": "recall",
-"h": "",
-"q": "ترجم لعربي: <span class=\"en\">I have lived here for two years.</span>",
-"a": "\"أعيش هنا منذ سنتين.\" (مضارع عربي)",
-"n": 1,
-"i": 26
-},
-{
-"t": "write",
-"q": "ترجم لعربي: <span class=\"en\">When she arrived, we had already eaten.</span>",
-"key": "L1-07:w1",
-"a": "<div class=\"u\">\"عندما وصلت كنا قد أكلنا بالفعل.\"</div><div class=\"u\">ملحوظات: <span class=\"en\">had already eaten</span> = \"كنا قد أكلنا بالفعل\". الماضي التام هنا بيوضح إن الأكل حصل قبل وصولها.</div>",
-"n": 1,
-"i": 27,
-"h": ""
-},
-{
-"t": "section",
-"h": "<span class=\"em\">📄</span> صفحة ٥: نص تطبيقي (applied passage)",
-"n": 1,
-"i": 28
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">نص عربي قصير، نترجمه خطوة خطوة.</div><div class=\"u\">\"وصل أحمد إلى القاهرة منذ ثلاث سنوات. يعمل في شركة كبيرة منذ عامين. لم يزر الأقصر بعد.\"</div><div class=\"u\">الترجمة: <span class=\"en\">Ahmed arrived in Cairo three years ago. He has worked for a big company for two years. He hasn't visited Luxor yet.</span></div><div class=\"li\">\"وصل ... منذ ثلاث سنوات\" حدث انتهى: <span class=\"en\">arrived ... ago</span>.</div><div class=\"li\">\"يعمل ... منذ عامين\" لسه شغال: <span class=\"en\">has worked ... for</span>.</div><div class=\"li\">\"لم يزر ... بعد\" = <span class=\"en\">hasn't visited ... yet</span>.</div>",
-"n": 6,
-"i": 29,
-"id": "L1-07-C012",
-"a": "L1-07-C012",
-"x": "c65d11f0",
-"en": "A short practice text. Ahmed arrived in Cairo three years ago. He has worked for a big company for two years. He hasn't visited Luxor yet. Each sentence uses a different tense for a good reason."
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">الأسئلة والنفي في الأزمنة دي.</div><div class=\"li\">past simple: <span class=\"en\">Did you finish?</span> / <span class=\"en\">I didn't finish.</span></div><div class=\"li\">present perfect: <span class=\"en\">Have you finished?</span> / <span class=\"en\">I haven't finished.</span></div><div class=\"li\">past perfect: <span class=\"en\">Had he left?</span> / <span class=\"en\">He hadn't left.</span></div><div class=\"u\">المساعد (<span class=\"en\">did / have / had</span>) هو اللي بيتقدم في السؤال، والفعل الرئيسي بيفضل بدون تغيير بعد <span class=\"en\">did</span>.</div>",
-"n": 5,
-"i": 30,
-"id": "L1-07-C013",
-"a": "L1-07-C013",
-"x": "78e1dd8b",
-"en": "Questions and negatives: the helper word comes first. Did you finish? I didn't finish. Have you finished? I haven't finished. Had he left? He hadn't left."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q09",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"هل انتهيتَ من الواجب؟\"</div><div class=\"bi-qa\">ترجم: \"هل انتهيتَ من الواجب؟\"</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">Did you finished the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">Have you finish the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">Have you finished the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">You have finished the homework?</span><span class=\"bi-oa\">أنتَ انتهيتَ من الواجب؟</span>"
-],
-"ans": 2,
-"why": "<span class=\"en\">Have you finished the homework?</span> السؤال بقلب <span class=\"en\">have</span> قبل الفاعل. (<span class=\"en\">Did you finish...?</span> برضه صحيحة.)",
-"ex": [
-"غلط: بعد <span class=\"en\">did</span> لازم <span class=\"en\">finish</span>.",
-"غلط: بعد <span class=\"en\">have</span> لازم التصريف الثالث <span class=\"en\">finished</span>.",
-"صح.",
-"غلط: ده مش شكل سؤال رسمي."
-],
-"i": 31,
-"q0": "ترجم: \"هل انتهيتَ من الواجب؟\"",
-"o0": [
-"did + finished",
-"have + finish",
-"present perfect",
-"من غير قلب"
-]
-},
-{
-"t": "section",
-"h": "<span class=\"em\">🩺</span> صفحة ٦: عيادة الأخطاء (error clinic)",
-"n": 1,
-"i": 32
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">أخطاء الطلبة المصريين في الماضي، وعلاجها.</div><div class=\"li\">١) <span class=\"en\">I have seen him yesterday.</span> علاجها: وقت محدد = past simple.</div><div class=\"li\">٢) <span class=\"en\">I live here since two years.</span> علاجها: <span class=\"en\">I have lived here for two years.</span></div><div class=\"li\">٣) <span class=\"en\">He didn't went.</span> علاجها: بعد <span class=\"en\">didn't</span> الفعل أصلي: <span class=\"en\">didn't go</span>.</div><div class=\"li\">٤) <span class=\"en\">He has gone to London before.</span> علاجها: لو رجع <span class=\"en\">has been to</span>.</div><div class=\"li\">٥) <span class=\"en\">I have met him two days ago.</span> علاجها: <span class=\"en\">I met him two days ago.</span> (ago = past simple).</div>",
-"n": 6,
-"i": 33,
-"id": "L1-07-C014",
-"a": "L1-07-C014",
-"x": "fbf67ad7",
-"en": "Common mistakes with the past, and how to fix them. Do not use the present perfect with yesterday. Say for two years, not since two years. After didn't, use the base verb. Do not use ago with the present perfect."
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q10",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Which sentence is correct?</div><div class=\"bi-qa\">أي جملة صحيحة؟</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">I am here since morning.</span><span class=\"bi-oa\">أنا هنا منذ الصباح</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I have been here since morning.</span><span class=\"bi-oa\">أنا هنا منذ الصباح</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I was here since morning.</span><span class=\"bi-oa\">كنتُ هنا منذ الصباح</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I have been here for morning.</span><span class=\"bi-oa\">أنا هنا لمدة الصباح</span>"
-],
-"ans": 1,
-"why": "<span class=\"en\">I have been here since morning.</span> <span class=\"en\">since</span> + نقطة زمن + present perfect.",
-"ex": [
-"غلط: لازم present perfect.",
-"صح.",
-"غلط: <span class=\"en\">was</span> بتخلي الإقامة منتهية.",
-"غلط: <span class=\"en\">for</span> بتيجي مع مدة مش نقطة زمن."
-],
-"i": 34,
-"q0": "أي جملة صحيحة؟",
-"o0": [
-"am + since",
-"present perfect + since",
-"past + since",
-"for + نقطة زمن"
-]
-},
-{
-"t": "mc",
-"h": "",
-"qid": "L1-07-Q11",
-"q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"سبق أن قابلتُه\".</div><div class=\"bi-qa\">ترجم: \"سبق أن قابلتُه\".</div>",
-"opts": [
-"<span class=\"bi-oe\" dir=\"ltr\">I met him since.</span><span class=\"bi-oa\">قابلتُه منذ ذلك الوقت</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I have met him before.</span><span class=\"bi-oa\">سبق أن قابلتُه</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I had met him tomorrow.</span><span class=\"bi-oa\">كنتُ قد قابلتُه غداً</span>",
-"<span class=\"bi-oe\" dir=\"ltr\">I meet him before.</span><span class=\"bi-oa\">أقابله قبل ذلك</span>"
-],
-"ans": 1,
-"why": "<span class=\"en\">I have met him before.</span> \"سبق أن\" = خبرة سابقة.",
-"ex": [
-"غلط: <span class=\"en\">since</span> مش \"سبق أن\".",
-"صح.",
-"غلط: <span class=\"en\">tomorrow</span> مستقبل.",
-"غلط: <span class=\"en\">meet</span> حاضر."
-],
-"i": 35,
-"q0": "ترجم: \"سبق أن قابلتُه\".",
-"o0": [
-"since",
-"present perfect + before",
-"tomorrow",
-"حاضر"
-]
-},
-{
-"t": "write",
-"q": "ترجم لإنجليزي: \"يعيش في القاهرة منذ عشر سنوات. انتقل إليها بعد أن تخرج من الجامعة.\"",
-"key": "L1-07:w2",
-"a": "<div class=\"u\"><span class=\"en\">He has lived in Cairo for ten years. He moved there after he graduated from university.</span></div><div class=\"u\">ملحوظات: \"يعيش ... منذ + مدة\" = <span class=\"en\">has lived ... for</span>. \"انتقل\" = past simple لأنه حدث منتهي. \"بعد أن تخرج\" = <span class=\"en\">after he graduated</span> (ممكن <span class=\"en\">had graduated</span> لكن غير ضروري).</div>",
-"n": 1,
-"i": 36,
-"h": ""
-},
-{
-"t": "write",
-"q": "ترجم لعربي: <span class=\"en\">The meeting had started when we arrived.</span>",
-"key": "L1-07:w3",
-"a": "<div class=\"u\">\"كان الاجتماع قد بدأ عندما وصلنا.\"</div><div class=\"u\">ملحوظات: <span class=\"en\">had started</span> = \"كان قد بدأ\".</div>",
-"n": 1,
-"i": 37,
-"h": ""
-},
-{
-"t": "learn",
-"h": "<div class=\"lead\">ملخص الدرس: لما تلاقي ماضي عربي، اسأل:</div><div class=\"li\">فيه وقت محدد (أمس، ٢٠١٥، منذ ساعة)؟ يبقى <span class=\"en\">past simple</span>.</div><div class=\"li\">فيه علاقة بالحاضر (قد، لقد، بعد، سبق أن، للتو)؟ يبقى <span class=\"en\">present perfect</span>.</div><div class=\"li\">فيه حدثين والأول سابق؟ يبقى <span class=\"en\">past perfect</span>.</div><div class=\"li\">فيه <span class=\"en\">كان + مضارع</span>؟ يبقى <span class=\"en\">was -ing</span> أو <span class=\"en\">used to</span>.</div><div class=\"li\">ومنذ + نقطة زمن/مدة لسه شغالة؟ يبقى <span class=\"en\">have + 3rd</span> بالإنجليزي ومضارع بالعربي.</div>",
-"n": 6,
-"i": 38,
-"id": "L1-07-C015",
-"a": "L1-07-C015",
-"x": "7d1917a2",
-"en": "Summary: look at the Arabic past and ask questions. A known time means past simple. A link to now means present perfect. Two past actions means past perfect. Since or for with an ongoing action means have plus past participle."
-},
-{
-"t": "end",
-"h": "",
-"teaser": "<span class=\"em\">⏳</span> الدرس الجاي (L1-08) بقية الأزمنة: المضارع، المستمر، والمستقبل.",
-"extra": "",
-"i": 39
-}
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">الدرس ده عن الماضي، وفيه مشكلة كبيرة: العربي عنده شكل واحد للماضي، والإنجليزي عنده تلاتة.</div><div class=\"u\">\"كتب\" في العربي ممكن تبقى <span class=\"en\">wrote</span> أو <span class=\"en\">has written</span> أو <span class=\"en\">had written</span>. المترجم لازم يختار حسب القرائن (كلمات الزمن والسياق). هتتعلم القرائن دي النهاردة، وتجرب كل قاعدة على أمثلة، لأن القاعدة هنا دليل مش قانون صارم.</div>",
+    "n": 2,
+    "i": 0,
+    "id": "L1-07-C001",
+    "a": "L1-07-C001",
+    "x": "cdaa5092",
+    "en": "This lesson is about the past. Arabic has one past form but English has three, so you must use clues. The Arabic word 'كتب' can be wrote, has written or had written. The rules are a guide, not a strict law."
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">📄</span> صفحة ١: الماضي البسيط (past simple)",
+    "n": 1,
+    "i": 1
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الماضي البسيط (past simple) للحدث اللي خلص في وقت معروف في الماضي:</div><div class=\"li\">\"كتب الرسالة أمس\" = <span class=\"en\">He wrote the letter yesterday.</span></div><div class=\"li\">\"سافرنا إلى الإسكندرية الأسبوع الماضي\" = <span class=\"en\">We travelled to Alexandria last week.</span></div><div class=\"li\">\"وُلد في ١٩٩٠\" = <span class=\"en\">He was born in 1990.</span></div><div class=\"u\">كلمات الزمن اللي بتقولك \"ماضي بسيط\": <span class=\"en\">yesterday, last week, in 2015, two days ago, when I was a child</span>.</div>",
+    "n": 5,
+    "i": 2,
+    "id": "L1-07-C002",
+    "a": "L1-07-C002",
+    "x": "b8afbffe",
+    "en": "Use the past simple for a finished action at a known time. He wrote the letter yesterday. We travelled to Alexandria last week. He was born in 1990. Clue words: yesterday, last week, in 2015, ago."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q01",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"زرنا جدتي أمس\".</div><div class=\"bi-qa\">ترجم: \"زرنا جدتي أمس\".</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">We have visited my grandmother yesterday.</span><span class=\"bi-oa\">زرنا جدتي أمس</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">We visit my grandmother yesterday.</span><span class=\"bi-oa\">نزور جدتي أمس</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">We visited my grandmother yesterday.</span><span class=\"bi-oa\">زرنا جدتي أمس</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">We were visit my grandmother yesterday.</span><span class=\"bi-oa\">كنا نزور جدتي أمس</span>"
+    ],
+    "ans": 2,
+    "why": "<span class=\"en\">We visited my grandmother yesterday.</span> أمس = وقت محدد، يعني ماضي بسيط.",
+    "ex": [
+      "غلط: <span class=\"en\">have visited</span> ما بتجيش مع <span class=\"en\">yesterday</span>.",
+      "غلط: <span class=\"en\">visit</span> حاضر.",
+      "صح: <span class=\"en\">yesterday</span> + <span class=\"en\">visited</span>.",
+      "غلط: <span class=\"en\">were visit</span> تركيب غير موجود."
+    ],
+    "i": 3,
+    "q0": "ترجم: \"زرنا جدتي أمس\".",
+    "o0": [
+      "present perfect + yesterday",
+      "حاضر",
+      "past simple",
+      "were + visit"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">\"منذ\" عندها ٣ معاني، وده فخ كبير.</div><div class=\"li\">\"وصل منذ ساعة\" = <span class=\"en\">He arrived an hour ago.</span> (منذ + مدة في الماضي = ago)</div><div class=\"li\">\"يسكن هنا منذ ٢٠٢٠\" = <span class=\"en\">He has lived here since 2020.</span> (منذ + نقطة زمن = since)</div><div class=\"li\">\"يسكن هنا منذ سنتين\" = <span class=\"en\">He has lived here for two years.</span> (منذ + مدة لسه مستمرة = for)</div><div class=\"u\">لاحظ: الحدث الأول انتهى (ago + ماضي بسيط). التاني لسه شغال لحد دلوقتي (present perfect).</div>",
+    "n": 5,
+    "i": 4,
+    "id": "L1-07-C003",
+    "a": "L1-07-C003",
+    "x": "252412f5",
+    "en": "The Arabic word 'منذ' can mean ago, since or for. He arrived an hour ago, because the action is finished. He has lived here since 2020, with a point in time. He has lived here for two years, with a length of time that is still going."
+  },
+  {
+    "t": "tf",
+    "h": "",
+    "qid": "L1-07-Q02",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: \"وصل منذ ساعة\" can be \"He has arrived since an hour\".</div><div class=\"bi-qa\">صح ولا غلط: \"وصل منذ ساعة\" تتترجم <span class=\"en\">He has arrived since an hour</span>.</div>",
+    "ans": false,
+    "why": "الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة.",
+    "ex": [
+      "الإجابة الصحيحة: غلط. الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة.",
+      "الإجابة الصحيحة: غلط. الصح <span class=\"en\">He arrived an hour ago.</span> لأن الوصول حدث انتهى، و<span class=\"en\">since</span> لازم يجي بعدها نقطة زمن زي <span class=\"en\">2020</span> مش مدة."
+    ],
+    "i": 5,
+    "q0": "صح ولا غلط: \"وصل منذ ساعة\" تتترجم <span class=\"en\">He has arrived since an hour</span>.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ]
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم: \"وُلدت في القاهرة\" و\"غادر منذ خمس دقائق\".",
+    "a": "<span class=\"en\">I was born in Cairo.</span> / <span class=\"en\">He left five minutes ago.</span>",
+    "n": 1,
+    "i": 6
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">📄</span> صفحة ٢: المضارع التام (present perfect)",
+    "n": 1,
+    "i": 7
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">المضارع التام (present perfect) = <span class=\"en\">have / has</span> + التصريف الثالث. بنستعمله لما الحدث في الماضي بس له علاقة بالحاضر.</div><div class=\"li\">نتيجة موجودة دلوقتي: \"فقدت مفاتيحي\" = <span class=\"en\">I have lost my keys.</span> (يعني مش معايا دلوقتي)</div><div class=\"li\">خبرة: \"هل أكلت الكشري من قبل؟\" = <span class=\"en\">Have you ever eaten koshari?</span></div><div class=\"li\">حدث انتهى قريب: \"وصل للتو\" = <span class=\"en\">He has just arrived.</span></div><div class=\"u\">بالعربي في الغالب بنستعمل الماضي العادي: \"فقدتُ\"، \"أكلتَ\"، \"وصل\". وممكن نضيف \"قد\" أو \"لقد\": \"لقد فقدتُ مفاتيحي\".</div>",
+    "n": 5,
+    "i": 8,
+    "id": "L1-07-C004",
+    "a": "L1-07-C004",
+    "x": "6ccc3986",
+    "en": "The present perfect is have or has plus the past participle. Use it for a past action with a link to now: a result, an experience, or something that just happened. I have lost my keys. Have you ever eaten koshari? He has just arrived."
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">كلمات بتقولك \"present perfect\": <span class=\"en\">just, already, yet, ever, never, so far, recently, since, for</span>.</div><div class=\"li\">\"لم يصل بعد\" = <span class=\"en\">He hasn't arrived yet.</span></div><div class=\"li\">\"لقد انتهيتُ بالفعل\" = <span class=\"en\">I have already finished.</span></div><div class=\"li\">\"لم أزر المتحف قط\" = <span class=\"en\">I have never visited the museum.</span></div><div class=\"li\">\"سبق أن زرتُ القاهرة\" = <span class=\"en\">I have visited Cairo before.</span></div><div class=\"u\">بالعامية: \"لسه ما وصلش\" = <span class=\"en\">hasn't arrived yet</span>. \"لسه واصل\" = <span class=\"en\">has just arrived</span>.</div>",
+    "n": 6,
+    "i": 9,
+    "id": "L1-07-C005",
+    "a": "L1-07-C005",
+    "x": "0ea80533",
+    "en": "Some words go with the present perfect: just, already, yet, ever, never, so far, since, for. He hasn't arrived yet. I have already finished. I have never visited the museum. I have visited Cairo before."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q03",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"لم يصل بعد\".</div><div class=\"bi-qa\">ترجم: \"لم يصل بعد\".</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He didn't arrive after.</span><span class=\"bi-oa\">لم يصل بعد (بعد = لاحقاً)</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He hasn't arrived yet.</span><span class=\"bi-oa\">لم يصل بعد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He doesn't arrive yet.</span><span class=\"bi-oa\">لا يصل بعد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He isn't arrived yet.</span><span class=\"bi-oa\">ليس واصلاً بعد</span>"
+    ],
+    "ans": 1,
+    "why": "<span class=\"en\">He hasn't arrived yet.</span> <span class=\"en\">yet</span> في النفي والسؤال بتدل على present perfect.",
+    "ex": [
+      "غلط: <span class=\"en\">after</span> مش \"بعد\" بمعنى \"لسه\".",
+      "صح: <span class=\"en\">hasn't</span> + التصريف الثالث + <span class=\"en\">yet</span>.",
+      "غلط: الحاضر البسيط ما بيعبرش عن \"لسه ما حصلش\".",
+      "غلط: <span class=\"en\">isn't arrived</span> تركيب خطأ، المساعد هو <span class=\"en\">have</span> مش <span class=\"en\">be</span>."
+    ],
+    "i": 10,
+    "q0": "ترجم: \"لم يصل بعد\".",
+    "o0": [
+      "after",
+      "present perfect + yet",
+      "حاضر",
+      "be + arrived"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\"><span class=\"en\">already</span> و<span class=\"en\">yet</span>: كلمتين صغيرين بيغيروا المعنى.</div><div class=\"li\"><span class=\"en\">already</span> في الجملة المثبتة: \"لقد انتهيتُ بالفعل\" = <span class=\"en\">I have already finished.</span></div><div class=\"li\"><span class=\"en\">yet</span> في النفي والسؤال: \"لم ينتهِ بعد\" = <span class=\"en\">He hasn't finished yet.</span></div><div class=\"li\"><span class=\"en\">Have you finished yet?</span> = \"هل انتهيتَ بعد؟\"</div><div class=\"u\"><span class=\"en\">already</span> بتيجي قبل التصريف الثالث (أو في آخر الجملة)، و<span class=\"en\">yet</span> بتيجي في آخر الجملة.</div>",
+    "n": 5,
+    "i": 11,
+    "id": "L1-07-C006",
+    "a": "L1-07-C006",
+    "x": "f702d650",
+    "en": "Already goes in positive sentences, yet in negatives and questions. I have already finished. Have you finished yet?"
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q04",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate to Arabic: <span class=\"en\">Have you finished yet?</span></div><div class=\"bi-qa\">ترجم للعربي: <span class=\"en\">Have you finished yet?</span></div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Have you finished yet?</span><span class=\"bi-oa\">هل انتهيتَ بعد؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Will you finish yet?</span><span class=\"bi-oa\">هل ستنتهي بعد؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Were you finishing yet?</span><span class=\"bi-oa\">هل كنتَ تنتهي بعد؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Do you finish yet?</span><span class=\"bi-oa\">هل تنتهي بعد؟</span>"
+    ],
+    "ans": 0,
+    "why": "\"هل انتهيتَ بعد؟\" <span class=\"en\">Have you finished yet?</span> = سؤال عن حدث لسه ما اتأكدش (ماضي عربي + بعد).",
+    "ex": [
+      "صح.",
+      "غلط: مستقبل.",
+      "غلط: مش المعنى.",
+      "غلط: حاضر."
+    ],
+    "i": 12,
+    "q0": "ترجم للعربي: <span class=\"en\">Have you finished yet?</span>",
+    "o0": [
+      "present perfect",
+      "مستقبل",
+      "كان",
+      "مضارع"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">فخ شهير: <span class=\"en\">gone to</span> و<span class=\"en\">been to</span>.</div><div class=\"li\"><span class=\"en\">She has gone to Alexandria.</span> = راحت الإسكندرية ولسه هناك.</div><div class=\"li\"><span class=\"en\">She has been to Alexandria.</span> = زارت الإسكندرية قبل كده ورجعت.</div><div class=\"u\">يعني بالعربي لازم تضيف التفاصيل: \"ذهبت إلى الإسكندرية (وهي هناك الآن)\" مقابل \"زارت الإسكندرية من قبل\".</div>",
+    "n": 4,
+    "i": 13,
+    "id": "L1-07-C007",
+    "a": "L1-07-C007",
+    "x": "e0de1451",
+    "en": "Be careful with gone to and been to. She has gone to Alexandria means she is still there. She has been to Alexandria means she visited and came back."
+  },
+  {
+    "t": "tf",
+    "h": "",
+    "qid": "L1-07-Q05",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: \"I have seen him yesterday\" is correct.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">I have seen him yesterday</span> جملة صح.</div>",
+    "ans": false,
+    "why": "مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد.",
+    "ex": [
+      "الإجابة الصحيحة: غلط. مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد.",
+      "الإجابة الصحيحة: غلط. مع <span class=\"en\">yesterday</span> لازم الماضي البسيط: <span class=\"en\">I saw him yesterday.</span> لأن الوقت محدد."
+    ],
+    "i": 14,
+    "q0": "صح ولا غلط: <span class=\"en\">I have seen him yesterday</span> جملة صح.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ]
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم: \"لم أزر المتحف قط\" و\"هل ذهبت إلى لندن من قبل؟\"",
+    "a": "<span class=\"en\">I have never visited the museum.</span> / <span class=\"en\">Have you ever been to London?</span>",
+    "n": 1,
+    "i": 15
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">📄</span> صفحة ٣: الماضي التام والمستمر (past perfect and past continuous)",
+    "n": 1,
+    "i": 16
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الماضي التام (past perfect) = <span class=\"en\">had</span> + التصريف الثالث. للحدث اللي حصل قبل حدث تاني في الماضي.</div><div class=\"li\">\"عندما وصلتُ كان الفيلم قد بدأ\" = <span class=\"en\">When I arrived, the film had started.</span></div><div class=\"li\">\"كان قد كتب الرسالة قبل وصولي\" = <span class=\"en\">He had written the letter before I arrived.</span></div><div class=\"u\">في العربي: <span class=\"en\">كان قد + ماضي</span> (أو \"كان\" + ماضي في العامية: \"كان كتبها\"). مع <span class=\"en\">before</span> و<span class=\"en\">after</span> بنقدر نستعمل الماضي البسيط لو الترتيب واضح: <span class=\"en\">After he left, I called him.</span></div>",
+    "n": 4,
+    "i": 17,
+    "id": "L1-07-C008",
+    "a": "L1-07-C008",
+    "x": "56ecb508",
+    "en": "The past perfect is had plus the past participle. Use it for an action that happened before another past action. When I arrived, the film had started. He had written the letter before I arrived."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q06",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"عندما وصلتُ كان القطار قد غادر\".</div><div class=\"bi-qa\">ترجم: \"عندما وصلتُ كان القطار قد غادر\".</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train left.</span><span class=\"bi-oa\">عندما وصلتُ غادر القطار</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train had left.</span><span class=\"bi-oa\">عندما وصلتُ كان القطار قد غادر</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train has left.</span><span class=\"bi-oa\">عندما وصلتُ غادر القطار للتو</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">When I arrived, the train was leaving.</span><span class=\"bi-oa\">عندما وصلتُ كان القطار يغادر</span>"
+    ],
+    "ans": 1,
+    "why": "<span class=\"en\">When I arrived, the train had left.</span> القطار مشي قبل ما أوصل، فنستعمل <span class=\"en\">had left</span>.",
+    "ex": [
+      "مش دقيقة: كأنه مشي وقت وصولي بالظبط.",
+      "صح: <span class=\"en\">had left</span> = حدث سابق.",
+      "غلط: <span class=\"en\">has left</span> حاضر، والجملة في الماضي.",
+      "غلط: <span class=\"en\">was leaving</span> معناها كان في طريقه للمشي."
+    ],
+    "i": 18,
+    "q0": "ترجم: \"عندما وصلتُ كان القطار قد غادر\".",
+    "o0": [
+      "past simple",
+      "past perfect",
+      "present perfect",
+      "past continuous"
+    ]
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">\"كان + مضارع\" = عادة قديمة أو حدث كان شغال.</div><div class=\"li\">\"كان يقرأ عندما اتصلتُ به\" = <span class=\"en\">He was reading when I called.</span> (المستمر في الماضي هنشرحه في L1-08)</div><div class=\"li\">\"كان يلعب كرة كل جمعة\" = <span class=\"en\">He used to play football every Friday.</span> (عادة قديمة)</div><div class=\"u\">نفس التركيب \"كان يكتب\" بيتحول لإنجليزي مختلف على حسب السياق: عادة (<span class=\"en\">used to</span>) أو حدث شغال (<span class=\"en\">was -ing</span>).</div>",
+    "n": 4,
+    "i": 19,
+    "id": "L1-07-C009",
+    "a": "L1-07-C009",
+    "x": "8e4de31a",
+    "en": "In Arabic, 'كان' plus a present verb can show an old habit or an action in progress. He used to play football every Friday. He was reading when I called. The past continuous is explained in lesson L1-08."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q07",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"كان يلعب كرة القدم كل جمعة\".</div><div class=\"bi-qa\">ترجم: \"كان يلعب كرة القدم كل جمعة\".</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">He was playing football every Friday.</span><span class=\"bi-oa\">كان يلعب كرة القدم كل جمعة</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He played football every Friday once.</span><span class=\"bi-oa\">لعب كرة القدم كل جمعة مرة</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He used to play football every Friday.</span><span class=\"bi-oa\">كان يلعب كرة القدم كل جمعة</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">He had played football every Friday.</span><span class=\"bi-oa\">كان قد لعب كرة القدم كل جمعة</span>"
+    ],
+    "ans": 2,
+    "why": "<span class=\"en\">He used to play football every Friday.</span> \"كل جمعة\" عادة قديمة، فـ <span class=\"en\">used to</span>.",
+    "ex": [
+      "غلط: <span class=\"en\">was playing</span> لحدث لحظي مش عادة.",
+      "غلط: <span class=\"en\">once</span> بتناقض \"كل جمعة\".",
+      "صح.",
+      "غلط: <span class=\"en\">had played</span> بتحتاج حدث تاني لازم نربطه بيه."
+    ],
+    "i": 20,
+    "q0": "ترجم: \"كان يلعب كرة القدم كل جمعة\".",
+    "o0": [
+      "غير مألوف",
+      "once",
+      "used to",
+      "had played"
+    ]
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم: \"كنتُ أقرأ عندما اتصل بي\".",
+    "a": "<span class=\"en\">I was reading when he called me.</span>",
+    "n": 1,
+    "i": 21
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">📄</span> صفحة ٤: من الإنجليزي للعربي (EN to AR)",
+    "n": 1,
+    "i": 22
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">لما بتترجم من الإنجليزي للعربي، الماضي العربي بسيط، فمعظم الأزمنة الماضية بتتحول لماضي عربي، بس خد بالك من حالتين:</div><div class=\"li\"><span class=\"en\">I have lost my keys.</span> = \"ضاعت مني مفاتيحي\" أو \"فقدتُ مفاتيحي\" (ماضي عربي).</div><div class=\"li\"><span class=\"en\">By the time I arrived, the film had started.</span> = \"عندما وصلتُ كان الفيلم قد بدأ.\" (نستعمل \"كان قد\" لما نحتاج نوضح الترتيب).</div><div class=\"li\"><span class=\"en\">Have you ever eaten koshari?</span> = \"هل أكلتَ الكشري من قبل؟\"</div>",
+    "n": 4,
+    "i": 23,
+    "id": "L1-07-C010",
+    "a": "L1-07-C010",
+    "x": "680e3af4",
+    "en": "When you translate from English to Arabic, most past tenses become the Arabic past. I have lost my keys. By the time I arrived, the film had started. Have you ever eaten koshari?"
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">الحالة المهمة: present perfect + since/for بتتحول لمضارع عربي!</div><div class=\"li\"><span class=\"en\">I have known him for ten years.</span> = \"أعرفه منذ عشر سنوات.\" (مش \"عرفتُه\")</div><div class=\"li\"><span class=\"en\">She has worked here since 2019.</span> = \"تعمل هنا منذ ٢٠١٩.\"</div><div class=\"li\"><span class=\"en\">They have lived here for a long time.</span> = \"يعيشون هنا منذ زمن طويل.\"</div><div class=\"u\">السبب: الحدث لسه مستمر لحد دلوقتي، والعربي يعبّر عن ده بالمضارع.</div>",
+    "n": 5,
+    "i": 24,
+    "id": "L1-07-C011",
+    "a": "L1-07-C011",
+    "x": "bc0e5318",
+    "en": "Important: the present perfect with since or for becomes an Arabic present verb. I have known him for ten years. She has worked here since 2019. They have lived here for a long time. The action is still going now."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q08",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: <span class=\"en\">I have worked in this company since 2018.</span></div><div class=\"bi-qa\">ترجم: <span class=\"en\">I have worked in this company since 2018.</span></div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I worked in this company since 2018.</span><span class=\"bi-oa\">عملتُ في هذه الشركة منذ ٢٠١٨.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I was working in this company since 2018.</span><span class=\"bi-oa\">كنتُ أعمل في هذه الشركة منذ ٢٠١٨.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I will work in this company since 2018.</span><span class=\"bi-oa\">سأعمل في هذه الشركة منذ ٢٠١٨.</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I work in this company since 2018.</span><span class=\"bi-oa\">أعمل في هذه الشركة منذ ٢٠١٨.</span>"
+    ],
+    "ans": 3,
+    "why": "\"أعمل في هذه الشركة منذ ٢٠١٨.\" مستمر لحد دلوقتي، فمضارع عربي.",
+    "ex": [
+      "غلط: الماضي \"عملتُ\" بيوحي إن الشغل خلص.",
+      "غلط: \"كنتُ أعمل\" بتقول إنه ماضٍ منتهي.",
+      "غلط: المستقبل ملوش علاقة.",
+      "صح."
+    ],
+    "i": 25,
+    "q0": "ترجم: <span class=\"en\">I have worked in this company since 2018.</span>",
+    "o0": [
+      "ماضي",
+      "كان + مضارع",
+      "مستقبل",
+      "مضارع"
+    ]
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم لعربي: <span class=\"en\">I have lived here for two years.</span>",
+    "a": "\"أعيش هنا منذ سنتين.\" (مضارع عربي)",
+    "n": 1,
+    "i": 26
+  },
+  {
+    "t": "write",
+    "q": "ترجم لعربي: <span class=\"en\">When she arrived, we had already eaten.</span>",
+    "key": "L1-07:w1",
+    "a": "<div class=\"u\">\"عندما وصلت كنا قد أكلنا بالفعل.\"</div><div class=\"u\">ملحوظات: <span class=\"en\">had already eaten</span> = \"كنا قد أكلنا بالفعل\". الماضي التام هنا بيوضح إن الأكل حصل قبل وصولها.</div>",
+    "n": 1,
+    "i": 27,
+    "h": ""
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">📄</span> صفحة ٥: نص تطبيقي (applied passage)",
+    "n": 1,
+    "i": 28
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">نص عربي قصير، نترجمه خطوة خطوة.</div><div class=\"u\">\"وصل أحمد إلى القاهرة منذ ثلاث سنوات. يعمل في شركة كبيرة منذ عامين. لم يزر الأقصر بعد.\"</div><div class=\"u\">الترجمة: <span class=\"en\">Ahmed arrived in Cairo three years ago. He has worked for a big company for two years. He hasn't visited Luxor yet.</span></div><div class=\"li\">\"وصل ... منذ ثلاث سنوات\" حدث انتهى: <span class=\"en\">arrived ... ago</span>.</div><div class=\"li\">\"يعمل ... منذ عامين\" لسه شغال: <span class=\"en\">has worked ... for</span>.</div><div class=\"li\">\"لم يزر ... بعد\" = <span class=\"en\">hasn't visited ... yet</span>.</div>",
+    "n": 6,
+    "i": 29,
+    "id": "L1-07-C012",
+    "a": "L1-07-C012",
+    "x": "c65d11f0",
+    "en": "A short practice text. Ahmed arrived in Cairo three years ago. He has worked for a big company for two years. He hasn't visited Luxor yet. Each sentence uses a different tense for a good reason."
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">الأسئلة والنفي في الأزمنة دي.</div><div class=\"li\">past simple: <span class=\"en\">Did you finish?</span> / <span class=\"en\">I didn't finish.</span></div><div class=\"li\">present perfect: <span class=\"en\">Have you finished?</span> / <span class=\"en\">I haven't finished.</span></div><div class=\"li\">past perfect: <span class=\"en\">Had he left?</span> / <span class=\"en\">He hadn't left.</span></div><div class=\"u\">المساعد (<span class=\"en\">did / have / had</span>) هو اللي بيتقدم في السؤال، والفعل الرئيسي بيفضل بدون تغيير بعد <span class=\"en\">did</span>.</div>",
+    "n": 5,
+    "i": 30,
+    "id": "L1-07-C013",
+    "a": "L1-07-C013",
+    "x": "78e1dd8b",
+    "en": "Questions and negatives: the helper word comes first. Did you finish? I didn't finish. Have you finished? I haven't finished. Had he left? He hadn't left."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q09",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"هل انتهيتَ من الواجب؟\"</div><div class=\"bi-qa\">ترجم: \"هل انتهيتَ من الواجب؟\"</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">Did you finished the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Have you finish the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Have you finished the homework?</span><span class=\"bi-oa\">هل انتهيتَ من الواجب؟</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">You have finished the homework?</span><span class=\"bi-oa\">أنتَ انتهيتَ من الواجب؟</span>"
+    ],
+    "ans": 2,
+    "why": "<span class=\"en\">Have you finished the homework?</span> السؤال بقلب <span class=\"en\">have</span> قبل الفاعل. (<span class=\"en\">Did you finish...?</span> برضه صحيحة.)",
+    "ex": [
+      "غلط: بعد <span class=\"en\">did</span> لازم <span class=\"en\">finish</span>.",
+      "غلط: بعد <span class=\"en\">have</span> لازم التصريف الثالث <span class=\"en\">finished</span>.",
+      "صح.",
+      "غلط: ده مش شكل سؤال رسمي."
+    ],
+    "i": 31,
+    "q0": "ترجم: \"هل انتهيتَ من الواجب؟\"",
+    "o0": [
+      "did + finished",
+      "have + finish",
+      "present perfect",
+      "من غير قلب"
+    ]
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">🩺</span> صفحة ٦: عيادة الأخطاء (error clinic)",
+    "n": 1,
+    "i": 32
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">أخطاء الطلبة المصريين في الماضي، وعلاجها.</div><div class=\"li\">١) <span class=\"en\">I have seen him yesterday.</span> علاجها: وقت محدد = past simple.</div><div class=\"li\">٢) <span class=\"en\">I live here since two years.</span> علاجها: <span class=\"en\">I have lived here for two years.</span></div><div class=\"li\">٣) <span class=\"en\">He didn't went.</span> علاجها: بعد <span class=\"en\">didn't</span> الفعل أصلي: <span class=\"en\">didn't go</span>.</div><div class=\"li\">٤) <span class=\"en\">He has gone to London before.</span> علاجها: لو رجع <span class=\"en\">has been to</span>.</div><div class=\"li\">٥) <span class=\"en\">I have met him two days ago.</span> علاجها: <span class=\"en\">I met him two days ago.</span> (ago = past simple).</div>",
+    "n": 6,
+    "i": 33,
+    "id": "L1-07-C014",
+    "a": "L1-07-C014",
+    "x": "fbf67ad7",
+    "en": "Common mistakes with the past, and how to fix them. Do not use the present perfect with yesterday. Say for two years, not since two years. After didn't, use the base verb. Do not use ago with the present perfect."
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q10",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which sentence is correct?</div><div class=\"bi-qa\">أي جملة صحيحة؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I am here since morning.</span><span class=\"bi-oa\">أنا هنا منذ الصباح</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I have been here since morning.</span><span class=\"bi-oa\">أنا هنا منذ الصباح</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I was here since morning.</span><span class=\"bi-oa\">كنتُ هنا منذ الصباح</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I have been here for morning.</span><span class=\"bi-oa\">أنا هنا لمدة الصباح</span>"
+    ],
+    "ans": 1,
+    "why": "<span class=\"en\">I have been here since morning.</span> <span class=\"en\">since</span> + نقطة زمن + present perfect.",
+    "ex": [
+      "غلط: لازم present perfect.",
+      "صح.",
+      "غلط: <span class=\"en\">was</span> بتخلي الإقامة منتهية.",
+      "غلط: <span class=\"en\">for</span> بتيجي مع مدة مش نقطة زمن."
+    ],
+    "i": 34,
+    "q0": "أي جملة صحيحة؟",
+    "o0": [
+      "am + since",
+      "present perfect + since",
+      "past + since",
+      "for + نقطة زمن"
+    ]
+  },
+  {
+    "t": "mc",
+    "h": "",
+    "qid": "L1-07-Q11",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: \"سبق أن قابلتُه\".</div><div class=\"bi-qa\">ترجم: \"سبق أن قابلتُه\".</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">I met him since.</span><span class=\"bi-oa\">قابلتُه منذ ذلك الوقت</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I have met him before.</span><span class=\"bi-oa\">سبق أن قابلتُه</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I had met him tomorrow.</span><span class=\"bi-oa\">كنتُ قد قابلتُه غداً</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">I meet him before.</span><span class=\"bi-oa\">أقابله قبل ذلك</span>"
+    ],
+    "ans": 1,
+    "why": "<span class=\"en\">I have met him before.</span> \"سبق أن\" = خبرة سابقة.",
+    "ex": [
+      "غلط: <span class=\"en\">since</span> مش \"سبق أن\".",
+      "صح.",
+      "غلط: <span class=\"en\">tomorrow</span> مستقبل.",
+      "غلط: <span class=\"en\">meet</span> حاضر."
+    ],
+    "i": 35,
+    "q0": "ترجم: \"سبق أن قابلتُه\".",
+    "o0": [
+      "since",
+      "present perfect + before",
+      "tomorrow",
+      "حاضر"
+    ]
+  },
+  {
+    "t": "write",
+    "q": "ترجم لإنجليزي: \"يعيش في القاهرة منذ عشر سنوات. انتقل إليها بعد أن تخرج من الجامعة.\"",
+    "key": "L1-07:w2",
+    "a": "<div class=\"u\"><span class=\"en\">He has lived in Cairo for ten years. He moved there after he graduated from university.</span></div><div class=\"u\">ملحوظات: \"يعيش ... منذ + مدة\" = <span class=\"en\">has lived ... for</span>. \"انتقل\" = past simple لأنه حدث منتهي. \"بعد أن تخرج\" = <span class=\"en\">after he graduated</span> (ممكن <span class=\"en\">had graduated</span> لكن غير ضروري).</div>",
+    "n": 1,
+    "i": 36,
+    "h": ""
+  },
+  {
+    "t": "write",
+    "q": "ترجم لعربي: <span class=\"en\">The meeting had started when we arrived.</span>",
+    "key": "L1-07:w3",
+    "a": "<div class=\"u\">\"كان الاجتماع قد بدأ عندما وصلنا.\"</div><div class=\"u\">ملحوظات: <span class=\"en\">had started</span> = \"كان قد بدأ\".</div>",
+    "n": 1,
+    "i": 37,
+    "h": ""
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">ملخص الدرس: لما تلاقي ماضي عربي، اسأل:</div><div class=\"li\">فيه وقت محدد (أمس، ٢٠١٥، منذ ساعة)؟ يبقى <span class=\"en\">past simple</span>.</div><div class=\"li\">فيه علاقة بالحاضر (قد، لقد، بعد، سبق أن، للتو)؟ يبقى <span class=\"en\">present perfect</span>.</div><div class=\"li\">فيه حدثين والأول سابق؟ يبقى <span class=\"en\">past perfect</span>.</div><div class=\"li\">فيه <span class=\"en\">كان + مضارع</span>؟ يبقى <span class=\"en\">was -ing</span> أو <span class=\"en\">used to</span>.</div><div class=\"li\">ومنذ + نقطة زمن/مدة لسه شغالة؟ يبقى <span class=\"en\">have + 3rd</span> بالإنجليزي ومضارع بالعربي.</div>",
+    "n": 6,
+    "i": 38,
+    "id": "L1-07-C015",
+    "a": "L1-07-C015",
+    "x": "7d1917a2",
+    "en": "Summary: look at the Arabic past and ask questions. A known time means past simple. A link to now means present perfect. Two past actions means past perfect. Since or for with an ongoing action means have plus past participle."
+  },
+  {
+    "t": "end",
+    "h": "",
+    "teaser": "<span class=\"em\">⏳</span> الدرس الجاي (L1-08) بقية الأزمنة: المضارع، المستمر، والمستقبل.",
+    "extra": "",
+    "i": 39
+  }
 ]

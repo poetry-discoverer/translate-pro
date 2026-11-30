@@ -1,0 +1,475 @@
+[
+  {
+    "t": "learn",
+    "h": "<div class=\"lead\">النهاردة هتتعلم تقرا وتترجم الاختصارات اللي بتقابلها في أي نص حقيقي.</div><div class=\"u\">الإنجليزية مليانة اختصارات. لو ما فهمتهاش هتترجم غلط أو تسيب فراغ. والعربي بيستخدم اختصارات كمان.</div>",
+    "n": 2,
+    "a": "L1-31-C001",
+    "x": "62da8ba5",
+    "en": "Today: how to read and translate short forms like UN, ASAP, e.g. and VAT.",
+    "i": 0
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">🔤</span> أنواع الاختصارات (<span class=\"en\">types</span>)",
+    "n": 1,
+    "i": 1
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"li\"><span class=\"en\">Abbreviation</span> (اختصار): شكل قصير لكلمة: <span class=\"en\">Dr.</span> <span class=\"en\">etc.</span> <span class=\"en\">Ltd.</span></div><div class=\"li\"><span class=\"en\">Initialism</span> (حروف أولى بتتقرا حرف حرف): <span class=\"en\">UN</span> <span class=\"en\">CEO</span> <span class=\"en\">PDF</span></div><div class=\"li\"><span class=\"en\">Acronym</span> (حروف أولى بتتقرا ككلمة): <span class=\"en\">NASA</span> <span class=\"en\">UNESCO</span> <span class=\"en\">NATO</span></div><div class=\"u\">التفرقة مش لازمة دايماً، لكن بتفيد: الـ acronym غالباً بيبقى ليه اسم عربي مشهور (ناسا، اليونسكو).</div>",
+    "n": 4,
+    "a": "L1-31-C002",
+    "x": "9ba99c34",
+    "en": "Abbreviation, initialism, acronym.",
+    "i": 2
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">القاعدة الأولى: افهم المقصود قبل ما تنقل. مثال <span class=\"en\">WHO</span> ← <span class=\"en\">World Health Organization</span> ← منظمة الصحة العالمية. <span class=\"en\">UN</span> ← الأمم المتحدة.</div><div class=\"u\">لو كتبت <span class=\"en\">WHO</span> بالحروف في نص عربي بدون شرح، القارئ ممكن يفتكرها كلمة who (مين).</div>",
+    "n": 2,
+    "a": "L1-31-C003",
+    "x": "7928ad79",
+    "en": "Rule 1: expand it in your head first.",
+    "i": 3
+  },
+  {
+    "qid": "L1-31-Q01",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">What does 'WHO' stand for in a health report?</div><div class=\"bi-qa\">WHO في تقرير صحي معناها إيه؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">World Health Organization</span><span class=\"bi-oa\">منظمة الصحة العالمية</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Who is who</span><span class=\"bi-oa\">مين هو مين</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">World Hospital Order</span><span class=\"bi-oa\">نظام المستشفيات العالمي</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Women's Health Office</span><span class=\"bi-oa\">مكتب صحة المرأة</span>"
+    ],
+    "ans": 0,
+    "why": "في سياق صحي دولي، WHO هي منظمة الصحة العالمية.",
+    "ex": [
+      "صح. في سياق صحي دولي، WHO هي منظمة الصحة العالمية.",
+      "مش ده. ده مش اختصار.",
+      "مش ده. مش حقيقي.",
+      "مش ده. مش المقصود."
+    ],
+    "i": 4
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">💼</span> الاختصارات الشائعة في الشغل (<span class=\"en\">work abbreviations</span>)",
+    "n": 1,
+    "i": 5
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"li\"><span class=\"en\">ASAP</span> = as soon as possible ← في أقرب وقت ممكن.</div><div class=\"li\"><span class=\"en\">FYI</span> = for your information ← للعلم.</div><div class=\"li\"><span class=\"en\">CEO</span> ← الرئيس التنفيذي.  <span class=\"en\">HR</span> ← الموارد البشرية.</div><div class=\"li\"><span class=\"en\">VAT</span> ← ضريبة القيمة المضافة.</div><div class=\"li\"><span class=\"en\">Re:</span> ← بخصوص.  <span class=\"en\">cc</span> ← نسخة إلى.  <span class=\"en\">PS</span> ← ملاحظة إضافية.</div>",
+    "n": 5,
+    "a": "L1-31-C004",
+    "x": "c8fe367c",
+    "en": "Common work abbreviations.",
+    "i": 6
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\"><span class=\"en\">e.g.</span> (for example) ← مثلاً: <span class=\"en\">Fruits, e.g. apples and oranges.</span> ← فواكه، مثل التفاح والبرتقال.</div><div class=\"u\"><span class=\"en\">i.e.</span> (that is) ← أي: <span class=\"en\">The deadline is Sunday, i.e. in three days.</span> ← الموعد النهائي يوم الأحد، أي بعد ثلاثة أيام.</div><div class=\"u\">الخلط بينهم شائع. e.g. = أمثلة، i.e. = توضيح بنفس المعنى.</div>",
+    "n": 3,
+    "a": "L1-31-C005",
+    "x": "265818c9",
+    "en": "Latin abbreviations: e.g. and i.e.",
+    "i": 7
+  },
+  {
+    "qid": "L1-31-Q02",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which one introduces an example?</div><div class=\"bi-qa\">أنهي بتقدم مثال؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">e.g.</span><span class=\"bi-oa\">مثلاً</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">i.e.</span><span class=\"bi-oa\">أي</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">etc.</span><span class=\"bi-oa\">وهكذا</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">vs.</span><span class=\"bi-oa\">مقابل</span>"
+    ],
+    "ans": 0,
+    "why": "e.g. للأمثلة، و i.e. للتوضيح، و etc. تعني وهكذا.",
+    "ex": [
+      "صح. e.g. للأمثلة، و i.e. للتوضيح، و etc. تعني وهكذا.",
+      "مش ده. دي بتوضح بإعادة صياغة.",
+      "مش ده. دي معناها وهكذا.",
+      "مش ده. دي معناها مقابل."
+    ],
+    "i": 8
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم: <span class=\"en\">ASAP</span> و<span class=\"en\">FYI</span>",
+    "a": "ASAP: في أقرب وقت ممكن. FYI: للعلم.",
+    "i": 9
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">⚠️</span> نفس الاختصار، معاني مختلفة (<span class=\"en\">same short form, different meaning</span>)",
+    "n": 1,
+    "i": 10
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">بعض الاختصارات ليها أكتر من معنى:</div><div class=\"li\"><span class=\"en\">St.</span> = <span class=\"en\">Street</span> (شارع) أو <span class=\"en\">Saint</span> (القديس).</div><div class=\"li\"><span class=\"en\">Dr.</span> = <span class=\"en\">Doctor</span> (دكتور) أو أحياناً <span class=\"en\">Drive</span> في العناوين.</div><div class=\"li\"><span class=\"en\">AC</span> = <span class=\"en\">air conditioning</span> (تكييف) أو <span class=\"en\">alternating current</span> (تيار متردد).</div><div class=\"li\"><span class=\"en\">MS</span> = <span class=\"en\">multiple sclerosis</span> (التصلب المتعدد) في الطب، أو <span class=\"en\">Microsoft</span> في التقنية.</div><div class=\"u\">السياق بيحدد، ولو مش واضح اسأل أو ابحث.</div>",
+    "n": 6,
+    "a": "L1-31-C006",
+    "x": "8f5d87e6",
+    "en": "Context decides.",
+    "i": 11
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\"><span class=\"en\">Please turn on the AC.</span> ← من فضلك شغّل التكييف.</div><div class=\"u\"><span class=\"en\">The device runs on AC power.</span> ← الجهاز يعمل بالتيار المتردد.</div><div class=\"u\">نفس الحرفين، معنيين مختلفين تماماً.</div>",
+    "n": 3,
+    "a": "L1-31-C007",
+    "x": "1bf7d6e2",
+    "en": "Example: AC.",
+    "i": 12
+  },
+  {
+    "qid": "L1-31-Q03",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">In 'Turn off the AC, it's cold', AC means...</div><div class=\"bi-qa\">AC هنا معناها...</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">alternating current</span><span class=\"bi-oa\">تيار متردد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">air conditioning</span><span class=\"bi-oa\">تكييف</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">accounting</span><span class=\"bi-oa\">محاسبة</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">Alexandria City</span><span class=\"bi-oa\">مدينة الإسكندرية</span>"
+    ],
+    "ans": 1,
+    "why": "الجملة عن برودة الجو، يعني تكييف.",
+    "ex": [
+      "مش ده. مفيش سياق كهرباء.",
+      "صح. الجملة عن برودة الجو، يعني تكييف.",
+      "مش ده. مش المقصود.",
+      "مش ده. غير منطقي."
+    ],
+    "i": 13
+  },
+  {
+    "qid": "L1-31-Q04",
+    "t": "tf",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: every abbreviation has only one meaning.</div><div class=\"bi-qa\">صح ولا غلط: كل اختصار ليه معنى واحد بس.</div>",
+    "ans": false,
+    "why": "كتير من الاختصارات ليها معاني (مثل AC و St. و MS)، والسياق بيحدد.",
+    "ex": [
+      "الجملة غلط. كتير من الاختصارات ليها معاني (مثل AC و St. و MS)، والسياق بيحدد.",
+      "صح، الجملة غلط. كتير من الاختصارات ليها معاني (مثل AC و St. و MS)، والسياق بيحدد."
+    ],
+    "q0": "صح ولا غلط: كل اختصار ليه معنى واحد بس.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ],
+    "i": 14
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">🛠️</span> إزاي تترجم الاختصار (<span class=\"en\">how to translate</span>)",
+    "n": 1,
+    "i": 15
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">أربع طرق:</div><div class=\"li\">استخدم الاسم العربي المعروف: <span class=\"en\">UNESCO</span> ← اليونسكو.</div><div class=\"li\">اكتب الاسم الكامل بالعربي، وبين قوسين الاختصار في أول مرة: منظمة الصحة العالمية (WHO).</div><div class=\"li\">اشرح بالعربي لو الاختصار مش معروف لقارئك.</div><div class=\"li\">بقّي الاختصار كما هو لو هو الشائع في المجال (PDF، ID، GDP أحياناً).</div>",
+    "n": 5,
+    "a": "L1-31-C008",
+    "x": "e3038eb3",
+    "en": "Four strategies.",
+    "i": 16
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">في أول مرة: <span class=\"en\">the United Nations (UN)</span> ← الأمم المتحدة (UN). بعد كده تكفي: الأمم المتحدة، أو UN لو النص تقني.</div><div class=\"u\">اتبع نفس القرار في كل النص. (التناسق مهم، وفي <span class=\"en\">L1-29</span> شفنا إن عدم الثبات خطأ).</div>",
+    "n": 2,
+    "a": "L1-31-C009",
+    "x": "1a703c89",
+    "en": "First use and later use.",
+    "i": 17
+  },
+  {
+    "qid": "L1-31-Q05",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Best way to translate 'the WHO' for the first time in an Arabic news text?</div><div class=\"bi-qa\">أحسن طريقة لترجمة the WHO أول مرة في خبر عربي؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">he</span><span class=\"bi-oa\">هو</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">WHO only</span><span class=\"bi-oa\">WHO فقط</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">World Health Organization</span><span class=\"bi-oa\">منظمة الصحة العالمية</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">not translated</span><span class=\"bi-oa\">ما اترجمش</span>"
+    ],
+    "ans": 2,
+    "why": "نستخدم الاسم العربي المعروف، وممكن نضيف الاختصار بين قوسين.",
+    "ex": [
+      "مش ده. مش المقصود.",
+      "مش ده. القارئ ممكن مايعرفش.",
+      "صح. نستخدم الاسم العربي المعروف، وممكن نضيف الاختصار بين قوسين.",
+      "مش ده. لازم تترجم."
+    ],
+    "i": 18
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">🕌</span> اختصارات عربية في النصوص (<span class=\"en\">Arabic abbreviations</span>)",
+    "n": 1,
+    "i": 19
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">اختصارات عربية شائعة في النصوص:</div><div class=\"li\"><span class=\"en\">م</span> ← ميلادي (<span class=\"en\">AD / CE</span>)، <span class=\"en\">هـ</span> ← هجري (<span class=\"en\">AH</span>).</div><div class=\"li\"><span class=\"en\">ص.ب</span> ← صندوق بريد (<span class=\"en\">P.O. Box</span>).</div><div class=\"li\"><span class=\"en\">د.</span> ← دكتور (<span class=\"en\">Dr.</span>)،  <span class=\"en\">م.</span> ← مهندس (<span class=\"en\">Eng.</span>).</div><div class=\"li\"><span class=\"en\">ج.م.ع</span> ← جمهورية مصر العربية (<span class=\"en\">Arab Republic of Egypt</span>).</div><div class=\"u\">حذر: م ممكن تبقى ميلادي أو مهندس أو متر، السياق يحدد.</div>",
+    "n": 6,
+    "a": "L1-31-C010",
+    "x": "550fc87c",
+    "en": "Arabic abbreviations.",
+    "i": 20
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\"><span class=\"en\">عام ١٤٤٥ هـ</span> ← <span class=\"en\">the year 1445 AH</span>. وما تحوّلش السنة للميلادي بحساب في دماغك. لو لازم تحول، استخدم أداة تحويل موثوقة، وقول في الترجمة إنها مقابل تقريبي لو التاريخ مش مؤكد.</div><div class=\"u\"><span class=\"en\">١٩٥٢ م</span> ← <span class=\"en\">1952</span> (أو <span class=\"en\">1952 CE</span> في النصوص التاريخية).</div>",
+    "n": 2,
+    "a": "L1-31-C011",
+    "x": "f08d2ee1",
+    "en": "Dates with Hijri and Gregorian.",
+    "i": 21
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "إيه معنى <span class=\"en\">ص.ب</span> بالإنجليزي؟",
+    "a": "P.O. Box",
+    "i": 22
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">اختصارات في الأوراق والشركات:</div><div class=\"li\"><span class=\"en\">Ltd.</span> ← شركة محدودة المسؤولية (حسب الصيغة القانونية في البلد).</div><div class=\"li\"><span class=\"en\">Inc.</span> ← شركة مساهمة (في أمريكا).</div><div class=\"li\"><span class=\"en\">No.</span> ← رقم.  <span class=\"en\">approx.</span> ← تقريباً.  <span class=\"en\">a.m. / p.m.</span> ← صباحاً / مساءً.</div><div class=\"li\"><span class=\"en\">vs.</span> ← مقابل.  <span class=\"en\">etc.</span> ← وهكذا.</div><div class=\"u\">الأشكال القانونية للشركات مش بتتطابق بين البلاد: Ltd. وInc. مقابلها العربي تقريبي. أبقِ الاسم الأصلي، أو اسأل الجهة. (الأوراق القانونية في <span class=\"en\">L1-24</span>).</div>",
+    "n": 6,
+    "a": "L1-31-C012",
+    "x": "471af824",
+    "en": "Business form abbreviations.",
+    "i": 23
+  },
+  {
+    "qid": "L1-31-Q06",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">What does 'approx.' mean?</div><div class=\"bi-qa\">معنى approx. إيه؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">exactly</span><span class=\"bi-oa\">بالضبط</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">approximately</span><span class=\"bi-oa\">تقريباً</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">approved</span><span class=\"bi-oa\">معتمد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">application</span><span class=\"bi-oa\">طلب</span>"
+    ],
+    "ans": 1,
+    "why": "approx. اختصار approximately أي تقريباً.",
+    "ex": [
+      "مش ده. العكس.",
+      "صح. approx. اختصار approximately أي تقريباً.",
+      "مش ده. approved مش approx.",
+      "مش ده. application = app. أو طلب."
+    ],
+    "i": 24
+  },
+  {
+    "qid": "L1-31-Q07",
+    "t": "tf",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'NASA' is an acronym, read as a word.</div><div class=\"bi-qa\">صح ولا غلط: NASA acronym وبتتقرا ككلمة.</div>",
+    "ans": true,
+    "why": "بتتقرا ناسا ككلمة، ولها اسم عربي مشهور.",
+    "ex": [
+      "صح. بتتقرا ناسا ككلمة، ولها اسم عربي مشهور.",
+      "الجملة صح. بتتقرا ناسا ككلمة، ولها اسم عربي مشهور."
+    ],
+    "q0": "صح ولا غلط: NASA acronym وبتتقرا ككلمة.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ],
+    "i": 25
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "إيه الفرق بين e.g. و i.e.؟",
+    "a": "e.g. بتقدم مثال (مثلاً). i.e. بتوضح بنفس المعنى (أي).",
+    "i": 26
+  },
+  {
+    "t": "section",
+    "h": "<span class=\"em\">🧪</span> تطبيق على نص حقيقي",
+    "n": 1,
+    "i": 27
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">النص: <span class=\"en\">The CEO will meet the UN delegation at 3 p.m. ASAP, please send the report to HR, cc the finance team.</span></div><div class=\"u\">ترجمة: سيلتقي الرئيس التنفيذي بوفد الأمم المتحدة في الثالثة عصراً. في أقرب وقت ممكن، يرجى إرسال التقرير إلى إدارة الموارد البشرية مع نسخة لفريق المالية.</div><div class=\"u\">ملحوظة: <span class=\"en\">3 p.m.</span> ← الثالثة عصراً (أو ٣ م لو التنسيق بيطلب، وانتبه: م ممكن تكون مساءً). <span class=\"en\">cc</span> هنا ← نسخة إلى.</div>",
+    "n": 3,
+    "a": "L1-31-C013",
+    "x": "19d3a640",
+    "en": "Applied passage EN>AR.",
+    "i": 28
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">النص: <span class=\"en\">يرجى إرسال الطلب إلى ص.ب ١٢٣ القاهرة قبل ١ رجب ١٤٤٥ هـ.</span></div><div class=\"u\">ترجمة: <span class=\"en\">Please send the application to P.O. Box 123, Cairo, before 1 Rajab 1445 AH.</span></div><div class=\"u\"><span class=\"en\">رجب</span> اسم شهر هجري ما بيترجمش لـ شهر ميلادي. نكتبه <span class=\"en\">Rajab</span>، ونوضح <span class=\"en\">AH</span>.</div>",
+    "n": 3,
+    "a": "L1-31-C014",
+    "x": "f2f842af",
+    "en": "Applied passage AR>EN.",
+    "i": 29
+  },
+  {
+    "qid": "L1-31-Q08",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">Which translation keeps the Hijri date correct?</div><div class=\"bi-qa\">أنهي ترجمة بتحافظ على التاريخ الهجري صح؟</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">before 1 July 1445</span><span class=\"bi-oa\">قبل ١ يوليو ١٤٤٥</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">before 1 Rajab 1445 AH</span><span class=\"bi-oa\">قبل ١ رجب ١٤٤٥ هـ</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">before 1 Rajab 1445 AD</span><span class=\"bi-oa\">قبل ١ رجب ١٤٤٥ م</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">before 1445</span><span class=\"bi-oa\">قبل ١٤٤٥</span>"
+    ],
+    "ans": 1,
+    "why": "الأسماء الهجرية بتتنقل كما هي مع AH ما لم نحوّل بأداة موثوقة.",
+    "ex": [
+      "مش ده. اتحول شهر هجري لميلادي بشكل غلط.",
+      "صح. الأسماء الهجرية بتتنقل كما هي مع AH ما لم نحوّل بأداة موثوقة.",
+      "مش ده. AD معناها ميلادي، غلط.",
+      "مش ده. ضاع الشهر واليوم."
+    ],
+    "i": 30,
+    "o0": [
+      "قبل ١ يوليو ١٤٤٥",
+      "قبل ١ رجب ١٤٤٥ هـ",
+      "قبل ١ رجب ١٤٤٥ م",
+      "قبل ١٤٤٥"
+    ]
+  },
+  {
+    "qid": "L1-31-Q09",
+    "t": "tf",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'i.e.' means 'for example'.</div><div class=\"bi-qa\">صح ولا غلط: i.e. معناها مثلاً.</div>",
+    "ans": false,
+    "why": "i.e. معناها أي (that is). مثلاً = e.g.",
+    "ex": [
+      "الجملة غلط. i.e. معناها أي (that is). مثلاً = e.g.",
+      "صح، الجملة غلط. i.e. معناها أي (that is). مثلاً = e.g."
+    ],
+    "q0": "صح ولا غلط: i.e. معناها مثلاً.",
+    "tfo": [
+      "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+    ],
+    "i": 31
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "إيه الاستراتيجيات الأربع لترجمة اختصار؟",
+    "a": "اسم عربي معروف، اسم كامل وبعده الاختصار، شرح، أو إبقاء الاختصار لو شائع في المجال.",
+    "i": 32
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">أخطاء الاختصارات: ١) تقرا WHO ككلمة who. ٢) تخلط e.g. و i.e. ٣) تنقل AC من غير سياق. ٤) تحول تاريخ هجري بالحساب. ٥) تكتب اختصار بشكل مختلف كل مرة.</div>",
+    "n": 1,
+    "a": "L1-31-C015",
+    "x": "3b2b80d4",
+    "en": "Error clinic: abbreviation mistakes.",
+    "i": 33
+  },
+  {
+    "t": "learn",
+    "h": "<div class=\"u\">الأصل: <span class=\"en\">FYI, the VAT invoice is attached, i.e. the final one. Please pay ASAP.</span></div><div class=\"u\">الترجمة: للعلم، مرفق فاتورة ضريبة القيمة المضافة، أي الفاتورة النهائية. يرجى السداد في أقرب وقت ممكن.</div>",
+    "n": 2,
+    "a": "L1-31-C016",
+    "x": "6e74da28",
+    "en": "Worked case: a business email.",
+    "i": 34
+  },
+  {
+    "qid": "L1-31-Q10",
+    "t": "mc",
+    "h": "",
+    "q": "<div class=\"bi-qe\" dir=\"ltr\">In the email, 'i.e. the final one' adds...</div><div class=\"bi-qa\">i.e. the final one بتضيف...</div>",
+    "opts": [
+      "<span class=\"bi-oe\" dir=\"ltr\">an example</span><span class=\"bi-oa\">مثال</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">a clarification</span><span class=\"bi-oa\">توضيح</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">a time</span><span class=\"bi-oa\">موعد</span>",
+      "<span class=\"bi-oe\" dir=\"ltr\">a price</span><span class=\"bi-oa\">سعر</span>"
+    ],
+    "ans": 1,
+    "why": "i.e. تعني أي، وبتوضح الجملة اللي قبلها.",
+    "ex": [
+      "مش ده. ده e.g.",
+      "صح. i.e. تعني أي، وبتوضح الجملة اللي قبلها.",
+      "مش ده. مفيش موعد.",
+      "مش ده. مفيش سعر."
+    ],
+    "i": 35
+  },
+  {
+    "t": "recall",
+    "h": "",
+    "q": "ترجم: <span class=\"en\">VAT</span> و<span class=\"en\">HR</span>",
+    "a": "VAT: ضريبة القيمة المضافة. HR: الموارد البشرية.",
+    "i": 36
+  },
+  {
+    "t": "write",
+    "q": "اشرح كيف تترجم الاختصار <span class=\"en\">WHO</span> مرة أولى ثم الباقي في تقرير عربي (٣ جمل)",
+    "key": "L1-31:1",
+    "a": "<div class=\"u\">أول مرة: منظمة الصحة العالمية (WHO). بعد كده: المنظمة أو منظمة الصحة العالمية.</div><div class=\"u\">أتأكد من المقصود بالسياق (صحة دولية). وأحافظ على نفس الشكل في كل النص.</div>",
+    "h": "",
+    "i": 37
+  },
+  {
+    "t": "write",
+    "q": "ترجم الجملة وفسّر الاختصارات: <span class=\"en\">Send the invoice to the HR dept., e.g. by email, ASAP.</span> (٣-٤ جمل)",
+    "key": "L1-31:2",
+    "a": "<div class=\"u\">أرسل الفاتورة إلى قسم الموارد البشرية، مثلاً عبر البريد الإلكتروني، في أقرب وقت ممكن.</div><div class=\"u\">HR = Human Resources، dept. = department، e.g. = مثلاً، ASAP = في أقرب وقت ممكن.</div>",
+    "h": "",
+    "i": 38
+  },
+  {
+    "t": "end",
+    "h": "",
+    "teaser": "<span class=\"em\">⏳</span> الدرس الجاي (<span class=\"en\">L1-32</span>): أخلاقيات المهنة والسرية والأسعار.",
+    "extra": "",
+    "terms": [
+      {
+        "t": "abbreviation",
+        "a": "اختصار",
+        "e": "A short form of a word or phrase."
+      },
+      {
+        "t": "acronym",
+        "a": "اختصار ينطق كلمة",
+        "e": "Letters that make a word, like NASA."
+      },
+      {
+        "t": "initialism",
+        "a": "اختصار بالحروف الأولى",
+        "e": "Letters said one by one, like UN."
+      },
+      {
+        "t": "e.g.",
+        "a": "مثلاً",
+        "e": "For example."
+      },
+      {
+        "t": "i.e.",
+        "a": "أي",
+        "e": "That is; in other words."
+      }
+    ],
+    "src": "Chapter on abbreviations in a beginner practical AR<>EN guide (topic only, all examples original and reworded); general reference knowledge for Latin abbreviations (e.g., i.e.) and Hijri date forms. Hijri conversion not taught as mental arithmetic. Reviewer to verify examples.",
+    "i": 39
+  }
+]

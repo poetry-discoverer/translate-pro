@@ -1,0 +1,628 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">في الدرس ده هتتعرف على أنواع أدوات الترجمة، وهتشوف أنهي أداة أنسب لكل مهمة وليه.</div><div class=\"u\">التوصيات مبنية على اختبارات عامة منشورة ووثائق الأدوات، وإحنا ما جربناهاش بنفسنا في الكورس. فاعتبرها نقطة بداية وجرّب على نصوصك العامة.</div>",
+  "n": 2,
+  "i": 0,
+  "a": "AI-02-C001",
+  "x": "d325b683",
+  "en": "You will learn the kinds of translation tools and the best tool for each task. Recommendations come from public tests and tool documents, not from our own testing."
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 1: جرّب الأول: ٣ نواتج، أنهي أحسن؟",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأصل: <span class=\"en\">Please send the invoice by Thursday.</span></div><div class=\"u\">ناتج A (sample, not a live run): \"يرجى إرسال الفاتورة.\"</div><div class=\"u\">ناتج B (sample, not a live run): \"يرجى إرسال الفاتورة بحلول يوم الخميس.\"</div><div class=\"u\">ناتج C (sample, not a live run): \"ابعت الفاتورة يوم الخميس.\"</div><div class=\"u\">شوف: A حذف الموعد، وC غيّر <span class=\"en\">by</span> لـ \"يوم\" وأسلوبه عادي جداً. B هو الأقرب.</div>",
+  "n": 5,
+  "i": 2,
+  "a": "AI-02-C002",
+  "x": "473812e1",
+  "en": "Compare three sample outputs for one sentence. Sample B keeps the deadline."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q01",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which sample keeps the deadline and a polite tone?</div><div class=\"bi-qa\">أنهي مثال بيحافظ على الموعد والأدب؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Sample A keeps the deadline in full</span><span class=\"bi-oa\">ناتج A بيحافظ على الموعد كامل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Sample C keeps the same polite tone</span><span class=\"bi-oa\">ناتج C بيحافظ على نفس الأدب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">All three samples say the same thing</span><span class=\"bi-oa\">الثلاثة بيقولوا نفس الكلام</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Sample B keeps Thursday and stays polite</span><span class=\"bi-oa\">ناتج B بيحافظ على الخميس وأدبه واضح</span>"
+  ],
+  "ans": 3,
+  "why": "ناتج B هو الأقرب للأصل في الموعد والأسلوب.",
+  "ex": [
+   "غلط: A حذف الموعد خالص.",
+   "غلط: C أسلوبه عادي وغيّر معنى by.",
+   "غلط: بينهم اختلافات واضحة في الموعد والأسلوب.",
+   "صح: فيه بحلول يوم الخميس وأسلوب مهذب."
+  ],
+  "i": 3,
+  "q0": "أنهي مثال بيحافظ على الموعد والأدب؟",
+  "o0": [
+   "ناتج A بيحافظ على الموعد كامل",
+   "ناتج C بيحافظ على نفس الأدب",
+   "الثلاثة بيقولوا نفس الكلام",
+   "ناتج B بيحافظ على الخميس وأدبه واضح"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 2: ٣ أنواع أدوات",
+  "n": 1,
+  "i": 4
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">النوع الأول: شات نماذج اللغة (chat LLMs) زي ChatGPT وGemini. تقدر تدّيها الـ brief والمصطلحات وتطلب أسلوب معين.</div><div class=\"u\">النوع التاني: أدوات ترجمة مخصصة (dedicated MT) زي DeepL. أداة ترجمة مخصصة مش شات، وسريعة وبسيطة.</div><div class=\"u\">النوع التالت: أدوات الترجمة بمساعدة الحاسوب (CAT tools) زي Matecat وOmegaT وTrados Studio وmemoQ. بتحفظ ذاكرة ترجمة وقوائم مصطلحات وفحص جودة، وممكن تربط بترجمة آلية.</div>",
+  "n": 3,
+  "i": 5,
+  "a": "AI-02-C003",
+  "x": "c933d168",
+  "en": "Three types: chat LLMs, dedicated MT, and CAT tools."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q02",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which type of tool stores a translation memory and runs quality checks?</div><div class=\"bi-qa\">أنهي نوع أداة بيحفظ ذاكرة ترجمة وبيعمل فحص جودة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">A CAT tool with memory and checks</span><span class=\"bi-oa\">أداة CAT فيها ذاكرة وفحوصات</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A chat LLM used for one sentence</span><span class=\"bi-oa\">شات LLM بيترجم جملة واحدة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A dictionary website for one term</span><span class=\"bi-oa\">موقع قاموس لمصطلح واحد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A spell checker for one language</span><span class=\"bi-oa\">مدقق إملاء للغة واحدة</span>"
+  ],
+  "ans": 0,
+  "why": "أدوات CAT هي اللي بتحفظ ذاكرة ترجمة وبتعمل فحوصات.",
+  "ex": [
+   "صح: ده تخصصها.",
+   "غلط: الشات مش بيحفظ ذاكرة ترجمة لمشروعك.",
+   "غلط: القاموس بيدّي معنى مش ذاكرة.",
+   "غلط: المدقق بيفحص الإملاء بس."
+  ],
+  "i": 6,
+  "q0": "أنهي نوع أداة بيحفظ ذاكرة ترجمة وبيعمل فحص جودة؟",
+  "o0": [
+   "أداة CAT فيها ذاكرة وفحوصات",
+   "شات LLM بيترجم جملة واحدة",
+   "موقع قاموس لمصطلح واحد",
+   "مدقق إملاء للغة واحدة"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">مجاني ومدفوع: أغلب الأدوات فيها خطة مجانية محدودة وخطط مدفوعة، والخطة المدفوعة ممكن تدي نماذج أو مميزات أقوى. ما بنذكرش أسعار هنا لأنها بتتغير.</div><div class=\"u\">المهم: إعدادات البيانات ممكن تختلف بين الخطط. اقرا إعدادات الخصوصية قبل ما تستخدم أي أداة (AI-03).</div>",
+  "n": 2,
+  "i": 7,
+  "a": "AI-02-C004",
+  "x": "9b0b4819",
+  "en": "Free and paid plans differ. Check data settings. No prices here."
+ },
+ {
+  "t": "tf",
+  "qid": "AI-02-Q03",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the free and the paid plan of a tool always treat your data the same way.</div><div class=\"bi-qa\">صح ولا غلط: الخطة المجانية والمدفوعة بيتعاملوا مع بياناتك بنفس الطريقة دايماً.</div>",
+  "ans": false,
+  "why": "غلط، لأن الخطط ممكن تختلف في الإعدادات، فلازم تقرا إعدادات الخطة اللي بتستخدمها.",
+  "n": 1,
+  "i": 8,
+  "ex": [
+   "غلط: غلط، لأن الخطط ممكن تختلف في الإعدادات، فلازم تقرا إعدادات الخطة اللي بتستخدمها.",
+   "صح: غلط، لأن الخطط ممكن تختلف في الإعدادات، فلازم تقرا إعدادات الخطة اللي بتستخدمها."
+  ],
+  "q0": "صح ولا غلط: الخطة المجانية والمدفوعة بيتعاملوا مع بياناتك بنفس الطريقة دايماً.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 3: أحسن أداة لكل مهمة",
+  "n": 1,
+  "i": 9
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ١: مسودة عربي من إنجليزي، لنص عام.</div><div class=\"u\">الأداة: شات LLM. في اختبار Intento بتاريخ ١٥ أكتوبر ٢٠٢٦ (إنجليزي إلى عربي) جاب ChatGPT (GPT-5.5) أقل عدد أخطاء، وبعده Claude، وبعده Gemini 3.1 Pro Preview تالت. وDeepL جه الأول بس في المقاييس الآلية.</div><div class=\"u\">فجرّب ChatGPT الأول، وجرّب Gemini وClaude كمان للمقارنة.</div><div class=\"u\">تنبيه: ده اختبار واحد بتاريخ معين والترتيب بيتغير. وهو مش للهجة المصرية، والخطة المجانية ممكن تكون أضعف من اللي اتقاست.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 5,
+  "i": 10,
+  "a": "AI-02-C005",
+  "x": "ede2a35b",
+  "en": "Task 1: Arabic first draft. In the Intento test of 15 October 2026 (English to Arabic), ChatGPT (GPT-5.5) had the fewest errors, then Claude, then Gemini 3.1 Pro Preview third. Try Gemini and Claude too. Checked 30 November 2026."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q04",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In the Intento test dated 15 October 2026 (English to Arabic), which tool had the fewest errors?</div><div class=\"bi-qa\">في اختبار Intento بتاريخ ١٥ أكتوبر ٢٠٢٦ (إنجليزي إلى عربي)، أنهي أداة جابت أقل أخطاء؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">ChatGPT, then Claude, then Gemini</span><span class=\"bi-oa\">ChatGPT وبعده Claude وبعده Gemini</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">DeepL, on every kind of measure</span><span class=\"bi-oa\">DeepL في كل أنواع المقاييس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Gemini, far ahead of all others</span><span class=\"bi-oa\">Gemini متقدم بفارق كبير عن الكل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No ranking was published in 2026</span><span class=\"bi-oa\">مفيش ترتيب اتنشر في ٢٠٢٦</span>"
+  ],
+  "ans": 0,
+  "why": "ChatGPT جاب أقل أخطاء في الاختبار ده، والترتيب ممكن يتغير.",
+  "ex": [
+   "صح: ده ترتيب الاختبار ده.",
+   "غلط: DeepL جه الأول في المقاييس الآلية بس.",
+   "غلط: Gemini جه تالت في الاختبار ده.",
+   "غلط: الاختبار اتنشر بتاريخ ١٥ أكتوبر ٢٠٢٦."
+  ],
+  "i": 11,
+  "q0": "في اختبار Intento بتاريخ ١٥ أكتوبر ٢٠٢٦ (إنجليزي إلى عربي)، أنهي أداة جابت أقل أخطاء؟",
+  "o0": [
+   "ChatGPT وبعده Claude وبعده Gemini",
+   "DeepL في كل أنواع المقاييس",
+   "Gemini متقدم بفارق كبير عن الكل",
+   "مفيش ترتيب اتنشر في ٢٠٢٦"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٢: مسودة سريعة مع قائمة مصطلحات (glossary).</div><div class=\"u\">الأداة: DeepL. العربي اتضاف لها في يناير ٢٠٢٤ حسب إعلان الشركة، وفيها ميزة قائمة المصطلحات. عدد القوائم بيختلف حسب الخطة، فراجع موقع الأداة.</div><div class=\"u\">ليه: سريعة وبسيطة ومنظمة. تنبيه: في اختبار Intento اللي فات مش هي الأقل أخطاء للعربي.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 4,
+  "i": 12,
+  "a": "AI-02-C006",
+  "x": "74d1a763",
+  "en": "Task 2: fast draft with a glossary. DeepL. The number of glossaries depends on the plan. Checked 30 November 2026."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q05",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is DeepL's strength in this lesson?</div><div class=\"bi-qa\">إيه نقطة قوة DeepL في الدرس؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The best Egyptian dialect output</span><span class=\"bi-oa\">أفضل ناتج للهجة المصرية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Free storage of client contracts</span><span class=\"bi-oa\">تخزين مجاني لعقود العملاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A promise of a translation with no errors</span><span class=\"bi-oa\">وعد بترجمة من غير أخطاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Fast drafts with a glossary feature</span><span class=\"bi-oa\">مسودات سريعة مع قائمة مصطلحات</span>"
+  ],
+  "ans": 3,
+  "why": "نقطة قوتها مسودة سريعة مع قائمة مصطلحات.",
+  "ex": [
+   "غلط: الدرس ما قالش كده.",
+   "غلط: الدرس ما ذكرش تخزين.",
+   "غلط: مفيش أداة بتضمن ده.",
+   "صح: ده اللي اتقال."
+  ],
+  "i": 13,
+  "q0": "إيه نقطة قوة DeepL في الدرس؟",
+  "o0": [
+   "أفضل ناتج للهجة المصرية",
+   "تخزين مجاني لعقود العملاء",
+   "وعد بترجمة من غير أخطاء",
+   "مسودات سريعة مع قائمة مصطلحات"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٣: نص عامية مصرية غير رسمي.</div><div class=\"u\">الأداة: Gemini الأول، وبعده مراجعة بشرية من قارئ مصري.</div><div class=\"u\">الأساس هنا ضعيف: فيه مقياس واحد لترجمة اللهجات العربية، ونتايجه لسه مبدئية، والمصرية من اللهجات اللي اتغطت أحسن نسبياً.</div><div class=\"u\">اطلب العامية صراحة في طلبك وراجع إن الناتج فعلاً مصري.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 5,
+  "i": 14,
+  "a": "AI-02-C007",
+  "x": "cd05457b",
+  "en": "Task 3: Egyptian colloquial. The basis is one benchmark with 5 models, so ask for the dialect and use a native reader. Checked 30 November 2026."
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٤: عربي إلى إنجليزي.</div><div class=\"u\">الأدوات: شات الـ LLMs زي ChatGPT وGemini، وDeepL كرأي تاني.</div><div class=\"u\">ليه: ما لقيناش ترتيب واضح لاتجاه عربي إلى إنجليزي بالتحديد، فمش هندّعي فائز. قارن الأدوات على نصوصك العامة.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 4,
+  "i": 15,
+  "a": "AI-02-C008",
+  "x": "a8ee625b",
+  "en": "Task 4: Arabic to English. No clear winner. Compare on your own public texts."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q06",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">For Arabic to English, what does the lesson say about the best tool?</div><div class=\"bi-qa\">لعربي إلى إنجليزي، الدرس بيقول إيه عن أحسن أداة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">DeepL wins in every comparison</span><span class=\"bi-oa\">DeepL بتكسب في كل مقارنة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No clear winner, so compare on public texts</span><span class=\"bi-oa\">مفيش فائز واضح، فقارن على نصوص عامة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">ChatGPT wins in every comparison</span><span class=\"bi-oa\">ChatGPT بتكسب في كل مقارنة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No tool can help with this direction</span><span class=\"bi-oa\">مفيش أداة تساعد في الاتجاه ده</span>"
+  ],
+  "ans": 1,
+  "why": "الدرس بيقول إن مفيش فائز واضح لعربي إلى إنجليزي.",
+  "ex": [
+   "غلط: الدرس ما قالش كده.",
+   "صح: ده اللي اتقال بصراحة.",
+   "غلط: الدرس ما قالش كده.",
+   "غلط: الأدوات بتساعد، بس محتاجة مراجعة."
+  ],
+  "i": 16,
+  "q0": "لعربي إلى إنجليزي، الدرس بيقول إيه عن أحسن أداة؟",
+  "o0": [
+   "DeepL بتكسب في كل مقارنة",
+   "مفيش فائز واضح، فقارن على نصوص عامة",
+   "ChatGPT بتكسب في كل مقارنة",
+   "مفيش أداة تساعد في الاتجاه ده"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٥: ترجمة ملف مع ذاكرة ترجمة وقوائم مصطلحات وفحص جودة.</div><div class=\"u\">الأدوات المجانية: Matecat (في المتصفح، مجانية) وOmegaT (على الكمبيوتر، مجانية ومفتوحة المصدر).</div><div class=\"u\">تحذير سرية: Matecat أونلاين بتبعت النص للمحرك الآلي الافتراضي حسب الإعداد، فاستخدمها للنصوص العامة بس. OmegaT بتشتغل على جهازك، بس لو وصّلتها بترجمة أونلاين النص بيتبعت برضه (AI-03).</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 4,
+  "i": 17,
+  "a": "AI-02-C009",
+  "x": "74b2efc4",
+  "en": "Task 5: files with memory and checks. Matecat online may send text to its default engine, depending on settings, so use public text only. OmegaT runs locally."
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٦: شغل احترافي مدفوع.</div><div class=\"u\">الأدوات: Trados Studio وmemoQ. Trados نسخة Freelance ليها استرداد خلال ١٤ يوم، ونسخة Professional فيها تجربة ٣٠ يوم. وmemoQ فيها تجربة ٣٠ يوم. ومفيش نسخة مجانية كاملة.</div><div class=\"u\">الوكالات ممكن تطلب واحدة منهم. ما بنذكرش أسعار، والشروط بتتغير، فراجع الموقع الرسمي.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 4,
+  "i": 18,
+  "a": "AI-02-C010",
+  "x": "e1a04f37",
+  "en": "Task 6: paid professional tools. Trados Studio and memoQ, with trial periods that can change."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q07",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which tools are named as free CAT tools in this lesson?</div><div class=\"bi-qa\">أنهي أدوات اتذكرت كأدوات CAT مجانية في الدرس؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Trados Studio and memoQ</span><span class=\"bi-oa\">Trados Studio وmemoQ</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Matecat and OmegaT</span><span class=\"bi-oa\">Matecat وOmegaT</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">ChatGPT and Gemini</span><span class=\"bi-oa\">ChatGPT وGemini</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">DeepL and IATE</span><span class=\"bi-oa\">DeepL وIATE</span>"
+  ],
+  "ans": 1,
+  "why": "Matecat وOmegaT هما المجانيين، وTrados وmemoQ مدفوعين.",
+  "ex": [
+   "غلط: دول مدفوعين وليهم تجارب بس.",
+   "صح: دول المجانيين في الدرس.",
+   "غلط: دول شات LLM مش CAT.",
+   "غلط: دول مش أدوات CAT."
+  ],
+  "i": 19,
+  "q0": "أنهي أدوات اتذكرت كأدوات CAT مجانية في الدرس؟",
+  "o0": [
+   "Trados Studio وmemoQ",
+   "Matecat وOmegaT",
+   "ChatGPT وGemini",
+   "DeepL وIATE"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٧: بحث عن مصطلح.</div><div class=\"u\">الأداة: IATE (قاعدة مصطلحات مجانية للاتحاد الأوروبي) مع قائمة مصطلحات مشروعك.</div><div class=\"u\">تنبيه: العربي مش لغة رسمية في الاتحاد الأوروبي، فتغطيته في IATE محدودة أو مش موجودة. استخدمها للإنجليزي، وراجع قاموس عربي تاني للمصطلح.</div><div class=\"u\">تاريخ المراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 4,
+  "i": 20,
+  "a": "AI-02-C011",
+  "x": "87613417",
+  "en": "Task 7: terminology. IATE and a project glossary. Arabic is not an EU official language, so coverage is limited or absent."
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">المهمة ٨: تقييم الجودة.</div><div class=\"u\">الأداة: قائمة فحص MQM-lite، وهي مش منتج، دي قائمة أنواع أخطاء: دقة، طلاقة، مصطلحات، أسلوب، وغيرهم.</div><div class=\"u\">هنستخدمها في AI-10 وAI-17.</div>",
+  "n": 3,
+  "i": 21,
+  "a": "AI-02-C012",
+  "x": "95da4703",
+  "en": "Task 8: quality scoring with an MQM-lite checklist."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q08",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is MQM-lite in this course?</div><div class=\"bi-qa\">إيه هي MQM-lite في الكورس ده؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">A paid translation program for agencies</span><span class=\"bi-oa\">برنامج ترجمة مدفوع للوكالات</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A chat app that translates your text</span><span class=\"bi-oa\">تطبيق شات بيترجم نصك</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A checklist of error types for scoring</span><span class=\"bi-oa\">قائمة أنواع أخطاء للتقييم</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A free term database from the EU</span><span class=\"bi-oa\">قاعدة مصطلحات مجانية من الاتحاد الأوروبي</span>"
+  ],
+  "ans": 2,
+  "why": "MQM-lite قائمة أنواع أخطاء نستخدمها في التقييم.",
+  "ex": [
+   "غلط: مش برنامج.",
+   "غلط: مش تطبيق.",
+   "صح: هي قائمة فحص مش منتج.",
+   "غلط: ده وصف IATE."
+  ],
+  "i": 22,
+  "q0": "إيه هي MQM-lite في الكورس ده؟",
+  "o0": [
+   "برنامج ترجمة مدفوع للوكالات",
+   "تطبيق شات بيترجم نصك",
+   "قائمة أنواع أخطاء للتقييم",
+   "قاعدة مصطلحات مجانية من الاتحاد الأوروبي"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 4: قارن الأدوات على نصك العام",
+  "n": 1,
+  "i": 23
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">طريقة المقارنة (خمس خطوات):</div><div class=\"u\">١. اختار نص عام قصير (١٥٠ كلمة أو أقل) من الكورس.</div><div class=\"u\">٢. اكتب نفس الطلب (prompt) لكل أداة.</div><div class=\"u\">٣. افحص الناتج بالأكواد: MEAN وOMIT وADD وNAT وTERM وREG وNUM وNAME.</div><div class=\"u\">٤. اكتب أخطاء كل أداة في جدول بسيط.</div><div class=\"u\">٥. كرر بعد شهر، لأن الأدوات بتتغير.</div>",
+  "n": 6,
+  "i": 24,
+  "a": "AI-02-C013",
+  "x": "586fa9dd",
+  "en": "Compare tools in five steps and repeat later."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q09",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why should you repeat a tool comparison later?</div><div class=\"bi-qa\">ليه تكرر مقارنة الأدوات بعد فترة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the same text gets shorter</span><span class=\"bi-oa\">لأن نفس النص بيقصر مع الوقت</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because errors fix themselves in a week</span><span class=\"bi-oa\">لأن الأخطاء بتتصلح لوحدها في أسبوع</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because tools and models change fast</span><span class=\"bi-oa\">لأن الأدوات والنماذج بتتغير بسرعة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the course asks for a long report</span><span class=\"bi-oa\">لأن الكورس بيطلب تقرير طويل</span>"
+  ],
+  "ans": 2,
+  "why": "الأدوات بتتغير، فنتيجة النهارده ممكن تختلف بعد شهر.",
+  "ex": [
+   "غلط: النص مش بيتغير.",
+   "غلط: مفيش دليل على كده.",
+   "صح: ده السبب.",
+   "غلط: الغرض متابعة التغيير."
+  ],
+  "i": 25,
+  "q0": "ليه تكرر مقارنة الأدوات بعد فترة؟",
+  "o0": [
+   "لأن نفس النص بيقصر مع الوقت",
+   "لأن الأخطاء بتتصلح لوحدها في أسبوع",
+   "لأن الأدوات والنماذج بتتغير بسرعة",
+   "لأن الكورس بيطلب تقرير طويل"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">القاعدة: الترتيب في أي جدول أو اختبار مش دايم. ولو شفت إعلان بيوعد بسرعة خرافية أو دقة ١٠٠٪، اعتبره تسويق مش حقيقة.</div><div class=\"u\">الدرس بيسمي الأدوات عشان يساعدك تبدأ، مش عشان يحدد فائز نهائي.</div>",
+  "n": 2,
+  "i": 26,
+  "a": "AI-02-C014",
+  "x": "15ab9f9d",
+  "en": "Rankings are not permanent. Treat promises like 100 percent accuracy as marketing."
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q10",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">An ad promises '100% accuracy'. What is the best reaction?</div><div class=\"bi-qa\">إعلان بيوعد بـ \"دقة ١٠٠٪\". أنهي رد فعل أحسن؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Treat it as marketing and test it yourself</span><span class=\"bi-oa\">اعتبره تسويق وجرّبه بنفسك</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Believe it and skip the review step</span><span class=\"bi-oa\">صدقه وسيب خطوة المراجعة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Believe it only for short texts</span><span class=\"bi-oa\">صدقه في النصوص القصيرة بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Ask the ad to prove it to you</span><span class=\"bi-oa\">اسأل الإعلان يثبتلك</span>"
+  ],
+  "ans": 0,
+  "why": "الإعلان تسويق، والتجربة والمراجعة هما اللي بيثبتوا.",
+  "ex": [
+   "صح: مفيش أداة بتضمن ده.",
+   "غلط: ده خطر على الشغل.",
+   "غلط: النص القصير ممكن يتغلط برضه.",
+   "غلط: الإعلان مش هيثبت، جرّب أنت."
+  ],
+  "i": 27,
+  "q0": "إعلان بيوعد بـ \"دقة ١٠٠٪\". أنهي رد فعل أحسن؟",
+  "o0": [
+   "اعتبره تسويق وجرّبه بنفسك",
+   "صدقه وسيب خطوة المراجعة",
+   "صدقه في النصوص القصيرة بس",
+   "اسأل الإعلان يثبتلك"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 5: تمرين اختياري على أداة حقيقية",
+  "n": 1,
+  "i": 28
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">تمرين اختياري: جرّب أداتين عندك أصلاً على نص عام من الكورس، بنفس الطلب. سجل أخطاء كل واحدة بالأكواد.</div><div class=\"u\">شروط: ما تعملش حساب جديد ولا تدفع. ما تحطش نص خاص بيك أو بعميل. راجع إعدادات التدريب والسجل (AI-03).</div><div class=\"u\">مفيش درجة للتمرين ده، لأن الناتج بيتغير. احفظ في سجلك المحلي سطر واحد: إيه اللي غلطت فيه الأداة؟</div>",
+  "n": 3,
+  "i": 29,
+  "a": "AI-02-C015",
+  "x": "975dde63",
+  "en": "Optional exercise: two tools you already have, public text only, no new accounts, no payments, no score."
+ },
+ {
+  "t": "tf",
+  "qid": "AI-02-Q11",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the optional exercise requires you to create a new paid account.</div><div class=\"bi-qa\">صح ولا غلط: التمرين الاختياري لازم تعمل فيه حساب مدفوع جديد.</div>",
+  "ans": false,
+  "why": "غلط، لأن التمرين بأدوات عندك أصلاً ومن غير حساب جديد أو دفع.",
+  "n": 1,
+  "i": 30,
+  "ex": [
+   "غلط: غلط، لأن التمرين بأدوات عندك أصلاً ومن غير حساب جديد أو دفع.",
+   "صح: غلط، لأن التمرين بأدوات عندك أصلاً ومن غير حساب جديد أو دفع."
+  ],
+  "q0": "صح ولا غلط: التمرين الاختياري لازم تعمل فيه حساب مدفوع جديد.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة 6: اختبار سريع",
+  "n": 1,
+  "i": 31
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q12",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">For Egyptian colloquial text, what does the lesson recommend after the draft?</div><div class=\"bi-qa\">لنص بالعامية المصرية، إيه اللي بينصح بيه الدرس بعد المسودة؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Sending it without reading it</span><span class=\"bi-oa\">إرسالها من غير قراءة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A review by an Egyptian reader</span><span class=\"bi-oa\">مراجعة من قارئ مصري</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Deleting the Arabic and starting again</span><span class=\"bi-oa\">مسح العربي والبدء من جديد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Asking the tool if the dialect is right</span><span class=\"bi-oa\">سؤال الأداة لو اللهجة مظبوطة</span>"
+  ],
+  "ans": 1,
+  "why": "قارئ مصري هو اللي يراجع اللهجة.",
+  "ex": [
+   "غلط: ده خطر على الجودة.",
+   "صح: اللهجة محتاجة مراجعة بشرية.",
+   "غلط: مش لازم نبدأ من جديد.",
+   "غلط: الأداة مش مرجع للهجة."
+  ],
+  "i": 32,
+  "q0": "لنص بالعامية المصرية، إيه اللي بينصح بيه الدرس بعد المسودة؟",
+  "o0": [
+   "إرسالها من غير قراءة",
+   "مراجعة من قارئ مصري",
+   "مسح العربي والبدء من جديد",
+   "سؤال الأداة لو اللهجة مظبوطة"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q13",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why does each tool recommendation include a date?</div><div class=\"bi-qa\">ليه كل توصية أداة فيها تاريخ؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Because dates make the page look longer</span><span class=\"bi-oa\">لأن التواريخ بتخلي الصفحة أطول</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the tools are all very old</span><span class=\"bi-oa\">لأن الأدوات كلها قديمة جداً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because tools and rankings change fast</span><span class=\"bi-oa\">لأن الأدوات والترتيب بيتغيروا بسرعة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because a law requires a date on tools</span><span class=\"bi-oa\">لأن قانون بيفرض تاريخ على الأدوات</span>"
+  ],
+  "ans": 2,
+  "why": "التاريخ بيوريك إمتى اتراجعت التوصية.",
+  "ex": [
+   "غلط: مش ده السبب.",
+   "غلط: مش ده السبب.",
+   "صح: ده السبب.",
+   "غلط: مفيش قانون زي ده هنا."
+  ],
+  "i": 33,
+  "q0": "ليه كل توصية أداة فيها تاريخ؟",
+  "o0": [
+   "لأن التواريخ بتخلي الصفحة أطول",
+   "لأن الأدوات كلها قديمة جداً",
+   "لأن الأدوات والترتيب بيتغيروا بسرعة",
+   "لأن قانون بيفرض تاريخ على الأدوات"
+  ]
+ },
+ {
+  "t": "mc",
+  "qid": "AI-02-Q14",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A tool is free. Which check is still needed?</div><div class=\"bi-qa\">أداة مجانية. أنهي فحص لسه محتاج؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">None, because free tools are safe</span><span class=\"bi-oa\">ولا واحد، لأن المجاني آمن</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only whether the logo looks good</span><span class=\"bi-oa\">هل الشعار شكله حلو بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only how fast the page loads</span><span class=\"bi-oa\">سرعة تحميل الصفحة بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Its data and privacy settings</span><span class=\"bi-oa\">إعدادات البيانات والخصوصية فيها</span>"
+  ],
+  "ans": 3,
+  "why": "لازم تراجع إعدادات الخصوصية حتى لو الأداة مجانية.",
+  "ex": [
+   "غلط: ادعاء مطلق.",
+   "غلط: الشعار مش معيار أمان.",
+   "غلط: السرعة مش كفاية.",
+   "صح: المجاني مش معناه آمن."
+  ],
+  "i": 34,
+  "q0": "أداة مجانية. أنهي فحص لسه محتاج؟",
+  "o0": [
+   "ولا واحد، لأن المجاني آمن",
+   "هل الشعار شكله حلو بس",
+   "سرعة تحميل الصفحة بس",
+   "إعدادات البيانات والخصوصية فيها"
+  ]
+ },
+ {
+  "t": "tf",
+  "qid": "AI-02-Q15",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: DeepL is named as the best tool for Arabic in this lesson.</div><div class=\"bi-qa\">صح ولا غلط: الدرس بيسمي DeepL أحسن أداة للعربي.</div>",
+  "ans": false,
+  "why": "غلط، لأن الدرس بيقول إنها سريعة وفيها قائمة مصطلحات، لكن مش الأقل أخطاء في اختبار Intento.",
+  "n": 1,
+  "i": 35,
+  "ex": [
+   "غلط: غلط، لأن الدرس بيقول إنها سريعة وفيها قائمة مصطلحات، لكن مش الأقل أخطاء في اختبار Intento.",
+   "صح: غلط، لأن الدرس بيقول إنها سريعة وفيها قائمة مصطلحات، لكن مش الأقل أخطاء في اختبار Intento."
+  ],
+  "q0": "صح ولا غلط: الدرس بيسمي DeepL أحسن أداة للعربي.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ]
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ملخص: ٣ أنواع أدوات (شات LLM، ترجمة مخصصة، CAT). لكل مهمة أداة مع سبب وتاريخ: ChatGPT مع Gemini وClaude للمقارنة، DeepL للمسودة السريعة، Gemini للمصري مع مراجعة بشرية، Matecat وOmegaT للنصوص العامة، Trados وmemoQ للمحترفين، IATE للمصطلحات، وMQM-lite للتقييم. ملاحظة: الأدوات والإصدارات بتتغير بسرعة. شوف الإصدار الحالي وإعدادات البيانات. آخر مراجعة: ٣٠ نوفمبر ٢٠٢٦.</div>",
+  "n": 1,
+  "i": 36,
+  "a": "AI-02-C016",
+  "x": "5fd7ed25",
+  "en": "Summary of tools by task. Tools change fast, so check the date and the current version. Last checked 30 November 2026."
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر أداة لمسودة عربي من إنجليزي وسبب اختيارها.",
+  "a": "ChatGPT، لأنه جاب أقل أخطاء في اختبار Intento بتاريخ ١٥ أكتوبر ٢٠٢٦، وجرّب Gemini وClaude للمقارنة.",
+  "n": 1,
+  "i": 37
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ليه نكتب تاريخ مراجعة جنب كل أداة؟",
+  "a": "لأن الأدوات والإصدارات والترتيب بيتغيروا بسرعة.",
+  "n": 1,
+  "i": 38
+ },
+ {
+  "t": "write",
+  "q": "قارن أداتين بنص عام: إزاي هتعمل؟ (٣-٤ جمل)",
+  "key": "AI-02-W1",
+  "a": "<div class=\"u\">هختار نص عام قصير، وأكتب نفس الطلب للأداتين.</div><div class=\"u\">وأفحص الناتج بالأكواد، وأقارن الأخطاء في جدول.</div><div class=\"u\">وأكرر المقارنة بعد فترة لأن الأدوات بتتغير.</div>",
+  "n": 1,
+  "i": 39,
+  "h": ""
+ },
+ {
+  "t": "write",
+  "q": "إمتى تحتاج مراجعة بشرية بعد الأداة؟ (٣-٤ جمل)",
+  "key": "AI-02-W2",
+  "a": "<div class=\"u\">لما النص بالعامية المصرية، أو فيه أرقام وأسماء.</div><div class=\"u\">ولما الموضوع حساس.</div><div class=\"u\">والمراجعة لازم تكون من قارئ عربي.</div>",
+  "n": 1,
+  "i": 40,
+  "h": ""
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (AI-03): الخصوصية والبيانات: إيه اللي ما تحطوش في أي أداة.",
+  "extra": "",
+  "i": 41
+ }
+]

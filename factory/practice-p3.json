@@ -1,915 +1,915 @@
 {
- "id": "L1-P3",
- "title": "Practice Unit 3: Words and names (lessons 12, 13, 39, 14, 41, 48, 15-17, 40)",
- "source_note": "Written by the W1 writer to the canon scopes of the unit; texts are original. Distance figures were removed from the text. Dates checked: 5 Nov 2026 is a Thursday and 14 Nov 2026 is a Saturday. Rules should be checked against the final lessons by other writers.",
- "rubric": {
-  "name_ar": "روبريك تدريبي داخلي",
-  "name_en": "Internal training rubric",
-  "total": 100,
-  "criteria": [
-   {
-    "id": "meaning",
-    "ar": "المعنى والدقة",
-    "en": "Meaning and accuracy",
-    "max": 40,
-    "levels": [
-     {
-      "level": "ممتاز / Excellent",
-      "points": "36-40",
-      "desc_en": "All meaning kept. Nothing added or left out.",
-      "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
-     },
-     {
-      "level": "جيد / Good",
-      "points": "28-35",
-      "desc_en": "Small gaps that do not change the message.",
-      "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
-     },
-     {
-      "level": "مقبول / Fair",
-      "points": "20-27",
-      "desc_en": "One or two real meaning errors.",
-      "desc_ar": "غلطة أو اتنين في المعنى."
-     },
-     {
-      "level": "ضعيف / Weak",
-      "points": "0-19",
-      "desc_en": "Many meaning errors. The reader may be misled.",
-      "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
-     }
-    ]
-   },
-   {
-    "id": "natural",
-    "ar": "اللغة الطبيعية",
-    "en": "Natural target language",
-    "max": 30,
-    "levels": [
-     {
-      "level": "ممتاز / Excellent",
-      "points": "27-30",
-      "desc_en": "Reads like a text written in the target language.",
-      "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
-     },
-     {
-      "level": "جيد / Good",
-      "points": "21-26",
-      "desc_en": "Mostly natural, a few stiff phrases.",
-      "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
-     },
-     {
-      "level": "مقبول / Fair",
-      "points": "15-20",
-      "desc_en": "Understandable but often word by word.",
-      "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
-     },
-     {
-      "level": "ضعيف / Weak",
-      "points": "0-14",
-      "desc_en": "Hard to read. Grammar or order often wrong.",
-      "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
-     }
-    ]
-   },
-   {
-    "id": "terms",
-    "ar": "المصطلح والأسلوب",
-    "en": "Terms and register",
-    "max": 20,
-    "levels": [
-     {
-      "level": "ممتاز / Excellent",
-      "points": "18-20",
-      "desc_en": "Right words and one steady level of formality.",
-      "desc_ar": "كلمات صح ومستوى رسمية ثابت."
-     },
-     {
-      "level": "جيد / Good",
-      "points": "14-17",
-      "desc_en": "One or two weak word choices.",
-      "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
-     },
-     {
-      "level": "مقبول / Fair",
-      "points": "10-13",
-      "desc_en": "Several wrong words or mixed formality.",
-      "desc_ar": "كلمات غلط أو خلط مستويات."
-     },
-     {
-      "level": "ضعيف / Weak",
-      "points": "0-9",
-      "desc_en": "Wrong terms and wrong tone for the reader.",
-      "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
-     }
-    ]
-   },
-   {
-    "id": "mechanics",
-    "ar": "الكتابة",
-    "en": "Mechanics",
-    "max": 10,
-    "levels": [
-     {
-      "level": "ممتاز / Excellent",
-      "points": "9-10",
-      "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
-      "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
-     },
-     {
-      "level": "جيد / Good",
-      "points": "7-8",
-      "desc_en": "One or two small slips.",
-      "desc_ar": "هفوة أو اتنين صغيرين."
-     },
-     {
-      "level": "مقبول / Fair",
-      "points": "5-6",
-      "desc_en": "Several slips.",
-      "desc_ar": "هفوات كتير."
-     },
-     {
-      "level": "ضعيف / Weak",
-      "points": "0-4",
-      "desc_en": "Many slips. The text is hard to trust.",
-      "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
-     }
-    ]
-   }
+  "id": "L1-P3",
+  "title": "Practice Unit 3: Words and names (lessons 12, 13, 39, 14, 41, 48, 15-17, 40)",
+  "source_note": "Original texts written to the canon scopes of the unit. Distance figures were removed from the text. Dates checked: 5 Nov 2026 is a Thursday and 14 Nov 2026 is a Saturday. Rules should be checked against the final lessons by other writers.",
+  "rubric": {
+    "name_ar": "روبريك تدريبي داخلي",
+    "name_en": "Internal training rubric",
+    "total": 100,
+    "criteria": [
+      {
+        "id": "meaning",
+        "ar": "المعنى والدقة",
+        "en": "Meaning and accuracy",
+        "max": 40,
+        "levels": [
+          {
+            "level": "ممتاز / Excellent",
+            "points": "36-40",
+            "desc_en": "All meaning kept. Nothing added or left out.",
+            "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
+          },
+          {
+            "level": "جيد / Good",
+            "points": "28-35",
+            "desc_en": "Small gaps that do not change the message.",
+            "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
+          },
+          {
+            "level": "مقبول / Fair",
+            "points": "20-27",
+            "desc_en": "One or two real meaning errors.",
+            "desc_ar": "غلطة أو اتنين في المعنى."
+          },
+          {
+            "level": "ضعيف / Weak",
+            "points": "0-19",
+            "desc_en": "Many meaning errors. The reader may be misled.",
+            "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
+          }
+        ]
+      },
+      {
+        "id": "natural",
+        "ar": "اللغة الطبيعية",
+        "en": "Natural target language",
+        "max": 30,
+        "levels": [
+          {
+            "level": "ممتاز / Excellent",
+            "points": "27-30",
+            "desc_en": "Reads like a text written in the target language.",
+            "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
+          },
+          {
+            "level": "جيد / Good",
+            "points": "21-26",
+            "desc_en": "Mostly natural, a few stiff phrases.",
+            "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
+          },
+          {
+            "level": "مقبول / Fair",
+            "points": "15-20",
+            "desc_en": "Understandable but often word by word.",
+            "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
+          },
+          {
+            "level": "ضعيف / Weak",
+            "points": "0-14",
+            "desc_en": "Hard to read. Grammar or order often wrong.",
+            "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
+          }
+        ]
+      },
+      {
+        "id": "terms",
+        "ar": "المصطلح والأسلوب",
+        "en": "Terms and register",
+        "max": 20,
+        "levels": [
+          {
+            "level": "ممتاز / Excellent",
+            "points": "18-20",
+            "desc_en": "Right words and one steady level of formality.",
+            "desc_ar": "كلمات صح ومستوى رسمية ثابت."
+          },
+          {
+            "level": "جيد / Good",
+            "points": "14-17",
+            "desc_en": "One or two weak word choices.",
+            "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
+          },
+          {
+            "level": "مقبول / Fair",
+            "points": "10-13",
+            "desc_en": "Several wrong words or mixed formality.",
+            "desc_ar": "كلمات غلط أو خلط مستويات."
+          },
+          {
+            "level": "ضعيف / Weak",
+            "points": "0-9",
+            "desc_en": "Wrong terms and wrong tone for the reader.",
+            "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
+          }
+        ]
+      },
+      {
+        "id": "mechanics",
+        "ar": "الكتابة",
+        "en": "Mechanics",
+        "max": 10,
+        "levels": [
+          {
+            "level": "ممتاز / Excellent",
+            "points": "9-10",
+            "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
+            "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
+          },
+          {
+            "level": "جيد / Good",
+            "points": "7-8",
+            "desc_en": "One or two small slips.",
+            "desc_ar": "هفوة أو اتنين صغيرين."
+          },
+          {
+            "level": "مقبول / Fair",
+            "points": "5-6",
+            "desc_en": "Several slips.",
+            "desc_ar": "هفوات كتير."
+          },
+          {
+            "level": "ضعيف / Weak",
+            "points": "0-4",
+            "desc_en": "Many slips. The text is hard to trust.",
+            "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
+          }
+        ]
+      }
+    ],
+    "codes": {
+      "MEAN": "wrong meaning",
+      "OMIT": "something missing",
+      "ADD": "something added",
+      "GRAM": "grammar",
+      "NAT": "unnatural, translated-sounding",
+      "TERM": "wrong term or word choice",
+      "REG": "wrong formality",
+      "MECH": "spelling, punctuation, numbers, names"
+    },
+    "pass_mark": 70,
+    "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
+    "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
+    "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
+    "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
+    "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
+    "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
+  },
+  "checklist": [
+    {
+      "ar": "الأرقام والتواريخ والوحدات والعملة مكتوبة بشكل واضح وصحيح.",
+      "en": "Numbers, dates, units, and currency are clear and correct."
+    },
+    {
+      "ar": "الأسماء بإملاء واحد ثابت أو زي الهوية.",
+      "en": "Names have one fixed spelling, or the spelling in the ID."
+    },
+    {
+      "ar": "الحروف الجر والأفعال المركبة (phrasal verbs) في مكانها الصح.",
+      "en": "Prepositions and phrasal verbs are correct."
+    },
+    {
+      "ar": "التصاحب اللفظي طبيعي (make a decision، strong coffee).",
+      "en": "Collocations sound natural."
+    },
+    {
+      "ar": "الروابط (however, although, ثم، لكن) بتعبر عن العلاقة الصح.",
+      "en": "Linking words show the right relation."
+    },
+    {
+      "ar": "اخترت أدق كلمة بين المترادفات، ولاحظت الأصدقاء الخادعين.",
+      "en": "I chose the exact word and checked false friends."
+    },
+    {
+      "ar": "قريت الترجمة بصوت عالي وحسيت إنها طبيعية.",
+      "en": "I read it aloud and it sounds natural."
+    }
   ],
-  "codes": {
-   "MEAN": "wrong meaning",
-   "OMIT": "something missing",
-   "ADD": "something added",
-   "GRAM": "grammar",
-   "NAT": "unnatural, translated-sounding",
-   "TERM": "wrong term or word choice",
-   "REG": "wrong formality",
-   "MECH": "spelling, punctuation, numbers, names"
-  },
-  "pass_mark": 70,
-  "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
-  "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
-  "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
-  "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
-  "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
-  "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
- },
- "checklist": [
-  {
-   "ar": "الأرقام والتواريخ والوحدات والعملة مكتوبة بشكل واضح وصحيح.",
-   "en": "Numbers, dates, units, and currency are clear and correct."
-  },
-  {
-   "ar": "الأسماء بإملاء واحد ثابت أو زي الهوية.",
-   "en": "Names have one fixed spelling, or the spelling in the ID."
-  },
-  {
-   "ar": "الحروف الجر والأفعال المركبة (phrasal verbs) في مكانها الصح.",
-   "en": "Prepositions and phrasal verbs are correct."
-  },
-  {
-   "ar": "التصاحب اللفظي طبيعي (make a decision، strong coffee).",
-   "en": "Collocations sound natural."
-  },
-  {
-   "ar": "الروابط (however, although, ثم، لكن) بتعبر عن العلاقة الصح.",
-   "en": "Linking words show the right relation."
-  },
-  {
-   "ar": "اخترت أدق كلمة بين المترادفات، ولاحظت الأصدقاء الخادعين.",
-   "en": "I chose the exact word and checked false friends."
-  },
-  {
-   "ar": "قريت الترجمة بصوت عالي وحسيت إنها طبيعية.",
-   "en": "I read it aloud and it sounds natural."
-  }
- ],
- "passages": [
-  {
-   "id": "L1-P3-01",
-   "num": "01",
-   "direction": "AR>EN",
-   "approx_words": 62,
-   "brief": {
-    "reader": {
-     "ar": "موظفو شركة",
-     "en": "company staff"
-    },
-    "purpose": {
-     "ar": "إبلاغ بقرار وموعد وتكلفة",
-     "en": "report a decision, a date, and a cost"
-    },
-    "place": {
-     "ar": "إيميل داخلي. الاسم المعتمد: Abdel Rahman El-Shafei",
-     "en": "an internal email. The approved spelling of the name is Abdel Rahman El-Shafei"
-    }
-   },
-   "source_text": "قرر المدير عبد الرحمن الشافعي تأجيل الاجتماع لأن عدداً من الموظفين مسافرون. ومع ذلك، ستُسلَّم الميزانية إلى قسم المحاسبة يوم الخميس ٥ نوفمبر ٢٠٢٦ في تمام الساعة ١٠:٣٠ صباحاً. وتبلغ قيمتها ١٫٥ مليون جنيه مصري. وسيُعقد الاجتماع الجديد في فرع الإسكندرية، ويحضره جميع مديري الأقسام.",
-   "models": [
+  "passages": [
     {
-     "label": "A",
-     "text": "The manager, Abdel Rahman El-Shafei, decided to postpone the meeting because several employees are travelling. However, the budget will be delivered to the accounting department on Thursday, 5 November 2026, at 10:30 a.m. Its value is 1.5 million Egyptian pounds. The new meeting will be held at the Alexandria branch, and all department heads will attend.",
-     "why": "الاسم بالحروف اللاتينية بصيغة واحدة ثابتة، والتاريخ والعملة واضحة."
-    },
-    {
-     "label": "B",
-     "text": "Manager Abdel Rahman El-Shafei has decided to put off the meeting because a number of staff are away travelling. Even so, the budget will go to the accounting department at exactly 10:30 a.m. on Thursday 5 November 2026. It comes to EGP 1.5 million. The new meeting will take place at the Alexandria branch, with all department heads attending.",
-     "why": "put off عبارة فعلية، وEGP اختصار مقبول للجنيه."
-    }
-   ],
-   "weak_version": {
-    "text": "The manager Abd Alrahman Elshafey decided to delay the meeting because a number of employees are travellers. With that, the budget will be delivered to the accounting department on Thursday 5/11/2026 in exactly 10:30 morning. Its price is one comma five million pound Egyptian. And the new meeting will be held in branch Alexandria, all the heads of departments will attend it.",
-    "errors": [
-     {
-      "code": "MECH",
-      "note": "اسم الشخص: الإملاء المعتمد في الـbrief هو Abdel Rahman El-Shafei، والكتابة بشكلين مختلفين غلط"
-     },
-     {
-      "code": "TERM",
-      "note": "travellers: traveling/away"
-     },
-     {
-      "code": "NAT",
-      "note": "With that: However"
-     },
-     {
-      "code": "MECH",
-      "note": "5/11/2026 ممكن تتفهم 11 مايو: اكتب 5 November 2026"
-     },
-     {
-      "code": "NAT",
-      "note": "in exactly 10:30 morning: at exactly 10:30 a.m."
-     },
-     {
-      "code": "TERM",
-      "note": "price: value"
-     },
-     {
-      "code": "MECH",
-      "note": "one comma five million: 1.5 million"
-     },
-     {
-      "code": "GRAM",
-      "note": "pound Egyptian: Egyptian pounds"
-     },
-     {
-      "code": "NAT",
-      "note": "in branch Alexandria: at the Alexandria branch"
-     }
-    ]
-   },
-   "notes_ar": "ركز على الأرقام والتواريخ والأسماء والعبارات الفعلية (L1-39، L1-40، L1-12).",
-   "notes_en": "Focus on numbers, dates, names, and phrasal verbs. See L1-39, L1-40, L1-12.",
-   "audio_source": "L1-P3-S01",
-   "audio_model": "L1-P3-M01",
-   "storage_key": "tp_practice_L1-P3-01"
-  },
-  {
-   "id": "L1-P3-02",
-   "num": "02",
-   "direction": "AR>EN",
-   "approx_words": 58,
-   "brief": {
-    "reader": {
-     "ar": "قراء مدونة",
-     "en": "blog readers"
-    },
-    "purpose": {
-     "ar": "حكي تجربة بتعابير مألوفة",
-     "en": "tell a personal story with natural expressions"
-    },
-    "place": {
-     "ar": "مدونة",
-     "en": "a blog"
-    }
-   },
-   "source_text": "أحتاج إلى إجازة لأن العمل أخذ كل وقتي. لقد اتخذت قراراً صعباً وتحملت مسؤولية كبيرة. أصبحت أنام قليلاً، وأشرب القهوة الثقيلة كل صباح. نصحني الطبيب بأن أرتاح قليلاً وأقلل من التوتر.",
-   "models": [
-    {
-     "label": "A",
-     "text": "I need a holiday because work has taken up all my time. I have made a difficult decision and taken on a lot of responsibility. I sleep very little, and I drink strong coffee every morning. The doctor advised me to rest a little and reduce stress.",
-     "why": "collocations: make a decision، take on responsibility، strong coffee."
+      "id": "L1-P3-01",
+      "num": "01",
+      "direction": "AR>EN",
+      "approx_words": 62,
+      "brief": {
+        "reader": {
+          "ar": "موظفو شركة",
+          "en": "company staff"
+        },
+        "purpose": {
+          "ar": "إبلاغ بقرار وموعد وتكلفة",
+          "en": "report a decision, a date, and a cost"
+        },
+        "place": {
+          "ar": "إيميل داخلي. الاسم المعتمد: Abdel Rahman El-Shafei",
+          "en": "an internal email. The approved spelling of the name is Abdel Rahman El-Shafei"
+        }
+      },
+      "source_text": "قرر المدير عبد الرحمن الشافعي تأجيل الاجتماع لأن عدداً من الموظفين مسافرون. ومع ذلك، ستُسلَّم الميزانية إلى قسم المحاسبة يوم الخميس ٥ نوفمبر ٢٠٢٦ في تمام الساعة ١٠:٣٠ صباحاً. وتبلغ قيمتها ١٫٥ مليون جنيه مصري. وسيُعقد الاجتماع الجديد في فرع الإسكندرية، ويحضره جميع مديري الأقسام.",
+      "models": [
+        {
+          "label": "A",
+          "text": "The manager, Abdel Rahman El-Shafei, decided to postpone the meeting because several employees are travelling. However, the budget will be delivered to the accounting department on Thursday, 5 November 2026, at 10:30 a.m. Its value is 1.5 million Egyptian pounds. The new meeting will be held at the Alexandria branch, and all department heads will attend.",
+          "why": "الاسم بالحروف اللاتينية بصيغة واحدة ثابتة، والتاريخ والعملة واضحة."
+        },
+        {
+          "label": "B",
+          "text": "Manager Abdel Rahman El-Shafei has decided to put off the meeting because a number of staff are away travelling. Even so, the budget will go to the accounting department at exactly 10:30 a.m. on Thursday 5 November 2026. It comes to EGP 1.5 million. The new meeting will take place at the Alexandria branch, with all department heads attending.",
+          "why": "put off عبارة فعلية، وEGP اختصار مقبول للجنيه."
+        }
+      ],
+      "weak_version": {
+        "text": "The manager Abd Alrahman Elshafey decided to delay the meeting because a number of employees are travellers. With that, the budget will be delivered to the accounting department on Thursday 5/11/2026 in exactly 10:30 morning. Its price is one comma five million pound Egyptian. And the new meeting will be held in branch Alexandria, all the heads of departments will attend it.",
+        "errors": [
+          {
+            "code": "MECH",
+            "note": "اسم الشخص: الإملاء المعتمد في الـbrief هو Abdel Rahman El-Shafei، والكتابة بشكلين مختلفين غلط"
+          },
+          {
+            "code": "TERM",
+            "note": "travellers: traveling/away"
+          },
+          {
+            "code": "NAT",
+            "note": "With that: However"
+          },
+          {
+            "code": "MECH",
+            "note": "5/11/2026 ممكن تتفهم 11 مايو: اكتب 5 November 2026"
+          },
+          {
+            "code": "NAT",
+            "note": "in exactly 10:30 morning: at exactly 10:30 a.m."
+          },
+          {
+            "code": "TERM",
+            "note": "price: value"
+          },
+          {
+            "code": "MECH",
+            "note": "one comma five million: 1.5 million"
+          },
+          {
+            "code": "GRAM",
+            "note": "pound Egyptian: Egyptian pounds"
+          },
+          {
+            "code": "NAT",
+            "note": "in branch Alexandria: at the Alexandria branch"
+          }
+        ]
+      },
+      "notes_ar": "ركز على الأرقام والتواريخ والأسماء والعبارات الفعلية (L1-39، L1-40، L1-12).",
+      "notes_en": "Focus on numbers, dates, names, and phrasal verbs. See L1-39, L1-40, L1-12.",
+      "audio_source": "L1-P3-S01",
+      "audio_model": "L1-P3-M01",
+      "storage_key": "tp_practice_L1-P3-01"
     },
     {
-     "label": "B",
-     "text": "I need a break because my job takes up all my time. I made a hard decision and took on great responsibility. I get very little sleep and drink strong coffee each morning. My doctor told me to rest a little and cut down on stress.",
-     "why": "cut down on عبارة فعلية."
-    }
-   ],
-   "weak_version": {
-    "text": "I need a vacation because the work took all my time. I took a difficult decision and carried big responsibility. I became sleeping little, and I drink heavy coffee every morning. The doctor advised me that I rest little and decrease the tension.",
-    "errors": [
-     {
-      "code": "NAT",
-      "note": "carried big responsibility: took on a lot of responsibility"
-     },
-     {
-      "code": "GRAM",
-      "note": "I became sleeping little: I sleep very little / I get very little sleep"
-     },
-     {
-      "code": "NAT",
-      "note": "heavy coffee: strong coffee"
-     },
-     {
-      "code": "GRAM",
-      "note": "advised me that I rest: advised me to rest"
-     },
-     {
-      "code": "TERM",
-      "note": "tension: stress"
-     }
-    ]
-   },
-   "notes_ar": "التصاحب اللفظي (collocation): make a decision أشيع وأنسب هنا، وtake a decision مقبولة خصوصاً في البريطاني لكن أقل شيوعاً. (L1-14)",
-   "notes_en": "Collocations: make a decision is preferred here. Take a decision is acceptable, especially in British English, but less common. See L1-14.",
-   "audio_source": "L1-P3-S02",
-   "audio_model": "L1-P3-M02",
-   "storage_key": "tp_practice_L1-P3-02"
-  },
-  {
-   "id": "L1-P3-03",
-   "num": "03",
-   "direction": "EN>AR",
-   "approx_words": 70,
-   "brief": {
-    "reader": {
-     "ar": "قراء مدونة سفر",
-     "en": "travel blog readers"
-    },
-    "purpose": {
-     "ar": "حكاية ليلة وتجربة مطعم",
-     "en": "tell a story about a restaurant visit"
-    },
-    "place": {
-     "ar": "مدونة",
-     "en": "a blog"
-    }
-   },
-   "source_text": "Although the shop was closed, we turned up early and waited outside. First, we looked at the menu; then, we decided to try another place, which turned out to be cheaper: only $12.50 per person, 15% less than the first restaurant. However, the service was slow, so we gave up and went home.",
-   "models": [
-    {
-     "label": "A",
-     "text": "رغم أن المحل كان مغلقاً، فقد وصلنا مبكرين وانتظرنا في الخارج. في البداية اطلعنا على قائمة الطعام، ثم قررنا تجربة مكان آخر تبيّن أنه أرخص: ١٢٫٥٠ دولاراً فقط للشخص، أي بنسبة ١٥٪ أقل من المطعم الأول. لكن الخدمة كانت بطيئة، فاستسلمنا وعدنا إلى البيت.",
-     "why": "turned up = وصلنا، turned out = تبيّن، gave up = استسلمنا، وكل الأرقام محفوظة."
-    },
-    {
-     "label": "B",
-     "text": "مع أن المحل كان مغلقاً، حضرنا مبكراً وانتظرنا بالخارج. أولاً، قرأنا قائمة الطعام، ثم قررنا تجربة مكان آخر اتضح أنه أرخص: ١٢٫٥٠ دولاراً للشخص فقط، أي أقل بنسبة ١٥٪ من المطعم الأول. غير أن الخدمة كانت بطيئة، فتخلّينا عن الفكرة وعدنا إلى البيت.",
-     "why": "روابط مختلفة (مع أن، غير أن) بنفس المعنى."
-    }
-   ],
-   "weak_version": {
-    "text": "مع أن المحل مغلق، رفعنا مبكراً وانتظرنا خارج. أولاً نظرنا على القائمة، ثم قررنا نجرب مكان آخر، الذي اتضح أنه أرخص: فقط ١٢،٥٠ دولار لكل شخص، و ١٥٪ أقل من المطعم الأول. ومع ذلك، الخدمة بطيئة لذا تخلينا وذهبنا للمنزل.",
-    "errors": [
-     {
-      "code": "TERM",
-      "note": "رفعنا: وصلنا/حضرنا (turned up)"
-     },
-     {
-      "code": "GRAM",
-      "note": "كان مغلقاً: مغلق في الحاضر غلط الزمن"
-     },
-     {
-      "code": "NAT",
-      "note": "نظرنا على: اطلعنا على/قرأنا"
-     },
-     {
-      "code": "GRAM",
-      "note": "مكان آخر، الذي: مكان آخر اتضح"
-     },
-     {
-      "code": "MECH",
-      "note": "١٢،٥٠: ١٢٫٥٠"
-     },
-     {
-      "code": "NAT",
-      "note": "و١٥٪ أقل: أي بنسبة ١٥٪ أقل"
-     },
-     {
-      "code": "GRAM",
-      "note": "كانت بطيئة: بطيئة (زمن غلط)"
-     },
-     {
-      "code": "NAT",
-      "note": "ومع ذلك: لكن/غير أن (علاقة الرابط)"
-     }
-    ]
-   },
-   "notes_ar": "العبارات الفعلية (turn up، turn out، give up) والربط بين الجمل. (L1-12، L1-13)",
-   "notes_en": "Phrasal verbs (turn up, turn out, give up) and linking words. See L1-12 and L1-13.",
-   "audio_source": "L1-P3-S03",
-   "audio_model": "L1-P3-M03",
-   "storage_key": "tp_practice_L1-P3-03"
-  },
-  {
-   "id": "L1-P3-04",
-   "num": "04",
-   "direction": "EN>AR",
-   "approx_words": 62,
-   "brief": {
-    "reader": {
-     "ar": "قراء مجلة جامعية",
-     "en": "readers of a university magazine"
-    },
-    "purpose": {
-     "ar": "خبر عن مشروع",
-     "en": "news about a project"
-    },
-    "place": {
-     "ar": "مجلة",
-     "en": "a magazine"
-    }
-   },
-   "source_text": "The doctor's quick decision saved the patient's life. Mr. John Smith, the head of Cairo University's English Department, said the new building is expected to open in September. He was happy to see the project finally completed and thanked everyone for their hard work.",
-   "models": [
-    {
-     "label": "A",
-     "text": "أنقذ قرار الطبيب السريع حياة المريض. وقال السيد جون سميث، رئيس قسم اللغة الإنجليزية بجامعة القاهرة، إن من المتوقع افتتاح المبنى الجديد في سبتمبر. وأعرب عن سعادته برؤية المشروع وقد اكتمل أخيراً، وشكر الجميع على جهودهم.",
-     "why": "\"حياة المريض\" و\"وأعرب عن سعادته\" تعبيرات مألوفة."
+      "id": "L1-P3-02",
+      "num": "02",
+      "direction": "AR>EN",
+      "approx_words": 58,
+      "brief": {
+        "reader": {
+          "ar": "قراء مدونة",
+          "en": "blog readers"
+        },
+        "purpose": {
+          "ar": "حكي تجربة بتعابير مألوفة",
+          "en": "tell a personal story with natural expressions"
+        },
+        "place": {
+          "ar": "مدونة",
+          "en": "a blog"
+        }
+      },
+      "source_text": "أحتاج إلى إجازة لأن العمل أخذ كل وقتي. لقد اتخذت قراراً صعباً وتحملت مسؤولية كبيرة. أصبحت أنام قليلاً، وأشرب القهوة الثقيلة كل صباح. نصحني الطبيب بأن أرتاح قليلاً وأقلل من التوتر.",
+      "models": [
+        {
+          "label": "A",
+          "text": "I need a holiday because work has taken up all my time. I have made a difficult decision and taken on a lot of responsibility. I sleep very little, and I drink strong coffee every morning. The doctor advised me to rest a little and reduce stress.",
+          "why": "collocations: make a decision، take on responsibility، strong coffee."
+        },
+        {
+          "label": "B",
+          "text": "I need a break because my job takes up all my time. I made a hard decision and took on great responsibility. I get very little sleep and drink strong coffee each morning. My doctor told me to rest a little and cut down on stress.",
+          "why": "cut down on عبارة فعلية."
+        }
+      ],
+      "weak_version": {
+        "text": "I need a vacation because the work took all my time. I took a difficult decision and carried big responsibility. I became sleeping little, and I drink heavy coffee every morning. The doctor advised me that I rest little and decrease the tension.",
+        "errors": [
+          {
+            "code": "NAT",
+            "note": "carried big responsibility: took on a lot of responsibility"
+          },
+          {
+            "code": "GRAM",
+            "note": "I became sleeping little: I sleep very little / I get very little sleep"
+          },
+          {
+            "code": "NAT",
+            "note": "heavy coffee: strong coffee"
+          },
+          {
+            "code": "GRAM",
+            "note": "advised me that I rest: advised me to rest"
+          },
+          {
+            "code": "TERM",
+            "note": "tension: stress"
+          }
+        ]
+      },
+      "notes_ar": "التصاحب اللفظي (collocation): make a decision أشيع وأنسب هنا، وtake a decision مقبولة خصوصاً في البريطاني لكن أقل شيوعاً. (L1-14)",
+      "notes_en": "Collocations: make a decision is preferred here. Take a decision is acceptable, especially in British English, but less common. See L1-14.",
+      "audio_source": "L1-P3-S02",
+      "audio_model": "L1-P3-M02",
+      "storage_key": "tp_practice_L1-P3-02"
     },
     {
-     "label": "B",
-     "text": "نجا المريض بفضل قرار الطبيب السريع. وقال جون سميث، رئيس قسم الإنجليزية في جامعة القاهرة، إنه يُتوقع افتتاح المبنى الجديد في سبتمبر. وسُرَّ برؤية المشروع يكتمل أخيراً، وشكر الجميع على عملهم الدؤوب.",
-     "why": "تحويل الاسم إلى فعل (نجا) والجملة تبقى طبيعية."
-    }
-   ],
-   "weak_version": {
-    "text": "قرار الطبيب السريع وفر حياة المريض. السيد جون سميث، رئيس قسم الإنجليزي في جامعة القاهرة، قال أن المبنى الجديد متوقع أن يفتح في سبتمبر. كان سعيد ليرى المشروع انتهى أخيراً وشكر كل شخص لشغلهم الصعب.",
-    "errors": [
-     {
-      "code": "TERM",
-      "note": "وفر: أنقذ"
-     },
-     {
-      "code": "MECH",
-      "note": "الأسماء: كتابة جون سميث بنفس الشكل"
-     },
-     {
-      "code": "GRAM",
-      "note": "قال أن: قال إن"
-     },
-     {
-      "code": "NAT",
-      "note": "متوقع أن يفتح: من المتوقع افتتاح"
-     },
-     {
-      "code": "GRAM",
-      "note": "كان سعيد: كان سعيداً"
-     },
-     {
-      "code": "NAT",
-      "note": "رؤية المشروع انتهى: رؤية المشروع وقد اكتمل"
-     },
-     {
-      "code": "TERM",
-      "note": "كل شخص: الجميع"
-     },
-     {
-      "code": "NAT",
-      "note": "شغلهم الصعب: جهودهم/عملهم الدؤوب"
-     }
-    ]
-   },
-   "notes_ar": "اختيار الكلمة المناسبة (save = أنقذ، thank = شكر) وتحويل الأفعال والأسماء. (L1-16، L1-48)",
-   "notes_en": "Choose the exact word and change the part of speech when it sounds better. See L1-16 and L1-48.",
-   "audio_source": "L1-P3-S04",
-   "audio_model": "L1-P3-M04",
-   "storage_key": "tp_practice_L1-P3-04"
-  }
- ],
- "retry_passages": [
-  {
-   "id": "L1-P3-05",
-   "num": "05",
-   "direction": "AR>EN",
-   "approx_words": 55,
-   "brief": {
-    "reader": {
-     "ar": "زبائن مطعم",
-     "en": "restaurant customers"
-    },
-    "purpose": {
-     "ar": "إعلان فرع جديد",
-     "en": "announce a new branch"
-    },
-    "place": {
-     "ar": "إعلان على صفحة المطعم",
-     "en": "a post on the restaurant page"
-    }
-   },
-   "source_text": "افتتح المطعم فرعه الثالث في مدينة نصر يوم السبت ١٤ نوفمبر ٢٠٢٦. يقدم المطعم وجبات بأسعار مناسبة، تبدأ من ٨٠ جنيهاً وتصل إلى ٢٥٠ جنيهاً للوجبة العائلية. ويعمل من الواحدة ظهراً حتى منتصف الليل.",
-   "models": [
-    {
-     "label": "A",
-     "text": "The restaurant opened its third branch in Nasr City on Saturday, 14 November 2026. It serves reasonably priced meals, starting from EGP 80 and going up to EGP 250 for a family meal. It is open from 1 p.m. until midnight.",
-     "why": "أرقام وتواريخ ومعلومات محفوظة."
+      "id": "L1-P3-03",
+      "num": "03",
+      "direction": "EN>AR",
+      "approx_words": 70,
+      "brief": {
+        "reader": {
+          "ar": "قراء مدونة سفر",
+          "en": "travel blog readers"
+        },
+        "purpose": {
+          "ar": "حكاية ليلة وتجربة مطعم",
+          "en": "tell a story about a restaurant visit"
+        },
+        "place": {
+          "ar": "مدونة",
+          "en": "a blog"
+        }
+      },
+      "source_text": "Although the restaurant was closed, we turned up early and waited outside. First, we looked at the menu; then, we decided to try another place, which turned out to be cheaper: only $12.50 per person, 15% less than the first restaurant. However, the service was slow, so we gave up and went home.",
+      "models": [
+        {
+          "label": "A",
+          "text": "رغم أن المطعم كان مغلقاً، فقد وصلنا مبكرين وانتظرنا في الخارج. في البداية اطلعنا على قائمة الطعام، ثم قررنا تجربة مكان آخر تبيّن أنه أرخص: ١٢٫٥٠ دولاراً فقط للشخص، أي بنسبة ١٥٪ أقل من المطعم الأول. لكن الخدمة كانت بطيئة، فاستسلمنا وعدنا إلى البيت.",
+          "why": "turned up = وصلنا، turned out = تبيّن، gave up = استسلمنا، وكل الأرقام محفوظة."
+        },
+        {
+          "label": "B",
+          "text": "مع أن المطعم كان مغلقاً، حضرنا مبكراً وانتظرنا بالخارج. أولاً، قرأنا قائمة الطعام، ثم قررنا تجربة مكان آخر اتضح أنه أرخص: ١٢٫٥٠ دولاراً للشخص فقط، أي أقل بنسبة ١٥٪ من المطعم الأول. غير أن الخدمة كانت بطيئة، فتخلّينا عن الفكرة وعدنا إلى البيت.",
+          "why": "روابط مختلفة (مع أن، غير أن) بنفس المعنى."
+        }
+      ],
+      "weak_version": {
+        "text": "مع أن المطعم مغلق، رفعنا مبكراً وانتظرنا خارج. أولاً نظرنا على القائمة، ثم قررنا نجرب مكان آخر، الذي اتضح أنه أرخص: فقط ١٢،٥٠ دولار لكل شخص، و ١٥٪ أقل من المطعم الأول. ومع ذلك، الخدمة بطيئة لذا تخلينا وذهبنا للمنزل.",
+        "errors": [
+          {
+            "code": "TERM",
+            "note": "رفعنا: وصلنا/حضرنا (turned up)"
+          },
+          {
+            "code": "GRAM",
+            "note": "كان مغلقاً: مغلق في الحاضر غلط الزمن"
+          },
+          {
+            "code": "NAT",
+            "note": "نظرنا على: اطلعنا على/قرأنا"
+          },
+          {
+            "code": "GRAM",
+            "note": "مكان آخر، الذي: مكان آخر اتضح"
+          },
+          {
+            "code": "MECH",
+            "note": "١٢،٥٠: ١٢٫٥٠"
+          },
+          {
+            "code": "NAT",
+            "note": "و١٥٪ أقل: أي بنسبة ١٥٪ أقل"
+          },
+          {
+            "code": "GRAM",
+            "note": "كانت بطيئة: بطيئة (زمن غلط)"
+          },
+          {
+            "code": "NAT",
+            "note": "ومع ذلك: لكن/غير أن (علاقة الرابط)"
+          }
+        ]
+      },
+      "notes_ar": "العبارات الفعلية (turn up، turn out، give up) والربط بين الجمل. (L1-12، L1-13)",
+      "notes_en": "Phrasal verbs (turn up, turn out, give up) and linking words. See L1-12 and L1-13.",
+      "audio_source": "L1-P3-S03",
+      "audio_model": "L1-P3-M03",
+      "storage_key": "tp_practice_L1-P3-03"
     },
     {
-     "label": "B",
-     "text": "The restaurant opened its third branch in Nasr City on Saturday 14 November 2026. Meals are reasonably priced: from EGP 80 up to EGP 250 for a family meal. Opening hours are 1 p.m. to midnight.",
-     "why": "تحويل الجملة الأخيرة لاسم."
+      "id": "L1-P3-04",
+      "num": "04",
+      "direction": "EN>AR",
+      "approx_words": 62,
+      "brief": {
+        "reader": {
+          "ar": "قراء مجلة جامعية",
+          "en": "readers of a university magazine"
+        },
+        "purpose": {
+          "ar": "خبر عن مشروع",
+          "en": "news about a project"
+        },
+        "place": {
+          "ar": "مجلة",
+          "en": "a magazine"
+        }
+      },
+      "source_text": "The doctor's quick decision saved the patient's life. Mr. John Smith, the head of Cairo University's English Department, said the new building is expected to open in September. He was happy to see the project finally completed and thanked everyone for their hard work.",
+      "models": [
+        {
+          "label": "A",
+          "text": "أنقذ قرار الطبيب السريع حياة المريض. وقال السيد جون سميث، رئيس قسم اللغة الإنجليزية بجامعة القاهرة، إن من المتوقع افتتاح المبنى الجديد في سبتمبر. وأعرب عن سعادته برؤية المشروع وقد اكتمل أخيراً، وشكر الجميع على جهودهم.",
+          "why": "\"حياة المريض\" و\"وأعرب عن سعادته\" تعبيرات مألوفة."
+        },
+        {
+          "label": "B",
+          "text": "نجا المريض بفضل قرار الطبيب السريع. وقال جون سميث، رئيس قسم الإنجليزية في جامعة القاهرة، إنه يُتوقع افتتاح المبنى الجديد في سبتمبر. وسُرَّ برؤية المشروع يكتمل أخيراً، وشكر الجميع على عملهم الدؤوب.",
+          "why": "تحويل الاسم إلى فعل (نجا) والجملة تبقى طبيعية."
+        }
+      ],
+      "weak_version": {
+        "text": "قرار الطبيب السريع وفر حياة المريض. السيد جون سميث، رئيس قسم الإنجليزي في جامعة القاهرة، قال أن المبنى الجديد متوقع أن يفتح في سبتمبر. كان سعيد ليرى المشروع انتهى أخيراً وشكر كل شخص لشغلهم الصعب.",
+        "errors": [
+          {
+            "code": "TERM",
+            "note": "وفر: أنقذ"
+          },
+          {
+            "code": "MECH",
+            "note": "الأسماء: كتابة جون سميث بنفس الشكل"
+          },
+          {
+            "code": "GRAM",
+            "note": "قال أن: قال إن"
+          },
+          {
+            "code": "NAT",
+            "note": "متوقع أن يفتح: من المتوقع افتتاح"
+          },
+          {
+            "code": "GRAM",
+            "note": "كان سعيد: كان سعيداً"
+          },
+          {
+            "code": "NAT",
+            "note": "رؤية المشروع انتهى: رؤية المشروع وقد اكتمل"
+          },
+          {
+            "code": "TERM",
+            "note": "كل شخص: الجميع"
+          },
+          {
+            "code": "NAT",
+            "note": "شغلهم الصعب: جهودهم/عملهم الدؤوب"
+          }
+        ]
+      },
+      "notes_ar": "اختيار الكلمة المناسبة (save = أنقذ، thank = شكر) وتحويل الأفعال والأسماء. (L1-16، L1-48)",
+      "notes_en": "Choose the exact word and change the part of speech when it sounds better. See L1-16 and L1-48.",
+      "audio_source": "L1-P3-S04",
+      "audio_model": "L1-P3-M04",
+      "storage_key": "tp_practice_L1-P3-04"
     }
-   ],
-   "weak_version": {
-    "text": "The restaurant opened its branch the third in the city of Nasr at Saturday 14/11/2026. The restaurant presents meals with suitable prices, starting from 80 pounds and reaches 250 pounds for the meal family. And works from one noon until the middle of the night.",
-    "errors": [
-     {
-      "code": "GRAM",
-      "note": "branch the third: third branch"
-     },
-     {
-      "code": "TERM",
-      "note": "city of Nasr: Nasr City"
-     },
-     {
-      "code": "GRAM",
-      "note": "at Saturday: on Saturday"
-     },
-     {
-      "code": "MECH",
-      "note": "14/11/2026: 14 November 2026"
-     },
-     {
-      "code": "TERM",
-      "note": "presents ... suitable prices: serves reasonably priced meals"
-     },
-     {
-      "code": "GRAM",
-      "note": "and reaches: and going up to"
-     },
-     {
-      "code": "NAT",
-      "note": "the meal family: a family meal"
-     },
-     {
-      "code": "NAT",
-      "note": "middle of the night: midnight"
-     }
-    ]
-   },
-   "notes_ar": "تمرين إعادة لنفس مهارات P3.",
-   "notes_en": "Retry for the same P3 skills.",
-   "audio_source": "L1-P3-S05",
-   "audio_model": "L1-P3-M05",
-   "storage_key": "tp_practice_L1-P3-05"
-  },
-  {
-   "id": "L1-P3-06",
-   "num": "06",
-   "direction": "EN>AR",
-   "approx_words": 50,
-   "brief": {
-    "reader": {
-     "ar": "متقدمون لخدمة",
-     "en": "people applying for a service"
-    },
-    "purpose": {
-     "ar": "تعليمات تقديم",
-     "en": "application instructions"
-    },
-    "place": {
-     "ar": "ورقة على مكتب خدمة",
-     "en": "a paper at a service desk"
-    }
-   },
-   "source_text": "Please do not forget to bring your ID. If you are under 18, a parent must sign the form. Fill in the form in capital letters and hand it in at desk number 3 before 4:00 p.m.",
-   "models": [
+  ],
+  "retry_passages": [
     {
-     "label": "A",
-     "text": "يُرجى عدم نسيان إحضار بطاقة الهوية. وإذا كان عمرك أقل من ١٨ عاماً، فيجب على أحد الوالدين توقيع النموذج. اكتب بالإنجليزية في النموذج بأحرف كبيرة وسلّمه عند المكتب رقم ٣ قبل الساعة ٤:٠٠ مساءً.",
-     "why": "fill in = املأ، hand in = سلّم، والأرقام والوقت محفوظة."
+      "id": "L1-P3-05",
+      "num": "05",
+      "direction": "AR>EN",
+      "approx_words": 55,
+      "brief": {
+        "reader": {
+          "ar": "زبائن مطعم",
+          "en": "restaurant customers"
+        },
+        "purpose": {
+          "ar": "إعلان فرع جديد",
+          "en": "announce a new branch"
+        },
+        "place": {
+          "ar": "إعلان على صفحة المطعم",
+          "en": "a post on the restaurant page"
+        }
+      },
+      "source_text": "افتتح المطعم فرعه الثالث في مدينة نصر يوم السبت ١٤ نوفمبر ٢٠٢٦. يقدم المطعم وجبات بأسعار مناسبة، تبدأ من ٨٠ جنيهاً وتصل إلى ٢٥٠ جنيهاً للوجبة العائلية. ويعمل من الواحدة ظهراً حتى منتصف الليل.",
+      "models": [
+        {
+          "label": "A",
+          "text": "The restaurant opened its third branch in Nasr City on Saturday, 14 November 2026. It serves reasonably priced meals, starting from EGP 80 and going up to EGP 250 for a family meal. It is open from 1 p.m. until midnight.",
+          "why": "أرقام وتواريخ ومعلومات محفوظة."
+        },
+        {
+          "label": "B",
+          "text": "The restaurant opened its third branch in Nasr City on Saturday 14 November 2026. Meals are reasonably priced: from EGP 80 up to EGP 250 for a family meal. Opening hours are 1 p.m. to midnight.",
+          "why": "تحويل الجملة الأخيرة لاسم."
+        }
+      ],
+      "weak_version": {
+        "text": "The restaurant opened its branch the third in the city of Nasr at Saturday 14/11/2026. The restaurant presents meals with suitable prices, starting from 80 pounds and reaches 250 pounds for the meal family. And works from one noon until the middle of the night.",
+        "errors": [
+          {
+            "code": "GRAM",
+            "note": "branch the third: third branch"
+          },
+          {
+            "code": "TERM",
+            "note": "city of Nasr: Nasr City"
+          },
+          {
+            "code": "GRAM",
+            "note": "at Saturday: on Saturday"
+          },
+          {
+            "code": "MECH",
+            "note": "14/11/2026: 14 November 2026"
+          },
+          {
+            "code": "TERM",
+            "note": "presents ... suitable prices: serves reasonably priced meals"
+          },
+          {
+            "code": "GRAM",
+            "note": "and reaches: and going up to"
+          },
+          {
+            "code": "NAT",
+            "note": "the meal family: a family meal"
+          },
+          {
+            "code": "NAT",
+            "note": "middle of the night: midnight"
+          }
+        ]
+      },
+      "notes_ar": "تمرين إعادة لنفس مهارات P3.",
+      "notes_en": "Retry for the same P3 skills.",
+      "audio_source": "L1-P3-S05",
+      "audio_model": "L1-P3-M05",
+      "storage_key": "tp_practice_L1-P3-05"
     },
     {
-     "label": "B",
-     "text": "من فضلك لا تنسَ إحضار بطاقتك الشخصية. إذا كان عمرك دون ١٨ سنة، فعلى أحد الوالدين توقيع الاستمارة. اكتب بيانات الاستمارة بحروف إنجليزية كبيرة، وسلّمها عند المكتب ٣ قبل الساعة الرابعة مساءً.",
-     "why": "استمارة = نموذج، والعمر بصياغة مختلفة."
+      "id": "L1-P3-06",
+      "num": "06",
+      "direction": "EN>AR",
+      "approx_words": 50,
+      "brief": {
+        "reader": {
+          "ar": "متقدمون لخدمة",
+          "en": "people applying for a service"
+        },
+        "purpose": {
+          "ar": "تعليمات تقديم",
+          "en": "application instructions"
+        },
+        "place": {
+          "ar": "ورقة على مكتب خدمة",
+          "en": "a paper at a service desk"
+        }
+      },
+      "source_text": "Please do not forget to bring your ID. If you are under 18, a parent must sign the form. Fill in the form in capital letters and hand it in at desk number 3 before 4:00 p.m.",
+      "models": [
+        {
+          "label": "A",
+          "text": "يُرجى عدم نسيان إحضار بطاقة الهوية. وإذا كان عمرك أقل من ١٨ عاماً، فيجب على أحد الوالدين توقيع النموذج. اكتب بالإنجليزية في النموذج بأحرف كبيرة وسلّمه عند المكتب رقم ٣ قبل الساعة ٤:٠٠ مساءً.",
+          "why": "fill in = املأ، hand in = سلّم، والأرقام والوقت محفوظة."
+        },
+        {
+          "label": "B",
+          "text": "من فضلك لا تنسَ إحضار بطاقتك الشخصية. إذا كان عمرك دون ١٨ سنة، فعلى أحد الوالدين توقيع الاستمارة. اكتب بيانات الاستمارة بحروف إنجليزية كبيرة، وسلّمها عند المكتب ٣ قبل الساعة الرابعة مساءً.",
+          "why": "استمارة = نموذج، والعمر بصياغة مختلفة."
+        }
+      ],
+      "weak_version": {
+        "text": "رجاءً لا تنس أن تجلب هويتك. لو أنت تحت ١٨، والد يجب أن يوقع الاستمارة. املأ في الحروف الكبيرة وأعطيها في مكتب ٣ قبل ٤:٠٠ بعد الظهر.",
+        "errors": [
+          {
+            "code": "REG",
+            "note": "رجاءً ... لو أنت: خلط فصحى وعامية"
+          },
+          {
+            "code": "GRAM",
+            "note": "والد: أحد الوالدين"
+          },
+          {
+            "code": "GRAM",
+            "note": "املأ في الحروف: اكتب بحروف إنجليزية كبيرة (capital letters = حروف لاتينية)"
+          },
+          {
+            "code": "NAT",
+            "note": "أعطيها: سلّمها"
+          }
+        ]
+      },
+      "notes_ar": "تمرين إعادة.",
+      "notes_en": "Retry.",
+      "audio_source": "L1-P3-S06",
+      "audio_model": "L1-P3-M06",
+      "storage_key": "tp_practice_L1-P3-06"
     }
-   ],
-   "weak_version": {
-    "text": "رجاءً لا تنس أن تجلب هويتك. لو أنت تحت ١٨، والد يجب أن يوقع الاستمارة. املأ في الحروف الكبيرة وأعطيها في مكتب ٣ قبل ٤:٠٠ بعد الظهر.",
-    "errors": [
-     {
-      "code": "REG",
-      "note": "رجاءً ... لو أنت: خلط فصحى وعامية"
-     },
-     {
-      "code": "GRAM",
-      "note": "والد: أحد الوالدين"
-     },
-     {
-      "code": "GRAM",
-      "note": "املأ في الحروف: اكتب بحروف إنجليزية كبيرة (capital letters = حروف لاتينية)"
-     },
-     {
-      "code": "NAT",
-      "note": "أعطيها: سلّمها"
-     }
-    ]
-   },
-   "notes_ar": "تمرين إعادة.",
-   "notes_en": "Retry.",
-   "audio_source": "L1-P3-S06",
-   "audio_model": "L1-P3-M06",
-   "storage_key": "tp_practice_L1-P3-06"
-  }
- ],
- "back_translation_task": {
-  "passage": "L1-P3-01",
-  "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
-  "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
- },
- "mcqs": [
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q01",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He gave up smoking.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He gave up smoking.</span></div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">He stopped smoking.</span><span class=\"bi-oa\">أقلع عن التدخين.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He gave smoking.</span><span class=\"bi-oa\">أعطى التدخين.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He lifted smoking.</span><span class=\"bi-oa\">رفع التدخين.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He gave above smoking.</span><span class=\"bi-oa\">أعطى فوق التدخين.</span>"
-   ],
-   "ans": 0,
-   "why": "phrasal verb له معنى مستقل.",
-   "ex": [
-    "صح: give up = يتخلى عن عادة.",
-    "غلط: حرفي.",
-    "غلط: حرفي.",
-    "غلط: غير منطقي."
-   ],
-   "i": 0,
-   "q0": "ترجم: <span class=\"en\">He gave up smoking.</span>",
-   "o0": [
-    "أقلع عن التدخين.",
-    "أعطى التدخين.",
-    "رفع التدخين.",
-    "أعطى فوق التدخين."
-   ]
+  ],
+  "back_translation_task": {
+    "passage": "L1-P3-01",
+    "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
+    "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
   },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q02",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'هي ماهرة في الرياضيات.'</div><div class=\"bi-qa\">ترجم: \"هي ماهرة في الرياضيات.\"</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">She is good on maths.</span><span class=\"bi-oa\">هي ماهرة على الرياضيات.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">She is good at maths.</span><span class=\"bi-oa\">هي ماهرة في الرياضيات.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">She is good to maths.</span><span class=\"bi-oa\">هي ماهرة إلى الرياضيات.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">She is good with the maths at.</span><span class=\"bi-oa\">هي ماهرة مع الرياضيات.</span>"
-   ],
-   "ans": 1,
-   "why": "good at.",
-   "ex": [
-    "غلط: حرف جر غلط.",
-    "صح: good at مع المجال.",
-    "غلط: حرف جر غلط.",
-    "غلط: تركيب غلط."
-   ],
-   "i": 1,
-   "q0": "ترجم: \"هي ماهرة في الرياضيات.\"",
-   "o0": [
-    "هي ماهرة على الرياضيات.",
-    "هي ماهرة في الرياضيات.",
-    "هي ماهرة إلى الرياضيات.",
-    "هي ماهرة مع الرياضيات."
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q03",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'درس بجد، ومع ذلك رسب.'</div><div class=\"bi-qa\">ترجم: \"درس بجد، ومع ذلك رسب.\"</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; therefore, he failed.</span><span class=\"bi-oa\">درس بجد؛ لذلك رسب.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; because he failed.</span><span class=\"bi-oa\">درس بجد؛ لأنه رسب.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; however, he failed.</span><span class=\"bi-oa\">درس بجد؛ ومع ذلك رسب.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; so he failed.</span><span class=\"bi-oa\">درس بجد؛ فرسب.</span>"
-   ],
-   "ans": 2,
-   "why": "however = ومع ذلك (تناقض).",
-   "ex": [
-    "غلط: therefore = لذلك.",
-    "غلط: because = لأن.",
-    "صح: however = ومع ذلك.",
-    "غلط: so = فـ (نتيجة)."
-   ],
-   "i": 2,
-   "q0": "ترجم: \"درس بجد، ومع ذلك رسب.\"",
-   "o0": [
-    "درس بجد؛ لذلك رسب.",
-    "درس بجد؛ لأنه رسب.",
-    "درس بجد؛ ومع ذلك رسب.",
-    "درس بجد؛ فرسب."
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q04",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: '٣٫٥ مليون'</div><div class=\"bi-qa\">كيف تكتب بالإنجليزية الرقم \"٣٫٥ مليون\"؟</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">3,5 million</span><span class=\"bi-oa\">٣،٥ مليون</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">35 million</span><span class=\"bi-oa\">٣٥ مليون</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">3 million 5</span><span class=\"bi-oa\">٣ مليون ٥</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">3.5 million</span><span class=\"bi-oa\">٣٫٥ مليون</span>"
-   ],
-   "ans": 3,
-   "why": "English decimal = نقطة.",
-   "ex": [
-    "غلط: الفاصلة بتبقى فاصل ألوف في الإنجليزية.",
-    "غلط: رقم مختلف.",
-    "غلط: غير مفهوم.",
-    "صح: النقطة هي الفاصلة العشرية في الإنجليزية."
-   ],
-   "i": 3,
-   "q0": "كيف تكتب بالإنجليزية الرقم \"٣٫٥ مليون\"؟",
-   "o0": [
-    "٣،٥ مليون",
-    "٣٥ مليون",
-    "٣ مليون ٥",
-    "٣٫٥ مليون"
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q05",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'التقط صورة.'</div><div class=\"bi-qa\">ترجم: \"التقط صورة.\"</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Make a photo.</span><span class=\"bi-oa\">اصنع صورة.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Take a photo.</span><span class=\"bi-oa\">التقط صورة.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Do a photo.</span><span class=\"bi-oa\">افعل صورة.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Put a photo.</span><span class=\"bi-oa\">ضع صورة.</span>"
-   ],
-   "ans": 1,
-   "why": "take a photo.",
-   "ex": [
-    "غلط: collocation غلط.",
-    "صح: take مع photo.",
-    "غلط: collocation غلط.",
-    "غلط: collocation غلط."
-   ],
-   "i": 4,
-   "q0": "ترجم: \"التقط صورة.\"",
-   "o0": [
-    "اصنع صورة.",
-    "التقط صورة.",
-    "افعل صورة.",
-    "ضع صورة."
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q06",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'عنوان الكتاب جميل.'</div><div class=\"bi-qa\">ترجم: \"عنوان الكتاب جميل.\"</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">The title of the book is beautiful.</span><span class=\"bi-oa\">عنوان الكتاب جميل.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">The address of the book is beautiful.</span><span class=\"bi-oa\">مكان الكتاب جميل.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">The heading of book are beautiful.</span><span class=\"bi-oa\">عنوان الكتاب هم جميلين.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">The book address beautiful.</span><span class=\"bi-oa\">الكتاب عنوان جميل.</span>"
-   ],
-   "ans": 0,
-   "why": "عنوان = title أو address حسب السياق.",
-   "ex": [
-    "صح: عنوان الكتاب = title.",
-    "غلط: address للمكان (false friend).",
-    "غلط: are مع مفرد غلط.",
-    "غلط: ناقصة is."
-   ],
-   "i": 5,
-   "q0": "ترجم: \"عنوان الكتاب جميل.\"",
-   "o0": [
-    "عنوان الكتاب جميل.",
-    "مكان الكتاب جميل.",
-    "عنوان الكتاب هم جميلين.",
-    "الكتاب عنوان جميل."
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q07",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English: 'قال لي إنه تعبان.'</div><div class=\"bi-qa\">اختار أحسن إنجليزي: \"قال لي إنه تعبان.\"</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">He said me he was tired.</span><span class=\"bi-oa\">قال لي (غلط).</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He told that he was tired me.</span><span class=\"bi-oa\">قال إنه تعبان لي.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He says to me he tired.</span><span class=\"bi-oa\">يقول لي هو تعبان.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">He told me he was tired.</span><span class=\"bi-oa\">قال لي إنه تعبان.</span>"
-   ],
-   "ans": 3,
-   "why": "tell + شخص، say + كلام.",
-   "ex": [
-    "غلط: said لا ياخد me مباشرة.",
-    "غلط: ترتيب غلط.",
-    "غلط: ناقصة was.",
-    "صح: tell + me."
-   ],
-   "i": 6,
-   "q0": "اختار أحسن إنجليزي: \"قال لي إنه تعبان.\"",
-   "o0": [
-    "قال لي (غلط).",
-    "قال إنه تعبان لي.",
-    "يقول لي هو تعبان.",
-    "قال لي إنه تعبان."
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q08",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic word is a borrowing from English or another language?</div><div class=\"bi-qa\">أنهي كلمة عربي اتاخدت من لغة تانية (borrowing)؟</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">pen</span><span class=\"bi-oa\">قلم</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">school</span><span class=\"bi-oa\">مدرسة</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">television</span><span class=\"bi-oa\">تلفزيون</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">sun</span><span class=\"bi-oa\">شمس</span>"
-   ],
-   "ans": 2,
-   "why": "borrowing = كلمة مستعارة من لغة تانية.",
-   "ex": [
-    "غلط: كلمة عربي أصلية.",
-    "غلط: كلمة عربي أصلية.",
-    "صح: كلمة مأخوذة من television.",
-    "غلط: كلمة عربي أصلية."
-   ],
-   "i": 7,
-   "q0": "أنهي كلمة عربي اتاخدت من لغة تانية (borrowing)؟",
-   "o0": [
-    "قلم",
-    "مدرسة",
-    "تلفزيون",
-    "شمس"
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q09",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the sign: 'No smoking.'</div><div class=\"bi-qa\">ترجم اللافتة: <span class=\"en\">No smoking.</span></div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">No smoking</span><span class=\"bi-oa\">لا تدخين</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Smoking is forbidden</span><span class=\"bi-oa\">ممنوع التدخين</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Is smoking?</span><span class=\"bi-oa\">هل التدخين؟</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Smoke please</span><span class=\"bi-oa\">دخّن من فضلك</span>"
-   ],
-   "ans": 1,
-   "why": "اللافتات العربي بتستخدم ممنوع.",
-   "ex": [
-    "غلط: مفهومة لكن الأقل طبيعية.",
-    "صح: ده المقابل الطبيعي في اللافتات.",
-    "غلط: غير منطقية.",
-    "غلط: عكس المعنى."
-   ],
-   "i": 8,
-   "q0": "ترجم اللافتة: <span class=\"en\">No smoking.</span>",
-   "o0": [
-    "لا تدخين",
-    "ممنوع التدخين",
-    "هل التدخين؟",
-    "دخّن من فضلك"
-   ]
-  },
-  {
-   "t": "mc",
-   "qid": "L1-P3-Q10",
-   "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">How should you write a person's name when you translate?</div><div class=\"bi-qa\">إزاي تكتب اسم شخص لما تترجم؟</div>",
-   "nq": 1,
-   "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Use the spelling in the person's ID or passport if you have it</span><span class=\"bi-oa\">اكتب الإملاء الموجود في الهوية أو الباسبور لو معاك</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Translate the meaning of the name</span><span class=\"bi-oa\">ترجم معنى الاسم</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Spell it differently each time</span><span class=\"bi-oa\">اكتبه بإملاء مختلف كل مرة</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Guess the spelling</span><span class=\"bi-oa\">خمّن الإملاء</span>"
-   ],
-   "ans": 0,
-   "why": "الاسم بإملاء ثابت.",
-   "ex": [
-    "صح: ده بيمنع الأخطاء.",
-    "غلط: الأسماء بتتكتب بالحروف، مش بتتترجم.",
-    "غلط: ده بيلخبط القارئ.",
-    "غلط: التخمين خطر."
-   ],
-   "i": 9,
-   "q0": "إزاي تكتب اسم شخص لما تترجم؟",
-   "o0": [
-    "اكتب الإملاء الموجود في الهوية أو الباسبور لو معاك",
-    "ترجم معنى الاسم",
-    "اكتبه بإملاء مختلف كل مرة",
-    "خمّن الإملاء"
-   ]
-  }
- ],
- "pass_to_next_unit": 70
+  "mcqs": [
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q01",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'He gave up smoking.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He gave up smoking.</span></div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">He stopped smoking.</span><span class=\"bi-oa\">أقلع عن التدخين.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He gave smoking.</span><span class=\"bi-oa\">أعطى التدخين.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He lifted smoking.</span><span class=\"bi-oa\">رفع التدخين.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He gave above smoking.</span><span class=\"bi-oa\">أعطى فوق التدخين.</span>"
+      ],
+      "ans": 0,
+      "why": "phrasal verb له معنى مستقل.",
+      "ex": [
+        "صح: give up = يتخلى عن عادة.",
+        "غلط: حرفي.",
+        "غلط: حرفي.",
+        "غلط: غير منطقي."
+      ],
+      "i": 0,
+      "q0": "ترجم: <span class=\"en\">He gave up smoking.</span>",
+      "o0": [
+        "أقلع عن التدخين.",
+        "أعطى التدخين.",
+        "رفع التدخين.",
+        "أعطى فوق التدخين."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q02",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'هي ماهرة في الرياضيات.'</div><div class=\"bi-qa\">ترجم: \"هي ماهرة في الرياضيات.\"</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">She is good on maths.</span><span class=\"bi-oa\">هي ماهرة على الرياضيات.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">She is good at maths.</span><span class=\"bi-oa\">هي ماهرة في الرياضيات.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">She is good to maths.</span><span class=\"bi-oa\">هي ماهرة إلى الرياضيات.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">She is good with the maths at.</span><span class=\"bi-oa\">هي ماهرة مع الرياضيات.</span>"
+      ],
+      "ans": 1,
+      "why": "good at.",
+      "ex": [
+        "غلط: حرف جر غلط.",
+        "صح: good at مع المجال.",
+        "غلط: حرف جر غلط.",
+        "غلط: تركيب غلط."
+      ],
+      "i": 1,
+      "q0": "ترجم: \"هي ماهرة في الرياضيات.\"",
+      "o0": [
+        "هي ماهرة على الرياضيات.",
+        "هي ماهرة في الرياضيات.",
+        "هي ماهرة إلى الرياضيات.",
+        "هي ماهرة مع الرياضيات."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q03",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'درس بجد، ومع ذلك رسب.'</div><div class=\"bi-qa\">ترجم: \"درس بجد، ومع ذلك رسب.\"</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; therefore, he failed.</span><span class=\"bi-oa\">درس بجد؛ لذلك رسب.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; because he failed.</span><span class=\"bi-oa\">درس بجد؛ لأنه رسب.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; however, he failed.</span><span class=\"bi-oa\">درس بجد؛ ومع ذلك رسب.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He studied hard; so he failed.</span><span class=\"bi-oa\">درس بجد؛ فرسب.</span>"
+      ],
+      "ans": 2,
+      "why": "however = ومع ذلك (تناقض).",
+      "ex": [
+        "غلط: therefore = لذلك.",
+        "غلط: because = لأن.",
+        "صح: however = ومع ذلك.",
+        "غلط: so = فـ (نتيجة)."
+      ],
+      "i": 2,
+      "q0": "ترجم: \"درس بجد، ومع ذلك رسب.\"",
+      "o0": [
+        "درس بجد؛ لذلك رسب.",
+        "درس بجد؛ لأنه رسب.",
+        "درس بجد؛ ومع ذلك رسب.",
+        "درس بجد؛ فرسب."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q04",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: '٣٫٥ مليون'</div><div class=\"bi-qa\">كيف تكتب بالإنجليزية الرقم \"٣٫٥ مليون\"؟</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">3,5 million</span><span class=\"bi-oa\">٣،٥ مليون</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">35 million</span><span class=\"bi-oa\">٣٥ مليون</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">3 million 5</span><span class=\"bi-oa\">٣ مليون ٥</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">3.5 million</span><span class=\"bi-oa\">٣٫٥ مليون</span>"
+      ],
+      "ans": 3,
+      "why": "English decimal = نقطة.",
+      "ex": [
+        "غلط: الفاصلة بتبقى فاصل ألوف في الإنجليزية.",
+        "غلط: رقم مختلف.",
+        "غلط: غير مفهوم.",
+        "صح: النقطة هي الفاصلة العشرية في الإنجليزية."
+      ],
+      "i": 3,
+      "q0": "كيف تكتب بالإنجليزية الرقم \"٣٫٥ مليون\"؟",
+      "o0": [
+        "٣،٥ مليون",
+        "٣٥ مليون",
+        "٣ مليون ٥",
+        "٣٫٥ مليون"
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q05",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'التقط صورة.'</div><div class=\"bi-qa\">ترجم: \"التقط صورة.\"</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">Make a photo.</span><span class=\"bi-oa\">اصنع صورة.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Take a photo.</span><span class=\"bi-oa\">التقط صورة.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Do a photo.</span><span class=\"bi-oa\">افعل صورة.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Put a photo.</span><span class=\"bi-oa\">ضع صورة.</span>"
+      ],
+      "ans": 1,
+      "why": "take a photo.",
+      "ex": [
+        "غلط: collocation غلط.",
+        "صح: take مع photo.",
+        "غلط: collocation غلط.",
+        "غلط: collocation غلط."
+      ],
+      "i": 4,
+      "q0": "ترجم: \"التقط صورة.\"",
+      "o0": [
+        "اصنع صورة.",
+        "التقط صورة.",
+        "افعل صورة.",
+        "ضع صورة."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q06",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'عنوان الكتاب جميل.'</div><div class=\"bi-qa\">ترجم: \"عنوان الكتاب جميل.\"</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">The title of the book is beautiful.</span><span class=\"bi-oa\">عنوان الكتاب جميل.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The address of the book is beautiful.</span><span class=\"bi-oa\">مكان الكتاب جميل.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The heading of book are beautiful.</span><span class=\"bi-oa\">عنوان الكتاب هم جميلين.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The book address beautiful.</span><span class=\"bi-oa\">الكتاب عنوان جميل.</span>"
+      ],
+      "ans": 0,
+      "why": "عنوان = title أو address حسب السياق.",
+      "ex": [
+        "صح: عنوان الكتاب = title.",
+        "غلط: address للمكان (false friend).",
+        "غلط: are مع مفرد غلط.",
+        "غلط: ناقصة is."
+      ],
+      "i": 5,
+      "q0": "ترجم: \"عنوان الكتاب جميل.\"",
+      "o0": [
+        "عنوان الكتاب جميل.",
+        "مكان الكتاب جميل.",
+        "عنوان الكتاب هم جميلين.",
+        "الكتاب عنوان جميل."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q07",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English: 'قال لي إنه تعبان.'</div><div class=\"bi-qa\">اختار أحسن إنجليزي: \"قال لي إنه تعبان.\"</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">He said me he was tired.</span><span class=\"bi-oa\">قال لي (غلط).</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He told that he was tired me.</span><span class=\"bi-oa\">قال إنه تعبان لي.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He says to me he tired.</span><span class=\"bi-oa\">يقول لي هو تعبان.</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">He told me he was tired.</span><span class=\"bi-oa\">قال لي إنه تعبان.</span>"
+      ],
+      "ans": 3,
+      "why": "tell + شخص، say + كلام.",
+      "ex": [
+        "غلط: said لا ياخد me مباشرة.",
+        "غلط: ترتيب غلط.",
+        "غلط: ناقصة was.",
+        "صح: tell + me."
+      ],
+      "i": 6,
+      "q0": "اختار أحسن إنجليزي: \"قال لي إنه تعبان.\"",
+      "o0": [
+        "قال لي (غلط).",
+        "قال إنه تعبان لي.",
+        "يقول لي هو تعبان.",
+        "قال لي إنه تعبان."
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q08",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic word is a borrowing from English or another language?</div><div class=\"bi-qa\">أنهي كلمة عربي اتاخدت من لغة تانية (borrowing)؟</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">pen</span><span class=\"bi-oa\">قلم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">school</span><span class=\"bi-oa\">مدرسة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">television</span><span class=\"bi-oa\">تلفزيون</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">sun</span><span class=\"bi-oa\">شمس</span>"
+      ],
+      "ans": 2,
+      "why": "borrowing = كلمة مستعارة من لغة تانية.",
+      "ex": [
+        "غلط: كلمة عربي أصلية.",
+        "غلط: كلمة عربي أصلية.",
+        "صح: كلمة مأخوذة من television.",
+        "غلط: كلمة عربي أصلية."
+      ],
+      "i": 7,
+      "q0": "أنهي كلمة عربي اتاخدت من لغة تانية (borrowing)؟",
+      "o0": [
+        "قلم",
+        "مدرسة",
+        "تلفزيون",
+        "شمس"
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q09",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the sign: 'No smoking.'</div><div class=\"bi-qa\">ترجم اللافتة: <span class=\"en\">No smoking.</span></div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">No smoking</span><span class=\"bi-oa\">لا تدخين</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Smoking is forbidden</span><span class=\"bi-oa\">ممنوع التدخين</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Is smoking?</span><span class=\"bi-oa\">هل التدخين؟</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Smoke please</span><span class=\"bi-oa\">دخّن من فضلك</span>"
+      ],
+      "ans": 1,
+      "why": "اللافتات العربي بتستخدم ممنوع.",
+      "ex": [
+        "غلط: مفهومة لكن الأقل طبيعية.",
+        "صح: ده المقابل الطبيعي في اللافتات.",
+        "غلط: غير منطقية.",
+        "غلط: عكس المعنى."
+      ],
+      "i": 8,
+      "q0": "ترجم اللافتة: <span class=\"en\">No smoking.</span>",
+      "o0": [
+        "لا تدخين",
+        "ممنوع التدخين",
+        "هل التدخين؟",
+        "دخّن من فضلك"
+      ]
+    },
+    {
+      "t": "mc",
+      "qid": "L1-P3-Q10",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">How should you write a person's name when you translate?</div><div class=\"bi-qa\">إزاي تكتب اسم شخص لما تترجم؟</div>",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">Use the spelling in the person's ID or passport if you have it</span><span class=\"bi-oa\">اكتب الإملاء الموجود في الهوية أو الباسبور لو معاك</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Translate the meaning of the name</span><span class=\"bi-oa\">ترجم معنى الاسم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Spell it differently each time</span><span class=\"bi-oa\">اكتبه بإملاء مختلف كل مرة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Guess the spelling</span><span class=\"bi-oa\">خمّن الإملاء</span>"
+      ],
+      "ans": 0,
+      "why": "الاسم بإملاء ثابت.",
+      "ex": [
+        "صح: ده بيمنع الأخطاء.",
+        "غلط: الأسماء بتتكتب بالحروف، مش بتتترجم.",
+        "غلط: ده بيلخبط القارئ.",
+        "غلط: التخمين خطر."
+      ],
+      "i": 9,
+      "q0": "إزاي تكتب اسم شخص لما تترجم؟",
+      "o0": [
+        "اكتب الإملاء الموجود في الهوية أو الباسبور لو معاك",
+        "ترجم معنى الاسم",
+        "اكتبه بإملاء مختلف كل مرة",
+        "خمّن الإملاء"
+      ]
+    }
+  ],
+  "pass_to_next_unit": 70
 }

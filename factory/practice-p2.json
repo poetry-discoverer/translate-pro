@@ -639,7 +639,7 @@
     "<span class=\"bi-oe\" dir=\"ltr\">I finish the report just now.</span><span class=\"bi-oa\">أنا بخلص التقرير دلوقتي.</span>",
     "<span class=\"bi-oe\" dir=\"ltr\">I have just finished the report.</span><span class=\"bi-oa\">أنا لسه خلصت التقرير.</span>",
     "<span class=\"bi-oe\" dir=\"ltr\">I am finishing just the report.</span><span class=\"bi-oa\">أنا بخلص التقرير بس.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">I have just finish the report.</span><span class=\"bi-oa\">أنا خلصت التقرير للتو (الفعل غلط).</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">I have just finish the report.</span><span class=\"bi-oa\">I have just finish.</span>"
    ],
    "ans": 1,
    "why": "have just + الفعل الثالث.",
@@ -655,7 +655,7 @@
     "أنا بخلص التقرير دلوقتي.",
     "أنا لسه خلصت التقرير.",
     "أنا بخلص التقرير بس.",
-    "أنا خلصت التقرير للتو (الفعل غلط)."
+    "I have just finish."
    ]
   },
   {

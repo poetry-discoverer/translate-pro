@@ -1,0 +1,611 @@
+{
+  "lesson_id": "L1-24",
+  "number": 24,
+  "title": "Legal and official documents (intro): الوثائق القانونية والرسمية",
+  "source_line": "Source note: legal-text features (fixed formulas, consistency, shall/may) from Hatim's practical guide and the legal-text section of Newmark, reworded; Arabic-English formula pairs checked against standard legal usage. Intro level only, not legal advice. Items marked for the reviewer: Egyptian document titles.",
+  "steps": [
+    {
+      "t": "learn",
+      "h": "<div class=\"lead\">جرب: ترجم الجملة دي: \"يلتزم المستأجر بدفع الإيجار في أول كل شهر.\"</div><div class=\"u\">لو كتبت <span class=\"en\">The tenant will pay the rent...</span> فالمعنى قريب لكن في العقود فيه فرق بين <span class=\"en\">will</span> و<span class=\"en\">shall</span>. الدرس ده مقدمة بس: بنتعلم ليه النص القانوني مختلف، وأول 6 قواعد، ومش بنقدم استشارة قانونية.</div>",
+      "n": 2,
+      "a": "L1-24-C001",
+      "x": "657b88bc",
+      "tts": "جرب: ترجم الجملة دي: \"يلتزم المستأجر بدفع الإيجار في أول كل شهر.\" لو كتبت The tenant will pay the rent... فالمعنى قريب لكن في العقود فيه فرق بين will وshall. الدرس ده مقدمة بس: بنتعلم ليه النص القانوني مختلف، وأول 6 قواعد، ومش بنقدم استشارة قانونية.",
+      "en": "Legal text is different. This lesson is an introduction only.",
+      "i": 0
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ١: ليه النص القانوني مختلف",
+      "n": 1,
+      "i": 1
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">النص القانوني فيه 3 خصائص:</div><div class=\"li\">الدقة: كلمة واحدة بتغير حق أو التزام.</div><div class=\"li\">الصيغ الثابتة: عبارات متكررة زي <span class=\"en\">null and void</span> (باطل ولا أثر له).</div><div class=\"li\">الجمل الطويلة: جملة واحدة فيها شروط واستثناءات.</div><div class=\"u\">عشان كده ماتحسّنش النص ولا تبسّطه من دماغك. اللي مكتوب هو اللي بيتترجم.</div>",
+      "n": 5,
+      "a": "L1-24-C002",
+      "x": "c41c2490",
+      "tts": "النص القانوني فيه 3 خصائص: الدقة: كلمة واحدة بتغير حق أو التزام. الصيغ الثابتة: عبارات متكررة زي null and void (باطل ولا أثر له). الجمل الطويلة: جملة واحدة فيها شروط واستثناءات. عشان كده ماتحسّنش النص ولا تبسّطه من دماغك. اللي مكتوب هو اللي بيتترجم.",
+      "en": "Legal text is exact, formulaic and long. Do not improve or simplify it.",
+      "i": 2
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">أنواع وثائق رسمية هتقابلها:</div><div class=\"li\"><span class=\"en\">birth certificate</span> شهادة ميلاد</div><div class=\"li\"><span class=\"en\">marriage certificate</span> وثيقة زواج</div><div class=\"li\"><span class=\"en\">power of attorney</span> توكيل (عام أو خاص: <span class=\"en\">general / special</span>)</div><div class=\"li\"><span class=\"en\">criminal record certificate</span> صحيفة الحالة الجنائية</div><div class=\"li\"><span class=\"en\">court judgment</span> حكم محكمة</div><div class=\"li\"><span class=\"en\">contract</span> عقد</div><div class=\"u\">(راجع الأسماء الرسمية للجهة اللي هتقدم لها الترجمة.)</div>",
+      "n": 8,
+      "a": "L1-24-C003",
+      "x": "516871bf",
+      "tts": "أنواع وثائق رسمية هتقابلها: birth certificate شهادة ميلاد marriage certificate وثيقة زواج power of attorney توكيل (عام أو خاص: general / special) criminal record certificate صحيفة الحالة الجنائية court judgment حكم محكمة contract عقد (راجع الأسماء الرسمية للجهة اللي هتقدم لها الترجمة.)",
+      "en": "Common official documents and their usual English titles.",
+      "i": 3
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">'Power of attorney' in Arabic is...</div><div class=\"bi-qa\"><span class=\"en\">Power of attorney</span> بالعربي هي...</div>",
+      "qid": "L1-24-Q01",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">The lawyer's power</span><span class=\"bi-oa\">قوة المحامي</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">A document giving someone the right to act for you</span><span class=\"bi-oa\">توكيل</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">A lease</span><span class=\"bi-oa\">عقد إيجار</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">A court ruling</span><span class=\"bi-oa\">حكم محكمة</span>"
+      ],
+      "ans": 1,
+      "why": "<span class=\"en\">power of attorney</span> = توكيل.",
+      "ex": [
+        "غلط: ترجمة حرفية.",
+        "صح: توكيل.",
+        "غلط: دي <span class=\"en\">lease</span>.",
+        "غلط: ده <span class=\"en\">judgment</span>."
+      ],
+      "q0": "<span class=\"en\">Power of attorney</span> بالعربي هي...",
+      "o0": [
+        "قوة المحامي",
+        "توكيل",
+        "عقد إيجار",
+        "حكم محكمة"
+      ],
+      "i": 4
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إيه الخصائص التلاتة للنص القانوني؟",
+      "a": "الدقة، الصيغ الثابتة، والجمل الطويلة.",
+      "n": 1,
+      "i": 5
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٢: Shall و May: الأخطر",
+      "n": 1,
+      "i": 6
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">في النص القانوني، <span class=\"en\">shall</span> مش مستقبل. معناها \"التزام\":</div><div class=\"li\"><span class=\"en\">The Tenant shall pay the rent on the first day of each month.</span> ← \"يلتزم المستأجر بدفع الإيجار في اليوم الأول من كل شهر.\"</div><div class=\"li\"><span class=\"en\">The Seller shall deliver the goods.</span> ← \"يلتزم البائع بتسليم البضاعة.\"</div><div class=\"u\">ولو <span class=\"en\">shall not</span> يبقى منع: \"لا يجوز\" أو \"يُحظر\".</div>",
+      "n": 4,
+      "a": "L1-24-C004",
+      "x": "10e30cd2",
+      "tts": "في النص القانوني، shall مش مستقبل. معناها \"التزام\": The Tenant shall pay the rent on the first day of each month. ← \"يلتزم المستأجر بدفع الإيجار في اليوم الأول من كل شهر.\" The Seller shall deliver the goods. ← \"يلتزم البائع بتسليم البضاعة.\" ولو shall not يبقى منع: \"لا يجوز\" أو \"يُحظر\".",
+      "en": "In legal text, shall means obligation, not future. Shall not means prohibition.",
+      "i": 7
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">أما <span class=\"en\">may</span> فمعناها \"سماح\" أو حق:</div><div class=\"li\"><span class=\"en\">The Buyer may cancel the order within 7 days.</span> ← \"يجوز للمشتري إلغاء الطلب خلال 7 أيام.\"</div><div class=\"u\">وخد بالك: <span class=\"en\">may not</span> في العقود معناها \"لا يجوز\" (ممنوع)، مش \"ممكن ما يعملش\".</div><div class=\"li\"><span class=\"en\">The Tenant may not sublet the flat.</span> ← \"لا يجوز للمستأجر تأجير الشقة من الباطن.\"</div><div class=\"u\">و<span class=\"en\">must</span> = \"يجب\".</div>",
+      "n": 5,
+      "a": "L1-24-C005",
+      "x": "dde85796",
+      "tts": "أما may فمعناها \"سماح\" أو حق: The Buyer may cancel the order within 7 days. ← \"يجوز للمشتري إلغاء الطلب خلال 7 أيام.\" وخد بالك: may not في العقود معناها \"لا يجوز\" (ممنوع)، مش \"ممكن ما يعملش\". The Tenant may not sublet the flat. ← \"لا يجوز للمستأجر تأجير الشقة من الباطن.\" وmust = \"يجب\".",
+      "en": "May means permission. May not means not allowed. Must means obligation.",
+      "i": 8
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">In a contract, 'The Seller shall deliver the goods' means...</div><div class=\"bi-qa\">في العقد، <span class=\"en\">The Seller shall deliver the goods</span> معناها...</div>",
+      "qid": "L1-24-Q02",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">The seller can deliver</span><span class=\"bi-oa\">البائع ممكن يسلم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The seller will probably deliver</span><span class=\"bi-oa\">البائع هيسلم غالباً</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The seller is obliged to deliver</span><span class=\"bi-oa\">يلتزم البائع بتسليم البضاعة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The seller does not deliver</span><span class=\"bi-oa\">البائع لا يسلم</span>"
+      ],
+      "ans": 2,
+      "why": "<span class=\"en\">shall</span> = التزام.",
+      "ex": [
+        "غلط: ده معنى <span class=\"en\">may</span>.",
+        "غلط: مفيش احتمال في <span class=\"en\">shall</span>.",
+        "صح: التزام.",
+        "غلط: ده عكس المعنى."
+      ],
+      "q0": "في العقد، <span class=\"en\">The Seller shall deliver the goods</span> معناها...",
+      "o0": [
+        "البائع ممكن يسلم",
+        "البائع هيسلم غالباً",
+        "يلتزم البائع بتسليم البضاعة",
+        "البائع لا يسلم"
+      ],
+      "i": 9
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">'The Tenant may not sublet the flat.' means...</div><div class=\"bi-qa\"><span class=\"en\">The Tenant may not sublet the flat.</span> معناها...</div>",
+      "qid": "L1-24-Q03",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">The tenant might not sublet</span><span class=\"bi-oa\">ممكن المستأجر ما يأجرش</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The tenant is not allowed to sublet</span><span class=\"bi-oa\">لا يجوز للمستأجر التأجير من الباطن</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The tenant is not able</span><span class=\"bi-oa\">المستأجر غير قادر</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">The tenant must sublet</span><span class=\"bi-oa\">يجب على المستأجر التأجير</span>"
+      ],
+      "ans": 1,
+      "why": "<span class=\"en\">may not</span> = ممنوع.",
+      "ex": [
+        "غلط: ده تفسير شائع غلط.",
+        "صح: منع.",
+        "غلط: ده <span class=\"en\">cannot</span> في معنى القدرة.",
+        "غلط: عكس المعنى."
+      ],
+      "q0": "<span class=\"en\">The Tenant may not sublet the flat.</span> معناها...",
+      "o0": [
+        "ممكن المستأجر ما يأجرش",
+        "لا يجوز للمستأجر التأجير من الباطن",
+        "المستأجر غير قادر",
+        "يجب على المستأجر التأجير"
+      ],
+      "i": 10
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: in a contract, 'shall' always refers to the future.</div><div class=\"bi-qa\">صح ولا غلط: في العقد <span class=\"en\">shall</span> دايماً معناها المستقبل.</div>",
+      "qid": "L1-24-Q04",
+      "nq": 1,
+      "ans": false,
+      "why": "<span class=\"en\">shall</span> في العقود غالباً معناها التزام.",
+      "ex": [
+        "غلط. <span class=\"en\">shall</span> في العقود غالباً معناها التزام.",
+        "صح، الجملة غلط. <span class=\"en\">shall</span> في العقود غالباً معناها التزام."
+      ],
+      "q0": "صح ولا غلط: في العقد <span class=\"en\">shall</span> دايماً معناها المستقبل.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 11
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "ترجم: <span class=\"en\">The Buyer may cancel the order.</span>",
+      "a": "\"يجوز للمشتري إلغاء الطلب.\"",
+      "n": 1,
+      "i": 12
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٣: صيغ ثابتة بالاتجاهين",
+      "n": 1,
+      "i": 13
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">صيغ إنجليزية شائعة:</div><div class=\"li\"><span class=\"en\">hereinafter</span> ← \"المشار إليه فيما بعد بـ\"</div><div class=\"li\"><span class=\"en\">null and void</span> ← \"باطل ولا أثر له\"</div><div class=\"li\"><span class=\"en\">without prejudice to</span> ← \"دون الإخلال بـ\"</div><div class=\"li\"><span class=\"en\">force majeure</span> ← \"القوة القاهرة\"</div><div class=\"li\"><span class=\"en\">governing law</span> ← \"القانون الواجب التطبيق\"</div><div class=\"li\"><span class=\"en\">bona fide</span> ← \"حسن النية\"</div><div class=\"li\"><span class=\"en\">breach</span> ← \"إخلال\" أو \"خرق\" (حسب السياق)</div>",
+      "n": 8,
+      "a": "L1-24-C006",
+      "x": "99104c32",
+      "tts": "صيغ إنجليزية شائعة: hereinafter ← \"المشار إليه فيما بعد بـ\" null and void ← \"باطل ولا أثر له\" without prejudice to ← \"دون الإخلال بـ\" force majeure ← \"القوة القاهرة\" governing law ← \"القانون الواجب التطبيق\" bona fide ← \"حسن النية\" breach ← \"إخلال\" أو \"خرق\" (حسب السياق)",
+      "en": "Common English legal formulas and fixed Arabic equivalents.",
+      "i": 14
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">صيغ عربية شائعة:</div><div class=\"li\">\"بناءً على...\" ← <span class=\"en\">Pursuant to...</span> أو <span class=\"en\">Based on...</span></div><div class=\"li\">\"وبعد الاطلاع على...\" ← <span class=\"en\">Having reviewed...</span></div><div class=\"li\">\"حُرر هذا العقد في...\" ← <span class=\"en\">This Agreement is made on...</span></div><div class=\"li\">\"دون الإخلال بأي عقوبة أشد\" ← <span class=\"en\">Without prejudice to any more severe penalty</span></div><div class=\"li\">\"الطرف الأول / الطرف الثاني\" ← <span class=\"en\">the First Party / the Second Party</span></div><div class=\"u\">دي صيغ ثابتة، ما تغيّرهاش.</div>",
+      "n": 7,
+      "a": "L1-24-C007",
+      "x": "d26af7fa",
+      "tts": "صيغ عربية شائعة: \"بناءً على...\" ← Pursuant to... أو Based on... \"وبعد الاطلاع على...\" ← Having reviewed... \"حُرر هذا العقد في...\" ← This Agreement is made on... \"دون الإخلال بأي عقوبة أشد\" ← Without prejudice to any more severe penalty \"الطرف الأول / الطرف الثاني\" ← the First Party / the Second Party دي صيغ ثابتة، ما تغيّرهاش.",
+      "en": "Common Arabic formulas and their English equivalents.",
+      "i": 15
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">'دون الإخلال بأي عقوبة أشد' in English is...</div><div class=\"bi-qa\"><span class=\"en\">دون الإخلال بأي عقوبة أشد</span> بالإنجليزي...</div>",
+      "qid": "L1-24-Q05",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">Without destroying any harder punishment</span><span class=\"bi-oa\">من غير تدمير أي عقوبة أصعب</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Without prejudice to any more severe penalty</span><span class=\"bi-oa\">دون الإخلال بأي عقوبة أشد</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Not breaking a strong sentence</span><span class=\"bi-oa\">من غير كسر حكم قوي</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">In spite of a harder fine</span><span class=\"bi-oa\">رغم غرامة أصعب</span>"
+      ],
+      "ans": 1,
+      "why": "<span class=\"en\">without prejudice to</span> صيغة ثابتة.",
+      "ex": [
+        "غلط: ترجمة كلمات.",
+        "صح.",
+        "غلط: ركيكة.",
+        "غلط: <span class=\"en\">in spite of</span> معناها \"رغم\"."
+      ],
+      "q0": "<span class=\"en\">دون الإخلال بأي عقوبة أشد</span> بالإنجليزي...",
+      "o0": [
+        "من غير تدمير أي عقوبة أصعب",
+        "دون الإخلال بأي عقوبة أشد",
+        "من غير كسر حكم قوي",
+        "رغم غرامة أصعب"
+      ],
+      "i": 16
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'party' in a contract means a celebration.</div><div class=\"bi-qa\">صح ولا غلط: <span class=\"en\">party</span> في العقد معناها حفلة.</div>",
+      "qid": "L1-24-Q06",
+      "nq": 1,
+      "ans": false,
+      "why": "<span class=\"en\">party</span> في العقد هي طرف في العقد.",
+      "ex": [
+        "غلط. <span class=\"en\">party</span> في العقد هي طرف في العقد.",
+        "صح، الجملة غلط. <span class=\"en\">party</span> في العقد هي طرف في العقد."
+      ],
+      "q0": "صح ولا غلط: <span class=\"en\">party</span> في العقد معناها حفلة.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 17
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "ترجم: <span class=\"en\">force majeure</span>",
+      "a": "\"القوة القاهرة\".",
+      "n": 1,
+      "i": 18
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٤: قواعد التعامل مع الوثيقة الرسمية",
+      "n": 1,
+      "i": 19
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">6 قواعد لترجمة الوثيقة الرسمية:</div><div class=\"li\">الاسم زي ما هو مكتوب في جواز السفر.</div><div class=\"li\">التاريخ والأرقام زي الأصل، والشهر بالحروف.</div><div class=\"li\">ماتصلحش خطأ في الأصل بصمت: اكتب ملاحظة المترجم.</div><div class=\"li\">نفس المصطلح = نفس الترجمة في كل الوثيقة.</div><div class=\"li\">اترجم الأختام والتواقيع والهامش.</div><div class=\"li\">ماتضيفش ولا تحذف.</div>",
+      "n": 7,
+      "a": "L1-24-C008",
+      "x": "dc4325db",
+      "tts": "6 قواعد لترجمة الوثيقة الرسمية: الاسم زي ما هو مكتوب في جواز السفر. التاريخ والأرقام زي الأصل، والشهر بالحروف. ماتصلحش خطأ في الأصل بصمت: اكتب ملاحظة المترجم. نفس المصطلح = نفس الترجمة في كل الوثيقة. اترجم الأختام والتواقيع والهامش. ماتضيفش ولا تحذف.",
+      "en": "Six rules for official documents: names, dates, errors, consistency, stamps, no additions.",
+      "i": 20
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">مثال على الأسماء والتواريخ: الاسم في الوثيقة \"محمد أحمد علي حسن\" بيتكتب <span class=\"en\">Mohamed Ahmed Ali Hassan</span> بنفس الترتيب ونفس التهجئة اللي في جواز السفر (لو مختلفة اسأل العميل). التاريخ \"31/3/2020\" بيتكتب <span class=\"en\">31 March 2020</span>. الرقم القومي والأرقام بتتنقل رقم رقم، وبتتراجع مرتين.</div>",
+      "n": 1,
+      "a": "L1-24-C009",
+      "x": "78ef36b4",
+      "tts": "مثال على الأسماء والتواريخ: الاسم في الوثيقة \"محمد أحمد علي حسن\" بيتكتب Mohamed Ahmed Ali Hassan بنفس الترتيب ونفس التهجئة اللي في جواز السفر (لو مختلفة اسأل العميل). التاريخ \"31/3/2020\" بيتكتب 31 March 2020. الرقم القومي والأرقام بتتنقل رقم رقم، وبتتراجع مرتين.",
+      "en": "Names and dates: follow the passport. Write the month in words. Copy ID numbers digit by digit and check twice.",
+      "i": 21
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الأختام والتواقيع بنوصفها بين أقواس:</div><div class=\"u\"><span class=\"en\">(Signature)</span></div><div class=\"u\"><span class=\"en\">(Seal of the Ministry of ...)</span></div><div class=\"u\"><span class=\"en\">(Illegible)</span> (لو الكلمة مش مقروءة)</div><div class=\"u\">وملاحظة المترجم:</div><div class=\"u\"><span class=\"en\">(Translator's note: the date in the original reads 31 February)</span></div><div class=\"u\">كده القارئ يعرف إن فيه خطأ في الأصل وإنك مش اللي غلطت.</div>",
+      "n": 7,
+      "a": "L1-24-C010",
+      "x": "cbdebe73",
+      "tts": "الأختام والتواقيع بنوصفها في الترجمة. مثلاً: توقيع، أو ختم وزارة، أو كلمة غير مقروءة. ولو فيه خطأ في الأصل، بنكتب ملاحظة مترجم توضحه. مثلاً: التاريخ المكتوب في الأصل هو واحد وتلاتين فبراير. كده القارئ يعرف إن الخطأ موجود في الأصل، ومش غلطة من المترجم.",
+      "en": "Describe seals and signatures in square brackets. Add a translator's note for original errors.",
+      "i": 22
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الجملة القانونية الطويلة: ماتقسمهاش براحتك. لو فيها بنود، حافظ على ترقيمها (<span class=\"en\">(a), (b), (c)</span> أو 1، 2، 3). الجملة الطويلة المتصلة بتبقى جملة واحدة في الإنجليزي، وبتستخدم الفاصلة المنقوطة بين البنود. الهدف: نفس البنية ونفس الشروط ونفس الاستثناءات، علشان لو حد قارن الأصل بالترجمة يلاقيهم متطابقين.</div>",
+      "n": 1,
+      "a": "L1-24-C011",
+      "x": "eb2adca2",
+      "tts": "الجملة القانونية الطويلة: ماتقسمهاش براحتك. لو فيها بنود، حافظ على ترقيمها ((a), (b), (c) أو 1، 2، 3). الجملة الطويلة المتصلة بتبقى جملة واحدة في الإنجليزي، وبتستخدم الفاصلة المنقوطة بين البنود. الهدف: نفس البنية ونفس الشروط ونفس الاستثناءات، علشان لو حد قارن الأصل بالترجمة يلاقيهم متطابقين.",
+      "en": "Do not split long legal sentences freely. Keep numbering and structure so the original and translation match.",
+      "i": 23
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">The original document has an unreadable word. What do you do?</div><div class=\"bi-qa\">في الوثيقة كلمة مش مقروءة. تعمل إيه؟</div>",
+      "qid": "L1-24-Q07",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">Guess</span><span class=\"bi-oa\">أخمّن أقرب كلمة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Write <span class=\"en\">(Illegible)</span></span><span class=\"bi-oa\">أكتب <span class=\"en\">(Illegible)</span></span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Delete the sentence</span><span class=\"bi-oa\">أحذف الجملة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Make up a word</span><span class=\"bi-oa\">أكتب كلمة من عندي</span>"
+      ],
+      "ans": 1,
+      "why": "<span class=\"en\">(Illegible)</span> أمانة وشفافية.",
+      "ex": [
+        "غلط: ممكن تغيّر المعنى.",
+        "صح.",
+        "غلط: حذف = تغيير للوثيقة.",
+        "غلط: إضافة."
+      ],
+      "q0": "في الوثيقة كلمة مش مقروءة. تعمل إيه؟",
+      "o0": [
+        "أخمّن أقرب كلمة",
+        "أكتب (Illegible)",
+        "أحذف الجملة",
+        "أكتب كلمة من عندي"
+      ],
+      "i": 24
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: if you see an obvious date error in the original, silently fix it in the translation.</div><div class=\"bi-qa\">صح ولا غلط: لو لقيت خطأ واضح في تاريخ الأصل، صلّحه في الترجمة من غير ما تقول.</div>",
+      "qid": "L1-24-Q08",
+      "nq": 1,
+      "ans": false,
+      "why": "اكتب ملاحظة مترجم. المترجم بينقل النص مش بيصلحه.",
+      "ex": [
+        "غلط. اكتب ملاحظة مترجم. المترجم بينقل النص مش بيصلحه.",
+        "صح، الجملة غلط. اكتب ملاحظة مترجم. المترجم بينقل النص مش بيصلحه."
+      ],
+      "q0": "صح ولا غلط: لو لقيت خطأ واضح في تاريخ الأصل، صلّحه في الترجمة من غير ما تقول.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 25
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إزاي تتعامل مع ختم؟",
+      "a": "أصفه بين أقواس: <span class=\"en\">(Seal of ...)</span>.",
+      "n": 1,
+      "i": 26
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٥: تطبيق: بند عقد",
+      "n": 1,
+      "i": 27
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">نص تدريبي عربي ← إنجليزي:</div><div class=\"u\">\"يلتزم المستأجر بسداد الأجرة في موعدها. ولا يجوز له التأجير من الباطن إلا بموافقة كتابية من المؤجر.\"</div><div class=\"u\">ترجمة نموذجية:</div><div class=\"u\"><span class=\"en\">The Tenant shall pay the rent on time. The Tenant may not sublet the premises without the Lessor's prior written consent.</span></div><div class=\"u\">لاحظ: \"يلتزم\" ← <span class=\"en\">shall</span>، \"لا يجوز\" ← <span class=\"en\">may not</span>.</div>",
+      "n": 5,
+      "a": "L1-24-C012",
+      "x": "04994ebd",
+      "tts": "نص تدريبي عربي ← إنجليزي: \"يلتزم المستأجر بسداد الأجرة في موعدها. ولا يجوز له التأجير من الباطن إلا بموافقة كتابية من المؤجر.\" ترجمة نموذجية: The Tenant shall pay the rent on time. The Tenant may not sublet the premises without the Lessor's prior written consent. لاحظ: \"يلتزم\" ← shall، \"لا يجوز\" ← may not.",
+      "en": "Practice clause with model translation. Obligation = shall. Prohibition = may not.",
+      "i": 28
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">مقارنة: \"الطرف الأول\" ممكن تتترجم <span class=\"en\">the First Party</span> (الأحدث والأوضح)، أو بتسميته بصفته: <span class=\"en\">the Seller</span> و<span class=\"en\">the Buyer</span> لو العقد بيعرّفهم كده. لو العقد عرّف الاسم الأول مرة بـ\"(المشار إليه فيما بعد بالبائع)\" فاكتب <span class=\"en\">(hereinafter referred to as the \"Seller\")</span> وبعدين استخدم <span class=\"en\">the Seller</span> بس. ماتبدّلش بين التسميات في نص واحد.</div>",
+      "n": 1,
+      "a": "L1-24-C013",
+      "x": "c3e84589",
+      "tts": "مقارنة: \"الطرف الأول\" ممكن تتترجم the First Party (الأحدث والأوضح)، أو بتسميته بصفته: the Seller وthe Buyer لو العقد بيعرّفهم كده. لو العقد عرّف الاسم الأول مرة بـ\"(المشار إليه فيما بعد بالبائع)\" فاكتب (hereinafter referred to as the \"Seller\") وبعدين استخدم the Seller بس. ماتبدّلش بين التسميات في نص واحد.",
+      "en": "Party names: use the same label throughout. Introduce it once with 'hereinafter referred to as'.",
+      "i": 29
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Which verb best translates 'يلتزم' in a contract?</div><div class=\"bi-qa\">أنسب فعل لـ <span class=\"en\">يلتزم</span> في العقد:</div>",
+      "qid": "L1-24-Q09",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">will probably</span><span class=\"bi-oa\">غالباً سـ</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">shall</span><span class=\"bi-oa\">ينبغي/يلتزم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">might</span><span class=\"bi-oa\">ربما</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">could</span><span class=\"bi-oa\">ممكن</span>"
+      ],
+      "ans": 1,
+      "why": "<span class=\"en\">shall</span> هي الأقرب.",
+      "ex": [
+        "غلط: احتمال.",
+        "صح.",
+        "غلط: احتمال.",
+        "غلط: قدرة."
+      ],
+      "q0": "أنسب فعل لـ <span class=\"en\">يلتزم</span> في العقد:",
+      "o0": [
+        "غالباً سـ",
+        "ينبغي/يلتزم",
+        "ربما",
+        "ممكن"
+      ],
+      "i": 30
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">كلمة <span class=\"en\">execute</span> في القانون ليها معنيين: <span class=\"en\">to execute a contract</span> = يوقّع العقد توقيعاً رسمياً (ويستوفي إجراءاته)، و<span class=\"en\">to execute a judgment</span> = ينفّذ الحكم. اقرا السياق.</div><div class=\"u\">وكلمة <span class=\"en\">consideration</span> في القانون = \"مقابل\" (الحاجة اللي كل طرف بيقدمها)، مش \"اعتبار\".</div>",
+      "n": 2,
+      "a": "L1-24-C014",
+      "x": "44ee4c14",
+      "tts": "كلمة execute في القانون ليها معنيين: to execute a contract = يوقّع العقد توقيعاً رسمياً (ويستوفي إجراءاته)، وto execute a judgment = ينفّذ الحكم. اقرا السياق. وكلمة consideration في القانون = \"مقابل\" (الحاجة اللي كل طرف بيقدمها)، مش \"اعتبار\".",
+      "en": "'Execute' and 'consideration' have special legal meanings.",
+      "i": 31
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">'Consideration' in contract law is closest to...</div><div class=\"bi-qa\"><span class=\"en\">Consideration</span> في قانون العقود أقرب لـ...</div>",
+      "qid": "L1-24-Q10",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">being kind</span><span class=\"bi-oa\">مراعاة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">something of value exchanged</span><span class=\"bi-oa\">مقابل</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">opinion</span><span class=\"bi-oa\">اعتبار</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">thinking</span><span class=\"bi-oa\">تفكير</span>"
+      ],
+      "ans": 1,
+      "why": "المقصود المقابل المتبادل.",
+      "ex": [
+        "غلط.",
+        "صح.",
+        "غلط.",
+        "غلط."
+      ],
+      "q0": "<span class=\"en\">Consideration</span> في قانون العقود أقرب لـ...",
+      "o0": [
+        "مراعاة",
+        "مقابل",
+        "اعتبار",
+        "تفكير"
+      ],
+      "i": 32
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "لو الأصل فيه خطأ، إيه اللي تكتبه؟",
+      "a": "ملاحظة المترجم: <span class=\"en\">(Translator's note: ...)</span>.",
+      "n": 1,
+      "i": 33
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٦: كتابة وخلاصة",
+      "n": 1,
+      "i": 34
+    },
+    {
+      "t": "write",
+      "q": "قارن بين <span class=\"en\">shall</span> و<span class=\"en\">may</span> في العقود: إيه معنى كل واحدة وإيه الأثر لو بدلنا بينهم؟ (٣-٤ جمل)",
+      "key": "L1-24:1",
+      "a": "<div class=\"u\"><span class=\"en\">shall</span> معناها التزام: <span class=\"en\">The Seller shall deliver</span> = يلتزم البائع بالتسليم. <span class=\"en\">may</span> معناها حق أو سماح: <span class=\"en\">The Buyer may cancel</span> = يجوز للمشتري الإلغاء.</div><div class=\"u\">لو بدلناهم، البائع يبقى مش ملزم، أو المشتري يبقى ملزم بالإلغاء. يعني الخطأ يغيّر الالتزامات في العقد.</div>",
+      "n": 1,
+      "h": "",
+      "i": 35
+    },
+    {
+      "t": "write",
+      "q": "قارن بين مترجم بيصلح خطأ في تاريخ وثيقة بصمت ومترجم بيكتب ملاحظة مترجم: أنهي أحسن وليه؟ (٣-٤ جمل)",
+      "key": "L1-24:2",
+      "a": "<div class=\"u\">المترجم اللي بيصلح بصمت بيغير الوثيقة، وممكن الجهة تعتبرها مش مطابقة للأصل. المترجم اللي بيكتب <span class=\"en\">(Translator's note: ...)</span> بيحافظ على الأصل وبيوضح الخطأ.</div><div class=\"u\">الأحسن هو الثاني لأن الترجمة القانونية مش مكان للاجتهاد. القارئ يعرف إن الخطأ في الأصل مش منك.</div>",
+      "n": 1,
+      "h": "",
+      "i": 36
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الخلاصة:</div><div class=\"li\">النص القانوني: دقة، صيغ ثابتة، جمل طويلة.</div><div class=\"li\"><span class=\"en\">shall</span> التزام، <span class=\"en\">may</span> حق، <span class=\"en\">may not</span> ممنوع.</div><div class=\"li\">الصيغ الثابتة بتتحفظ زي ما هي.</div><div class=\"li\">الأسماء والتواريخ والأرقام زي الأصل.</div><div class=\"li\">ملاحظة المترجم بدل الإصلاح الصامت.</div><div class=\"li\">المستوى الرسمي اتشرح في L1-21.</div>",
+      "n": 7,
+      "a": "L1-24-C015",
+      "x": "347850c2",
+      "tts": "الخلاصة: النص القانوني: دقة، صيغ ثابتة، جمل طويلة. shall التزام، may حق، may not ممنوع. الصيغ الثابتة بتتحفظ زي ما هي. الأسماء والتواريخ والأرقام زي الأصل. ملاحظة المترجم بدل الإصلاح الصامت. المستوى الرسمي اتشرح في L1-21.",
+      "en": "Summary of the legal translation intro.",
+      "i": 37
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">تنبيه مهم: ده مستوى مقدمة. الوثائق اللي تتقدم للمحاكم أو الجهات الحكومية غالباً بتحتاج مترجم معتمد وختم، وكل جهة ليها شروطها. اسأل الجهة اللي هتستلم الترجمة قبل ما تقبل الشغل. وماتقدّمش رأي قانوني.</div>",
+      "n": 1,
+      "a": "L1-24-C016",
+      "x": "dc4a3d2a",
+      "tts": "تنبيه مهم: ده مستوى مقدمة. الوثائق اللي تتقدم للمحاكم أو الجهات الحكومية غالباً بتحتاج مترجم معتمد وختم، وكل جهة ليها شروطها. اسأل الجهة اللي هتستلم الترجمة قبل ما تقبل الشغل. وماتقدّمش رأي قانوني.",
+      "en": "Important: this is an intro. Official use may need a certified translator. Ask the receiving office.",
+      "i": 38
+    },
+    {
+      "t": "end",
+      "h": "",
+      "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-25) هنتعلم نقاط الحذر في النصوص الأدبية والدينية.",
+      "extra": "",
+      "i": 39
+    }
+  ],
+  "terms": [
+    {
+      "t": "shall",
+      "a": "يلتزم",
+      "c": "Legal",
+      "d": "فعل مساعد معناه التزام في العقود.",
+      "e": "Means obligation in contracts.",
+      "id": "L1-24-T01",
+      "l": "L1-24",
+      "k": 0
+    },
+    {
+      "t": "may not",
+      "a": "لا يجوز",
+      "c": "Legal",
+      "d": "ممنوع في العقد.",
+      "e": "Not allowed in a contract.",
+      "id": "L1-24-T02",
+      "l": "L1-24",
+      "k": 4
+    },
+    {
+      "t": "hereinafter",
+      "a": "المشار إليه فيما بعد",
+      "c": "Legal",
+      "d": "كلمة قانونية لتسمية طرف باختصار.",
+      "e": "A legal word to name a party in short.",
+      "id": "L1-24-T03",
+      "l": "L1-24",
+      "k": 5
+    },
+    {
+      "t": "null and void",
+      "a": "باطل ولا أثر له",
+      "c": "Legal",
+      "d": "ملغي قانوناً.",
+      "e": "Having no legal effect.",
+      "id": "L1-24-T04",
+      "l": "L1-24",
+      "k": 1
+    },
+    {
+      "t": "without prejudice to",
+      "a": "دون الإخلال بـ",
+      "c": "Legal",
+      "d": "بدون ما يتأثر حق أو حكم تاني.",
+      "e": "Without harming another right or rule.",
+      "id": "L1-24-T05",
+      "l": "L1-24",
+      "k": 5
+    },
+    {
+      "t": "force majeure",
+      "a": "القوة القاهرة",
+      "c": "Legal",
+      "d": "ظرف خارج الإرادة يمنع تنفيذ العقد.",
+      "e": "An event outside control that stops a contract.",
+      "id": "L1-24-T06",
+      "l": "L1-24",
+      "k": 5
+    },
+    {
+      "t": "power of attorney",
+      "a": "توكيل",
+      "c": "Legal",
+      "d": "وثيقة بتخول شخص يتصرف بالنيابة.",
+      "e": "A document that lets someone act for you.",
+      "id": "L1-24-T07",
+      "l": "L1-24",
+      "k": 2
+    },
+    {
+      "t": "translator's note",
+      "a": "ملاحظة المترجم",
+      "c": "Translation",
+      "d": "جملة بين أقواس من المترجم.",
+      "e": "A note by the translator in brackets.",
+      "id": "L1-24-T08",
+      "l": "L1-24",
+      "k": 9
+    }
+  ]
+}

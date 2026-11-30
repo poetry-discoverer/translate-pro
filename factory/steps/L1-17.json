@@ -1,0 +1,584 @@
+[
+ {
+  "t": "section",
+  "h": "📄 صفحة ١: يعني إيه Modulation و Equivalence؟",
+  "n": 1,
+  "i": 0
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">صاحبك فرحان بالنجاح وانت عايز تقوله مبروك. بتقولها بالإنجليزي: <span class=\"en\">Blessed!</span> هو هيفهم؟ لأ. لأن الإنجليزي بيقول <span class=\"en\">Congratulations!</span>. ده مثال إن فيه جمل مفيهاش ترجمة كلمة بكلمة تنفع، لازم نغيّر الشكل كله.</div><div class=\"u\">النهاردة هنتعلم أسلوبين: التعديل (<span class=\"en\">modulation</span>) والمكافئ (<span class=\"en\">equivalence</span>). الاتنين من الأساليب غير المباشرة (<span class=\"en\">oblique</span>) في تصنيف الأساليب السبعة، وهنختبر كل قاعدة على أمثلة حقيقية.</div>",
+  "n": 2,
+  "a": "L1-17-C001",
+  "x": "12de2425",
+  "en": "Today: two ways to keep the meaning when the words must change.",
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">التعديل (<span class=\"en\">modulation</span>): نفس الحقيقة، بس من زاوية تانية. زي ما تقول \"الكوباية نص مليانة\" أو \"نص فاضية\". الحقيقة واحدة والزاوية مختلفة.</div><div class=\"u\">مثال: <span class=\"en\">It is not difficult.</span> ← \"سهل.\" (نفي ← إثبات). المعنى واحد تقريبًا، بس الزاوية اتغيرت.</div><div class=\"u\">بنستعمله لما التحويل (L1-16) ما يكفيش، والجملة بتحتاج زاوية تانية عشان تبان طبيعية.</div>",
+  "n": 3,
+  "a": "L1-17-C002",
+  "x": "494d1713",
+  "en": "Modulation: same fact, different point of view.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">المكافئ (<span class=\"en\">equivalence</span>): فيه تعبيرات ثابتة (تحيات، لافتات، أمثال) ليها شريك جاهز في اللغة التانية. الشريك ده مش ترجمة كلمة كلمة، لكنه بيعمل نفس الوظيفة:</div><div class=\"li\"><span class=\"en\">Happy birthday!</span> ← \"كل سنة وانت طيب!\"</div><div class=\"li\"><span class=\"en\">Bless you!</span> (بعد العطس) ← \"يرحمك الله.\"</div><div class=\"li\"><span class=\"en\">Practice makes perfect.</span> ← \"التكرار يعلم الشطار.\"</div><div class=\"u\">لو ترجمت \"كل سنة وانت طيب\" حرفي: <span class=\"en\">Every year and you are well</span> هيفتكروك بتهزر.</div>",
+  "n": 5,
+  "a": "L1-17-C003",
+  "x": "a050eb72",
+  "en": "Equivalence: the whole expression has a ready-made partner.",
+  "i": 3
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ازاي تفرّق بينهم؟ اسأل سؤال واحد:</div><div class=\"li\">هل أقدر أترجم الجملة جزء جزء وأغيّر زاوية بس؟ ← تعديل.</div><div class=\"li\">هل التعبير كله ثابت وله شريك جاهز في اللغة التانية؟ ← مكافئ.</div><div class=\"u\">مثال: <span class=\"en\">It is not difficult</span> ← \"سهل\" تعديل. أما <span class=\"en\">Bless you</span> ← \"يرحمك الله\" مكافئ، لأن العبارة كلها ثابتة.</div>",
+  "n": 4,
+  "a": "L1-17-C004",
+  "x": "476dfc71",
+  "en": "How to tell them apart.",
+  "i": 4
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">\"Happy birthday\" ← \"كل سنة وانت طيب\" is an example of:</div><div class=\"bi-qa\">\"Happy birthday\" ← \"كل سنة وانت طيب\" مثال على:</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Equivalence (a fixed phrase with a partner)</span><span class=\"bi-oa\">مكافئ (تعبير ثابت له شريك)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Borrowing</span><span class=\"bi-oa\">اقتراض</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Literal translation</span><span class=\"bi-oa\">حرفي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Transposition</span><span class=\"bi-oa\">تحويل</span>"
+  ],
+  "ans": 0,
+  "why": "العبارة ثابتة ولها شريك جاهز، فده مكافئ.",
+  "ex": [
+   "صح.",
+   "غلط: ما اقترضناش كلمة.",
+   "غلط: الحرفي هيبقى <span class=\"en\">every year and you are well</span>.",
+   "غلط: التحويل بيغير نوع الكلمة بس."
+  ],
+  "q0": "\"Happy birthday\" ← \"كل سنة وانت طيب\" مثال على:",
+  "qid": "L1-17-Q01",
+  "i": 5
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٢: التعديل (Modulation) ١: نفي وإثبات",
+  "n": 1,
+  "i": 6
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أول نوع: نفي ← إثبات أو إثبات ← نفي:</div><div class=\"li\"><span class=\"en\">It is not difficult.</span> ← \"سهل.\"</div><div class=\"li\"><span class=\"en\">Don't worry.</span> ← \"اطمن.\"</div><div class=\"li\"><span class=\"en\">He is not unkind.</span> ← \"هو مش قاسي\" (حذر: المعنى أخف من \"طيب\").</div><div class=\"u\">جرب الاختبار: هل المعنى فضل نفسه؟ في المثال الأخير تقريبًا، \"مش قاسي\" أخف من \"طيب\". إذن التعديل مش دايمًا بيحافظ على القوة.</div>",
+  "n": 5,
+  "a": "L1-17-C005",
+  "x": "4a57bae6",
+  "en": "Negative to positive.",
+  "i": 7
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خد بالك: <span class=\"en\">not bad</span> مش معناها <span class=\"en\">good</span> ولا <span class=\"en\">very good</span>. معناها \"كويس نسبيًا\" أو \"مش وحش\". لو حولتها لـ \"ممتاز\" بتبالغ.</div><div class=\"u\">وكمان <span class=\"en\">I don't dislike him</span> مش بالظبط \"أنا بحبه\"، معناها \"مش بكرهه\" وده أضعف.</div><div class=\"u\">القاعدة: لو النفي بيضعف المعنى عمدًا، حافظ على الضعف في الترجمة.</div>",
+  "n": 3,
+  "a": "L1-17-C006",
+  "x": "1044ec3f",
+  "en": "When negative to positive changes the meaning.",
+  "i": 8
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the best Arabic for <span class=\"en\">The test was not easy.</span>?</div><div class=\"bi-qa\">أحسن عربي لجملة <span class=\"en\">The test was not easy.</span>:</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The test was not easy.</span><span class=\"bi-oa\">الامتحان ماكانش سهل.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The test was very, very hard.</span><span class=\"bi-oa\">الامتحان كان صعب جدًا جدًا.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The test was impossible.</span><span class=\"bi-oa\">الامتحان كان مستحيل.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The test was the easiest.</span><span class=\"bi-oa\">الامتحان كان أسهل امتحان.</span>"
+  ],
+  "ans": 0,
+  "why": "نخلي النفي لأن المتكلم ممكن يقصد \"مش سهل\" بس، مش \"مستحيل\".",
+  "ex": [
+   "صح: المعنى محفوظ.",
+   "غلط: بالغنا.",
+   "غلط: \"مستحيل\" أقوى بكتير.",
+   "غلط: ده عكس المعنى."
+  ],
+  "q0": "أحسن عربي لجملة <span class=\"en\">The test was not easy.</span>:",
+  "qid": "L1-17-Q02",
+  "i": 9
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نوع تاني: مبني للمعلوم ← مبني للمجهول (أو العكس):</div><div class=\"li\"><span class=\"en\">He was given a gift.</span> ← \"أعطوه هدية.\" (مجهول ← معلوم بفاعل غير محدد)</div><div class=\"li\"><span class=\"en\">Smoking is not allowed.</span> ← \"ممنوع التدخين.\" (الإنجليزي: مجهول. العربي: اسم)</div><div class=\"li\">\"يُقال إن الجو سيتغير\" ← <span class=\"en\">It is said that the weather will change.</span> أو <span class=\"en\">People say...</span>.</div><div class=\"u\">العربي في الأغلب بيحب المعلوم أكتر، والإنجليزي بيستعمل المجهول كتير في الأخبار والأوراق. تفاصيل المجهول في L1-10.</div>",
+  "n": 5,
+  "a": "L1-17-C007",
+  "x": "b684c98e",
+  "en": "Active and passive.",
+  "i": 10
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نوع تالت: نقلب الزاوية (البايع والمشتري):</div><div class=\"li\"><span class=\"en\">She sold me the car.</span> ← \"اشتريت العربية منها.\"</div><div class=\"li\"><span class=\"en\">The bank lent him money.</span> ← \"هو اقترض من البنك.\"</div><div class=\"li\"><span class=\"en\">I learned it from my teacher.</span> ← \"المدرس علمني إياه.\"</div><div class=\"u\">الحقيقة واحدة، الزاوية اتقلبت. استعمله لما الحرفي يبان تقيل أو غير مألوف.</div>",
+  "n": 5,
+  "a": "L1-17-C008",
+  "x": "8820154e",
+  "en": "Reversing the point of view.",
+  "i": 11
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\"><span class=\"en\">He sold me the car</span> can be translated as:</div><div class=\"bi-qa\"><span class=\"en\">He sold me the car</span> ممكن تترجم:</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I bought the car from him.</span><span class=\"bi-oa\">اشتريت العربية منه.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I sold him the car.</span><span class=\"bi-oa\">بعت له العربية.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">He bought the car.</span><span class=\"bi-oa\">هو اشترى العربية.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The car is mine.</span><span class=\"bi-oa\">العربية بتاعتي أنا.</span>"
+  ],
+  "ans": 0,
+  "why": "اتقلبت الزاوية: هو بايع = أنا مشتري.",
+  "ex": [
+   "صح.",
+   "غلط: ده عكس المعنى (أنا اللي بعت).",
+   "غلط: مين اشترى؟ أنا مش هو.",
+   "غلط: ما بتقولش مين باع."
+  ],
+  "q0": "<span class=\"en\">He sold me the car</span> ممكن تترجم:",
+  "qid": "L1-17-Q03",
+  "i": 12
+ },
+ {
+  "t": "write",
+  "q": "ترجم للإنجليزي بتعديل الزاوية: \"اشتريت منه الموبايل. الامتحان ماكانش سهل.\"",
+  "key": "L1-17:W1",
+  "a": "<div class=\"u\"><span class=\"en\">I bought the phone from him. The test was not easy.</span></div><div class=\"u\">ملاحظة: اشتريت منه = <span class=\"en\">I bought the phone from him</span> (الزاوية: المشتري). والزاوية التانية <span class=\"en\">He sold me the phone</span> صح كمان، بس الأولى أطبع. النفي في \"ماكانش سهل\" بيفضل نفي لأنه ضعيف عمدًا: <span class=\"en\">was not easy</span>.</div>",
+  "n": 1,
+  "h": "",
+  "i": 13
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٣: التعديل ٢: سبب ونتيجة، جزء وكل، صورة جديدة",
+  "n": 1,
+  "i": 14
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نوع رابع: سبب ← نتيجة:</div><div class=\"li\"><span class=\"en\">Work made me tired.</span> ← \"تعبت من الشغل.\"</div><div class=\"li\">\"تعبت من السفر\" ← <span class=\"en\">The journey made me tired.</span></div><div class=\"u\">الزاوية: الإنجليزي بيحط السبب فاعل (<span class=\"en\">Work made</span>). العربي المصري بيحط الإنسان (<span class=\"en\">تعبت</span>). المعنى واحد.</div>",
+  "n": 4,
+  "a": "L1-17-C009",
+  "x": "c16b9cbc",
+  "en": "Cause and effect.",
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جزء ← كل:</div><div class=\"li\"><span class=\"en\">He has no roof over his head.</span> ← \"ملوش بيت.\" (الصورة: سقف ← بيت كامل)</div><div class=\"li\"><span class=\"en\">She is all ears.</span> ← \"هي منتبهة تمامًا.\" (الأذن ← الانتباه)</div><div class=\"u\">ده بيقرب من الاستعارة، فاحذر: لو الاستعارة مشهورة في اللغتين سيبها، ولو غريبة بدلها. هنفصل الاستعارات في L1-20.</div>",
+  "n": 4,
+  "a": "L1-17-C010",
+  "x": "302122f0",
+  "en": "Part and whole.",
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">تغيير الصورة: كل لغة بتستعمل صورة مختلفة لنفس الفكرة:</div><div class=\"li\"><span class=\"en\">a stone's throw</span> ← \"على بعد خطوات\"</div><div class=\"li\"><span class=\"en\">It is raining cats and dogs.</span> ← \"المطر نازل بغزارة.\"</div><div class=\"li\"><span class=\"en\">Time is money.</span> ← \"الوقت من ذهب.\" (مكافئ ثابت، الصورة مختلفة والتعبير جاهز)</div><div class=\"u\">لاحظ: الإنجليزي بيقول فلوس والعربي بيقول ذهب. الفكرة واحدة والصورة مختلفة.</div>",
+  "n": 5,
+  "a": "L1-17-C011",
+  "x": "d185aac3",
+  "en": "Changing the image.",
+  "i": 17
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">The best Arabic for <span class=\"en\">Time is money</span> is:</div><div class=\"bi-qa\">أحسن عربي لـ <span class=\"en\">Time is money</span>:</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Time is gold.</span><span class=\"bi-oa\">الوقت من ذهب.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Time is the money.</span><span class=\"bi-oa\">الوقت هو المال.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Time is cash.</span><span class=\"bi-oa\">الوقت فلوس.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Time is wealth.</span><span class=\"bi-oa\">الزمن مال.</span>"
+  ],
+  "ans": 0,
+  "why": "العربي عنده تعبير ثابت: \"الوقت من ذهب\". ده مكافئ.",
+  "ex": [
+   "صح.",
+   "غلط: حرفي ومش ثابت.",
+   "غلط: تركيب مش مألوف.",
+   "غلط: غير ثابت."
+  ],
+  "q0": "أحسن عربي لـ <span class=\"en\">Time is money</span>:",
+  "qid": "L1-17-Q04",
+  "i": 18
+ },
+ {
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: modulation always keeps exactly the same strength of meaning.</div><div class=\"bi-qa\">صح ولا غلط: التعديل دايمًا بيحافظ على قوة المعنى بالظبط.</div>",
+  "ans": false,
+  "why": "غلط. ساعات بيتغير حجم المعنى (<span class=\"en\">not bad</span> ≠ <span class=\"en\">good</span>). اختبر الأول.",
+  "ex": [
+   "الجملة غلط. ما تعتمدش على كده من غير اختبار.",
+   "صح إن الجملة غلط: <span class=\"en\">not bad</span> أضعف من <span class=\"en\">good</span>."
+  ],
+  "q0": "صح ولا غلط: التعديل دايمًا بيحافظ على قوة المعنى بالظبط.",
+  "qid": "L1-17-Q05",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "n": 1,
+  "i": 19
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٤: المكافئ (Equivalence): تحيات ولافتات",
+  "n": 1,
+  "i": 20
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">تحيات ومجاملات وليها شريك ثابت:</div><div class=\"li\"><span class=\"en\">Welcome</span> ← \"أهلاً وسهلاً\"</div><div class=\"li\"><span class=\"en\">Nice to meet you</span> ← \"اتشرفنا\"</div><div class=\"li\"><span class=\"en\">Congratulations</span> ← \"مبروك\"</div><div class=\"li\"><span class=\"en\">Good luck</span> ← \"بالتوفيق\"</div><div class=\"li\"><span class=\"en\">Cheers!</span> (عند الشرب) ← \"في صحتك\"</div><div class=\"li\"><span class=\"en\">Excuse me</span> ← \"عن إذنك\"</div><div class=\"u\">لما تترجم تحية، اسأل: \"إيه اللي الناس بتقوله فعلاً في الموقف ده؟\"</div>",
+  "n": 8,
+  "a": "L1-17-C012",
+  "x": "95edfad2",
+  "en": "Greetings and polite phrases.",
+  "i": 21
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">\"كل سنة وانت طيب\" ممكن تتترجم على حسب المناسبة:</div><div class=\"li\">عيد ميلاد ← <span class=\"en\">Happy birthday!</span></div><div class=\"li\">عيد الفطر أو الأضحى ← <span class=\"en\">Eid Mubarak!</span> أو <span class=\"en\">Happy Eid!</span></div><div class=\"li\">رأس السنة ← <span class=\"en\">Happy New Year!</span></div><div class=\"u\">يعني نفس العبارة العربية، والمكافئ بيتغير. لازم تعرف السياق قبل ما تترجم. تحذير: ما تترجمهاش حرفي أبدًا.</div>",
+  "n": 5,
+  "a": "L1-17-C013",
+  "x": "3af7890f",
+  "en": "One Arabic phrase, many English equivalents.",
+  "i": 22
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أصعب موقف: العزاء. العربي بيقول \"البقاء لله\" وده معناه حرفي \"الدوام لله\". الإنجليزي بيقول:</div><div class=\"li\"><span class=\"en\">I am so sorry for your loss.</span></div><div class=\"li\"><span class=\"en\">My condolences.</span> (رسمي)</div><div class=\"u\">الصيغة العربية ما بتتقالش بالإنجليزي حرفيًا، لأن الإنجليزي ما بيستعملهاش في العزاء. المكافئ بيحافظ على المعنى والإحساس.</div>",
+  "n": 4,
+  "a": "L1-17-C014",
+  "x": "68d6d137",
+  "en": "Condolences.",
+  "i": 23
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لافتات (<span class=\"en\">signs</span>) ليها صيغة ثابتة في كل لغة:</div><div class=\"li\"><span class=\"en\">No parking</span> ← \"ممنوع الانتظار\" (أو \"ممنوع الوقوف\")</div><div class=\"li\"><span class=\"en\">Push / Pull</span> ← \"ادفع / اسحب\"</div><div class=\"li\"><span class=\"en\">Out of order</span> ← \"معطل\" أو \"عطلان\"</div><div class=\"li\"><span class=\"en\">Keep out</span> ← \"ممنوع الدخول\"</div><div class=\"li\"><span class=\"en\">Beware of the dog</span> ← \"احذر الكلب\"</div><div class=\"li\"><span class=\"en\">Staff only</span> ← \"للعاملين فقط\"</div><div class=\"u\">ما تترجمش اللافتة كأنها جملة. اسأل: \"إيه اللي مكتوب فعلاً على لافتة زي كده؟\"</div>",
+  "n": 8,
+  "a": "L1-17-C015",
+  "x": "1a1bb6d8",
+  "en": "Signs and notices.",
+  "i": 24
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">The best English sign for \"ممنوع الدخول\" is:</div><div class=\"bi-qa\">أحسن لافتة إنجليزي لـ \"ممنوع الدخول\":</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Keep out (or No entry)</span><span class=\"bi-oa\">ممنوع الدخول</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Forbidden to enter</span><span class=\"bi-oa\">محظور الدخول (حرفي)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It is not allowed that you enter</span><span class=\"bi-oa\">غير مسموح لك أن تدخل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Do not come inside please</span><span class=\"bi-oa\">من فضلك لا تدخل</span>"
+  ],
+  "ans": 0,
+  "why": "اللافتة الإنجليزي قصيرة ومباشرة: <span class=\"en\">No entry</span> أو <span class=\"en\">Keep out</span>.",
+  "ex": [
+   "صح.",
+   "غلط: حرفي وبيبان غريب.",
+   "غلط: طويل وغير مناسب للافتة.",
+   "غلط: أسلوب مهذب زيادة ومش للافتة."
+  ],
+  "q0": "أحسن لافتة إنجليزي لـ \"ممنوع الدخول\":",
+  "qid": "L1-17-Q06",
+  "i": 25
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the correct English for \"البقاء لله\" at a funeral?</div><div class=\"bi-qa\">أنهي ترجمة صح لـ \"البقاء لله\" في عزاء؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I am so sorry for your loss.</span><span class=\"bi-oa\">أنا آسف جدًا لخسارتك.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Permanence belongs to God.</span><span class=\"bi-oa\">الدوام لله (حرفي).</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Stay for God.</span><span class=\"bi-oa\">ابقَ لله.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">God stays.</span><span class=\"bi-oa\">الله يبقى.</span>"
+  ],
+  "ans": 0,
+  "why": "المكافئ بيحافظ على الإحساس مش الكلمات.",
+  "ex": [
+   "صح.",
+   "غلط: حرفي ومحدش بيقولها.",
+   "غلط: بيغير المعنى.",
+   "غلط: لا معنى لها."
+  ],
+  "q0": "أنهي ترجمة صح لـ \"البقاء لله\" في عزاء؟",
+  "qid": "L1-17-Q07",
+  "i": 26
+ },
+ {
+  "t": "write",
+  "q": "اكتب مكافئ مناسب بالإنجليزي: ١) \"مبروك!\" ٢) \"ممنوع الانتظار\" ٣) \"كل سنة وانت طيب\" (في عيد ميلاد) ٤) \"عن إذنك\"",
+  "key": "L1-17:W2",
+  "a": "<div class=\"u\">١) <span class=\"en\">Congratulations!</span> ٢) <span class=\"en\">No parking</span> ٣) <span class=\"en\">Happy birthday!</span> ٤) <span class=\"en\">Excuse me.</span></div><div class=\"u\">ملاحظة: كلهم تعبيرات ثابتة. ما نترجمهمش كلمة كلمة.</div>",
+  "n": 1,
+  "h": "",
+  "i": 27
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٥: المكافئ: الأمثال",
+  "n": 1,
+  "i": 28
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأمثال كمان ليها مكافئ جاهز:</div><div class=\"li\"><span class=\"en\">Practice makes perfect.</span> ← \"التكرار يعلم الشطار.\"</div><div class=\"u\">الأمثال والاستعارات بالتفصيل في L1-20. هنا بس فكرة المكافئ.</div>",
+  "n": 3,
+  "a": "L1-17-C016",
+  "x": "075a69ee",
+  "en": "Proverbs have partners too.",
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جرب القاعدة على مثل ملهوش شريك ثابت: <span class=\"en\">Better late than never.</span></div><div class=\"li\">حرفي: \"أحسن متأخر من أبدًا\" ❌ بيبان غريب.</div><div class=\"li\">ترجمة بالمعنى: \"أن تصل متأخرًا خير من ألا تصل أبدًا.\" ✅</div><div class=\"u\">مفيش مثل عربي ثابت هنا، فبنترجم المعنى وبنوضح إنه مش مثل جاهز. النبرة رسمي أو عادي في L1-21.</div>",
+  "n": 4,
+  "a": "L1-17-C017",
+  "x": "613ac62c",
+  "en": "Test the equivalent: same function, same tone.",
+  "i": 30
+ },
+ {
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: if a proverb has a ready equivalent in the target language, you should translate it word for word.</div><div class=\"bi-qa\">صح ولا غلط: لو المثل ليه مكافئ جاهز، نترجمه كلمة كلمة.</div>",
+  "ans": false,
+  "why": "غلط. الأحسن نستعمل المكافئ الجاهز لأنه بيعمل نفس الوظيفة وطبيعي.",
+  "ex": [
+   "الجملة غلط. الحرفي هيبان غريب.",
+   "صح إن الجملة غلط. المكافئ أحسن."
+  ],
+  "q0": "صح ولا غلط: لو المثل ليه مكافئ جاهز، نترجمه كلمة كلمة.",
+  "qid": "L1-17-Q08",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "n": 1,
+  "i": 31
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic phrase is the equivalent of <span class=\"en\">Nice to meet you</span>?</div><div class=\"bi-qa\">أنهي عبارة عربية هي مكافئ <span class=\"en\">Nice to meet you</span>؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Nice to meet you.</span><span class=\"bi-oa\">اتشرفنا.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I met you nice.</span><span class=\"bi-oa\">قابلتك لطيف.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Nice you meet.</span><span class=\"bi-oa\">لطيف تقابلك.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Beautiful meeting only.</span><span class=\"bi-oa\">جميل لقاؤك فقط.</span>"
+  ],
+  "ans": 0,
+  "why": "\"اتشرفنا\" هي اللي الناس بتقولها فعلاً.",
+  "ex": [
+   "صح.",
+   "غلط: حرفي وغير مستخدم.",
+   "غلط: حرفي وغير مستخدم.",
+   "غلط: غير مستخدم في التعارف."
+  ],
+  "q0": "أنهي عبارة عربية هي مكافئ <span class=\"en\">Nice to meet you</span>؟",
+  "qid": "L1-17-Q09",
+  "i": 32
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٥ب: المكافئ مقابل المقابل الشكلي",
+  "n": 1,
+  "i": 33
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">فيه نوعين من \"المقابلة\":</div><div class=\"li\">مقابل شكلي (<span class=\"en\">formal correspondence</span>): كلمة بكلمة وتركيب بتركيب. مثال: <span class=\"en\">book</span> ← \"كتاب\"، <span class=\"en\">He is a doctor</span> ← \"هو طبيب\".</div><div class=\"li\">مكافئ (<span class=\"en\">equivalent</span>): نفس التأثير على القارئ حتى لو الشكل مختلف. مثال: <span class=\"en\">Take care</span> ← \"خلي بالك من نفسك\".</div><div class=\"u\">سؤال القرار: هل المقابل الشكلي بيدي نفس المعنى والإحساس؟ لو آه، استعمله. لو لأ، دور على مكافئ.</div>",
+  "n": 4,
+  "a": "L1-17-C018",
+  "x": "d87e83fe",
+  "en": "Two kinds of \"matching\".",
+  "i": 34
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جرب:</div><div class=\"li\"><span class=\"en\">Good morning</span>: مقابل شكلي \"صباح جيد\" ❌. مكافئ \"صباح الخير\" ✅.</div><div class=\"li\"><span class=\"en\">Take care</span>: مقابل شكلي \"خذ عناية\" ❌. مكافئ \"خلي بالك من نفسك\" ✅.</div><div class=\"li\"><span class=\"en\">Cairo is a big city</span>: مقابل شكلي \"القاهرة مدينة كبيرة\" ✅، وهو نفسه المكافئ.</div><div class=\"u\">يعني ساعات الاتنين نفس الشيء. ده معناه إننا ما نخترعش مكافئ لما الشكلي يمشي.</div>",
+  "n": 5,
+  "a": "L1-17-C019",
+  "x": "61a29ba6",
+  "en": "Test on real examples.",
+  "i": 35
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">When is formal correspondence enough?</div><div class=\"bi-qa\">إمتى المقابل الشكلي يكفي؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">When it gives the same meaning and feeling naturally</span><span class=\"bi-oa\">لما يدي نفس المعنى والإحساس بشكل طبيعي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Always</span><span class=\"bi-oa\">دايمًا</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Never</span><span class=\"bi-oa\">أبدًا</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">When we are in a hurry</span><span class=\"bi-oa\">لما نكون مستعجلين</span>"
+  ],
+  "ans": 0,
+  "why": "لو الشكلي طبيعي ومعناه صح، مفيش داعي لمكافئ.",
+  "ex": [
+   "صح.",
+   "غلط: فيه تعبيرات الشكلي بيفشل فيها.",
+   "غلط: ساعات هو الأحسن.",
+   "غلط: الاستعجال مش قاعدة."
+  ],
+  "q0": "إمتى المقابل الشكلي يكفي؟",
+  "qid": "L1-17-Q10",
+  "i": 36
+ },
+ {
+  "t": "section",
+  "h": "📄 صفحة ٦: عيادة الأخطاء والتطبيق",
+  "n": 1,
+  "i": 37
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">عيادة الأخطاء:</div><div class=\"li\">١. ترجمة تحية حرفي (<span class=\"en\">every year and you are well</span>).</div><div class=\"li\">٢. تعديل بيغير قوة المعنى (<span class=\"en\">not bad</span> ← \"ممتاز\").</div><div class=\"li\">٣. استعمال مكافئ مش مناسب للنبرة (مثل عامي في عقد).</div><div class=\"li\">٤. ما نعرفش السياق: \"كل سنة وانت طيب\" في عيد ولا ميلاد؟</div><div class=\"li\">٥. اختراع مكافئ مش موجود: لو مفيش مثل جاهز، اشرح.</div><div class=\"u\">قبل ما تسلم: اسأل \"الناس بتقول كده فعلاً؟\"</div>",
+  "n": 7,
+  "a": "L1-17-C020",
+  "x": "6706f747",
+  "en": "Error clinic for modulation and equivalence.",
+  "i": 38
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which translation of <span class=\"en\">Not bad!</span> keeps the same strength?</div><div class=\"bi-qa\">أنهي ترجمة لـ <span class=\"en\">Not bad!</span> بتحافظ على قوة المعنى؟</div>",
+  "nq": 1,
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Not bad.</span><span class=\"bi-oa\">مش وحش.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Excellent!</span><span class=\"bi-oa\">ممتاز جدًا!</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The best thing in the world!</span><span class=\"bi-oa\">أحسن حاجة في العالم!</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Very bad.</span><span class=\"bi-oa\">وحش جدًا.</span>"
+  ],
+  "ans": 0,
+  "why": "<span class=\"en\">Not bad</span> معناها كويس نسبيًا.",
+  "ex": [
+   "صح.",
+   "غلط: بالغنا.",
+   "غلط: بالغنا أكتر.",
+   "غلط: ده عكس المعنى."
+  ],
+  "q0": "أنهي ترجمة لـ <span class=\"en\">Not bad!</span> بتحافظ على قوة المعنى؟",
+  "qid": "L1-17-Q11",
+  "i": 39
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نص صغير: <span class=\"en\">Hello! It is not difficult to find us. We are a stone's throw from the metro. Welcome!</span></div><div class=\"u\">التحليل:</div><div class=\"li\"><span class=\"en\">It is not difficult to find us</span> ← \"من السهل تلاقينا.\" (تعديل: نفي ← إثبات)</div><div class=\"li\"><span class=\"en\">a stone's throw</span> ← \"على بعد خطوات.\" (تغيير صورة)</div><div class=\"li\"><span class=\"en\">Welcome!</span> ← \"أهلاً وسهلاً!\" (مكافئ)</div><div class=\"u\">الناتج: \"أهلاً! من السهل تلاقينا. إحنا على بعد خطوات من المترو. أهلاً وسهلاً!\"</div>",
+  "n": 6,
+  "a": "L1-17-C021",
+  "x": "39027331",
+  "en": "Applied passage.",
+  "i": 40
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خريطة قرار للأساليب الستة الأولى:</div><div class=\"li\">اسم أو مصطلح جديد ← اقتراض (L1-15).</div><div class=\"li\">عبارة مستخدمة بأجزاء واضحة ← نسخ (L1-15).</div><div class=\"li\">جملة متوافقة ← حرفي (L1-15).</div><div class=\"li\">الحرفي تقيل ← تحويل (L1-16).</div><div class=\"li\">زاوية تانية أطبع ← تعديل (النهاردة).</div><div class=\"li\">تعبير ثابت ← مكافئ (النهاردة).</div>",
+  "n": 7,
+  "a": "L1-17-C022",
+  "x": "b92fc7cb",
+  "en": "A decision map for L1-15, L1-16 and L1-17.",
+  "i": 41
+ },
+ {
+  "t": "write",
+  "q": "ترجم للعربي: <span class=\"en\">It is not difficult. Happy New Year! Better late than never.</span>",
+  "key": "L1-17:W3",
+  "a": "<div class=\"u\">ده سهل. كل سنة وانت طيب! أن تصل متأخرًا خير من ألا تصل أبدًا. (الأخيرة ترجمة بالمعنى مش مثل ثابت.)</div><div class=\"u\">ملاحظة: الأولى تعديل (نفي ← إثبات). التانية مكافئ ثابت. التالتة ترجمة بالمعنى لأن مفيش مثل جاهز.</div>",
+  "n": 1,
+  "h": "",
+  "i": 42
+ },
+ {
+  "t": "write",
+  "q": "ترجم للإنجليزي: \"ماكانش سهل. عن إذنك. مبروك على الشغل الجديد.\"",
+  "key": "L1-17:W4",
+  "a": "<div class=\"u\"><span class=\"en\">It was not easy. Excuse me. Congratulations on the new job.</span></div><div class=\"u\">ملاحظة: تحية وتهنئة = مكافئ. \"ماكانش سهل\" = <span class=\"en\">was not easy</span> (النفي محفوظ).</div>",
+  "n": 1,
+  "h": "",
+  "i": 43
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خلاصة الدرس:</div><div class=\"li\">التعديل: نفس الحقيقة بزاوية تانية (نفي/إثبات، معلوم/مجهول، قلب، سبب/نتيجة، جزء/كل، صورة).</div><div class=\"li\">المكافئ: تعبير ثابت له شريك جاهز (تحيات، لافتات، أمثال).</div><div class=\"li\">اختبر دايمًا: المعنى، قوة المعنى، النبرة، وهل الناس فعلاً بتقولها كده.</div><div class=\"u\">تدريب: اكتب ٥ لافتات أو تحيات من يومك وابحث عن مكافئها الإنجليزي في موقع حقيقي.</div>",
+  "n": 5,
+  "a": "L1-17-C023",
+  "x": "fbd6b707",
+  "en": "Summary of lesson L1-17.",
+  "i": 44
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "الدرس الجاي (L1-18) هنتعلم التكييف (Adaptation) والحذف والإضافة والتوسيع والضغط: لما الأساليب دي ما تكفيش، نعمل إيه؟",
+  "extra": "",
+  "src": "المصادر: V&D, NOUN, HATIM (إعادة صياغة، بدون نقل نص)",
+  "terms": [
+   {
+    "id": "L1-17-T01",
+    "t": "modulation",
+    "a": "تعديل (تغيير زاوية النظر)",
+    "e": "Saying the same thing from a different point of view."
+   },
+   {
+    "id": "L1-17-T02",
+    "t": "equivalence",
+    "a": "مكافئ",
+    "e": "A fixed phrase in one language that does the same job as a fixed phrase in another."
+   },
+   {
+    "id": "L1-17-T03",
+    "t": "point of view",
+    "a": "وجهة نظر",
+    "e": "The way we look at a situation."
+   },
+   {
+    "id": "L1-17-T04",
+    "t": "fixed expression",
+    "a": "تعبير ثابت",
+    "e": "A phrase people always say in the same form."
+   },
+   {
+    "id": "L1-17-T05",
+    "t": "proverb",
+    "a": "مثل",
+    "e": "A short famous saying with wisdom."
+   },
+   {
+    "id": "L1-17-T06",
+    "t": "sign / notice",
+    "a": "لافتة",
+    "e": "A short public text with a fixed style."
+   },
+   {
+    "id": "L1-17-T07",
+    "t": "condolences",
+    "a": "تعازي",
+    "e": "Words we say when someone has lost a person."
+   }
+  ],
+  "i": 45
+ }
+]

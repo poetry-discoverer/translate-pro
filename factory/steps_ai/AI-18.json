@@ -1,0 +1,549 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">النهاردة هتتعلم تتكلم مع العميل عن استخدام الذكاء الاصطناعي، وإيه اللي يتكتب، وإزاي الأخلاقيات بتنطبق، وإزاي تفكر في السعر من غير أرقام ثابتة.</div><div class=\"u\">الدرس ده بيبني على <span class=\"en\">L1-32</span> (الأخلاقيات والسرية والأسعار) و<span class=\"en\">AI-03</span> (البيانات) و<span class=\"en\">AI-17</span> (التقييم). مش بنكرر القواعد، بنضيف الجزء الخاص بالذكاء الاصطناعي.</div>",
+  "n": 2,
+  "a": "AI-18-C001",
+  "x": "97af9498",
+  "en": "Today: how to talk to clients about using AI, what to put in writing, how ethics apply, and how to think about price without fixed numbers.",
+  "i": 0
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ده درس مهني وليس استشارة قانونية. العقود والقوانين بتختلف من بلد لبلد ومن عميل لعميل. لو في عقد كبير أو نزاع، استشر مختص.</div><div class=\"u\">كل عبارات الرسائل في الدرس أمثلة بكلامنا، تقدر تعدلها حسب حالتك.</div>",
+  "n": 2,
+  "a": "AI-18-C002",
+  "x": "bdac8a62",
+  "en": "A note about wording and law.",
+  "i": 1
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🗣️</span> الإفصاح عن استخدام الذكاء الاصطناعي (<span class=\"en\">disclosure</span>)",
+  "n": 1,
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Disclosure</span> يعني إنك تقول للعميل إنك بتستخدم أدوات ذكاء اصطناعي في شغله، وإزاي بالظبط (مسودة؟ بحث مصطلحات؟ مراجعة؟).</div><div class=\"u\">ليه مهم؟ العميل ممكن يكون عنده سياسة، أو التزامات سرية، أو توقع إن الشغل بشري بالكامل.</div>",
+  "n": 2,
+  "a": "AI-18-C003",
+  "x": "be79a418",
+  "en": "What disclosure means.",
+  "i": 3
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">١) اعرف سياسة العميل قبل ما تبدأ. لو مش واضحة، اسأل.</div><div class=\"u\">٢) ما تقولش إن الترجمة <span class=\"en\">human translation</span> لو استخدمت الذكاء الاصطناعي في المسودة من غير ما تقول.</div><div class=\"u\">٣) لو العميل بيمنع الأدوات، التزم. لو بيسمح بشروط، اتبع الشروط.</div>",
+  "n": 3,
+  "a": "AI-18-C004",
+  "x": "436616f1",
+  "en": "Three simple rules.",
+  "i": 4
+ },
+ {
+  "qid": "AI-18-Q01",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A client's contract is silent about AI tools. What is the safest professional step?</div><div class=\"bi-qa\">عقد العميل مش بيذكر أدوات الذكاء الاصطناعي. أأمن خطوة مهنية؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Use AI quietly and say nothing</span><span class=\"bi-oa\">استخدم الأداة وما تقولش حاجة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Ask the client in writing if AI is allowed</span><span class=\"bi-oa\">اسأل العميل كتابة هل الأدوات مسموحة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Assume AI is always allowed</span><span class=\"bi-oa\">افترض إن الأدوات مسموحة دايماً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Assume AI is banned and stop the job</span><span class=\"bi-oa\">افترض إنها ممنوعة وأوقف الشغل</span>"
+  ],
+  "ans": 1,
+  "why": "السؤال المكتوب بيحميك وبيحمي العميل.",
+  "ex": [
+   "مش ده. ممكن يخالف توقعات العميل أو سرية الملف.",
+   "صح. السؤال المكتوب بيحميك وبيحمي العميل.",
+   "مش ده. مش مضمون.",
+   "مش ده. مفيش داعي. اسأل أولاً."
+  ],
+  "i": 5,
+  "q0": "عقد العميل مش بيذكر أدوات الذكاء الاصطناعي. أأمن خطوة مهنية؟",
+  "o0": [
+   "استخدم الأداة وما تقولش حاجة",
+   "اسأل العميل كتابة هل الأدوات مسموحة",
+   "افترض إن الأدوات مسموحة دايماً",
+   "افترض إنها ممنوعة وأوقف الشغل"
+  ],
+  "nq": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Before I start, I want to check one thing. I sometimes use machine translation or an AI tool to prepare a first draft, and I then edit and check every sentence myself. If you prefer that I do not use these tools for your files, please tell me. Kind regards.</span></div><div class=\"u\">ملحوظة: الرسالة بتقول إيه بتعمله وإيه اللي تحت سيطرتك. وبتدي العميل فرصة يرفض.</div>",
+  "n": 2,
+  "a": "AI-18-C005",
+  "x": "b5211c6d",
+  "en": "A short disclosure message (example).",
+  "i": 6
+ },
+ {
+  "qid": "AI-18-Q02",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is a good part of a disclosure message?</div><div class=\"bi-qa\">إيه جزء كويس في رسالة الإفصاح؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">It asks the client to pay more</span><span class=\"bi-oa\">بتطلب من العميل يدفع أكتر</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It lets the client say no</span><span class=\"bi-oa\">بتدي العميل فرصة يقول لأ</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It hides how the draft was made</span><span class=\"bi-oa\">بتخفي إزاي المسودة اتعملت</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It promises 100 percent accuracy</span><span class=\"bi-oa\">بتعد بدقة مية في المية</span>"
+  ],
+  "ans": 1,
+  "why": "الإفصاح الجيد واضح ومحترم ويحترم رغبة العميل.",
+  "ex": [
+   "مش ده. مش لازم في رسالة الإفصاح.",
+   "صح. الإفصاح الجيد واضح ومحترم ويحترم رغبة العميل.",
+   "مش ده. ده عكس الإفصاح.",
+   "مش ده. وعد مبالغ فيه."
+  ],
+  "i": 7,
+  "q0": "إيه جزء كويس في رسالة الإفصاح؟",
+  "o0": [
+   "بتطلب من العميل يدفع أكتر",
+   "بتدي العميل فرصة يقول لأ",
+   "بتخفي إزاي المسودة اتعملت",
+   "بتعد بدقة مية في المية"
+  ],
+  "nq": 1
+ },
+ {
+  "qid": "AI-18-Q03",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: telling the client you use AI always means you will lose the job.</div><div class=\"bi-qa\">صح ولا غلط: إخبار العميل بإنك بتستخدم الذكاء الاصطناعي معناه إنك هتخسر الشغل دايماً.</div>",
+  "ans": false,
+  "why": "بعض العملاء بيهتموا بالنتيجة والسرية. والأمانة بتبني ثقة. لكن بعضهم بيمنع، ولازم تحترم ده.",
+  "ex": [
+   "الجملة غلط. بعض العملاء بيهتموا بالنتيجة والسرية. والأمانة بتبني ثقة. لكن بعضهم بيمنع، ولازم تحترم ده.",
+   "صح، الجملة غلط. بعض العملاء بيهتموا بالنتيجة والسرية. والأمانة بتبني ثقة. لكن بعضهم بيمنع، ولازم تحترم ده."
+  ],
+  "q0": "صح ولا غلط: إخبار العميل بإنك بتستخدم الذكاء الاصطناعي معناه إنك هتخسر الشغل دايماً.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 8
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">📄</span> العقود والبنود (<span class=\"en\">contracts and clauses</span>)",
+  "n": 1,
+  "i": 9
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\"><span class=\"en\">Confidentiality / NDA</span>: ممنوع تكشف ملفات العميل لطرف ثالث. أدوات الذكاء الاصطناعي ممكن تعتبر طرف ثالث حسب الصياغة.</div><div class=\"li\"><span class=\"en\">AI-use clause</span>: مسموح؟ ممنوع؟ بموافقة؟</div><div class=\"li\"><span class=\"en\">Data handling</span>: أين يتحفظ الملف؟ ومتى يتحذف؟</div><div class=\"li\"><span class=\"en\">Liability</span>: مين مسؤول عن الأخطاء؟ وبأي حدود؟</div><div class=\"li\"><span class=\"en\">Delivery</span>: الصيغة والموعد وعدد جولات التعديل.</div>",
+  "n": 5,
+  "a": "AI-18-C006",
+  "x": "244530b2",
+  "en": "Clauses to look for.",
+  "i": 10
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">مثال بكلامنا: <span class=\"en\">The translator shall not disclose the client's materials to any third party.</span></div><div class=\"u\">اسأل: هل الأداة اللي هستخدمها بتحتفظ بالنص أو تعيد استخدامه؟ هل ده يعتبر إفصاح لطرف ثالث؟ لو مش متأكد، اسأل العميل أو استشر مختص.</div><div class=\"u\">ما تفسرش بند قانوني لوحدك لو القرار كبير.</div>",
+  "n": 3,
+  "a": "AI-18-C007",
+  "x": "7ab0786d",
+  "en": "Reading a clause step by step.",
+  "i": 11
+ },
+ {
+  "qid": "AI-18-Q04",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A clause bans sharing materials with third parties. What should you ask before using an online AI tool?</div><div class=\"bi-qa\">بند بيمنع مشاركة المواد مع أطراف ثالثة. تسأل إيه قبل أداة أونلاين؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Is the tool popular, fast and easy to use?</span><span class=\"bi-oa\">هل الأداة مشهورة وسريعة وسهلة الاستخدام؟</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Is the text long, and is the deadline near?</span><span class=\"bi-oa\">هل النص طويل، وهل الموعد قريب؟</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Does it keep my text, and may I use it?</span><span class=\"bi-oa\">هل بتحتفظ بالنص، وهل مسموح أستخدمها؟</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Is the tool free, and does it have an app?</span><span class=\"bi-oa\">هل الأداة مجانية، وفيها تطبيق؟</span>"
+  ],
+  "ans": 2,
+  "why": "السؤال عن تخزين البيانات وموافقة العميل هو المهم.",
+  "ex": [
+   "مش ده. دي مش المعايير.",
+   "مش ده. مش السؤال الأهم هنا.",
+   "صح. السؤال عن تخزين البيانات وموافقة العميل هو المهم.",
+   "مش ده. دي مش المعايير."
+  ],
+  "i": 12,
+  "q0": "بند بيمنع مشاركة المواد مع أطراف ثالثة. تسأل إيه قبل أداة أونلاين؟",
+  "o0": [
+   "هل الأداة مشهورة وسريعة وسهلة الاستخدام؟",
+   "هل النص طويل، وهل الموعد قريب؟",
+   "هل بتحتفظ بالنص، وهل مسموح أستخدمها؟",
+   "هل الأداة مجانية، وفيها تطبيق؟"
+  ],
+  "nq": 1
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٣ بنود في العقد مهمة مع الذكاء الاصطناعي.",
+  "a": "السرية، بند استخدام الذكاء الاصطناعي، وتخزين البيانات، أو المسؤولية.",
+  "i": 13
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اطلب تعديل كتابي، وماتعتمدش على كلام شفوي. حافظ على نسخة موقعة. لو التعديل بعد بداية الشغل، سجله بتاريخ.</div><div class=\"u\">ولو العقد بيحتاج تفسير قانوني، استشر مختص. ما تخمنش.</div>",
+  "n": 2,
+  "a": "AI-18-C008",
+  "x": "ed8e4895",
+  "en": "When the client wants a changed clause.",
+  "i": 14
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🤝</span> الأخلاقيات (<span class=\"en\">ethics</span>)",
+  "n": 1,
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أنت اللي بتسلم الترجمة، وأنت اللي مسؤول عن دقتها حتى لو بدأت بمسودة آلية.</div><div class=\"u\">يعني: ما تقولش للعميل <span class=\"en\">the tool made the mistake</span> كأنها حجة. المراجعة جزء من شغلك (<span class=\"en\">AI-09</span>).</div>",
+  "n": 2,
+  "a": "AI-18-C009",
+  "x": "9bcf7837",
+  "en": "AI does not change responsibility.",
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">١) أمانة: ما تدّعيش حاجة مش حقيقية عن طريقة شغلك.</div><div class=\"u\">٢) سرية: ما تشاركش ملف عميل بدون إذن (<span class=\"en\">L1-32</span>).</div><div class=\"u\">٣) كفاءة: ما تقبلش شغل بره تخصصك وأنت معتمد على الأداة بس.</div><div class=\"u\">٤) حدود: لو النص حساس (طبي، قانوني)، قل إنك محتاج مراجعة متخصص (<span class=\"en\">AI-17</span>).</div>",
+  "n": 4,
+  "a": "AI-18-C010",
+  "x": "3bb0c012",
+  "en": "Four ethics habits.",
+  "i": 17
+ },
+ {
+  "qid": "AI-18-Q05",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A tool's draft has an error and the client notices. What is the professional response?</div><div class=\"bi-qa\">مسودة الأداة فيها خطأ والعميل لاحظ. الرد المهني؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Blame the tool and move on</span><span class=\"bi-oa\">الوم الأداة وكمّل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Say the client's text was bad</span><span class=\"bi-oa\">قول إن نص العميل كان وحش</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Ignore the message for now</span><span class=\"bi-oa\">اتجاهل الرسالة دلوقتي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Own the error, fix it, check better</span><span class=\"bi-oa\">اتحمل الخطأ وصلحه وراجع أحسن</span>"
+  ],
+  "ans": 3,
+  "why": "تحمل المسؤولية وإصلاح الخطأ هو التصرف المهني.",
+  "ex": [
+   "مش ده. المسؤولية عليك.",
+   "مش ده. غير أمين لو الخطأ منك.",
+   "مش ده. ده يضر السمعة.",
+   "صح. تحمل المسؤولية وإصلاح الخطأ هو التصرف المهني."
+  ],
+  "i": 18,
+  "q0": "مسودة الأداة فيها خطأ والعميل لاحظ. الرد المهني؟",
+  "o0": [
+   "الوم الأداة وكمّل",
+   "قول إن نص العميل كان وحش",
+   "اتجاهل الرسالة دلوقتي",
+   "اتحمل الخطأ وصلحه وراجع أحسن"
+  ],
+  "nq": 1
+ },
+ {
+  "qid": "AI-18-Q06",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a translator may say 'the AI wrote it' to avoid responsibility for errors.</div><div class=\"bi-qa\">صح ولا غلط: المترجم ممكن يقول الذكاء الاصطناعي كتبها علشان يتجنب مسؤولية الأخطاء.</div>",
+  "ans": false,
+  "why": "المترجم هو المسؤول عن النص اللي بيسلمه.",
+  "ex": [
+   "الجملة غلط. المترجم هو المسؤول عن النص اللي بيسلمه.",
+   "صح، الجملة غلط. المترجم هو المسؤول عن النص اللي بيسلمه."
+  ],
+  "q0": "صح ولا غلط: المترجم ممكن يقول الذكاء الاصطناعي كتبها علشان يتجنب مسؤولية الأخطاء.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 19
+ },
+ {
+  "t": "write",
+  "q": "اكتب ٣-٤ جمل تشرح فيها ليه الإفصاح والمراجعة جزء من الأخلاقيات.",
+  "key": "AI-18:1",
+  "a": "<div class=\"u\">الإفصاح بيحافظ على ثقة العميل.</div><div class=\"u\">وبيحترم سياسته.</div><div class=\"u\">والمراجعة بتضمن إن النص اللي اتسلم دقيق.</div><div class=\"u\">لأن المسؤولية على المترجم مش على الأداة.</div>",
+  "h": "",
+  "i": 20
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">💰</span> أساسيات السعر (<span class=\"en\">pricing basics</span>)",
+  "n": 1,
+  "i": 21
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الدرس ده ما فيهوش أسعار محددة لأنها بتختلف حسب البلد والخبرة والتخصص والسوق وبتتغير. هنتكلم عن طريقة التفكير بس (<span class=\"en\">L1-32</span>).</div><div class=\"u\">اقرا أسعار السوق الحالية بنفسك قبل ما تحدد سعرك.</div>",
+  "n": 2,
+  "a": "AI-18-C011",
+  "x": "a0f78929",
+  "en": "No fixed numbers here.",
+  "i": 22
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\">بالكلمة (<span class=\"en\">per word</span>): شائع في الترجمة التحريرية.</div><div class=\"li\">بالساعة (<span class=\"en\">per hour</span>): مناسب لمراجعة أو تعديل.</div><div class=\"li\">بالمشروع (<span class=\"en\">per project</span>): مبلغ واحد لمجموعة شغل واضحة.</div><div class=\"li\">حد أدنى (<span class=\"en\">minimum fee</span>): لشغل صغير جداً.</div>",
+  "n": 4,
+  "a": "AI-18-C012",
+  "x": "1001d70d",
+  "en": "Common pricing units.",
+  "i": 23
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">هل استخدام الذكاء الاصطناعي معناه سعر أقل؟</div><div class=\"u\">الجواب: مش بالضرورة. السعر بيعكس: الخبرة، المراجعة، المخاطر، سرعة التسليم، والمسؤولية. وكمان الوقت اللي بتستغرقه في مراجعة مخرجات الأداة (<span class=\"en\">AI-11</span>).</div><div class=\"u\">بعض العملاء بيطلبوا <span class=\"en\">post-editing</span> بسعر مختلف عن الترجمة الكاملة. اتفق على نوع الخدمة قبل البدء: خفيف أو كامل (<span class=\"en\">AI-11</span>).</div>",
+  "n": 3,
+  "a": "AI-18-C013",
+  "x": "cdb5a11d",
+  "en": "Does AI mean a lower price?",
+  "i": 24
+ },
+ {
+  "qid": "AI-18-Q07",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which factor should affect your price?</div><div class=\"bi-qa\">أنهي عامل لازم يأثر على سعرك؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The brand of your laptop or phone</span><span class=\"bi-oa\">ماركة اللاب توب أو الموبايل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The weather on the delivery day</span><span class=\"bi-oa\">الطقس يوم التسليم</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Risk, review effort and deadline</span><span class=\"bi-oa\">المخاطر ومجهود المراجعة والموعد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The logo of the tool you use</span><span class=\"bi-oa\">شعار الأداة اللي بتستخدمها</span>"
+  ],
+  "ans": 2,
+  "why": "السعر مرتبط بالقيمة والمجهود والمخاطر.",
+  "ex": [
+   "مش ده. مش علاقة.",
+   "مش ده. مش علاقة.",
+   "صح. السعر مرتبط بالقيمة والمجهود والمخاطر.",
+   "مش ده. مش علاقة."
+  ],
+  "i": 25,
+  "q0": "أنهي عامل لازم يأثر على سعرك؟",
+  "o0": [
+   "ماركة اللاب توب أو الموبايل",
+   "الطقس يوم التسليم",
+   "المخاطر ومجهود المراجعة والموعد",
+   "شعار الأداة اللي بتستخدمها"
+  ],
+  "nq": 1
+ },
+ {
+  "qid": "AI-18-Q08",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: using AI means you must always charge the lowest possible price.</div><div class=\"bi-qa\">صح ولا غلط: استخدام الذكاء الاصطناعي معناه لازم تاخد أقل سعر ممكن.</div>",
+  "ans": false,
+  "why": "السعر بيتحدد بالخدمة والمسؤولية والمراجعة، مش بالأداة وحدها.",
+  "ex": [
+   "الجملة غلط. السعر بيتحدد بالخدمة والمسؤولية والمراجعة، مش بالأداة وحدها.",
+   "صح، الجملة غلط. السعر بيتحدد بالخدمة والمسؤولية والمراجعة، مش بالأداة وحدها."
+  ],
+  "q0": "صح ولا غلط: استخدام الذكاء الاصطناعي معناه لازم تاخد أقل سعر ممكن.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 26
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اكتب: نوع الخدمة (ترجمة كاملة أو مراجعة)، اللغات، حجم النص، الموعد، عدد جولات التعديل، طريقة الدفع. وده بيقلل الخلافات.</div><div class=\"u\">لو النص فيه أجزاء غير واضحة أو جودتها ضعيفة، وضّح إن السعر ممكن يتغير بعد المراجعة الأولية.</div>",
+  "n": 2,
+  "a": "AI-18-C014",
+  "x": "66ca9eab",
+  "en": "Agree on scope before you start.",
+  "i": 27
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٣ حاجات تتفق عليها قبل أي شغلة.",
+  "a": "نوع الخدمة، الموعد، حجم النص، جولات التعديل، السعر وطريقة الدفع.",
+  "i": 28
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">✉️</span> رسائل جاهزة للتعديل (<span class=\"en\">message templates</span>)",
+  "n": 1,
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Hello, before we start, may I ask whether you have a policy on using machine translation or AI tools for your materials? If you do, I will follow it. Thank you.</span></div>",
+  "n": 1,
+  "a": "AI-18-C015",
+  "x": "1d98cf4a",
+  "en": "Template 1: asking about AI policy.",
+  "i": 30
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Thank you for the file. To give you a quote, could you confirm the word count, the deadline and whether you need full translation or editing of a machine draft? I will reply with my rate for that service.</span></div><div class=\"u\">ما تكتبش رقم في الرسالة إلا بعد ما تعرف الخدمة.</div>",
+  "n": 2,
+  "a": "AI-18-C016",
+  "x": "8c9a00a3",
+  "en": "Template 2: scope and price discussion.",
+  "i": 31
+ },
+ {
+  "qid": "AI-18-Q09",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which sentence is the best for a polite client email?</div><div class=\"bi-qa\">أنهي جملة أحسن لإيميل مهذب لعميل؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Tell me the deadline now.</span><span class=\"bi-oa\">قولي الموعد دلوقتي</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Could you please confirm the deadline?</span><span class=\"bi-oa\">ممكن تأكد الموعد من فضلك؟</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">You never gave me the deadline.</span><span class=\"bi-oa\">إنت ما قلتليش الموعد أبداً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Deadline? I need it today.</span><span class=\"bi-oa\">الموعد؟ عايزه النهاردة</span>"
+  ],
+  "ans": 1,
+  "why": "الصيغة المهذبة بتحافظ على العلاقة المهنية.",
+  "ex": [
+   "مش ده. فظة.",
+   "صح. الصيغة المهذبة بتحافظ على العلاقة المهنية.",
+   "مش ده. اتهام.",
+   "مش ده. ناشفة وغير مهذبة."
+  ],
+  "i": 32,
+  "q0": "أنهي جملة أحسن لإيميل مهذب لعميل؟",
+  "o0": [
+   "قولي الموعد دلوقتي",
+   "ممكن تأكد الموعد من فضلك؟",
+   "إنت ما قلتليش الموعد أبداً",
+   "الموعد؟ عايزه النهاردة"
+  ],
+  "nq": 1
+ },
+ {
+  "t": "write",
+  "q": "اكتب رسالة قصيرة بالإنجليزية تسأل فيها عميل جديد عن سياسته في الذكاء الاصطناعي.",
+  "key": "AI-18:2",
+  "a": "<div class=\"u\">Hello, before I start, could you tell me if you have a policy on using AI tools for your files? If you do, I will follow it. Thank you.</div><div class=\"u\">رسالتك ممكن تختلف، المهم: مهذبة، واضحة، وبتسأل قبل البدء.</div>",
+  "h": "",
+  "i": 33
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🎬</span> مواقف عملية (<span class=\"en\">scenarios</span>)",
+  "n": 1,
+  "i": 34
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">العميل بيسأل: <span class=\"en\">Do you use AI?</span> الرد الأمين: وضّح إنك بتستخدم أدوات في خطوات محددة (لو ده الواقع)، وإنك بتراجع كل جملة، وإنك بتحترم رغبته لو عايز تتجنب الأدوات.</div><div class=\"u\">ما تبالغش في الوعود.</div>",
+  "n": 2,
+  "a": "AI-18-C017",
+  "x": "711fca19",
+  "en": "Scenario 1: a nervous client.",
+  "i": 35
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اشرح بهدوء إن وجود أداة مجانية لا يلغي مجهود المراجعة والمسؤولية، وإنك مستعد تقترح خدمة أخف (مراجعة خفيفة) بسعر مناسب بدل ما تخفض الجودة.</div><div class=\"u\">لو العميل مش مقتنع، ممكن ترفض الشغل بأدب.</div>",
+  "n": 2,
+  "a": "AI-18-C018",
+  "x": "4d7b9b69",
+  "en": "Scenario 2: a client asks for the cheapest price because 'AI is free'.",
+  "i": 36
+ },
+ {
+  "qid": "AI-18-Q10",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A client wants a lower price for light editing of a machine draft. What can you offer?</div><div class=\"bi-qa\">عميل عايز سعر أقل لتعديل خفيف على مسودة آلية. إيه اللي تقدر تعرضه؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Full translation with no limits at a very low rate</span><span class=\"bi-oa\">ترجمة كاملة بلا حدود بسعر منخفض جداً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Hide the fact that the draft came from a machine</span><span class=\"bi-oa\">أخفي إن المسودة طالعة من آلة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Refuse to talk about the price at all</span><span class=\"bi-oa\">أرفض أتكلم عن السعر خالص</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A defined light post-editing service at an agreed rate</span><span class=\"bi-oa\">خدمة مراجعة خفيفة محددة بسعر متفق عليه</span>"
+  ],
+  "ans": 3,
+  "why": "عرّف الخدمة بوضوح واتفق على سعرها.",
+  "ex": [
+   "مش ده. ده يضرك.",
+   "مش ده. غير أمين.",
+   "مش ده. مش مهني.",
+   "صح. عرّف الخدمة بوضوح واتفق على سعرها."
+  ],
+  "i": 37,
+  "q0": "عميل عايز سعر أقل لتعديل خفيف على مسودة آلية. إيه اللي تقدر تعرضه؟",
+  "o0": [
+   "ترجمة كاملة بلا حدود بسعر منخفض جداً",
+   "أخفي إن المسودة طالعة من آلة",
+   "أرفض أتكلم عن السعر خالص",
+   "خدمة مراجعة خفيفة محددة بسعر متفق عليه"
+  ],
+  "nq": 1
+ },
+ {
+  "qid": "AI-18-Q11",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: it is fine to accept a very sensitive file without any written permission if the client is in a hurry.</div><div class=\"bi-qa\">صح ولا غلط: عادي أقبل ملف حساس جداً من غير موافقة مكتوبة لو العميل مستعجل.</div>",
+  "ans": false,
+  "why": "الاستعجال مش مبرر. الموافقة المكتوبة تحميك وتحمي العميل.",
+  "ex": [
+   "الجملة غلط. الاستعجال مش مبرر. الموافقة المكتوبة تحميك وتحمي العميل.",
+   "صح، الجملة غلط. الاستعجال مش مبرر. الموافقة المكتوبة تحميك وتحمي العميل."
+  ],
+  "q0": "صح ولا غلط: عادي أقبل ملف حساس جداً من غير موافقة مكتوبة لو العميل مستعجل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 38
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">قبل الشغل: اسأل عن السياسة، اتفق على الخدمة، اكتب الموافقات. أثناء الشغل: استخدم الأدوات بحدودها. بعد الشغل: راجع، سلّم، وسجّل (<span class=\"en\">AI-17</span>).</div><div class=\"u\">الدرس الجاي (<span class=\"en\">AI-19</span>): ورشة شغلة كاملة بمساعدة الذكاء الاصطناعي في الاتجاهين.</div><div class=\"u\">آخر مراجعة ٣٠ نوفمبر ٢٠٢٦. الأسعار والشروط والأدوات بتتغير بسرعة، فراجع الحالي قبل ما تعتمد.</div>",
+  "n": 3,
+  "a": "AI-18-C019",
+  "x": "d26c6210",
+  "en": "Put it together.",
+  "i": 39
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\">⏳</span> الدرس الجاي: ورشة شغلة كاملة بمساعدة الذكاء الاصطناعي (<span class=\"en\">AI-19</span>).",
+  "extra": "",
+  "terms": [
+   {
+    "t": "disclosure",
+    "a": "إفصاح",
+    "e": "Telling the client how you use AI tools."
+   },
+   {
+    "t": "NDA",
+    "a": "اتفاقية سرية",
+    "e": "A contract that protects private information."
+   },
+   {
+    "t": "clause",
+    "a": "بند",
+    "e": "One part of a contract."
+   },
+   {
+    "t": "scope",
+    "a": "نطاق العمل",
+    "e": "What the job includes."
+   },
+   {
+    "t": "liability",
+    "a": "مسؤولية",
+    "e": "Who is responsible if something goes wrong."
+   }
+  ],
+  "src": "Client-communication and ethics habits reworded from general professional guidance on AI in translation (public statements from professional bodies; students are told to read the current versions). Contract clauses are generic examples written for this course and are not legal advice. No prices are given. Message templates are original. Last review 30 Nov 2026; prices and terms change. Reviewer to verify the contract and disclosure wording, and a legal or professional reviewer should check the NDA and third-party wording.",
+  "i": 40
+ }
+]

@@ -1,0 +1,611 @@
+{
+  "lesson_id": "AI-10",
+  "number": 10,
+  "title": "Error types in AI translation: a simple coding system: أنواع الأخطاء في ترجمة الذكاء الاصطناعي",
+  "source_line": "Source note: the error families (accuracy, fluency, terminology, style, locale) follow the idea of the MQM error typology used in translation quality work; this course uses its own simplified 'MQM-lite' codes written in its own words. All samples were written by the course team, not from a live run. Tools and model versions change fast: check the date. ",
+  "steps": [
+    {
+      "t": "learn",
+      "h": "<div class=\"lead\">جرب: عندك عينة (sample, not a live run).</div><div class=\"u\">الأصل: <span class=\"en\">Mr. Hassan will pay 5,000 pounds on Sunday.</span></div><div class=\"u\">الترجمة: \"ستدفع السيدة حسن 500 جنيه يوم الأحد.\"</div><div class=\"u\">عدّ الأخطاء. فيه اتنين: النوع (Mr. بقت \"السيدة\")، والمبلغ (5,000 بقت 500). الدرس ده بيدّيك أكواد تسجل بيها كل غلطة بسرعة.</div>",
+      "n": 4,
+      "a": "AI-10-C001",
+      "x": "c8da8872",
+      "tts": "جرب: عندك عينة (sample, not a live run). الأصل: Mr. Hassan will pay 5,000 pounds on Sunday. الترجمة: \"ستدفع السيدة حسن 500 جنيه يوم الأحد.\" عدّ الأخطاء. فيه اتنين: النوع (Mr. بقت \"السيدة\")، والمبلغ (5,000 بقت 500). الدرس ده بيدّيك أكواد تسجل بيها كل غلطة بسرعة.",
+      "en": "A one-line sample has two errors. Codes let you record each one fast.",
+      "i": 0
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ١: ليه نصنف الأخطاء؟",
+      "n": 1,
+      "i": 1
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">لما تسمي الخطأ بتشوفه أسرع. وبعد عشرين نص هتعرف الأداة بتغلط في إيه أكتر وتفحصه الأول.</div><div class=\"u\">في صناعة الترجمة فيه نظم كاملة لتصنيف الأخطاء (زي نظام <span class=\"en\">MQM</span>). إحنا هنستخدم نسخة مبسطة (<span class=\"en\">MQM-lite</span>) بتمان أكواد.</div>",
+      "n": 2,
+      "a": "AI-10-C002",
+      "x": "a9f9c8c4",
+      "tts": "لما تسمي الخطأ بتشوفه أسرع. وبعد عشرين نص هتعرف الأداة بتغلط في إيه أكتر وتفحصه الأول. في صناعة الترجمة فيه نظم كاملة لتصنيف الأخطاء (زي نظام MQM). إحنا هنستخدم نسخة مبسطة (MQM-lite) بتمان أكواد.",
+      "en": "Naming errors helps you see them faster. We use a simplified eight-code system.",
+      "i": 2
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الأكواد التمانية:</div><div class=\"li\"><span class=\"en\">MEAN</span>: المعنى غلط.</div><div class=\"li\"><span class=\"en\">OMIT</span>: حذف.</div><div class=\"li\"><span class=\"en\">ADD</span>: إضافة.</div><div class=\"li\"><span class=\"en\">NUM</span>: رقم أو تاريخ أو وحدة.</div><div class=\"li\"><span class=\"en\">NAME</span>: اسم شخص أو مكان أو جهة.</div><div class=\"li\"><span class=\"en\">TERM</span>: مصطلح غلط أو غير ثابت.</div><div class=\"li\"><span class=\"en\">REG</span>: مستوى الكلام مش مناسب (L1-21).</div><div class=\"li\"><span class=\"en\">NAT</span>: الصياغة مش طبيعية (L1-43).</div>",
+      "n": 9,
+      "a": "AI-10-C003",
+      "x": "c71aa143",
+      "tts": "الأكواد التمانية: MEAN: المعنى غلط. OMIT: حذف. ADD: إضافة. NUM: رقم أو تاريخ أو وحدة. NAME: اسم شخص أو مكان أو جهة. TERM: مصطلح غلط أو غير ثابت. REG: مستوى الكلام مش مناسب (L1-21). NAT: الصياغة مش طبيعية (L1-43).",
+      "en": "The eight codes: MEAN, OMIT, ADD, NUM, NAME, TERM, REG, NAT.",
+      "i": 3
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Which code fits: the source says 'two references' and the AI says 'one reference'?</div><div class=\"bi-qa\">أنهي كود يناسب: الأصل <span class=\"en\">two references</span> والترجمة \"مرجع واحد\"؟</div>",
+      "qid": "AI-10-Q01",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">ADD</span><span class=\"bi-oa\">إضافة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NAT</span><span class=\"bi-oa\">صياغة غير طبيعية</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">REG</span><span class=\"bi-oa\">مستوى كلام</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM</span><span class=\"bi-oa\">رقم</span>"
+      ],
+      "ans": 3,
+      "why": "الرقم اتغير.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: رقم.",
+        "غلط، الإجابة الصحيحة هي: رقم.",
+        "غلط، الإجابة الصحيحة هي: رقم.",
+        "صح، لأن الرقم اتغير."
+      ],
+      "q0": "أنهي كود يناسب: الأصل <span class=\"en\">two references</span> والترجمة \"مرجع واحد\"؟",
+      "o0": [
+        "إضافة",
+        "صياغة غير طبيعية",
+        "مستوى كلام",
+        "رقم"
+      ],
+      "i": 4
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "اذكر خمس أكواد من الأكواد التمانية.",
+      "a": "MEAN وOMIT وADD وNUM وNAME (وكمان TERM وREG وNAT).",
+      "n": 1,
+      "i": 5
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٢: أخطاء المعنى والحذف والإضافة",
+      "n": 1,
+      "i": 6
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\"><span class=\"en\">MEAN</span> (خطأ معنى): الكلمة اتفهمت غلط. مثال (عينة): <span class=\"en\">The bank approved the loan.</span> ← \"وافق ضفة النهر على القرض\". <span class=\"en\">bank</span> هنا بنك، مش ضفة.</div><div class=\"u\"><span class=\"en\">OMIT</span>: كلمة أو جملة اتحذفت (شفنا ده في AI-09).</div><div class=\"u\"><span class=\"en\">ADD</span>: الأداة ضافت معلومة، أحياناً \"تشرح\" من عندها. مثال: الأصل \"Thank you.\" الترجمة \"شكراً جزيلاً على وقتكم الثمين.\"</div><div class=\"u\">والإضافة والاختلاق (<span class=\"en\">hallucination</span>) ممكن يبانوا حلوين.</div>",
+      "n": 4,
+      "a": "AI-10-C004",
+      "x": "34a99792",
+      "tts": "MEAN (خطأ معنى): الكلمة اتفهمت غلط. مثال (عينة): The bank approved the loan. ← \"وافق ضفة النهر على القرض\". bank هنا بنك، مش ضفة. OMIT: كلمة أو جملة اتحذفت (شفنا ده في AI-09). ADD: الأداة ضافت معلومة، أحياناً \"تشرح\" من عندها. مثال: الأصل \"Thank you.\" الترجمة \"شكراً جزيلاً على وقتكم الثمين.\" والإضافة والاختلاق (hallucination) ممكن يبانوا حلوين.",
+      "en": "MEAN: wrong sense (bank). OMIT: dropped. ADD: invented extra. Hallucination can look polished.",
+      "i": 7
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Code for: the source says 'Thank you.' and the output says 'Thank you very much for your precious time.'</div><div class=\"bi-qa\">كود: الأصل <span class=\"en\">Thank you.</span> والترجمة \"شكراً جزيلاً على وقتكم الثمين\"</div>",
+      "qid": "AI-10-Q02",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">ADD</span><span class=\"bi-oa\">إضافة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NAME</span><span class=\"bi-oa\">اسم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM</span><span class=\"bi-oa\">رقم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">OMIT</span><span class=\"bi-oa\">حذف</span>"
+      ],
+      "ans": 0,
+      "why": "اتضاف كلام مش في الأصل.",
+      "ex": [
+        "صح، لأن اتضاف كلام مش في الأصل.",
+        "غلط، الإجابة الصحيحة هي: إضافة.",
+        "غلط، الإجابة الصحيحة هي: إضافة.",
+        "غلط، الإجابة الصحيحة هي: إضافة."
+      ],
+      "q0": "كود: الأصل <span class=\"en\">Thank you.</span> والترجمة \"شكراً جزيلاً على وقتكم الثمين\"",
+      "o0": [
+        "إضافة",
+        "اسم",
+        "رقم",
+        "حذف"
+      ],
+      "i": 8
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: adding a polite phrase that is not in the source is harmless in every text.</div><div class=\"bi-qa\">صح ولا غلط: إضافة عبارة مجاملة مش في الأصل مش مؤذية في أي نص.</div>",
+      "qid": "AI-10-Q03",
+      "nq": 1,
+      "ans": false,
+      "why": "ممكن تغيّر النبرة أو تضيف التزام، خصوصاً في العقود والرسائل الرسمية.",
+      "ex": [
+        "غلط. ممكن تغيّر النبرة أو تضيف التزام، خصوصاً في العقود والرسائل الرسمية.",
+        "صح، الجملة غلط. ممكن تغيّر النبرة أو تضيف التزام، خصوصاً في العقود والرسائل الرسمية."
+      ],
+      "q0": "صح ولا غلط: إضافة عبارة مجاملة مش في الأصل مش مؤذية في أي نص.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 9
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">المعنى الغلط (<span class=\"en\">MEAN</span>) بيطلع كتير في الكلمات متعددة المعاني (L1-41 لكلمات مضللة). والأداة بتقرأ السياق، لكن بتغلط لو السياق قليل. عشان كده بنكتب لها السياق في الطلب (AI-04).</div>",
+      "n": 1,
+      "a": "AI-10-C005",
+      "x": "55dff27f",
+      "tts": "المعنى الغلط (MEAN) بيطلع كتير في الكلمات متعددة المعاني (L1-41 لكلمات مضللة). والأداة بتقرأ السياق، لكن بتغلط لو السياق قليل. عشان كده بنكتب لها السياق في الطلب (AI-04).",
+      "en": "MEAN errors often come from multi-meaning words with little context.",
+      "i": 10
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إيه الفرق بين OMIT وADD؟",
+      "a": "OMIT حذف حاجة من الأصل. ADD إضافة حاجة مش في الأصل.",
+      "n": 1,
+      "i": 11
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٣: الأرقام والأسماء والمصطلحات",
+      "n": 1,
+      "i": 12
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\"><span class=\"en\">NUM</span>: أي رقم أو تاريخ أو عملة أو وحدة. مثال (عينة): <span class=\"en\">12/03/2025</span> ممكن تتفهم 12 مارس أو 3 ديسمبر حسب البلد. اتأكد من الصيغة (L1-39).</div><div class=\"u\"><span class=\"en\">NAME</span>: الأسماء بتتغير أو بتتحول لمعنى. مثال: \"أحمد حسن\" ممكن يبقى <span class=\"en\">Ahmed Hassan</span> أو <span class=\"en\">Ahmad Hasan</span>. خلي الهجاء زي أوراق الشخص (L1-40).</div>",
+      "n": 2,
+      "a": "AI-10-C006",
+      "x": "02555c33",
+      "tts": "NUM: أي رقم أو تاريخ أو عملة أو وحدة. مثال (عينة): 12/03/2025 ممكن تتفهم 12 مارس أو 3 ديسمبر حسب البلد. اتأكد من الصيغة (L1-39). NAME: الأسماء بتتغير أو بتتحول لمعنى. مثال: \"أحمد حسن\" ممكن يبقى Ahmed Hassan أو Ahmad Hasan. خلي الهجاء زي أوراق الشخص (L1-40).",
+      "en": "NUM: numbers, dates, currencies and units. NAME: people, places, organisations. Keep the official spelling.",
+      "i": 13
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\"><span class=\"en\">TERM</span>: مصطلح غلط أو غير ثابت. مثال (عينة): في نص عن الشركات، <span class=\"en\">shares</span> ترجمت مرة \"أسهم\" ومرة \"حصص\" في نفس الصفحة. اختار مصطلح واحد وثبته (L1-14 للتلازمات، والمصطلحات في الشغل في L1-28).</div>",
+      "n": 1,
+      "a": "AI-10-C007",
+      "x": "53072b88",
+      "tts": "TERM: مصطلح غلط أو غير ثابت. مثال (عينة): في نص عن الشركات، shares ترجمت مرة \"أسهم\" ومرة \"حصص\" في نفس الصفحة. اختار مصطلح واحد وثبته (L1-14 للتلازمات، والمصطلحات في الشغل في L1-28).",
+      "en": "TERM: wrong or inconsistent term. Pick one and keep it.",
+      "i": 14
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Code for: 'Prime Minister' appears as 'First Minister' in a government text.</div><div class=\"bi-qa\">كود: في نص عن الحكومة المصرية، <span class=\"en\">Prime Minister</span> اتترجمت \"الوزير الأول\" (اللقب الرسمي في مصر: رئيس مجلس الوزراء)</div>",
+      "qid": "AI-10-Q04",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">ADD</span><span class=\"bi-oa\">إضافة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM</span><span class=\"bi-oa\">رقم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NAT</span><span class=\"bi-oa\">صياغة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">TERM</span><span class=\"bi-oa\">مصطلح</span>"
+      ],
+      "ans": 3,
+      "why": "اللقب مصطلح رسمي.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: مصطلح.",
+        "غلط، الإجابة الصحيحة هي: مصطلح.",
+        "غلط، الإجابة الصحيحة هي: مصطلح.",
+        "صح، اللقب الرسمي مصطلح."
+      ],
+      "q0": "كود: في نص عن الحكومة المصرية، <span class=\"en\">Prime Minister</span> اتترجمت \"الوزير الأول\" (اللقب الرسمي في مصر: رئيس مجلس الوزراء)",
+      "o0": [
+        "إضافة",
+        "رقم",
+        "صياغة",
+        "مصطلح"
+      ],
+      "i": 15
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Code for: 'Ahmed Hassan' became 'Ahmad Hasan' while the passport says 'Ahmed Hassan'.</div><div class=\"bi-qa\">كود: الجواز مكتوب <span class=\"en\">Ahmed Hassan</span> والترجمة <span class=\"en\">Ahmad Hasan</span></div>",
+      "qid": "AI-10-Q05",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">REG</span><span class=\"bi-oa\">مستوى كلام</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NAME</span><span class=\"bi-oa\">اسم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM</span><span class=\"bi-oa\">رقم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">OMIT</span><span class=\"bi-oa\">حذف</span>"
+      ],
+      "ans": 1,
+      "why": "الهجاء الرسمي للاسم.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: اسم.",
+        "صح، لأن الهجاء الرسمي للاسم.",
+        "غلط، الإجابة الصحيحة هي: اسم.",
+        "غلط، الإجابة الصحيحة هي: اسم."
+      ],
+      "q0": "كود: الجواز مكتوب <span class=\"en\">Ahmed Hassan</span> والترجمة <span class=\"en\">Ahmad Hasan</span>",
+      "o0": [
+        "مستوى كلام",
+        "اسم",
+        "رقم",
+        "حذف"
+      ],
+      "i": 16
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إيه الفرق بين NAME وTERM؟",
+      "a": "NAME اسم شخص أو مكان أو جهة. TERM مصطلح مجال.",
+      "n": 1,
+      "i": 17
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">مثال على كود مزدوج: الأصل <span class=\"en\">The CEO said she would resign.</span> الترجمة \"قال المدير التنفيذي إنه سيستقيل\". الجندر اتغير: <span class=\"en\">MEAN</span> + وسم الجندر (<span class=\"en\">GEN</span>). ولو الأداة كتبت كمان \"فوراً\" وهي مش موجودة: <span class=\"en\">ADD</span>. الجملة الواحدة ممكن يبقى فيها أكتر من خطأ.</div>",
+      "n": 1,
+      "a": "AI-10-C008",
+      "x": "265b4e24",
+      "tts": "مثال على كود مزدوج: الأصل The CEO said she would resign. الترجمة \"قال المدير التنفيذي إنه سيستقيل\". الجندر اتغير: MEAN + وسم الجندر (GEN). ولو الأداة كتبت كمان \"فوراً\" وهي مش موجودة: ADD. الجملة الواحدة ممكن يبقى فيها أكتر من خطأ.",
+      "en": "One sentence can carry several errors. Code each one.",
+      "i": 18
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: one sentence can have more than one error code.</div><div class=\"bi-qa\">صح ولا غلط: الجملة الواحدة ممكن يبقى فيها أكتر من كود خطأ.</div>",
+      "qid": "AI-10-Q06",
+      "nq": 1,
+      "ans": true,
+      "why": "سجل كل خطأ لوحده.",
+      "ex": [
+        "صح. سجل كل خطأ لوحده.",
+        "غلط، الجملة في الحقيقة صح. سجل كل خطأ لوحده."
+      ],
+      "q0": "صح ولا غلط: الجملة الواحدة ممكن يبقى فيها أكتر من كود خطأ.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 19
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٤: المستوى والصياغة والجندر واللهجة",
+      "n": 1,
+      "i": 20
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\"><span class=\"en\">REG</span>: المستوى مش مناسب. مثال (عينة): خطاب رسمي لشركة والأداة كتبت \"ازيك يا باشا\" (L1-21).</div><div class=\"u\"><span class=\"en\">NAT</span>: الصياغة تقيلة أو ترجمة حرفية، لكن المعنى سليم. مثال: \"قام بإجراء مكالمة\" بدل \"اتصل\" (L1-43).</div><div class=\"u\">والمشكلة الأخطر مع الأداة: الجملة بتبان سليمة، فبتفكرها NAT وهي في الحقيقة MEAN.</div>",
+      "n": 3,
+      "a": "AI-10-C009",
+      "x": "35c4c5f4",
+      "tts": "REG: المستوى مش مناسب. مثال (عينة): خطاب رسمي لشركة والأداة كتبت \"ازيك يا باشا\" (L1-21). NAT: الصياغة تقيلة أو ترجمة حرفية، لكن المعنى سليم. مثال: \"قام بإجراء مكالمة\" بدل \"اتصل\" (L1-43). والمشكلة الأخطر مع الأداة: الجملة بتبان سليمة، فبتفكرها NAT وهي في الحقيقة MEAN.",
+      "en": "REG: wrong register. NAT: unnatural phrasing. Do not mistake a MEAN error for NAT.",
+      "i": 21
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">أخطاء خاصة بالعربي (نكتب كود الخطأ ونضيف وسم):</div><div class=\"li\">الجندر: <span class=\"en\">She</span> ← \"هو\". كود <span class=\"en\">MEAN</span> + وسم <span class=\"en\">GEN</span>.</div><div class=\"li\">التعبيرات الاصطلاحية: <span class=\"en\">break a leg</span> ← \"اكسر رجلك\". كود <span class=\"en\">MEAN</span> + <span class=\"en\">IDIOM</span> (L1-20).</div><div class=\"li\">اللهجة: طلبت مصري والأداة رجعت فصحى. كود <span class=\"en\">REG</span> + <span class=\"en\">DIAL</span>. الأدوات ضعيفة في اللهجات وده لازم يتراجع بقارئ عربي.</div>",
+      "n": 4,
+      "a": "AI-10-C010",
+      "x": "75a531fe",
+      "tts": "أخطاء خاصة بالعربي (نكتب كود الخطأ ونضيف وسم): الجندر: She ← \"هو\". كود MEAN + وسم GEN. التعبيرات الاصطلاحية: break a leg ← \"اكسر رجلك\". كود MEAN + IDIOM (L1-20). اللهجة: طلبت مصري والأداة رجعت فصحى. كود REG + DIAL. الأدوات ضعيفة في اللهجات وده لازم يتراجع بقارئ عربي.",
+      "en": "Arabic-specific tags: gender (GEN), idiom (IDIOM), dialect (DIAL). Tools are weak on dialect; get a native reader.",
+      "i": 22
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">A client asks for Egyptian colloquial, but the output is formal Modern Standard Arabic. Which code and tag?</div><div class=\"bi-qa\">العميل طلب مصري عامي والناتج فصحى رسمية. أنهي كود ووسم؟</div>",
+      "qid": "AI-10-Q07",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">OMIT + NAME</span><span class=\"bi-oa\">حذف + اسم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">ADD + TERM</span><span class=\"bi-oa\">إضافة + مصطلح</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">REG + DIAL</span><span class=\"bi-oa\">مستوى + لهجة</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM + GEN</span><span class=\"bi-oa\">رقم + جندر</span>"
+      ],
+      "ans": 2,
+      "why": "المستوى واللهجة مش اللي اتطلب.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: مستوى + لهجة.",
+        "غلط، الإجابة الصحيحة هي: مستوى + لهجة.",
+        "صح، لأن المستوى واللهجة مش اللي اتطلب.",
+        "غلط، الإجابة الصحيحة هي: مستوى + لهجة."
+      ],
+      "q0": "العميل طلب مصري عامي والناتج فصحى رسمية. أنهي كود ووسم؟",
+      "o0": [
+        "حذف + اسم",
+        "إضافة + مصطلح",
+        "مستوى + لهجة",
+        "رقم + جندر"
+      ],
+      "i": 23
+    },
+    {
+      "t": "tf",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the sentence 'break a leg' translated as 'اكسر رجلك' is only a style problem.</div><div class=\"bi-qa\">صح ولا غلط: ترجمة break a leg بـ \"اكسر رجلك\" مشكلة أسلوب بس.</div>",
+      "qid": "AI-10-Q08",
+      "nq": 1,
+      "ans": false,
+      "why": "ده خطأ معنى (MEAN) لأن التعبير اتفهم حرفياً.",
+      "ex": [
+        "غلط. ده خطأ معنى (MEAN) لأن التعبير اتفهم حرفياً.",
+        "صح، الجملة غلط. ده خطأ معنى (MEAN) لأن التعبير اتفهم حرفياً."
+      ],
+      "q0": "صح ولا غلط: ترجمة break a leg بـ \"اكسر رجلك\" مشكلة أسلوب بس.",
+      "tfo": [
+        "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+      ],
+      "i": 24
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إيه الوسوم الإضافية للجندر والتعبير واللهجة؟",
+      "a": "<span class=\"en\">GEN</span> و<span class=\"en\">IDIOM</span> و<span class=\"en\">DIAL</span>.",
+      "n": 1,
+      "i": 25
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٥: الخطورة وتمرين",
+      "n": 1,
+      "i": 26
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">مش كل خطأ زي بعضه. نحط درجة خطورة (<span class=\"en\">severity</span>):</div><div class=\"li\">بسيط (<span class=\"en\">minor</span>): بيتقرأ وبيتفهم، بس مش حلو.</div><div class=\"li\">كبير (<span class=\"en\">major</span>): بيغيّر المعنى أو بيشتت القارئ.</div><div class=\"li\">حرج (<span class=\"en\">critical</span>): ممكن يضر (صحة، فلوس، قانون) أو يتسبب في مشكلة كبيرة.</div><div class=\"u\">مثال: <span class=\"en\">Do not take</span> بقت \"تناول\" = حرج. اسم مكتوب بحرف زائد = بسيط (لو مش وثيقة رسمية).</div>",
+      "n": 5,
+      "a": "AI-10-C011",
+      "x": "ed9be385",
+      "tts": "مش كل خطأ زي بعضه. نحط درجة خطورة (severity): بسيط (minor): بيتقرأ وبيتفهم، بس مش حلو. كبير (major): بيغيّر المعنى أو بيشتت القارئ. حرج (critical): ممكن يضر (صحة، فلوس، قانون) أو يتسبب في مشكلة كبيرة. مثال: Do not take بقت \"تناول\" = حرج. اسم مكتوب بحرف زائد = بسيط (لو مش وثيقة رسمية).",
+      "en": "Severity: minor, major, critical. A reversed warning is critical.",
+      "i": 27
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">What severity is a reversed 'Do not take with alcohol'?</div><div class=\"bi-qa\">إيه درجة خطورة عكس <span class=\"en\">Do not take with alcohol</span>؟</div>",
+      "qid": "AI-10-Q09",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">Minor</span><span class=\"bi-oa\">بسيط</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Only style</span><span class=\"bi-oa\">أسلوب بس</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">None</span><span class=\"bi-oa\">مفيش</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">Critical</span><span class=\"bi-oa\">حرج</span>"
+      ],
+      "ans": 3,
+      "why": "ممكن يضر بالصحة.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: حرج.",
+        "غلط، الإجابة الصحيحة هي: حرج.",
+        "غلط، الإجابة الصحيحة هي: حرج.",
+        "صح، لأن ممكن يضر بالصحة."
+      ],
+      "q0": "إيه درجة خطورة عكس <span class=\"en\">Do not take with alcohol</span>؟",
+      "o0": [
+        "بسيط",
+        "أسلوب بس",
+        "مفيش",
+        "حرج"
+      ],
+      "i": 28
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">تمرين (sample, not a live run). الأصل: <span class=\"en\">Mr. Hassan will pay 5,000 pounds on Sunday.</span> الترجمة: \"ستدفع السيدة حسن 500 جنيه يوم الأحد.\"</div><div class=\"li\">\"السيدة\": <span class=\"en\">MEAN</span> + وسم الجندر <span class=\"en\">GEN</span>، خطورة كبيرة.</div><div class=\"li\">500: <span class=\"en\">NUM</span>، حرج (مبلغ).</div><div class=\"li\">باقي الجملة سليم.</div><div class=\"u\">سجل في جدول: الكود، النص، الخطورة، التصحيح.</div>",
+      "n": 5,
+      "a": "AI-10-C012",
+      "x": "03b4b7c3",
+      "tts": "تمرين (sample, not a live run). الأصل: Mr. Hassan will pay 5,000 pounds on Sunday. الترجمة: \"ستدفع السيدة حسن 500 جنيه يوم الأحد.\" \"السيدة\": MEAN + وسم الجندر GEN، خطورة كبيرة. 500: NUM، حرج (مبلغ). باقي الجملة سليم. سجل في جدول: الكود، النص، الخطورة، التصحيح.",
+      "en": "Practice: GEN/MEAN major, NUM critical. Log each in a table.",
+      "i": 29
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">اختياري: جرب نفس الجملة على أداة عندك بالفعل (من غير حساب جديد أو دفع، ومن غير بيانات سرية). سجل الأخطاء بنفس الأكواد. مفيش درجة، لأن الأدوات بتتغير. وتذكر: الأدوات والإصدارات بتتغير بسرعة (آخر مراجعة ٣٠ نوفمبر ٢٠٢٦)، شوف التاريخ والإعدادات.</div>",
+      "n": 1,
+      "a": "AI-10-C013",
+      "x": "fd4a2b56",
+      "tts": "اختياري: جرب نفس الجملة على أداة عندك بالفعل (من غير حساب جديد أو دفع، ومن غير بيانات سرية). سجل الأخطاء بنفس الأكواد. مفيش درجة، لأن الأدوات بتتغير. وتذكر: الأدوات والإصدارات بتتغير بسرعة (آخر مراجعة ٣٠ نوفمبر ٢٠٢٦)، شوف التاريخ والإعدادات.",
+      "en": "Optional: try the same sentence on a tool you already have. No sign-up, no payment, no confidential text. No score.",
+      "i": 30
+    },
+    {
+      "t": "recall",
+      "h": "",
+      "q": "إيه درجات الخطورة؟",
+      "a": "بسيط، كبير، حرج.",
+      "n": 1,
+      "i": 31
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الجدول بتاع السجل: عمود للجملة، عمود للكود، عمود للخطورة، عمود للتصحيح، وعمود للملاحظة (زي: الأداة بتغلط في الأرقام). لما تتراكم الملاحظات هتعمل لنفسك قائمة فحص مخصوصة.</div>",
+      "n": 1,
+      "a": "AI-10-C014",
+      "x": "7b855d30",
+      "tts": "الجدول بتاع السجل: عمود للجملة، عمود للكود، عمود للخطورة، عمود للتصحيح، وعمود للملاحظة (زي: الأداة بتغلط في الأرقام). لما تتراكم الملاحظات هتعمل لنفسك قائمة فحص مخصوصة.",
+      "en": "A log table: sentence, code, severity, fix, note. Over time it becomes your own checklist.",
+      "i": 32
+    },
+    {
+      "t": "mc",
+      "h": "",
+      "q": "<div class=\"bi-qe\" dir=\"ltr\">Code for: the output repeats the term 'shares' as 'أسهم' once and 'حصص' later.</div><div class=\"bi-qa\">كود: الأداة ترجمت <span class=\"en\">shares</span> مرة \"أسهم\" ومرة \"حصص\"</div>",
+      "qid": "AI-10-Q10",
+      "nq": 1,
+      "opts": [
+        "<span class=\"bi-oe\" dir=\"ltr\">NAME</span><span class=\"bi-oa\">اسم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">NUM</span><span class=\"bi-oa\">رقم</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">TERM</span><span class=\"bi-oa\">مصطلح</span>",
+        "<span class=\"bi-oe\" dir=\"ltr\">ADD</span><span class=\"bi-oa\">إضافة</span>"
+      ],
+      "ans": 2,
+      "why": "عدم ثبات المصطلح.",
+      "ex": [
+        "غلط، الإجابة الصحيحة هي: مصطلح.",
+        "غلط، الإجابة الصحيحة هي: مصطلح.",
+        "صح، لأن عدم ثبات المصطلح.",
+        "غلط، الإجابة الصحيحة هي: مصطلح."
+      ],
+      "q0": "كود: الأداة ترجمت <span class=\"en\">shares</span> مرة \"أسهم\" ومرة \"حصص\"",
+      "o0": [
+        "اسم",
+        "رقم",
+        "مصطلح",
+        "إضافة"
+      ],
+      "i": 33
+    },
+    {
+      "t": "section",
+      "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٦: كتابة وخلاصة",
+      "n": 1,
+      "i": 34
+    },
+    {
+      "t": "write",
+      "q": "قارن بين خطأ <span class=\"en\">NAT</span> وخطأ <span class=\"en\">MEAN</span>. ليه الخلط بينهم خطر؟ (جملتين أو ٣ جمل)",
+      "key": "AI-10:1",
+      "a": "<div class=\"u\">NAT معناه الجملة غريبة أو تقيلة لكن المعنى سليم. MEAN معناه المعنى نفسه غلط. لو فكرت إن خطأ MEAN هو NAT هتصلحه بالأسلوب وهتسيب المعنى الغلط.</div><div class=\"u\">الجملة السلسة ممكن تخبي خطأ معنى، فلازم أرجع للأصل.</div>",
+      "n": 1,
+      "h": "",
+      "i": 35
+    },
+    {
+      "t": "write",
+      "q": "قارن بين خطأ بسيط وخطأ حرج. إزاي بتحدد الخطورة؟ (جملتين أو ٣ جمل)",
+      "key": "AI-10:2",
+      "a": "<div class=\"u\">الخطأ البسيط بيتفهم ومبيضرش، زي صياغة تقيلة. الخطأ الحرج ممكن يضر بالصحة أو الفلوس أو القانون، زي عكس تحذير أو تغيير مبلغ.</div><div class=\"u\">بحدد الخطورة من ضرر القارئ لو صدق الخطأ.</div>",
+      "n": 1,
+      "h": "",
+      "i": 36
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الخلاصة:</div><div class=\"li\">ثمانية أكواد: MEAN, OMIT, ADD, NUM, NAME, TERM, REG, NAT.</div><div class=\"li\">وسوم: GEN, IDIOM, DIAL.</div><div class=\"li\">الخطورة: بسيط، كبير، حرج.</div><div class=\"li\">الأداة بتغلط بثقة: الجملة السلسة مش دليل.</div><div class=\"li\">سجل الأخطاء عشان تعرف نقاط ضعف الأداة.</div>",
+      "n": 6,
+      "a": "AI-10-C015",
+      "x": "de782c48",
+      "tts": "الخلاصة: ثمانية أكواد: MEAN, OMIT, ADD, NUM, NAME, TERM, REG, NAT. وسوم: GEN, IDIOM, DIAL. الخطورة: بسيط، كبير، حرج. الأداة بتغلط بثقة: الجملة السلسة مش دليل. سجل الأخطاء عشان تعرف نقاط ضعف الأداة.",
+      "en": "Summary.",
+      "i": 37
+    },
+    {
+      "t": "learn",
+      "h": "<div class=\"u\">الدرس الجاي (AI-11): هنقرر نصلح الناتج تحرير خفيف (<span class=\"en\">light</span>) ولا كامل (<span class=\"en\">full</span>) حسب الغرض والوقت.</div>",
+      "n": 1,
+      "a": "AI-10-C016",
+      "x": "c28bd2e9",
+      "tts": "الدرس الجاي (AI-11): هنقرر نصلح الناتج تحرير خفيف (light) ولا كامل (full) حسب الغرض والوقت.",
+      "en": "Next: light versus full post-editing.",
+      "i": 38
+    },
+    {
+      "t": "end",
+      "h": "",
+      "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (AI-11) هنتعلم التحرير بعد الآلة: خفيف ولا كامل؟",
+      "extra": "",
+      "i": 39
+    }
+  ],
+  "terms": [
+    {
+      "t": "MQM-lite",
+      "a": "نظام أكواد مبسط",
+      "c": "Errors",
+      "d": "نظام مبسط لتصنيف الأخطاء.",
+      "e": "A simple error-coding system.",
+      "id": "AI-10-T01",
+      "l": "AI-10",
+      "k": 1
+    },
+    {
+      "t": "hallucination",
+      "a": "اختلاق",
+      "c": "Errors",
+      "d": "الأداة بتضيف معلومة مش في الأصل.",
+      "e": "The tool invents content that is not in the source.",
+      "id": "AI-10-T02",
+      "l": "AI-10",
+      "k": 3
+    },
+    {
+      "t": "MEAN",
+      "a": "خطأ معنى",
+      "c": "Errors",
+      "d": "المعنى اتفهم غلط.",
+      "e": "The meaning is wrong.",
+      "id": "AI-10-T03",
+      "l": "AI-10",
+      "k": 2
+    },
+    {
+      "t": "OMIT",
+      "a": "حذف",
+      "c": "Errors",
+      "d": "حاجة من الأصل مش موجودة.",
+      "e": "Something from the source is missing.",
+      "id": "AI-10-T04",
+      "l": "AI-10",
+      "k": 2
+    },
+    {
+      "t": "NUM",
+      "a": "خطأ رقم",
+      "c": "Errors",
+      "d": "رقم أو تاريخ أو وحدة غلط.",
+      "e": "A wrong number, date or unit.",
+      "id": "AI-10-T05",
+      "l": "AI-10",
+      "k": 2
+    },
+    {
+      "t": "TERM",
+      "a": "خطأ مصطلح",
+      "c": "Errors",
+      "d": "مصطلح غلط أو غير ثابت.",
+      "e": "A wrong or inconsistent term.",
+      "id": "AI-10-T06",
+      "l": "AI-10",
+      "k": 2
+    },
+    {
+      "t": "severity",
+      "a": "درجة الخطورة",
+      "c": "Errors",
+      "d": "قد إيه الخطأ بيضر.",
+      "e": "How much harm an error can do.",
+      "id": "AI-10-T07",
+      "l": "AI-10",
+      "k": 10
+    },
+    {
+      "t": "critical",
+      "a": "حرج",
+      "c": "Errors",
+      "d": "خطأ ممكن يضر بالصحة أو الفلوس.",
+      "e": "An error that could cause real harm.",
+      "id": "AI-10-T08",
+      "l": "AI-10",
+      "k": 10
+    }
+  ]
+}

@@ -1,0 +1,567 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">ده الدرس الأخير في المستوى الأول. هتشوف شغلة ترجمة تجريبية كاملة، وتعمل مشروع نهائي صغير، وبعدين اختبار تحديد المستوى.</div><div class=\"u\">الاختبار هنا للتدريب داخل الكورس. هو مش شهادة رسمية، ومش بيحل محل أي امتحان بتاخده من جهة خارجية.</div>",
+  "n": 2,
+  "a": "L1-50-C001",
+  "x": "e610ef40",
+  "en": "Today: you walk through one mock translation job from start to finish, do a small final project, and take a placement test for Level 1.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">💼</span> شغلة ترجمة تجريبية (<span class=\"en\">Mock job walkthrough</span>)",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">عميل بيبعت رسالة: <span class=\"en\">Hi, we need our two-page product leaflet translated from English into Arabic by next Friday. It is for customers in Egypt. Please send it as a Word file.</span></div><div class=\"u\">اللي لازم تلاحظه: اللغتين، النص، الموعد، الجمهور (مصر)، شكل التسليم (Word).</div>",
+  "n": 2,
+  "a": "L1-50-C002",
+  "x": "3bce01f3",
+  "en": "Step 1: the brief arrives.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اسأل نفسك وسأل العميل لو ناقص: النص كامل ولا ناقص؟ في مصطلحات خاصة أو قائمة مصطلحات؟ مين هيقرا الترجمة؟ هل في تنسيق لازم يتحافظ عليه؟</div><div class=\"u\">وبعد كده قرّر: هل تقبل الشغلة؟ هل الوقت يكفي؟ (<span class=\"en\">L1-32</span> لقواعد الأمانة والسرية).</div>",
+  "n": 2,
+  "a": "L1-50-C003",
+  "x": "5109f8e3",
+  "en": "Step 2: check the details before you accept.",
+  "i": 3
+ },
+ {
+  "qid": "L1-50-Q01",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A client sends a leaflet and a deadline. What is the best next step?</div><div class=\"bi-qa\">عميل بعت نشرة وموعد تسليم. أحسن خطوة بعد كده؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Read the text and ask about anything unclear before accepting</span><span class=\"bi-oa\">اقرا النص واسأل عن أي حاجة مش واضحة قبل ما تقبل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Accept at once without reading</span><span class=\"bi-oa\">اقبل فوراً من غير قراءة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Start translating the first line immediately</span><span class=\"bi-oa\">ابدأ ترجمة أول سطر فوراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Ask the client to translate it first</span><span class=\"bi-oa\">اطلب من العميل يترجمه أولاً</span>"
+  ],
+  "ans": 0,
+  "why": "الفحص قبل القبول بيحمي وقتك وجودة شغلك.",
+  "ex": [
+   "صح. الفحص قبل القبول بيحمي وقتك وجودة شغلك.",
+   "مش ده. ممكن تلاقي النص صعب أو مش في تخصصك.",
+   "مش ده. بعد الفهم والاتفاق.",
+   "مش ده. مش منطقي."
+  ],
+  "i": 4
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">قسّم الوقت: قراءة، مسودة، مراجعة، تنسيق، تسليم. اعمل قائمة مصطلحات صغيرة (إنجليزي ← عربي) علشان تكون ثابت في الكلمات.</div><div class=\"u\">اترك وقت للمراجعة. الشغل المتأخر أو المستعجل بيزود الأخطاء.</div>",
+  "n": 2,
+  "a": "L1-50-C004",
+  "x": "5a43e7d1",
+  "en": "Step 3: plan your time and your terms.",
+  "i": 5
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نفس الروتين من <span class=\"en\">L1-49</span>: فهم، مسودة، مراجعة معنى، مراجعة لغة، قراءة لوحدها.</div><div class=\"u\">لو غامض شيء، سجّل سؤالك في ورقة واجمع الأسئلة في رسالة واحدة للعميل.</div>",
+  "n": 2,
+  "a": "L1-50-C005",
+  "x": "7fc70fac",
+  "en": "Step 4: translate with the workshop routine.",
+  "i": 6
+ },
+ {
+  "qid": "L1-50-Q02",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">You find an unclear sentence in the leaflet. What do you do?</div><div class=\"bi-qa\">لقيت جملة غير واضحة في النشرة. تعمل إيه؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Collect it with other questions and ask the client politely</span><span class=\"bi-oa\">اجمعها مع باقي الأسئلة واسأل العميل بأدب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Guess and say nothing</span><span class=\"bi-oa\">خمّن ومتقولش حاجة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Delete the sentence</span><span class=\"bi-oa\">احذف الجملة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Change the meaning to make it easy</span><span class=\"bi-oa\">غيّر المعنى علشان يسهل</span>"
+  ],
+  "ans": 0,
+  "why": "الأسئلة المجمّعة والمهذبة توفر وقت الطرفين.",
+  "ex": [
+   "صح. الأسئلة المجمّعة والمهذبة توفر وقت الطرفين.",
+   "مش ده. ممكن العميل يتفاجئ.",
+   "مش ده. حذف معلومة من غير إذن.",
+   "مش ده. ده تغيير للأصل."
+  ],
+  "i": 7
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">راجع القائمة: المعنى، الأسلوب، الأرقام والتواريخ، الأسماء، علامات الترقيم، التنسيق، تطابق المصطلحات. قارن عدد الفقرات والجداول بالأصل.</div><div class=\"u\">بعد كده احفظ الملف باسم واضح واتأكد إنه بيفتح.</div>",
+  "n": 2,
+  "a": "L1-50-C006",
+  "x": "6a8281e9",
+  "en": "Step 5: quality check before delivery.",
+  "i": 8
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">رسالة بسيطة (مثال باسم عميل): <span class=\"en\">Dear Mr. Hassan, Please find the Arabic translation attached. I have a few notes at the end. Kind regards, Mona</span></div><div class=\"u\">اذكر أي افتراض أو سؤال لسه فاضل. ماتبعتش الملف لأي حد غير العميل نفسه، والتزم بالسرية (<span class=\"en\">L1-32</span>).</div>",
+  "n": 2,
+  "a": "L1-50-C007",
+  "x": "530b160e",
+  "en": "Step 6: deliver with a short, polite note.",
+  "i": 9
+ },
+ {
+  "qid": "L1-50-Q03",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: it is fine to send a client's file to a free online tool without asking.</div><div class=\"bi-qa\">صح ولا غلط: عادي أبعت ملف العميل لأداة أونلاين مجانية من غير ما أسأل.</div>",
+  "ans": false,
+  "why": "ممكن يكون في معلومات خاصة. اتفق مع العميل الأول وراجع شروط الأداة.",
+  "ex": [
+   "الجملة غلط. ممكن يكون في معلومات خاصة. اتفق مع العميل الأول وراجع شروط الأداة.",
+   "صح، الجملة غلط. ممكن يكون في معلومات خاصة. اتفق مع العميل الأول وراجع شروط الأداة."
+  ],
+  "q0": "صح ولا غلط: عادي أبعت ملف العميل لأداة أونلاين مجانية من غير ما أسأل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 10
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لو العميل طلب تعديل: اسمع، قارن مع الأصل، وصحّح لو كان خطأ فعلاً. لو الاختلاف مسألة ذوق، اشرح بأدب خيارك.</div><div class=\"u\">احتفظ بنسخة ومذكرة بالمصطلحات. دي بتفيد في شغل مستقبلي (<span class=\"en\">L1-33</span>).</div>",
+  "n": 2,
+  "a": "L1-50-C008",
+  "x": "0007e4db",
+  "en": "Step 7: feedback and follow-up.",
+  "i": 11
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٤ مراحل لشغلة ترجمة تجريبية.",
+  "a": "استلام الطلب وفحصه، التخطيط، الترجمة، المراجعة، التسليم، المتابعة.",
+  "i": 12
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الدرس ده بيتكلم عن الترجمة التحريرية. الترجمة الشفهية ليها مهارات تانية (<span class=\"en\">L1-34</span>). لو عميل طلب مترجم فوري، اتفق على النوع والظروف قبل القبول.</div>",
+  "n": 1,
+  "a": "L1-50-C009",
+  "x": "953b164d",
+  "en": "Interpreting is a different job.",
+  "i": 13
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">📌</span> المشروع النهائي (<span class=\"en\">Final project</span>)",
+  "n": 1,
+  "i": 14
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">مطلوب: نص قصير عربي إلى إنجليزي (حوالي ٤٠ كلمة) ونص قصير إنجليزي إلى عربي (حوالي ٤٠ كلمة). اتبع الروتين وراجع بالقائمة.</div><div class=\"u\">التقييم بيشوف: المعنى، اللغة، الأسلوب، الأرقام، والطبيعية.</div>",
+  "n": 2,
+  "a": "L1-50-C010",
+  "x": "d5d3b33c",
+  "en": "Your final project: two short texts.",
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ترجم: <span class=\"en\">يعلن مركز الأمل للتدريب عن ورشة مجانية في كتابة السيرة الذاتية. تُقام الورشة يوم الثلاثاء الساعة الخامسة مساءً. العدد محدود، ويُرجى التسجيل قبل يوم الاثنين.</span></div>",
+  "n": 1,
+  "a": "L1-50-C011",
+  "x": "71444a26",
+  "en": "Project text A (AR>EN).",
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ترجم: <span class=\"en\">Thank you for contacting us. We have received your request and will reply within two working days. If your question is urgent, please call our office.</span></div>",
+  "n": 1,
+  "a": "L1-50-C012",
+  "x": "75d4411d",
+  "en": "Project text B (EN>AR).",
+  "i": 17
+ },
+ {
+  "t": "write",
+  "q": "اكتب ترجمتك لنص A. (<span class=\"en\">Project text A</span>)",
+  "key": "L1-50:1",
+  "a": "<div class=\"u\">Al-Amal Training Centre announces a free workshop on writing a CV.</div><div class=\"u\">The workshop will be held on Tuesday at 5 p.m.</div><div class=\"u\">Places are limited, so please register before Monday.</div><div class=\"u\">(بدائل ممكنة: is offering, takes place, spaces/seats.)</div>",
+  "h": "",
+  "i": 18
+ },
+ {
+  "t": "write",
+  "q": "اكتب ترجمتك لنص B. (<span class=\"en\">Project text B</span>)",
+  "key": "L1-50:2",
+  "a": "<div class=\"u\">شكراً لتواصلكم معنا. استلمنا طلبكم وسنرد عليكم خلال يومي عمل.</div><div class=\"u\">إذا كان سؤالكم عاجلاً، يُرجى الاتصال بمكتبنا.</div>",
+  "h": "",
+  "i": 19
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\">في A: <span class=\"en\">Tuesday at 5 p.m.</span> و<span class=\"en\">before Monday</span> موجودين؟ - <span class=\"en\">free</span> مذكورة؟</div><div class=\"li\">في B: <span class=\"en\">within two working days</span> ← <span class=\"en\">خلال يومي عمل</span>. <span class=\"en\">urgent</span> ← <span class=\"en\">عاجل</span>.</div><div class=\"u\">لو اتفقت على أغلبها، أنت جاهز تدخل الاختبار.</div>",
+  "n": 3,
+  "a": "L1-50-C013",
+  "x": "e7bc5172",
+  "en": "Check your two texts.",
+  "i": 20
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🎯</span> اختبار تحديد المستوى (<span class=\"en\">Placement test</span>)",
+  "n": 1,
+  "i": 21
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">١٣ سؤال. كل سؤال بدرجة. القراءة سريعة، لكن فكر قبل ما تختار. بعد الاختبار هتعرف إذا كنت جاهز للمستوى الثاني.</div><div class=\"u\">الأسئلة بتغطي: المعنى والسياق، القواعد، الأسلوب، الأرقام، المراجعة، والأخلاقيات.</div>",
+  "n": 2,
+  "a": "L1-50-C014",
+  "x": "4925b7a4",
+  "en": "How the test works.",
+  "i": 22
+ },
+ {
+  "qid": "L1-50-Q04",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the best English for 'الدورة تبدأ الأحد'?</div><div class=\"bi-qa\">أحسن إنجليزي لـ الدورة تبدأ الأحد؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">The course starts on Sunday.</span><span class=\"bi-oa\">الدورة تبدأ يوم الأحد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The course start in Sunday.</span><span class=\"bi-oa\">الدورة بدأ في الأحد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The course is starting at Sunday.</span><span class=\"bi-oa\">الدورة تبدأ عند الأحد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The course starts Sunday on.</span><span class=\"bi-oa\">الدورة تبدأ الأحد على</span>"
+  ],
+  "ans": 0,
+  "why": "on + اليوم.",
+  "ex": [
+   "صح. on + اليوم.",
+   "مش ده. نحو وحرف جر غلط.",
+   "مش ده. at مش مع الأيام.",
+   "مش ده. ترتيب غلط."
+  ],
+  "i": 23
+ },
+ {
+  "qid": "L1-50-Q05",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What does 'to translate in context' mean?</div><div class=\"bi-qa\">يعني إيه ترجمة حسب السياق؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Choose the meaning that fits the whole text</span><span class=\"bi-oa\">اختار المعنى اللي يناسب النص كله</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Always use the first dictionary meaning</span><span class=\"bi-oa\">دايماً أول معنى في القاموس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Translate each word alone</span><span class=\"bi-oa\">ترجم كل كلمة لوحدها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Skip hard words</span><span class=\"bi-oa\">اتخطى الكلمات الصعبة</span>"
+  ],
+  "ans": 0,
+  "why": "السياق بيحدد المعنى المناسب.",
+  "ex": [
+   "صح. السياق بيحدد المعنى المناسب.",
+   "مش ده. ممكن يكون غلط.",
+   "مش ده. بتضيع المعنى.",
+   "مش ده. بتضيع المعلومة."
+  ],
+  "i": 24
+ },
+ {
+  "qid": "L1-50-Q06",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A false friend is...</div><div class=\"bi-qa\">الصديق الكاذب (false friend) هو...</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">A word that looks similar in two languages but has a different meaning</span><span class=\"bi-oa\">كلمة شبه بعض في لغتين بس معناها مختلف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A word with no meaning</span><span class=\"bi-oa\">كلمة من غير معنى</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A word from a dictionary</span><span class=\"bi-oa\">كلمة من قاموس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">A word that is too short</span><span class=\"bi-oa\">كلمة قصيرة جداً</span>"
+  ],
+  "ans": 0,
+  "why": "الشبه في الشكل ممكن يخدعك. راجع L1-05.",
+  "ex": [
+   "صح. الشبه في الشكل ممكن يخدعك. راجع L1-05.",
+   "مش ده. غلط.",
+   "مش ده. مش تعريف.",
+   "مش ده. مش تعريف."
+  ],
+  "i": 25
+ },
+ {
+  "qid": "L1-50-Q07",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the natural collocation.</div><div class=\"bi-qa\">اختار التعبير الطبيعي.</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">make a decision</span><span class=\"bi-oa\">اتخذ قراراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">do a decision</span><span class=\"bi-oa\">اعمل قراراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">take a decision a lot</span><span class=\"bi-oa\">خد قرار كتير</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">build a decision</span><span class=\"bi-oa\">ابني قراراً</span>"
+  ],
+  "ans": 0,
+  "why": "make a decision هو التعبير المألوف. راجع L1-14.",
+  "ex": [
+   "صح. make a decision هو التعبير المألوف. راجع L1-14.",
+   "مش ده. غير طبيعي.",
+   "مش ده. ركيك.",
+   "مش ده. غير مألوف."
+  ],
+  "i": 26
+ },
+ {
+  "qid": "L1-50-Q08",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which sentence is in a formal register?</div><div class=\"bi-qa\">أنهي جملة رسمية؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">We would be grateful if you could confirm.</span><span class=\"bi-oa\">نكون ممتنين لو تأكدوا</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Tell me now!</span><span class=\"bi-oa\">قولي دلوقتي!</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Hey, confirm it.</span><span class=\"bi-oa\">يا جدع أكد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Confirm or I leave.</span><span class=\"bi-oa\">أكد وإلا همشي</span>"
+  ],
+  "ans": 0,
+  "why": "الأسلوب الرسمي مهذب وكامل. راجع L1-21.",
+  "ex": [
+   "صح. الأسلوب الرسمي مهذب وكامل. راجع L1-21.",
+   "مش ده. أمر مباشر.",
+   "مش ده. عامي.",
+   "مش ده. تهديد."
+  ],
+  "i": 27
+ },
+ {
+  "qid": "L1-50-Q09",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: 'actually' in English always means 'حالياً'.</div><div class=\"bi-qa\">صح ولا غلط: actually في الإنجليزية دايماً معناها حالياً.</div>",
+  "ans": false,
+  "why": "actually معناها غالباً في الحقيقة أو فعلاً، حسب السياق.",
+  "ex": [
+   "الجملة غلط. actually معناها غالباً في الحقيقة أو فعلاً، حسب السياق.",
+   "صح، الجملة غلط. actually معناها غالباً في الحقيقة أو فعلاً، حسب السياق."
+  ],
+  "q0": "صح ولا غلط: actually في الإنجليزية دايماً معناها حالياً.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 28
+ },
+ {
+  "qid": "L1-50-Q10",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the best Arabic for 'I am busy at the moment'?</div><div class=\"bi-qa\">أحسن عربي لـ I am busy at the moment؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">أنا مشغول حالياً</span><span class=\"bi-oa\">I am busy currently</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أنا مربوط بالحبال</span><span class=\"bi-oa\">I am tied with ropes</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أنا مشغول لحظة</span><span class=\"bi-oa\">I am busy a moment</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أنا لحظة مشغول</span><span class=\"bi-oa\">I am a moment busy</span>"
+  ],
+  "ans": 0,
+  "why": "حالياً أو في الوقت الحالي.",
+  "ex": [
+   "صح. حالياً أو في الوقت الحالي.",
+   "مش ده. حرفي ومضحك.",
+   "مش ده. ناقص.",
+   "مش ده. ترتيب غلط."
+  ],
+  "i": 29
+ },
+ {
+  "qid": "L1-50-Q11",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: you can change a number in the source if you think it is wrong, without telling the client.</div><div class=\"bi-qa\">صح ولا غلط: أقدر أغير رقم في الأصل لو شفته غلط من غير ما أقول للعميل.</div>",
+  "ans": false,
+  "why": "اسأل العميل أو انبّه في ملاحظة. ماتغيرش من نفسك.",
+  "ex": [
+   "الجملة غلط. اسأل العميل أو انبّه في ملاحظة. ماتغيرش من نفسك.",
+   "صح، الجملة غلط. اسأل العميل أو انبّه في ملاحظة. ماتغيرش من نفسك."
+  ],
+  "q0": "صح ولا غلط: أقدر أغير رقم في الأصل لو شفته غلط من غير ما أقول للعميل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 30
+ },
+ {
+  "qid": "L1-50-Q12",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What should you do before you deliver a translation?</div><div class=\"bi-qa\">تعمل إيه قبل تسليم الترجمة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Check meaning, numbers, names and read it alone</span><span class=\"bi-oa\">راجع المعنى والأرقام والأسماء واقراها لوحدها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Deliver at once</span><span class=\"bi-oa\">سلّم فوراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Use only machine output without checking</span><span class=\"bi-oa\">استخدم ناتج الآلة من غير مراجعة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Add your own opinion</span><span class=\"bi-oa\">زود رأيك</span>"
+  ],
+  "ans": 0,
+  "why": "المراجعة قبل التسليم خطوة ثابتة.",
+  "ex": [
+   "صح. المراجعة قبل التسليم خطوة ثابتة.",
+   "مش ده. بدون مراجعة.",
+   "مش ده. ممكن فيه أخطاء.",
+   "مش ده. مش دورك."
+  ],
+  "i": 31
+ },
+ {
+  "qid": "L1-50-Q13",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is part of professional ethics?</div><div class=\"bi-qa\">أنهي دي جزء من أخلاقيات المهنة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Keeping client files confidential</span><span class=\"bi-oa\">الحفاظ على سرية ملفات العميل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Sharing the client's file on social media</span><span class=\"bi-oa\">نشر ملف العميل على السوشيال ميديا</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Posting the client's name with the text</span><span class=\"bi-oa\">نشر اسم العميل مع النص</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Translating without reading</span><span class=\"bi-oa\">الترجمة من غير قراءة</span>"
+  ],
+  "ans": 0,
+  "why": "السرية جزء أساسي. راجع L1-32.",
+  "ex": [
+   "صح. السرية جزء أساسي. راجع L1-32.",
+   "مش ده. يخالف السرية.",
+   "مش ده. من غير إذن لا.",
+   "مش ده. ضعف في الجودة."
+  ],
+  "i": 32
+ },
+ {
+  "qid": "L1-50-Q14",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: the placement test here is an official certificate.</div><div class=\"bi-qa\">صح ولا غلط: اختبار تحديد المستوى هنا شهادة رسمية.</div>",
+  "ans": false,
+  "why": "ده اختبار تدريبي داخل الكورس بس.",
+  "ex": [
+   "الجملة غلط. ده اختبار تدريبي داخل الكورس بس.",
+   "صح، الجملة غلط. ده اختبار تدريبي داخل الكورس بس."
+  ],
+  "q0": "صح ولا غلط: اختبار تحديد المستوى هنا شهادة رسمية.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 33
+ },
+ {
+  "qid": "L1-50-Q15",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Your translation has 'Tuesday at 5 p.m.' but the source says 'Wednesday at 5'. What is the problem?</div><div class=\"bi-qa\">ترجمتك فيها الثلاثاء ٥ والأصل الأربعاء ٥. إيه المشكلة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">A date error that changes the meaning</span><span class=\"bi-oa\">خطأ في اليوم بيغير المعنى</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No problem, they are close</span><span class=\"bi-oa\">مفيش مشكلة، قريبين</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only a style problem</span><span class=\"bi-oa\">مشكلة أسلوب بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only a spelling problem</span><span class=\"bi-oa\">مشكلة إملاء بس</span>"
+  ],
+  "ans": 0,
+  "why": "الأرقام والتواريخ لازم تتطابق مع الأصل.",
+  "ex": [
+   "صح. الأرقام والتواريخ لازم تتطابق مع الأصل.",
+   "مش ده. ممكن يضيّع على العميل.",
+   "مش ده. لا، ده معلومة.",
+   "مش ده. لا."
+  ],
+  "i": 34
+ },
+ {
+  "qid": "L1-50-Q16",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which step belongs to editing your draft?</div><div class=\"bi-qa\">أنهي خطوة جزء من تعديل المسودة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Reading it alone and fixing strange sentences</span><span class=\"bi-oa\">قراءتها لوحدها وتصليح الجمل الغريبة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Adding new facts</span><span class=\"bi-oa\">إضافة معلومات جديدة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Deleting the title</span><span class=\"bi-oa\">حذف العنوان</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Changing the client's name</span><span class=\"bi-oa\">تغيير اسم العميل</span>"
+  ],
+  "ans": 0,
+  "why": "التعديل هدفه جعل الترجمة أوضح وأدق.",
+  "ex": [
+   "صح. التعديل هدفه جعل الترجمة أوضح وأدق.",
+   "مش ده. مش تعديل.",
+   "مش ده. غير مناسب.",
+   "مش ده. خطأ."
+  ],
+  "i": 35
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"li\">١١ إلى ١٣ إجابة صح: جاهز لمواصلة المستوى التالي.</div><div class=\"li\">٨ إلى ١٠: مراجعة قصيرة للنقاط اللي غلطت فيها (استخدم أرقام الدروس في الشرح).</div><div class=\"li\">أقل من ٨: أعد المشروع والدروس اللي غلطت فيها، وبعدين اعمل الاختبار تاني.</div><div class=\"u\">الدرجات دي للتوجيه، مش تقييم نهائي. الأهم إنك تعرف مكان الضعف.</div>",
+  "n": 4,
+  "a": "L1-50-C015",
+  "x": "e5c671a6",
+  "en": "Your score.",
+  "i": 36
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه بتعمل لو درجتك أقل من ٨؟",
+  "a": "أعيد المشروع، أراجع الدروس المرتبطة بالأخطاء، وأعيد الاختبار.",
+  "i": 37
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🚀</span> بعد المستوى الأول (<span class=\"en\">What comes next</span>)",
+  "n": 1,
+  "i": 38
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الترجمة بتتحسن بالتمرين: اقرا نصوص حقيقية، اترجم يومياً قطعة صغيرة، واحتفظ بقائمة مصطلحاتك.</div><div class=\"u\">ولو عايز تشتغل، ابدأ بنماذج صغيرة وطلب رأي (<span class=\"en\">L1-33</span>). وماتنساش السرية والأمانة في كل شغلة.</div>",
+  "n": 2,
+  "a": "L1-50-C016",
+  "x": "8cce66c4",
+  "en": "Keep practicing.",
+  "i": 39
+ },
+ {
+  "t": "write",
+  "q": "اكتب ٣ أهداف شخصية بعد الانتهاء من المستوى الأول.",
+  "key": "L1-50:3",
+  "a": "<div class=\"u\">أمثلة: ١) أترجم نص صغير كل يوم. ٢) أبني قائمة مصطلحات في مجال واحد. ٣) أطلب رأي مراجع في ترجماتي.</div><div class=\"u\">أهدافك الخاصة هي الإجابة، المثال للتوضيح.</div>",
+  "h": "",
+  "i": 40
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\">⏳</span> مبروك على إنهاء المستوى الأول من Translate Pro. استمر في التدريب.",
+  "extra": "",
+  "terms": [
+   {
+    "t": "brief",
+    "a": "طلب العميل",
+    "e": "The client's instructions for a job."
+   },
+   {
+    "t": "deadline",
+    "a": "موعد التسليم",
+    "e": "The time by which the work must be done."
+   },
+   {
+    "t": "deliverable",
+    "a": "المُسلَّم",
+    "e": "The file or work you give the client."
+   },
+   {
+    "t": "quality check",
+    "a": "مراجعة الجودة",
+    "e": "Checking your work before delivery."
+   },
+   {
+    "t": "placement test",
+    "a": "اختبار تحديد المستوى",
+    "e": "A test that shows where you are in the course."
+   }
+  ],
+  "src": "Mock job walkthrough, final project texts and placement questions are original and written for this course, based on the workflow of earlier Level 1 lessons (L1-14, L1-21, L1-32, L1-33, L1-34, L1-49). The placement test is internal to the course and is not an official certificate. Score bands are course guidance, not a standard. Reviewer approves the project and the test.",
+  "i": 41
+ }
+]

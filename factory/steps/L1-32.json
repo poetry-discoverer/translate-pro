@@ -1,0 +1,490 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">النهاردة هتتعلم قواعد الأمانة في الشغل، وإزاي تفكر في سعرك.</div><div class=\"u\">الترجمة مش لغة بس. العميل بيديك ورقة ممكن تكون عقد أو ملف طبي. ثقته فيك هي رأس مالك.</div>",
+  "n": 2,
+  "a": "L1-32-C001",
+  "x": "88635567",
+  "en": "Today: the rules of honest work, and how to think about your price.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">⚖️</span> المبادئ الأساسية (<span class=\"en\">core principles</span>)",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">منظمات المترجمين المحترفين بتتفق عموماً على مبادئ زي دي (الصياغة هنا تعليمية ومبسطة):</div><div class=\"li\">الدقة (<span class=\"en\">accuracy</span>): ما تغيرش المعنى.</div><div class=\"li\">السرية (<span class=\"en\">confidentiality</span>): ما تفشيش اللي في الملف.</div><div class=\"li\">الحياد (<span class=\"en\">impartiality</span>): ما تحطش رأيك.</div><div class=\"li\">الكفاءة (<span class=\"en\">competence</span>): خد الشغل اللي تقدر عليه.</div><div class=\"li\">الأمانة (<span class=\"en\">honesty</span>): قول الحقيقة عن مستواك ووقتك.</div>",
+  "n": 6,
+  "a": "L1-32-C002",
+  "x": "25b37964",
+  "en": "Five principles used by professional bodies.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">العميل بيقولك: <span class=\"en\">خلي الجملة دي أخف</span> في عقد: <span class=\"en\">The seller shall pay a penalty of 5%.</span> ما تحذفش الغرامة. أنت بتنقل الاتفاق، مش بتعدّله.</div><div class=\"u\">الترجمة: يلتزم البائع بدفع غرامة قدرها ٥٪. لو شايف إن الجملة غير واضحة، اسأل العميل. ما تغيّرش من نفسك.</div>",
+  "n": 2,
+  "a": "L1-32-C003",
+  "x": "5bce485a",
+  "en": "Accuracy example.",
+  "i": 3
+ },
+ {
+  "qid": "L1-32-Q01",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A client asks you to remove a penalty clause from a contract translation. You should...</div><div class=\"bi-qa\">العميل طلب تشيل بند الغرامة من ترجمة العقد. تعمل إيه؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Remove it quietly</span><span class=\"bi-oa\">تشيله من غير ما تقول</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Translate it fully and explain you cannot change the contract</span><span class=\"bi-oa\">تترجمه كامل وتوضح إنك ما تقدرش تغير العقد</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Rewrite it with new numbers</span><span class=\"bi-oa\">تكتبه بأرقام جديدة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Refuse the whole job without talking</span><span class=\"bi-oa\">ترفض الشغل كله من غير كلام</span>"
+  ],
+  "ans": 1,
+  "why": "المترجم بينقل المحتوى بدقة. أي تعديل في العقد قرار الأطراف، مش المترجم.",
+  "ex": [
+   "مش ده. ده تغيير للمعنى بدون علم.",
+   "صح. المترجم بينقل المحتوى بدقة. أي تعديل في العقد قرار الأطراف، مش المترجم.",
+   "مش ده. تغيير للمحتوى.",
+   "مش ده. الأفضل توضح وتناقش."
+  ],
+  "i": 4
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٣ مبادئ من مبادئ أخلاقيات الترجمة.",
+  "a": "الدقة، السرية، الحياد، الكفاءة، الأمانة (أي ٣).",
+  "i": 5
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🔒</span> السرية (<span class=\"en\">confidentiality</span>)",
+  "n": 1,
+  "i": 6
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">السري: عقود، ملفات طبية، تقارير مالية، بيانات عملاء، حتى وجود المشروع نفسه أحياناً.</div><div class=\"u\">القاعدة: ما تقولش لحد، وما تحطش النص في أدوات مفتوحة، وما تحتفظش بالملف أكتر من اللازم. (الأدوات في <span class=\"en\">L1-30</span>).</div>",
+  "n": 2,
+  "a": "L1-32-C004",
+  "x": "16a47539",
+  "en": "What counts as confidential.",
+  "i": 7
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">صاحبك سألك: إنت بتترجم إيه النهاردة؟ ما تجاوبش: عقد شركة X اللي فيه كذا. ممكن تقول: شغل ترجمة عادي. التفاصيل مش بتتقال، حتى لو الشركة مشهورة، حتى لو الموضوع مش خطير في ظنك.</div><div class=\"u\">لو العميل طلب منك توقيع اتفاق سرية (<span class=\"en\">NDA</span>)، اقراه قبل ما توقع.</div>",
+  "n": 2,
+  "a": "L1-32-C005",
+  "x": "19e00c91",
+  "en": "Real situation.",
+  "i": 8
+ },
+ {
+  "qid": "L1-32-Q02",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">A friend asks what contract you are translating. You...</div><div class=\"bi-qa\">صاحبك سألك عن العقد اللي بتترجمه. تعمل إيه؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Tell the company name and details</span><span class=\"bi-oa\">تقوله اسم الشركة والتفاصيل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Say you cannot share client work</span><span class=\"bi-oa\">تقول إنك ما تقدرش تشارك شغل العملاء</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Send a photo of the page</span><span class=\"bi-oa\">تبعتله صورة الصفحة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Post it online</span><span class=\"bi-oa\">تنشره على النت</span>"
+  ],
+  "ans": 1,
+  "why": "شغل العميل سري ما لم يسمح بالإفصاح.",
+  "ex": [
+   "مش ده. ده كسر للسرية.",
+   "صح. شغل العميل سري ما لم يسمح بالإفصاح.",
+   "مش ده. كسر للسرية.",
+   "مش ده. كارثة."
+  ],
+  "i": 9
+ },
+ {
+  "qid": "L1-32-Q03",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: confidentiality ends when the job is delivered.</div><div class=\"bi-qa\">صح ولا غلط: السرية بتخلص لما أسلم الشغل.</div>",
+  "ans": false,
+  "why": "السرية بتفضل بعد التسليم، إلا لو الاتفاق قال غير كده.",
+  "ex": [
+   "الجملة غلط. السرية بتفضل بعد التسليم، إلا لو الاتفاق قال غير كده.",
+   "صح، الجملة غلط. السرية بتفضل بعد التسليم، إلا لو الاتفاق قال غير كده."
+  ],
+  "q0": "صح ولا غلط: السرية بتخلص لما أسلم الشغل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 10
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🎯</span> حدودك: الكفاءة والأمانة (<span class=\"en\">competence and honesty</span>)",
+  "n": 1,
+  "i": 11
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لو النص متخصص جداً (طب، قانون معقد) وأنت لسه مبتدئ في المجال: قول للعميل بصراحة، أو اطلب وقت للبحث، أو اعرض إن مراجع متخصص يراجعه. ترجمة دواء غلط ممكن تضر ناس.</div><div class=\"u\">الأمانة معناها كمان: ما تقولش إنك ممارس ١٠ سنين وإنت مبتدئ.</div>",
+  "n": 2,
+  "a": "L1-32-C006",
+  "x": "5fc555a4",
+  "en": "Say no to jobs outside your level.",
+  "i": 12
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ما توعدش بميعاد ما تقدرش تلتزم بيه. قدّر وقتك بصدق: كام كلمة تقدر تترجم في اليوم بجودة وبمراجعة؟ لو اتأخرت: بلّغ العميل بدري، مش لحظة الميعاد.</div>",
+  "n": 1,
+  "a": "L1-32-C007",
+  "x": "299b9c74",
+  "en": "Deadlines and honesty.",
+  "i": 13
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "لو النص متخصص جداً وأنت مبتدئ في مجاله، إيه الخيارات؟",
+  "a": "أقول للعميل بصراحة، أطلب وقت للبحث، أو أقترح مراجع متخصص.",
+  "i": 14
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">💰</span> الأسعار: إزاي تفكر (<span class=\"en\">thinking about rates</span>)",
+  "n": 1,
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">طرق التسعير الشائعة:</div><div class=\"li\">بالكلمة (<span class=\"en\">per word</span>) أو بالألف كلمة، حسب الاتفاق (غالباً كلمات الأصل).</div><div class=\"li\">بالساعة (<span class=\"en\">per hour</span>) في المراجعة والتحرير.</div><div class=\"li\">بالصفحة، أو بالمشروع كله (<span class=\"en\">flat fee</span>).</div><div class=\"li\">حد أدنى (<span class=\"en\">minimum fee</span>) للنصوص القصيرة.</div><div class=\"u\">الأرقام بتختلف حسب السوق واللغة والتخصص، فاتعلّم من مصادر محدثة، وما تعتمدش على رقم ثابت.</div>",
+  "n": 6,
+  "a": "L1-32-C008",
+  "x": "5430f09b",
+  "en": "Common ways to charge.",
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">افكر في تكلفتك الحقيقية: وقت القراءة والبحث والمراجعة والتواصل مع العميل، مش بس وقت الكتابة. لو سعر الكلمة بيطلع منه دخل ساعة قليل جداً، يبقى السعر منخفض.</div><div class=\"u\">مثال تفكير (أرقام افتراضية للتمرين): نص ٥٠٠ كلمة × سرعتك ٣٠٠ كلمة/ساعة = حوالي ساعة وأربعين دقيقة شغل فقط للترجمة، غير المراجعة والبحث. دي الحسبة اللي لازم تعملها.</div>",
+  "n": 2,
+  "a": "L1-32-C009",
+  "x": "1148f920",
+  "en": "Count your real cost.",
+  "i": 17
+ },
+ {
+  "qid": "L1-32-Q04",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why should a beginner count research and revision time when setting a price?</div><div class=\"bi-qa\">ليه تحسب وقت البحث والمراجعة وانت بتحدد السعر؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">It is a waste of time</span><span class=\"bi-oa\">ده مضيعة وقت</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">They are part of the real work and cost</span><span class=\"bi-oa\">لأنها جزء من الشغل الحقيقي وتكلفته</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Clients do not care</span><span class=\"bi-oa\">العملاء مش مهتمين</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Only typing counts</span><span class=\"bi-oa\">الكتابة بس هي المحسوبة</span>"
+  ],
+  "ans": 1,
+  "why": "السعر لازم يغطي كل خطوات الشغل، مش الكتابة بس.",
+  "ex": [
+   "مش ده. ده جزء من الشغل.",
+   "صح. السعر لازم يغطي كل خطوات الشغل، مش الكتابة بس.",
+   "مش ده. لكن أنت لازم تحسب.",
+   "مش ده. غلط."
+  ],
+  "i": 18
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">تحذير: سعر أقل من تكلفتك الحقيقية بيخلي الشغل غير مجدي وبيستهلكك. التخفيض نفسه مش مخالفة أخلاقية: ممكن تدي خصم لعميل أو مشروع، بشرط تحسب تكلفتك وتحافظ على الجودة والميعاد. ولو العميل طلب تخفيض، ممكن تقترح ميعاد أطول بدل جودة أقل.</div><div class=\"u\">راجع أسعار منظمات وأسواق معروفة من مصادرها وقت ما تحتاج، لأن الأرقام بتتغير.</div>",
+  "n": 2,
+  "a": "L1-32-C010",
+  "x": "5630d3c2",
+  "en": "Avoid prices that are too low.",
+  "i": 19
+ },
+ {
+  "qid": "L1-32-Q05",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a very low price is always a good way to win a client.</div><div class=\"bi-qa\">صح ولا غلط: السعر المنخفض جداً دايماً طريقة كويسة لكسب العميل.</div>",
+  "ans": false,
+  "why": "ممكن يخلي الشغل غير مجدي ويجيب عملاء بيهتموا بالسعر بس. الخصم المقصود المحسوب مختلف.",
+  "ex": [
+   "الجملة غلط. ممكن يخلي الشغل غير مجدي ويجيب عملاء بيهتموا بالسعر بس. الخصم المقصود المحسوب مختلف.",
+   "صح، الجملة غلط. ممكن يخلي الشغل غير مجدي ويجيب عملاء بيهتموا بالسعر بس. الخصم المقصود المحسوب مختلف."
+  ],
+  "q0": "صح ولا غلط: السعر المنخفض جداً دايماً طريقة كويسة لكسب العميل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 20
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🤝</span> لما تغلط أو تتعارض مصالحك (<span class=\"en\">mistakes and conflicts</span>)",
+  "n": 1,
+  "i": 21
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لو اكتشفت غلطة بعد التسليم: بلّغ العميل فوراً، وقول الغلطة وتصحيحها. الصراحة بتحافظ على الثقة أكتر من الصمت. والعميل غالباً بيحترم المترجم اللي بيصحح.</div><div class=\"u\">مثال: الأصل <span class=\"en\">The delivery takes 15 days.</span> وكتبت بالغلط: يستغرق التوصيل خمسين يوماً.</div><div class=\"u\">ابعت للعميل: وجدت خطأ في الرقم، الصحيح خمسة عشر يوماً، مرفق الملف المصحح.</div>",
+  "n": 3,
+  "a": "L1-32-C011",
+  "x": "63c1abf0",
+  "en": "If you find your own mistake after delivery.",
+  "i": 22
+ },
+ {
+  "qid": "L1-32-Q06",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">You find a number mistake after delivery. First step?</div><div class=\"bi-qa\">اكتشفت غلطة رقم بعد التسليم. أول خطوة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Hide it</span><span class=\"bi-oa\">تخبيها</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Tell the client and send the corrected file</span><span class=\"bi-oa\">تبلغ العميل وترسل الملف المصحح</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Wait for the client to notice</span><span class=\"bi-oa\">تستنى العميل يلاحظ</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Delete your email</span><span class=\"bi-oa\">تمسح البريد</span>"
+  ],
+  "ans": 1,
+  "why": "الأمانة تقتضي تبليغ العميل بسرعة وإرسال التصحيح.",
+  "ex": [
+   "مش ده. ده يضر الثقة.",
+   "صح. الأمانة تقتضي تبليغ العميل بسرعة وإرسال التصحيح.",
+   "مش ده. مش أمانة.",
+   "مش ده. مش حل."
+  ],
+  "i": 23
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">تضارب المصالح (<span class=\"en\">conflict of interest</span>): تترجم عقد بين شركة صاحبك وشركة تانية وصاحبك مش بيعرف إنك بتترجم للطرفين. لو في احتمال تحيّز، بلّغ العميل أو اعتذر. الحياد جزء من الثقة.</div>",
+  "n": 1,
+  "a": "L1-32-C012",
+  "x": "691f562d",
+  "en": "Conflict of interest.",
+  "i": 24
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه معنى تضارب المصالح؟",
+  "a": "وضع قد يخليك متحيزاً لأن لك مصلحة شخصية فيه، وبالتالي لازم تبلغ العميل أو تعتذر.",
+  "i": 25
+ },
+ {
+  "qid": "L1-32-Q07",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: if you find your own mistake after delivery, it is better to stay silent.</div><div class=\"bi-qa\">صح ولا غلط: لو لقيت غلطتي بعد التسليم، الأفضل أسكت.</div>",
+  "ans": false,
+  "why": "الأفضل تبلّغ العميل وترسل تصحيحاً، الصراحة بتحافظ على الثقة.",
+  "ex": [
+   "الجملة غلط. الأفضل تبلّغ العميل وترسل تصحيحاً، الصراحة بتحافظ على الثقة.",
+   "صح، الجملة غلط. الأفضل تبلّغ العميل وترسل تصحيحاً، الصراحة بتحافظ على الثقة."
+  ],
+  "q0": "صح ولا غلط: لو لقيت غلطتي بعد التسليم، الأفضل أسكت.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 26
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">اتفق على طريقة الدفع (تحويل، منصة) ومتى (قبل، بعد، دفعتين). في أول شغلك مع عميل جديد، ممكن تطلب دفعة مقدمة أو تسلم جزء الأول. احتفظ برسائل الاتفاق كتابة.</div><div class=\"u\">لو اتأخر الدفع: ذكّره بأدب، وبعدين بجدية. ما تسلمش الباقي لو الاتفاق على الدفع الأول.</div>",
+  "n": 2,
+  "a": "L1-32-C013",
+  "x": "627fb6b5",
+  "en": "Payment and late payment.",
+  "i": 27
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🧾</span> حالة تطبيقية بنموذج (<span class=\"en\">worked case</span>)",
+  "n": 1,
+  "i": 28
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">العميل بيبعتلك رسالة طبية لمريض ويقول: ترجمها وابعتها كمان لشخص تاني على واتساب. فيها اسم المريض وتشخيصه.</div><div class=\"u\">حلل بالمبادئ: السرية (بيانات مريض)، الكفاءة (نص طبي)، الأمانة (أقول لو محتاج وقت). طلب العميل لوحده ما بيثبتش إن من حقه يشارك التشخيص. فاتحقق: العميل مين وعنده صلاحية؟ المريض موافق؟ المستلم مين بالظبط؟ وإيه الطريق الآمن للإرسال؟</div>",
+  "n": 2,
+  "a": "L1-32-C014",
+  "x": "dd37e8b7",
+  "en": "A client asks you to translate a private medical letter.",
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">رد مقترح بالإنجليزي: <span class=\"en\">Thank you for the document. It contains private medical information, so I will send the translation to you only. If it must go to another person, please confirm that you may share it, that the patient agrees, and who the recipient is, and tell me the safest way to send it. Please also confirm the fee and the deadline in writing before I start. I need two days to check the medical terms.</span></div><div class=\"u\">الترجمة: شكراً على المستند. يحتوي على معلومات طبية خاصة، لذا سأرسل الترجمة لك وحدك. إذا كان لا بد من إرسالها لشخص آخر، يرجى تأكيد أن لديك حق مشاركتها وأن المريض موافق ومن هو المستلم، وإخباري بأمن طريقة للإرسال. ويرجى أيضاً تأكيد الأجر والموعد كتابةً قبل أن أبدأ. أحتاج يومين لمراجعة المصطلحات الطبية.</div>",
+  "n": 2,
+  "a": "L1-32-C015",
+  "x": "0dd70dea",
+  "en": "Model reply to that client.",
+  "i": 30
+ },
+ {
+  "qid": "L1-32-Q08",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which part of the model reply protects privacy?</div><div class=\"bi-qa\">أنهي جزء في الرد بيحمي بيانات المريض؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I need two days</span><span class=\"bi-oa\">أحتاج يومين</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Confirm permission, the patient's agreement, the recipient and a safe way</span><span class=\"bi-oa\">تأكيد الصلاحية وموافقة المريض والمستلم وطريقة آمنة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Thank you</span><span class=\"bi-oa\">شكراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Medical terms</span><span class=\"bi-oa\">المصطلحات الطبية</span>"
+  ],
+  "ans": 1,
+  "why": "التحقق من الصلاحية وموافقة المريض والمستلم والطريق الآمن هو اللي بيحمي البيانات.",
+  "ex": [
+   "مش ده. ده عن الوقت.",
+   "صح. التحقق من الصلاحية وموافقة المريض والمستلم والطريق الآمن هو اللي بيحمي البيانات.",
+   "مش ده. مجاملة بس.",
+   "مش ده. ده عن الكفاءة."
+  ],
+  "i": 31
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أخطاء شائعة: ١) تقول اسم العميل لصاحبك. ٢) تحط النص في أداة مفتوحة. ٣) تغيّر رقم أو بند لأنك شايفه غلط من غير ما تسأل. ٤) تقبل سعر منخفض جداً. ٥) تسكت عن غلطتك.</div><div class=\"u\">لكل خطأ حل بسيط: اسأل، اكتب اتفاق، بلّغ بدري.</div>",
+  "n": 2,
+  "a": "L1-32-C016",
+  "x": "e7da3622",
+  "en": "Error clinic: ethics mistakes beginners make.",
+  "i": 32
+ },
+ {
+  "qid": "L1-32-Q09",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: if you think a number in the source is wrong, correct it quietly.</div><div class=\"bi-qa\">صح ولا غلط: لو شفت رقم في الأصل غلط، أصلحه من غير ما أقول.</div>",
+  "ans": false,
+  "why": "اسأل العميل. ممكن الرقم مقصود، والتعديل الصامت يغيّر الاتفاق.",
+  "ex": [
+   "الجملة غلط. اسأل العميل. ممكن الرقم مقصود، والتعديل الصامت يغيّر الاتفاق.",
+   "صح، الجملة غلط. اسأل العميل. ممكن الرقم مقصود، والتعديل الصامت يغيّر الاتفاق."
+  ],
+  "q0": "صح ولا غلط: لو شفت رقم في الأصل غلط، أصلحه من غير ما أقول.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 33
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "مين يقرر تعديل بند في العقد؟",
+  "a": "أطراف العقد، مش المترجم. المترجم ينقل ويسأل.",
+  "i": 34
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">📝</span> الاتفاق المكتوب (<span class=\"en\">written agreement</span>)",
+  "n": 1,
+  "i": 35
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">قبل ما تبدأ اتفق كتابياً (رسالة بريد تكفي في بداية الطريق) على:</div><div class=\"li\">النص والاتجاه (AR>EN أو EN>AR).</div><div class=\"li\">عدد الكلمات والسعر.</div><div class=\"li\">الميعاد وطريقة التسليم.</div><div class=\"li\">الدفع ومتى.</div><div class=\"li\">السرية، وهل يُسمح باستخدام أدوات ترجمة آلية.</div>",
+  "n": 6,
+  "a": "L1-32-C017",
+  "x": "c893c29c",
+  "en": "Agree on the basics before you start.",
+  "i": 36
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">نموذج بريد قصير:</div><div class=\"u\"><span class=\"en\">Dear Mr. Hassan, thank you for your request. I can translate the 800-word document from Arabic into English by Thursday. My fee is ... Please confirm and I will start. I treat all documents as confidential.</span></div><div class=\"u\">الترجمة: السيد حسن المحترم، شكراً على طلبك. يمكنني ترجمة المستند (٨٠٠ كلمة) من العربية إلى الإنجليزية بحلول الخميس. أتعامل مع كل المستندات بسرية.</div>",
+  "n": 3,
+  "a": "L1-32-C018",
+  "x": "158a22c5",
+  "en": "A polite email.",
+  "i": 37
+ },
+ {
+  "qid": "L1-32-Q10",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the best thing to agree on BEFORE starting a job?</div><div class=\"bi-qa\">أهم حاجة تتفق عليها قبل ما تبدأ؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Nothing, start now</span><span class=\"bi-oa\">لا شيء، ابدأ فوراً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Price, deadline, payment and confidentiality</span><span class=\"bi-oa\">السعر والميعاد والدفع والسرية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The colour of the file</span><span class=\"bi-oa\">لون الملف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The client's hobbies</span><span class=\"bi-oa\">هوايات العميل</span>"
+  ],
+  "ans": 1,
+  "why": "الاتفاق المبدئي بيحميك وبيحمي العميل.",
+  "ex": [
+   "مش ده. ده خطر.",
+   "صح. الاتفاق المبدئي بيحميك وبيحمي العميل.",
+   "مش ده. مش مهم.",
+   "مش ده. مش مهم."
+  ],
+  "i": 38
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "اذكر ٣ حاجات تتفق عليها كتابياً قبل الشغل.",
+  "a": "السعر، الميعاد، الدفع، السرية، عدد الكلمات (أي ٣).",
+  "i": 39
+ },
+ {
+  "t": "write",
+  "q": "اشرح موقف: عميل طلب منك تترجم ملفاً طبياً وأنت لسه مبتدئ في الطب. إيه تعمل؟ (٣-٤ جمل)",
+  "key": "L1-32:1",
+  "a": "<div class=\"u\">أكون صريحاً إن المجال متخصص. أطلب وقتاً إضافياً للبحث في مصادر طبية، أو أعرض إن مراجع متخصص يراجع الترجمة.</div><div class=\"u\">لو مش مطمّن، أرفض بأدب، لأن الخطأ في الطب ممكن يضر الناس. وما أحطش الملف في أداة ترجمة مفتوحة.</div>",
+  "h": "",
+  "i": 40
+ },
+ {
+  "t": "write",
+  "q": "حدد ٣ عناصر تحسب بيها سعر ترجمة ٥٠٠ كلمة، ولماذا لا نحسب الكتابة فقط؟ (٣-٤ جمل)",
+  "key": "L1-32:2",
+  "a": "<div class=\"u\">العناصر: وقت القراءة والبحث، وقت الترجمة، وقت المراجعة والتسليم والتواصل.</div><div class=\"u\">لو حسبت الكتابة بس، هطلع سعر واطي ويطلع دخل الساعة قليل. السعر لازم يغطي كل خطوات الشغل.</div>",
+  "h": "",
+  "i": 41
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\">⏳</span> الدرس الجاي (<span class=\"en\">L1-33</span>): العمل الحر والبورتفوليو ومسارات الشهادات.",
+  "extra": "",
+  "terms": [
+   {
+    "t": "ethics",
+    "a": "أخلاقيات المهنة",
+    "e": "Rules of honest and fair behaviour at work."
+   },
+   {
+    "t": "confidentiality",
+    "a": "السرية",
+    "e": "Keeping client information private."
+   },
+   {
+    "t": "impartiality",
+    "a": "الحياد",
+    "e": "Not showing your own opinion in the translation."
+   },
+   {
+    "t": "NDA",
+    "a": "اتفاق عدم إفصاح",
+    "e": "A paper that says you will keep information secret."
+   },
+   {
+    "t": "rate",
+    "a": "السعر",
+    "e": "The price you ask for your work."
+   }
+  ],
+  "src": "Principles adapted (reworded, simplified) from professional-body codes such as CIOL and ATA, and practical pricing guidance from a free professional translators' community; no prices are fixed in the lesson. Pricing example uses invented numbers for practice. Reviewer to verify wording.",
+  "i": 42
+ }
+]

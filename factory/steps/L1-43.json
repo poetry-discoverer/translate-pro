@@ -1,0 +1,442 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ممكن تترجم كل كلمة صح، ومع ذلك النص العربي يطلع \"مترجم\" وثقيل، والقارئ يحس إن حد غريب كتبه. ده اسمه <span class=\"en\">translationese</span> (لغة مترجمة).</div><div class=\"u\">الهدف: تكتب عربي واضح وطبيعي لما تترجم من الإنجليزي، وتعرف أهم علامات الجملة المترجمة وإزاي تصلحها. تحذير: المبني للمجهول كقاعدة في L1-10، والتصاحب اللفظي في L1-14، والمستوى والنبرة في L1-21. هنا بنركز على الأسلوب.</div>",
+  "n": 2,
+  "a": "L1-43-C001",
+  "x": "03dacf82",
+  "en": "Today: how to write Arabic that sounds natural, not translated.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ١: يعني إيه عربي مترجم؟",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خد الجملة دي: <span class=\"en\">The decision was made by the committee.</span></div><div class=\"li\">ترجمة تقيلة: \"تم اتخاذ القرار من قبل اللجنة\".</div><div class=\"li\">ترجمة طبيعية: \"اتخذت اللجنة القرار\".</div><div class=\"u\">الاتنين نفس المعنى، لكن التانية هي اللي كاتب عربي هيكتبها. الأولى ماشية على ترتيب الإنجليزي وفيها \"تم\" و\"من قبل\".</div>",
+  "n": 4,
+  "a": "L1-43-C002",
+  "x": "c13c2054",
+  "en": "Two Arabic versions: one heavy and copied from English, one natural.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">علامات الجملة المترجمة، لازم تتعلم تلاحظها:</div><div class=\"li\">\"تم\" و\"من قبل\" في كل جملة.</div><div class=\"li\">\"قام بـ\" وبعده اسم طويل.</div><div class=\"li\">تكرار الضمير في كل جملة.</div><div class=\"li\">جملة طويلة جداً فيها كلام كتير في النص.</div><div class=\"li\">أدوات ربط مكررة زي \"في حين أن\" و\"علاوة على ذلك\".</div><div class=\"li\">مفردة غريبة على القارئ العربي.</div><div class=\"li\">مستوى لغة مخلوط بين فصحى وعامية.</div>",
+  "n": 8,
+  "a": "L1-43-C003",
+  "x": "4c43348e",
+  "en": "Seven signs of translated-sounding Arabic.",
+  "i": 3
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic sounds more natural for \"The minister opened the meeting\"?</div><div class=\"bi-qa\">أنهي ترجمة عربية أطبع لـ The minister opened the meeting؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">افتتح الوزير الاجتماع</span><span class=\"bi-oa\">The minister opened the meeting.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">تم افتتاح الاجتماع من قبل الوزير</span><span class=\"bi-oa\">The meeting was opened by the minister (heavy style).</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">قام الوزير بعملية افتتاح الاجتماع</span><span class=\"bi-oa\">The minister performed the process of opening the meeting.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الاجتماع افتتحه الوزير بواسطته</span><span class=\"bi-oa\">The meeting, the minister opened it by his means.</span>"
+  ],
+  "ans": 0,
+  "why": "الفعل المباشر \"افتتح\" والفاعل في الأول هو الأسلوب العربي الطبيعي.",
+  "ex": [
+   "صح: الفعل المباشر \"افتتح\" والفاعل في الأول هو الأسلوب العربي الطبيعي.",
+   "غلط: المعنى صح لكن الأسلوب مترجم وتقيل.",
+   "غلط: \"قام بعملية\" بتطوّل الجملة من غير داعي.",
+   "غلط: تركيب غريب وغير نحوي."
+  ],
+  "i": 4,
+  "qid": "L1-43-Q01"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٢: المبني للمجهول و\"من قبل\"",
+  "n": 1,
+  "i": 5
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الإنجليزي بيحب المبني للمجهول حتى لو الفاعل معروف: <span class=\"en\">The report was written by the team.</span> العربي التقليدي بيستخدمه لما الفاعل مجهول بس.</div><div class=\"u\">القاعدة: لو الفاعل مذكور بعد <span class=\"en\">by</span>، حوّل لجملة معلومة (فاعل ثم فعل):</div><div class=\"li\"><span class=\"en\">The book was written by Naguib Mahfouz.</span> = \"كتب نجيب محفوظ الكتاب\". أو \"ألّف نجيب محفوظ هذا الكتاب\".</div><div class=\"li\"><span class=\"en\">The law was approved by parliament.</span> = \"وافق البرلمان على القانون\".</div><div class=\"li\"><span class=\"en\">The goal was scored by Salah.</span> = \"سجّل صلاح الهدف\".</div>",
+  "n": 5,
+  "a": "L1-43-C004",
+  "x": "0ecfbd33",
+  "en": "If the agent is named, make the sentence active in Arabic.",
+  "i": 6
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ولو الفاعل مش مهم أو مش معروف، المبني للمجهول يفضل مقبول: <span class=\"en\">The shop was closed.</span> = \"أُغلق المحل\". و<span class=\"en\">Mistakes were made.</span> = \"حدثت أخطاء\" أو \"وقعت أخطاء\".</div><div class=\"u\">انتبه لـ \"تم\": \"تم إغلاق المحل\" شائعة في الأخبار والمعاملات، لكن في السرد العادي الأحسن فعل مباشر: \"أُغلق المحل\" أو \"أغلقوا المحل\".</div>",
+  "n": 2,
+  "a": "L1-43-C005",
+  "x": "2d9aeb40",
+  "en": "Use the passive when the agent is unknown or not important.",
+  "i": 7
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic is best for \"The new rules were announced by the ministry yesterday\"?</div><div class=\"bi-qa\">أنهي ترجمة عربية أحسن للجملة؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">تم الإعلان عن القواعد الجديدة من قبل الوزارة أمس</span><span class=\"bi-oa\">The announcement of the new rules was made by the ministry yesterday.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أعلنت الوزارة القواعد الجديدة أمس</span><span class=\"bi-oa\">The ministry announced the new rules yesterday.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">القواعد الجديدة أُعلنت بواسطة الوزارة أمس</span><span class=\"bi-oa\">The new rules were announced by means of the ministry yesterday.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">قامت الوزارة بالإعلان عن القواعد الجديدة أمس</span><span class=\"bi-oa\">The ministry carried out the announcement of the new rules yesterday.</span>"
+  ],
+  "ans": 1,
+  "why": "الفاعل (الوزارة) مذكور، فنحوّل لجملة معلومة: \"أعلنت الوزارة\".",
+  "ex": [
+   "غلط: \"تم ... من قبل\" ثقيلة.",
+   "صح: الفاعل (الوزارة) مذكور، فنحوّل لجملة معلومة: \"أعلنت الوزارة\".",
+   "غلط: \"بواسطة\" غير مناسبة في الجملة العادية.",
+   "غلط: \"قامت بالإعلان\" بتطوّل الجملة."
+  ],
+  "i": 8,
+  "qid": "L1-43-Q02"
+ },
+ {
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In Arabic, it is always best to turn an English passive sentence into an active one.</div><div class=\"bi-qa\">في العربي الأحسن دايماً نحوّل المبني للمجهول الإنجليزي لمعلوم.</div>",
+  "ans": false,
+  "why": "غلط. نحوّل لما الفاعل مذكور. لو الفاعل مجهول أو مش مهم، المبني للمجهول مقبول.",
+  "ex": [
+   "الجملة غلط. نحوّل لما الفاعل مذكور. لو الفاعل مجهول أو مش مهم، المبني للمجهول مقبول.",
+   "صح، الجملة غلط. نحوّل لما الفاعل مذكور. لو الفاعل مجهول أو مش مهم، المبني للمجهول مقبول."
+  ],
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 9,
+  "qid": "L1-43-Q03"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٣: \"قام بـ\" والاسم الطويل",
+  "n": 1,
+  "i": 10
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الإنجليزي بيستخدم فعل خفيف + اسم: <span class=\"en\">make a purchase</span>، <span class=\"en\">carry out an inspection</span>. والترجمة المترجمة بتنقل نفس الشكل: \"قام بعملية الشراء\"، \"قام بعملية التفتيش\". الأحسن فعل واحد:</div><div class=\"li\"><span class=\"en\">The company made a purchase.</span> = \"اشترت الشركة\".</div><div class=\"li\"><span class=\"en\">The police carried out an inspection.</span> = \"فتشت الشرطة المكان\".</div><div class=\"li\"><span class=\"en\">The team held a discussion.</span> = \"ناقش الفريق\".</div><div class=\"li\"><span class=\"en\">She gave a speech.</span> = \"ألقت كلمة\" (دي ثابتة).</div>",
+  "n": 5,
+  "a": "L1-43-C006",
+  "x": "9a1e1694",
+  "en": "Replace \"قام بـ + noun\" with one strong verb when you can.",
+  "i": 11
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the most natural Arabic for \"The company carried out a review of the accounts\"?</div><div class=\"bi-qa\">أنهي ترجمة عربية أطبع لـ The company carried out a review of the accounts؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">قامت الشركة بعملية مراجعة الحسابات</span><span class=\"bi-oa\">The company performed the process of reviewing the accounts.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">تم القيام بمراجعة الحسابات من الشركة</span><span class=\"bi-oa\">The reviewing of the accounts was done by the company.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">راجعت الشركة الحسابات</span><span class=\"bi-oa\">The company reviewed the accounts.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الشركة عملت مراجعة للحسابات</span><span class=\"bi-oa\">The company made a review for the accounts (colloquial).</span>"
+  ],
+  "ans": 2,
+  "why": "الفعل \"راجع\" بيقول المعنى كله من غير \"قام بعملية\".",
+  "ex": [
+   "غلط: المعنى صح، لكن \"قامت بعملية\" ثقيلة.",
+   "غلط: تم ... من تركيب مترجم.",
+   "صح: الفعل \"راجع\" بيقول المعنى كله من غير \"قام بعملية\".",
+   "غلط: عامية في نص مكتوب رسمي."
+  ],
+  "i": 12,
+  "qid": "L1-43-Q04"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٤: الضمائر والتكرار",
+  "n": 1,
+  "i": 13
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الإنجليزي لازم يكرر الضمير: <span class=\"en\">She woke up. She had breakfast. She went to work.</span> لكن العربي بيخبّي الفاعل جوه الفعل، فبنربط الأفعال: \"استيقظت وتناولت الفطور وذهبت إلى العمل\".</div><div class=\"u\">ماتكررش \"هي\" و\"هو\" إلا لو فيه لبس أو بتأكد على حد بالذات. مثال: <span class=\"en\">He said he was tired.</span> = \"قال إنه متعب\"، مش \"هو قال إنه هو متعب\".</div>",
+  "n": 2,
+  "a": "L1-43-C007",
+  "x": "20261d08",
+  "en": "Arabic hides the subject in the verb. Do not repeat he and she.",
+  "i": 14
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">The best Arabic for \"He opened the door. He looked outside. He went out.\" is...</div><div class=\"bi-qa\">أحسن ترجمة عربية للجمل؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">هو فتح الباب. هو نظر إلى الخارج. هو خرج.</span><span class=\"bi-oa\">He opened the door. He looked outside. He went out. (pronoun repeated)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الباب فتحه هو، ونظر هو، وخرج هو</span><span class=\"bi-oa\">The door he opened, he looked, he went out.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">قام هو بفتح الباب</span><span class=\"bi-oa\">He carried out the opening of the door.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">فتح الباب ونظر إلى الخارج ثم خرج</span><span class=\"bi-oa\">He opened the door, looked outside and then went out.</span>"
+  ],
+  "ans": 3,
+  "why": "بنربط الأفعال بحروف العطف وماكررش الضمير.",
+  "ex": [
+   "غلط: تكرار \"هو\" مترجم.",
+   "غلط: تركيب غريب.",
+   "غلط: \"قام بـ\" وضمير زيادة.",
+   "صح: بنربط الأفعال بحروف العطف وماكررش الضمير."
+  ],
+  "i": 15,
+  "qid": "L1-43-Q05"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٥: الجمل الطويلة",
+  "n": 1,
+  "i": 16
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الإنجليزي بيحمّل الجملة: <span class=\"en\">The minister, who arrived late because of heavy traffic, said that the talks, which had lasted for hours, were useful.</span></div><div class=\"u\">الترجمة المترجمة: كلمة بكلمة في جملة واحدة طويلة. الأحسن نقسمها لجملتين ونقدّم الخبر الأساسي: \"وصل الوزير متأخراً بسبب الازدحام الشديد. وقال إن المحادثات، التي استمرت ساعات، كانت مفيدة.\"</div>",
+  "n": 2,
+  "a": "L1-43-C008",
+  "x": "712f4275",
+  "en": "Split long English sentences and put the main news first.",
+  "i": 17
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why do we often split a long English sentence in Arabic?</div><div class=\"bi-qa\">ليه بنقسم غالباً الجملة الإنجليزية الطويلة في العربي؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Arabic readers like ideas in short steps, one after another</span><span class=\"bi-oa\">القارئ العربي بيفضّل أفكار قصيرة ورا بعض</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because Arabic cannot use commas</span><span class=\"bi-oa\">لأن العربي مفيهوش فواصل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To make the text longer</span><span class=\"bi-oa\">عشان النص يطول</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because long sentences are always wrong</span><span class=\"bi-oa\">لأن الجمل الطويلة غلط دايماً</span>"
+  ],
+  "ans": 0,
+  "why": "العربي بيستحمل الجملة الطويلة لو مترابطة، لكن تحميل الإنجليزي بجمل اعتراضية بيحيّر القارئ.",
+  "ex": [
+   "صح: العربي بيستحمل الجملة الطويلة لو مترابطة، لكن تحميل الإنجليزي بجمل اعتراضية بيحيّر القارئ.",
+   "غلط: العربي فيه فاصلة (،).",
+   "غلط: الهدف الوضوح مش الطول.",
+   "غلط: الجملة الطويلة مش دايماً غلط."
+  ],
+  "i": 18,
+  "qid": "L1-43-Q06"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٦: أدوات الربط",
+  "n": 1,
+  "i": 19
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الإنجليزي بيستخدم <span class=\"en\">however</span> و<span class=\"en\">moreover</span> و<span class=\"en\">therefore</span> كتير. الترجمة المترجمة بتحوّلهم دايماً لـ \"ومع ذلك\" و\"علاوة على ذلك\" و\"لذلك\". جرّب بدائل أبسط:</div><div class=\"li\"><span class=\"en\">However</span> = \"لكن\" أو \"غير أن\" أو \"ومع ذلك\".</div><div class=\"li\"><span class=\"en\">Moreover</span> = \"كما أن\" أو \"وأيضاً\".</div><div class=\"li\"><span class=\"en\">Therefore</span> = \"لذلك\" أو \"ولهذا\".</div><div class=\"li\"><span class=\"en\">In addition</span> = \"إضافة إلى ذلك\" أو \"وكذلك\".</div><div class=\"u\">وماتبدأش كل جملة بنفس الأداة. العربي بيحب الواو، فالنص يتنفس.</div>",
+  "n": 6,
+  "a": "L1-43-C009",
+  "x": "898888fa",
+  "en": "Use simple connectors. Do not repeat the same one in every sentence.",
+  "i": 20
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٧: الكلمة الصح",
+  "n": 1,
+  "i": 21
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">ترجمة القاموس ما بتكفيش. اختار الكلمة اللي بتتقال مع الكلمة التانية في العربي:</div><div class=\"li\"><span class=\"en\">make a decision</span> = \"اتخذ قراراً\" (مش \"صنع قراراً\").</div><div class=\"li\"><span class=\"en\">heavy rain</span> = \"أمطار غزيرة\" (مش \"ثقيلة\").</div><div class=\"li\"><span class=\"en\">make a mistake</span> = \"ارتكب خطأ\" أو \"أخطأ\".</div><div class=\"li\"><span class=\"en\">strong coffee</span> = \"قهوة قوية\" أو \"قهوة ثقيلة\" حسب اللهجة.</div><div class=\"u\">القائمة الكاملة للتصاحب في L1-14.</div>",
+  "n": 6,
+  "a": "L1-43-C010",
+  "x": "ed718e3d",
+  "en": "Pick the Arabic word that normally goes with the other word.",
+  "i": 22
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic is natural for \"heavy rain fell on Cairo\"?</div><div class=\"bi-qa\">أنهي ترجمة عربية طبيعية لـ Heavy rain fell on Cairo؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">هطلت أمطار ثقيلة على القاهرة</span><span class=\"bi-oa\">Heavy (in weight) rain fell on Cairo.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">هطلت أمطار غزيرة على القاهرة</span><span class=\"bi-oa\">Heavy rain fell on Cairo.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">سقط مطر وزنه كبير على القاهرة</span><span class=\"bi-oa\">Rain of great weight fell on Cairo.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">عملت السماء مطراً كثيراً على القاهرة</span><span class=\"bi-oa\">The sky made a lot of rain on Cairo.</span>"
+  ],
+  "ans": 1,
+  "why": "\"أمطار غزيرة\" هي الصيغة المعتادة.",
+  "ex": [
+   "غلط: \"ثقيلة\" ترجمة حرفية لـ heavy.",
+   "صح: \"أمطار غزيرة\" هي الصيغة المعتادة.",
+   "غلط: حرفية وغير طبيعية.",
+   "غلط: عامية غير مناسبة."
+  ],
+  "i": 23,
+  "qid": "L1-43-Q07"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٨: التطابق وعلامات الترقيم",
+  "n": 1,
+  "i": 24
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جمع غير العاقل في العربي بيتعامل كمؤنث مفرد: <span class=\"en\">The new rules are clear.</span> = \"القواعد الجديدة واضحة\" (مش \"واضحون\"). وجمع المذكر السالم للعاقل: <span class=\"en\">The engineers are ready.</span> = \"المهندسون جاهزون\".</div><div class=\"u\">وعلامات الترقيم العربية: الفاصلة <span class=\"en\">،</span>، والفاصلة المنقوطة <span class=\"en\">؛</span>، وعلامة الاستفهام <span class=\"en\">؟</span>. ماتستخدمش الفاصلة الإنجليزية <span class=\"en\">,</span> في نص عربي.</div>",
+  "n": 2,
+  "a": "L1-43-C011",
+  "x": "80fc8ce8",
+  "en": "Non-human plurals take feminine singular. Use Arabic punctuation marks.",
+  "i": 25
+ },
+ {
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">In Arabic, \"The new rules are clear\" is correctly translated \"القواعد الجديدة واضحون\".</div><div class=\"bi-qa\">\"القواعد الجديدة واضحون\" ترجمة صح لـ The new rules are clear.</div>",
+  "ans": false,
+  "why": "غلط. جمع غير العاقل بيتعامل كمؤنث مفرد: \"واضحة\".",
+  "ex": [
+   "الجملة غلط. جمع غير العاقل بيتعامل كمؤنث مفرد: \"واضحة\".",
+   "صح، الجملة غلط. جمع غير العاقل بيتعامل كمؤنث مفرد: \"واضحة\"."
+  ],
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 26,
+  "qid": "L1-43-Q08"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ٩: المستوى الواحد",
+  "n": 1,
+  "i": 27
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لو بتكتب بفصحى بسيطة، فضّل فيها للآخر. ماتخلطش: \"قال الوزير إن الموضوع ده مهم\" مخلوطة (ده عامية). الصح: \"قال الوزير إن هذا الموضوع مهم\".</div><div class=\"u\">وعكسها لو النص حواري وعامي، ماتحطش كلمات فصحى ثقيلة وسط الحوار. اتبع مستوى النص الأصلي (L1-21 فيها التفاصيل).</div>",
+  "n": 2,
+  "a": "L1-43-C012",
+  "x": "798e43f1",
+  "en": "Choose one level and keep it all through the text.",
+  "i": 28
+ },
+ {
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Which sentence mixes two levels of Arabic in one text?</div><div class=\"bi-qa\">أنهي جملة بتخلط مستويين من العربي؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">أعلن الوزير أن هذا الموضوع مهم جداً</span><span class=\"bi-oa\">The minister announced that this topic is very important.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">قال الوزير إن هذا مهم</span><span class=\"bi-oa\">The minister said this is important.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أعلن الوزير أن الموضوع ده مهم جداً</span><span class=\"bi-oa\">The minister announced that this thing is very important (mixed).</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">أكد الوزير أهمية الموضوع</span><span class=\"bi-oa\">The minister confirmed the importance of the topic.</span>"
+  ],
+  "ans": 2,
+  "why": "كلمة \"ده\" عامية وسط جملة فصحى.",
+  "ex": [
+   "صح: فصحى متسقة.",
+   "صح: فصحى متسقة.",
+   "صح: كلمة \"ده\" عامية وسط جملة فصحى.",
+   "صح: فصحى متسقة."
+  ],
+  "i": 29,
+  "qid": "L1-43-Q09"
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ١٠: طريقة المراجعة",
+  "n": 1,
+  "i": 30
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">بعد ما تخلّص الترجمة، اعمل التلات خطوات دي:</div><div class=\"li\">١. اقفل النص الإنجليزي. اقرا العربي بصوت عالي.</div><div class=\"li\">٢. اسأل: هل كاتب عربي هيكتب كده؟ لو حسيت بثقل، دوّر على \"تم\" و\"من قبل\" و\"قام بـ\" والضمائر المكررة.</div><div class=\"li\">٣. ارجع للنص الأصلي وتأكد إن المعنى ما اتغيرش.</div>",
+  "n": 4,
+  "a": "L1-43-C013",
+  "x": "02db3647",
+  "en": "Read the Arabic aloud without the English. Fix what sounds heavy. Then check the meaning.",
+  "i": 31
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">مثال كامل: <span class=\"en\">The new law, which was approved by parliament on Sunday, will be applied by the ministry next month.</span></div><div class=\"u\">الترجمة المترجمة: \"القانون الجديد، الذي تمت الموافقة عليه من قبل البرلمان يوم الأحد، سيتم تطبيقه من قبل الوزارة الشهر القادم\".</div><div class=\"u\">بعد المراجعة: \"وافق البرلمان يوم الأحد على القانون الجديد، وستطبقه الوزارة الشهر القادم\". لاحظ: شلنا \"تم\" و\"من قبل\"، وقسمنا الفكرة لفعلين، والمعنى كله موجود.</div>",
+  "n": 3,
+  "a": "L1-43-C014",
+  "x": "ae5a550c",
+  "en": "A full example: before and after the check.",
+  "i": 32
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> صفحة ١١: عيادة الأخطاء",
+  "n": 1,
+  "i": 33
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أخطاء متكررة:</div><div class=\"li\">\"تم\" و\"من قبل\" في كل جملة.</div><div class=\"li\">\"قام بعملية\" بدل الفعل المباشر.</div><div class=\"li\">تكرار الضمائر.</div><div class=\"li\">نقل ترتيب الجملة الإنجليزية بالحرف.</div><div class=\"li\">جمل طويلة فيها جمل اعتراضية كتير.</div><div class=\"li\">خلط الفصحى والعامية.</div><div class=\"li\">جمع غير العاقل بصيغة العاقل.</div>",
+  "n": 8,
+  "a": "L1-43-C015",
+  "x": "a2eeb23c",
+  "en": "Seven typical mistakes.",
+  "i": 34
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\"><span class=\"em\">📄</span></span> تدريب",
+  "n": 1,
+  "i": 35
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "أعد صياغة بعربي طبيعي: \"تم إنجاز المشروع من قبل الفريق.\"",
+  "a": "\"أنجز الفريق المشروع.\"",
+  "i": 36
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ترجم بعربي طبيعي: <span class=\"en\">They made a decision to stop the project.</span>",
+  "a": "\"قرروا إيقاف المشروع.\" أو \"اتخذوا قراراً بإيقاف المشروع.\"",
+  "i": 37
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ترجم للعربي: <span class=\"en\">The books are on the table.</span>",
+  "a": "\"الكتب على الطاولة.\" (بدون \"موجودين\")",
+  "i": 38
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ترجم بعربي طبيعي: <span class=\"en\">She got up. She washed her face. She left.</span>",
+  "a": "\"قامت وغسلت وجهها وخرجت.\"",
+  "i": 39
+ },
+ {
+  "t": "write",
+  "h": "",
+  "q": "قارن بين \"تم اتخاذ القرار من قبل اللجنة\" و\"اتخذت اللجنة القرار\". (٣-٤ جمل)",
+  "key": "L1-43:1",
+  "a": "<div class=\"u\">الجملة الأولى مترجمة من <span class=\"en\">The decision was made by the committee</span> وماشية على ترتيب الإنجليزي، وفيها \"تم\" و\"من قبل\".</div><div class=\"u\">الجملة التانية فعل مباشر وفاعل معروف، وهي اللي يكتبها كاتب عربي في الأخبار والتقارير.</div><div class=\"u\">يعني المعنى واحد، لكن التانية أبسط وأوضح. وفي الترجمة بنفضّل الأوضح.</div>",
+  "i": 40
+ },
+ {
+  "t": "write",
+  "h": "",
+  "q": "قارن بين نقل جملة إنجليزية طويلة كلمة بكلمة وتقسيمها لجملتين بالعربي. (٣-٤ جمل)",
+  "key": "L1-43:2",
+  "a": "<div class=\"u\">النقل كلمة بكلمة بيعمل جملة طويلة فيها جمل اعتراضية كتير والقارئ بيضيع في نص الجملة.</div><div class=\"u\">التقسيم لجملتين بيقدّم الخبر الأساسي الأول، وبعدين التفاصيل.</div><div class=\"u\">وبكده المعنى موجود كله والعربي بيبان طبيعي.</div>",
+  "i": 41
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-44) هنتعلم نكتب إنجليزي واضح وقصير لما نترجم من العربي، ونلخّص ونعيد الصياغة.",
+  "extra": "",
+  "src": "Lesson L1-43 (Unit 4, style). General knowledge on natural Arabic style, translationese and passive handling, reworded. Examples written for this course; the quality reviewer checks every pair and the Arabic sentences.",
+  "i": 42
+ }
+]

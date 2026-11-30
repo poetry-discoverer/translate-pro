@@ -1,7 +1,7 @@
 {
  "id": "L1-P5",
- "title": "Practice Unit 5: Register and text types (lessons 21, 22, 45, 23, 47, 24-26)",
- "source_note": "Written by the W1 writer to the canon scopes of the unit; texts are original and fictional. Rules come from lessons written by other writers, so the reviewer should check them against final L1-21 to L1-26, L1-45, L1-47. Letter conventions (Dear Sir or Madam with Yours faithfully) are British practice and should be confirmed. For official and legal texts the course says to ask the issuing body.",
+ "title": "Practice Unit 5: Register and text types (lessons 21, 22, 45, 23, 47, 24, 25, 26)",
+ "source_note": "Written by the W4 writer to the practice plan. All texts are original. The names and companies are invented. Dates checked: 1 Nov 2026 is a Sunday; 18 Nov 2026 is a Wednesday. Rules should be checked against the final lessons by other writers.",
  "rubric": {
   "name_ar": "روبريك تدريبي داخلي",
   "name_en": "Internal training rubric",
@@ -156,32 +156,32 @@
  },
  "checklist": [
   {
-   "ar": "حددت نوع النص (إيميل، خبر، تعليمات، رسالة تقديم، إشعار) والتزمت بشكله.",
-   "en": "I named the text type and followed its shape."
+   "ar": "المستوى (رسمي أو ودّي) ثابت من أول النص لآخره.",
+   "en": "The register (formal or friendly) stays the same through the text."
   },
   {
-   "ar": "مستوى الرسمية ثابت من أول النص لآخره.",
-   "en": "One steady level of formality from start to end."
+   "ar": "العنوان أو الموضوع اتترجم بأسلوب العناوين، قصير وواضح.",
+   "en": "The headline or subject line is short and clear, in headline style."
   },
   {
-   "ar": "التحية والخاتمة مناسبتين للغة والجهة.",
-   "en": "Greeting and closing fit the language and the reader."
+   "ar": "الأرقام والتواريخ والمبالغ والمدد صح وبنفس الشكل.",
+   "en": "Numbers, dates, amounts, and periods are correct and in the same form."
   },
   {
-   "ar": "العنوان قصير وبأسلوب الأخبار (لو فيه عنوان).",
-   "en": "A headline is short and in news style."
+   "ar": "نوع النص (خبر، تعليمات، إيميل، إعلان، خطاب، قصة) واضح في الترجمة.",
+   "en": "The text type (news, instruction, email, advert, letter, story) is clear in the translation."
   },
   {
-   "ar": "الأسماء بالإملاء المعتمد والأرقام صح.",
-   "en": "Names use the approved spelling. Numbers are right."
+   "ar": "التحية والختام مناسبين لنوع الرسالة.",
+   "en": "The greeting and the closing fit the kind of message."
   },
   {
-   "ar": "النصوص الرسمية والقانونية ما اتغيرتش حسب تخميني، وسألت الجهة لما احتجت.",
-   "en": "I did not guess official or legal wording; I would ask the body."
+   "ar": "الألفاظ القانونية والرسمية (يُحظر، يجوز) اتترجمت بمعناها الصح.",
+   "en": "Legal and official words (prohibited, may) keep their exact meaning."
   },
   {
-   "ar": "قريت الترجمة بصوت عالي وحسيت إنها طبيعية للقارئ.",
-   "en": "I read it aloud and it sounds natural for the reader."
+   "ar": "قريت الترجمة بصوت عالي وحسيت إنها طبيعية وما فيهاش إضافة.",
+   "en": "I read it aloud, it sounds natural, and I added nothing."
   }
  ],
  "passages": [
@@ -189,77 +189,73 @@
    "id": "L1-P5-01",
    "num": "01",
    "direction": "AR>EN",
-   "approx_words": 85,
+   "approx_words": 83,
    "brief": {
     "reader": {
-     "ar": "عميل اسمه السيد محمود الحسيني",
-     "en": "a client, Mr Mahmoud El-Husseiny"
+     "ar": "قراء موقع أخبار",
+     "en": "news site readers"
     },
     "purpose": {
-     "ar": "إرسال عرض ومتابعته",
-     "en": "send a proposal and ask for feedback"
+     "ar": "خبر قصير عن افتتاح مركز تدريب",
+     "en": "a short news item about a new training centre"
     },
     "place": {
-     "ar": "إيميل رسمي. الإملاء المعتمد: Mahmoud El-Husseiny",
-     "en": "a formal email. Approved spelling: Mahmoud El-Husseiny"
+     "ar": "خبر على موقع إخباري، مع العنوان",
+     "en": "a news-site item, with its headline"
     }
    },
-   "source_text": "السيد محمود الحسيني المحترم، تحية طيبة وبعد، بالإشارة إلى اجتماعنا يوم الثلاثاء الماضي، يسعدني أن أرسل لكم مرفقاً العرض الفني والمالي لمشروع تطوير الموقع الإلكتروني للشركة. يرجى التكرم بمراجعته وإبلاغنا بملاحظاتكم بحلول نهاية الأسبوع، حتى نتمكن من البدء في التنفيذ في الموعد المتفق عليه. ولكم جزيل الشكر والتقدير. مع أطيب التحيات، سمر عادل، مديرة المشاريع، شركة النور للحلول الرقمية.",
+   "source_text": "افتتاح مركز جديد لتدريب الشباب على المهن الرقمية\nأعلنت إدارة مدينة السادس من أكتوبر أمس افتتاح مركز جديد لتدريب الشباب على المهن الرقمية. وقال مدير المركز إن التسجيل مجاني، وإن الدورة الأولى تبدأ يوم الأحد ١ نوفمبر ٢٠٢٦ وتستمر ثمانية أسابيع. ويتسع المركز لـ ١٢٠ متدرباً في كل دورة، ومعظمهم من خريجي الجامعات. وأضاف أن أفضل المتدربين سيحصلون على فرص عمل بدوام جزئي مع شركات شريكة. ويقدّم المركز أيضاً دروساً في اللغة الإنجليزية ومهارات العمل. وتقول الإدارة إن الإقبال كان كبيراً منذ الإعلان.",
    "models": [
     {
      "label": "A",
-     "text": "Dear Mr El-Husseiny, Further to our meeting last Tuesday, I am pleased to attach the technical and financial proposal for the company website development project. Please review it and send us your comments by the end of the week so that we can start on the agreed date. Thank you very much. Kind regards, Samar Adel, Project Manager, Al-Nour Digital Solutions.",
-     "why": "رسمي بدون مبالغة، وتحية \"تحية طيبة وبعد\" اتحولت لـ Dear، وخاتمة Kind regards."
+     "text": "New Centre Opens to Train Young People in Digital Jobs\nThe city administration of 6th of October City announced yesterday that a new centre has opened to train young people in digital jobs. The centre's director said registration is free and that the first course starts on Sunday, 1 November 2026, and lasts eight weeks. The centre can take 120 trainees in each course, most of them university graduates. He added that the best trainees will get part-time jobs with partner companies. The centre also offers English lessons and work skills. The administration says there has been strong interest since the announcement.",
+     "why": "العنوان بأسلوب العناوين الإنجليزية (حروف رئيسية، من غير فعل مساعد زيادة). المعلومات والأرقام والتاريخ كلها محفوظة."
     },
     {
      "label": "B",
-     "text": "Dear Mr Mahmoud El-Husseiny, Following our meeting last Tuesday, I have attached our technical and financial proposal for the company's website project. We would be grateful if you could review it and let us know your feedback by the end of the week, so that we can begin work on the agreed date. Many thanks. Best regards, Samar Adel, Project Manager, Al-Nour Digital Solutions.",
-     "why": "نفس الرسمية بصياغة أسهل (we would be grateful if you could)."
+     "text": "Digital Skills Centre Opens for Young People\nOfficials in 6th of October City said yesterday that a new training centre for digital jobs has opened. According to its director, there is no charge to register, and the first course begins on Sunday 1 November 2026 and runs for eight weeks. Each course has room for 120 trainees, mostly university graduates. The director added that top trainees will be offered part-time work with partner companies. The centre also teaches English and work skills. The administration says many people have shown interest since the announcement.",
+     "why": "عنوان مختلف بنفس المعنى، وصياغة خبرية (according to, there is no charge) بدل الحرفية."
     }
    ],
    "weak_version": {
-    "text": "Mr. Mahmoud Alhussiny the respected, Good greeting and after, With reference to our meeting the last Tuesday, it pleases me to send to you attached the technical and financial offer of the project of developing the electronic site of the company. Please be kind to review it and tell us your notes before the end of the week, until we are able to start the implementation at the agreed appointment. Many thanks and appreciation. With best greetings.",
+    "text": "The opening of a new centre for the training of the youth on the digital professions\nThe administration of the city of 6 October announced yesterday the opening of a new center for training the youth on the digital professions. The director of the center said that the registration is free, and that the first course begins on day Sunday 1/11/2026 and continues eight weeks. The center is containing 120 trainees in every course, and most of them are graduates of the universities. He added that the best trainees will get opportunities of work with part time with partner companies. The center gives also lessons of English and skills of work. The administration says that the coming was big from the announcement.",
     "errors": [
      {
-      "code": "REG",
-      "note": "the respected / Good greeting and after: Dear Mr ... (التحية العربية الرسمية بتتحول لـ Dear)"
+      "code": "NAT",
+      "note": "عنوان طويل ومترجم حرفياً: New Centre Opens to Train Young People in Digital Jobs"
+     },
+     {
+      "code": "TERM",
+      "note": "the city of 6 October: 6th of October City"
+     },
+     {
+      "code": "NAT",
+      "note": "the youth / the registration / the universities: young people / registration / university"
      },
      {
       "code": "MECH",
-      "note": "Alhussiny: الإملاء المعتمد El-Husseiny"
+      "note": "1/11/2026 ممكن يتقرا يناير: اكتب 1 November 2026"
      },
      {
-      "code": "TERM",
-      "note": "offer: proposal"
+      "code": "GRAM",
+      "note": "on day Sunday: on Sunday"
      },
      {
-      "code": "TERM",
-      "note": "electronic site: website"
-     },
-     {
-      "code": "NAT",
-      "note": "it pleases me to send to you attached: I am pleased to attach"
-     },
-     {
-      "code": "TERM",
-      "note": "notes: comments/feedback"
+      "code": "GRAM",
+      "note": "is containing: can take / has room for"
      },
      {
       "code": "NAT",
-      "note": "until we are able: so that we can"
+      "note": "opportunities of work with part time: part-time jobs"
      },
      {
-      "code": "TERM",
-      "note": "appointment: date"
-     },
-     {
-      "code": "OMIT",
-      "note": "الاسم والمنصب والشركة ناقصين في الخاتمة"
+      "code": "NAT",
+      "note": "the coming was big: there has been strong interest"
      }
     ]
    },
-   "notes_ar": "الإيميل الرسمي: تحية وخاتمة مناسبتين، ولغة مؤدبة بدون حشو. (L1-21، L1-23)",
-   "notes_en": "Formal email: a suitable greeting and closing, and polite language without filler. See L1-21 and L1-23.",
+   "notes_ar": "خبر وعنوان (L1-22) ومستوى رسمي ثابت (L1-21).",
+   "notes_en": "News item with a headline (L1-22) and one steady formal level (L1-21).",
    "audio_source": "L1-P5-S01",
    "audio_model": "L1-P5-M01",
    "storage_key": "tp_practice_L1-P5-01"
@@ -268,69 +264,77 @@
    "id": "L1-P5-02",
    "num": "02",
    "direction": "AR>EN",
-   "approx_words": 85,
+   "approx_words": 81,
    "brief": {
     "reader": {
-     "ar": "قراء موقع أخبار",
-     "en": "readers of a news site"
+     "ar": "سكان مبنى",
+     "en": "people who live or work in a building"
     },
     "purpose": {
-     "ar": "خبر قصير بعنوان",
-     "en": "a short news item with a headline"
+     "ar": "تعليمات وعقوبة واضحة",
+     "en": "clear rules and a penalty"
     },
     "place": {
-     "ar": "موقع أخبار",
-     "en": "a news website"
+     "ar": "إعلان رسمي على باب مبنى",
+     "en": "an official notice on a building door"
     }
    },
-   "source_text": "افتتاح معرض الكتاب بمشاركة ٣٠ دولة. افتتح وزير الثقافة أمس الدورة الجديدة لمعرض الكتاب بمشاركة ٣٠ دولة وأكثر من ٥٠٠ ناشر. وقال الوزير في كلمته إن القراءة أساس نهضة المجتمعات، وإن المعرض سيستمر عشرة أيام. وتشمل الفعاليات ندوات وورش عمل للأطفال وحفلات توقيع كتب، والدخول مجاني للطلاب.",
+   "source_text": "إعلان رسمي\nيُحظر وقوف السيارات أمام مدخل المبنى من الساعة السابعة صباحاً حتى الخامسة مساءً، ويُعاقَب المخالف بغرامة قدرها ٥٠٠ جنيه. وعلى أصحاب السيارات المخالفة سحبها خلال ٤٨ ساعة من تاريخ هذا الإعلان، وإلا قامت الإدارة بسحبها على نفقتهم. ولا يسري هذا الحظر على سيارات الإسعاف والمطافئ. ويجوز التظلم من الغرامة كتابةً خلال ١٤ يوماً من تاريخ توقيعها. وتخلي الإدارة مسؤوليتها عن أي أضرار تنتج عن عملية السحب. ويُرجى من جميع السكان والزوار والموظفين الالتزام بهذا الإعلان حفاظاً على سلامة الجميع.",
    "models": [
     {
      "label": "A",
-     "text": "Book Fair Opens With 30 Countries Taking Part. The Minister of Culture opened the new edition of the book fair yesterday, with 30 countries and more than 500 publishers taking part. In his speech, the minister said reading is the basis of a society's progress, and that the fair will run for ten days. Events include talks, children's workshops, and book signings. Entry is free for students.",
-     "why": "العنوان قصير بصيغة المضارع والمتن بالماضي، وفصلنا الجملة الطويلة."
+     "text": "Official Notice\nParking in front of the building entrance is prohibited from 7 a.m. to 5 p.m. Violators will be fined EGP 500. Owners of vehicles parked in violation must remove them within 48 hours of the date of this notice. Otherwise, the management will have them towed at the owners' expense. This prohibition does not apply to ambulances and fire engines. An objection to the fine may be submitted in writing within 14 days of the date it was issued. The management accepts no liability for any damage resulting from the towing. All residents, visitors and staff are asked to follow this notice to keep everyone safe.",
+     "why": "يُحظر = is prohibited، يُعاقَب = will be fined، يجوز = may، وتخلي مسؤوليتها = accepts no liability. الأرقام والمدد كلها محفوظة."
     },
     {
      "label": "B",
-     "text": "Book Fair Opens With 30 Countries. The culture minister yesterday launched the new edition of the book fair, which brings together 30 countries and over 500 publishers. He said reading is the foundation of a nation's progress and that the fair would run for ten days, with talks, children's workshops, and book signings. Students enter free.",
-     "why": "نسخة أقصر بأسلوب خبر. كل الأرقام موجودة."
+     "text": "No parking is allowed in front of the building entrance between 7 a.m. and 5 p.m. Anyone who breaks this rule will pay a fine of EGP 500. Car owners must move vehicles parked here within 48 hours of this notice, or the management will tow them at the owners' cost. Ambulances and fire engines are exempt. A written appeal against the fine can be made within 14 days of the date of the fine. The management is not responsible for any damage caused by towing. Residents, visitors and staff are asked to comply with this notice for everyone's safety.",
+     "why": "نفس المعنى بأسلوب أبسط (is exempt, appeal). المعنى القانوني ما اتغيرش."
     }
    ],
    "weak_version": {
-    "text": "The Opening of the Book Fair with the Participation of 30 Countries. The Minister of the Culture opened yesterday the new session of the book fair with participation of 30 countries and more than 500 publishers. The minister said in his word that the reading is the base of the renaissance of the societies, and that the fair will continue for ten days. The activities include seminars and workshops for children and ceremonies of book signing, and the entrance is free for the students.",
+    "text": "It is forbidden that the cars stand in front of the door of the building from the hour seven in the morning until five in the evening, and the violator is punished with a fine its value 500 pounds. The owners of the cars must pull them in 48 hours from the date of this announcement, or the administration will pull them on their expense. This ban does not walk on the ambulance and fire cars. It is allowed to complain from the fine in writing during 14 days. The administration frees its responsibility from any damages. It is asked from all the residents and the visitors and the employees to commit with this announcement to keep the safety of everybody.",
     "errors": [
      {
-      "code": "REG",
-      "note": "The Opening of the Book Fair with the Participation of: Book Fair Opens With (أسلوب العنوان)"
-     },
-     {
-      "code": "TERM",
-      "note": "session: edition"
-     },
-     {
       "code": "NAT",
-      "note": "opened yesterday the new session: opened the new edition yesterday"
+      "note": "It is forbidden that the cars stand: Parking is prohibited"
+     },
+     {
+      "code": "MECH",
+      "note": "the hour seven in the morning: 7 a.m."
      },
      {
       "code": "TERM",
-      "note": "word: speech"
-     },
-     {
-      "code": "NAT",
-      "note": "the base of the renaissance of the societies: the basis of society's progress"
+      "note": "is punished with a fine its value: will be fined"
      },
      {
       "code": "TERM",
-      "note": "ceremonies of book signing: book signings"
+      "note": "pull them: remove / tow them"
+     },
+     {
+      "code": "TERM",
+      "note": "does not walk on: does not apply to"
+     },
+     {
+      "code": "TERM",
+      "note": "fire cars: fire engines"
      },
      {
       "code": "GRAM",
-      "note": "the reading / the students: reading / students"
+      "note": "complain from: object to / appeal against"
+     },
+     {
+      "code": "NAT",
+      "note": "It is asked from all ... to commit with: All ... are asked to follow"
+     },
+     {
+      "code": "TERM",
+      "note": "frees its responsibility: accepts no liability (critical if \"accepts liability\")"
      }
     ]
    },
-   "notes_ar": "العنوان الإخباري بالإنجليزي قصير ومباشر بالمضارع. (L1-22)",
-   "notes_en": "An English headline is short and direct, often in the present tense. See L1-22.",
+   "notes_ar": "لغة رسمية وقانونية مبسطة (L1-24) ونص تعليمات (L1-45).",
+   "notes_en": "Official and legal language, in simple form (L1-24), and an instruction text (L1-45).",
    "audio_source": "L1-P5-S02",
    "audio_model": "L1-P5-M02",
    "storage_key": "tp_practice_L1-P5-02"
@@ -339,65 +343,73 @@
    "id": "L1-P5-03",
    "num": "03",
    "direction": "EN>AR",
-   "approx_words": 90,
+   "approx_words": 98,
    "brief": {
     "reader": {
-     "ar": "مستخدمو غلاية كهربائية",
-     "en": "users of an electric kettle"
+     "ar": "عميلة شركة",
+     "en": "a company customer"
     },
     "purpose": {
-     "ar": "تعليمات تشغيل وسلامة",
-     "en": "operating and safety instructions"
+     "ar": "إبلاغها بتأخير والاعتذار عنه",
+     "en": "tell her about a delay and apologise"
     },
     "place": {
-     "ar": "ورقة داخل العلبة",
-     "en": "a leaflet in the box"
+     "ar": "إيميل عمل رسمي",
+     "en": "a formal business email"
     }
    },
-   "source_text": "How to use your kettle. Fill the kettle with water up to the MAX line. Close the lid firmly. Place it on its base and press the button. The kettle switches off by itself when the water boils. Never use the kettle without water. Do not touch the metal surface while it is hot. Keep it out of reach of children. If the kettle does not work, check that it is plugged in before you call the helpline.",
+   "source_text": "Subject: Delay in delivery of order 4471\n\nDear Ms Hala,\n\nThank you for your order. We are writing to let you know that the delivery has been delayed by three working days because of a shortage of packaging materials. The new delivery date is Wednesday, 18 November 2026. We apologise for any inconvenience this may cause. If the new date does not suit you, please reply to this email by Friday and we will arrange a full refund. We value your business and hope to serve you again soon.\n\nKind regards,\nMark Evans\nCustomer Service Manager, Delta Supplies",
    "models": [
     {
      "label": "A",
-     "text": "طريقة استخدام الغلاية: املأ الغلاية بالماء حتى خط الحد الأقصى (MAX). أغلق الغطاء جيداً. ضعها على قاعدتها واضغط على الزر. تنطفئ الغلاية تلقائياً عند غليان الماء. لا تشغّل الغلاية وهي فارغة. لا تلمس السطح المعدني وهو ساخن. أبعدها عن متناول الأطفال. وإذا لم تعمل، فتأكد من توصيلها بالكهرباء قبل الاتصال بخط المساعدة.",
-     "why": "الأمر المباشر هو الشائع في التعليمات، وMAX ظاهرة على الغلاية فاتحفظت."
+     "text": "الموضوع: تأخير في تسليم الطلب رقم ٤٤٧١\n\nالسيدة هالة المحترمة،\n\nنشكركم على طلبكم. نكتب إليكم لإبلاغكم بأن تسليم الطلب تأخر ثلاثة أيام عمل بسبب نقص في مواد التغليف. وموعد التسليم الجديد هو الأربعاء ١٨ نوفمبر ٢٠٢٦. نعتذر عن أي إزعاج قد يسببه ذلك. وإذا لم يناسبكم الموعد الجديد، يُرجى الرد على هذا البريد قبل يوم الجمعة، وسنرتب لكم استرداد المبلغ كاملاً. نقدّر تعاملكم معنا ونأمل أن نخدمكم قريباً.\n\nمع خالص التحية،\nمارك إيفانز\nمدير خدمة العملاء، دلتا للتوريدات",
+     "why": "نبرة رسمية بصيغة الجمع (نشكركم، نعتذر)، و Kind regards = مع خالص التحية، وبدون تحية مبالغ فيها. الرقم والتاريخ محفوظين."
     },
     {
      "label": "B",
-     "text": "طريقة الاستخدام: يُملأ الماء حتى خط الحد الأقصى (MAX)، ويُغلق الغطاء بإحكام. توضع الغلاية على قاعدتها ويُضغط الزر. وتنطفئ تلقائياً عند الغليان. يُمنع تشغيلها دون ماء، ويُمنع لمس السطح المعدني الساخن. تُحفظ بعيداً عن متناول الأطفال. وإذا تعطلت، يُتأكد من توصيلها بالكهرباء قبل الاتصال بخط المساعدة.",
-     "why": "أسلوب المبني للمجهول المعتاد في الكتيبات، وكله مقبول."
+     "text": "الموضوع: تأخُّر تسليم الطلب رقم ٤٤٧١\n\nعزيزتي السيدة هالة،\n\nشكراً لكِ على طلبك. تأخر تسليم طلبك ثلاثة أيام عمل لنقص في مستلزمات التغليف، ونودّ إعلامك بذلك. أصبح موعد التسليم الأربعاء ١٨ نوفمبر ٢٠٢٦. ونأسف لأي إزعاج. وإن لم يناسبك هذا الموعد، فيرجى الرد على هذه الرسالة قبل الجمعة لنعيد إليك كامل المبلغ. نقدّر ثقتك بنا ونتطلع إلى خدمتك قريباً.\n\nتحياتنا،\nمارك إيفانز\nمدير خدمة العملاء، شركة دلتا للتوريدات",
+     "why": "صيغة المخاطبة المفردة بنبرة مهذبة، وهي مقبولة لو الشركة بتخاطب العميل كده. المهم تثبيت مستوى واحد."
     }
    ],
    "weak_version": {
-    "text": "كيف تستخدم غلايتك: املي الغلاية ماء لحد خط ماكس. اقفل الغطاء. حطها على القاعدة وكبس الزر. الغلاية بتطفي نفسها لما الماء يغلي. أبداً لا تستخدم الغلاية بدون ماء. لا تلمس السطح الحديد وهو سخن. خليها بعيدة من الأولاد. لو الغلاية ما اشتغلتش، شوف إنها موصلة قبل ما تتصل.",
+    "text": "الموضوع: تأخير في توصيل أمر 4471\n\nعزيزتي هالة،\n\nشكراً على أمرك. نحن نكتب لنخبرك أن التوصيل تم تأخيره بثلاثة أيام عمل بسبب نقص من مواد التعبئة. تاريخ التوصيل الجديد هو أربعاء 18 نوفمبر 2026. إحنا بنعتذر عن أي إزعاج. لو التاريخ الجديد مش مناسب لك، من فضلك رد على هذا الإيميل بحلول جمعة وهنرتب لك تعويض كامل. نحن نقدّر عملك ونأمل أن نخدمك قريباً.\n\nاحترامي،\nمارك إيفانز\nمدير خدمة الزبائن، دلتا للإمدادات",
     "errors": [
      {
-      "code": "REG",
-      "note": "املي/حطها/كبس/لو: عامية في كتيب رسمي، خلط مع فصحى"
-     },
-     {
       "code": "TERM",
-      "note": "ماكس: الحد الأقصى (MAX)"
+      "note": "أمر: طلب (order)"
      },
      {
       "code": "NAT",
-      "note": "أبداً لا تستخدم: لا تشغّل الغلاية وهي فارغة"
+      "note": "تم تأخيره بـ: تأخر / تأخر تسليم"
+     },
+     {
+      "code": "REG",
+      "note": "إحنا بنعتذر وسط جمل رسمية: ثبّت المستوى الرسمي"
+     },
+     {
+      "code": "REG",
+      "note": "عزيزتي هالة مع Ms: السيدة هالة المحترمة"
      },
      {
       "code": "TERM",
-      "note": "الحديد: المعدني"
+      "note": "تعويض كامل: استرداد المبلغ كاملاً (refund ما هو تعويض)"
+     },
+     {
+      "code": "MEAN",
+      "note": "نقدّر عملك: نقدّر تعاملكم معنا (your business)"
+     },
+     {
+      "code": "GRAM",
+      "note": "أربعاء / جمعة من غير ال: الأربعاء / يوم الجمعة"
      },
      {
       "code": "TERM",
-      "note": "الأولاد: الأطفال"
-     },
-     {
-      "code": "OMIT",
-      "note": "helpline ناقصة"
+      "note": "Delta Supplies: دلتا للتوريدات"
      }
     ]
    },
-   "notes_ar": "التعليمات في العربي غالباً بالأمر أو بالمبني للمجهول، والمستوى ثابت. (L1-45، L1-21)",
-   "notes_en": "Arabic instructions are often in the imperative or the passive, with one steady register. See L1-45 and L1-21.",
+   "notes_ar": "إيميل رسمي (L1-23) ونبرة ومستوى رسمية (L1-21).",
+   "notes_en": "A formal business email (L1-23), with tone and one steady level of formality (L1-21).",
    "audio_source": "L1-P5-S03",
    "audio_model": "L1-P5-M03",
    "storage_key": "tp_practice_L1-P5-03"
@@ -406,69 +418,73 @@
    "id": "L1-P5-04",
    "num": "04",
    "direction": "EN>AR",
-   "approx_words": 80,
+   "approx_words": 95,
    "brief": {
     "reader": {
-     "ar": "مدير توظيف في شركة",
+     "ar": "مدير توظيف",
      "en": "a hiring manager"
     },
     "purpose": {
-     "ar": "التقدم لوظيفة",
+     "ar": "التقديم على وظيفة",
      "en": "apply for a job"
     },
     "place": {
-     "ar": "رسالة تقديم مرفقة بسيرة ذاتية",
-     "en": "a cover letter with a CV"
+     "ar": "رسالة تقديم قصيرة",
+     "en": "a short cover letter"
     }
    },
-   "source_text": "Dear Hiring Manager, I am writing to apply for the position of Sales Assistant advertised on your website. I have two years of experience in customer service, and I speak fluent English and Arabic. I am organised, reliable, and eager to learn. I have attached my CV, and I would be glad to attend an interview at your convenience. Thank you for your time and consideration. Yours faithfully, Nour Hassan",
+   "source_text": "Dear Hiring Manager,\n\nI am writing to apply for the position of junior translator advertised on your website. I graduated from a university in Cairo in 2025 with a degree in English literature, and I have worked as a freelance translator for eight months. During this time, I translated more than 30 articles and product descriptions for local clients. I am careful, I meet deadlines, and I enjoy learning new subjects. I have attached my CV and two translation samples. I would be glad to meet you to discuss my application.\n\nYours faithfully,\nSara Adel",
    "models": [
     {
      "label": "A",
-     "text": "السيد مدير التوظيف المحترم، تحية طيبة وبعد، يسرني التقدم لشغل وظيفة مساعد مبيعات المعلن عنها على موقعكم الإلكتروني. لدي خبرة سنتين في خدمة العملاء، وأتحدث الإنجليزية والعربية بطلاقة. وأتمتع بالتنظيم والموثوقية والرغبة في التعلم. أرفق سيرتي الذاتية، ويسعدني الحضور لمقابلة في الوقت الذي يناسبكم. أشكر لكم وقتكم واهتمامكم. وتفضلوا بقبول فائق الاحترام. نور حسن",
-     "why": "الرسالة الرسمية العربية بتبدأ بـ تحية طيبة وبعد وتنتهي بتحية احترام."
+     "text": "السيد مدير التوظيف المحترم،\n\nأكتب إليكم للتقدم لوظيفة مترجم مبتدئ المعلن عنها على موقعكم. تخرجت في إحدى جامعات القاهرة عام ٢٠٢٥ وحصلت على شهادة في الأدب الإنجليزي، وعملت مترجمة مستقلة مدة ثمانية أشهر. وخلال هذه الفترة ترجمت أكثر من ٣٠ مقالاً ووصفاً لمنتجات لعملاء محليين. أنا دقيقة، وألتزم بالمواعيد، وأحب تعلّم موضوعات جديدة. أرفقت سيرتي الذاتية ونموذجين من ترجماتي. ويسعدني لقاؤكم لمناقشة طلبي.\n\nوتفضلوا بقبول فائق الاحترام،\nسارة عادل",
+     "why": "Dear Hiring Manager = السيد مدير التوظيف المحترم، و Yours faithfully = وتفضلوا بقبول فائق الاحترام. الكاتبة امرأة (Sara) فالأفعال بصيغة المؤنث: مترجمة، دقيقة."
     },
     {
      "label": "B",
-     "text": "السيد مدير التوظيف المحترم، تحية طيبة، أتقدم بطلبي لوظيفة مساعد مبيعات التي أعلنتم عنها على موقعكم. أمتلك خبرة عامين في خدمة العملاء، وأجيد الإنجليزية والعربية بطلاقة. وأتميز بالتنظيم والالتزام والرغبة في التعلم. أرفقت سيرتي الذاتية وأتشرف بحضور مقابلة في أي وقت يناسبكم. وشكراً لوقتكم ونظركم في طلبي. وتفضلوا بقبول وافر الاحترام. نور حسن",
-     "why": "نفس الرسمية وبنفس المعلومات."
+     "text": "حضرة مدير التوظيف،\n\nأتقدم بطلبي لشغل وظيفة مترجمة مبتدئة التي أعلنتم عنها في موقعكم. تخرجت في جامعة بالقاهرة سنة ٢٠٢٥ بدرجة في الأدب الإنجليزي، وأعمل مترجمة حرة منذ ثمانية أشهر. وفي هذه المدة ترجمت أكثر من ٣٠ مقالة ووصف منتج لعملاء محليين. أنا حريصة، وأسلّم في الموعد، وأحب أن أتعلم مواضيع جديدة. مرفق سيرتي الذاتية ونموذجان من أعمالي. يسعدني أن أقابلكم لمناقشة طلبي.\n\nمع الاحترام،\nسارة عادل",
+     "why": "اختيارات تانية صحيحة (حضرة، مترجمة حرة، حريصة). خيارات تانية صحيحة: حضرة، حرة، حريصة."
     }
    ],
    "weak_version": {
-    "text": "عزيزي مدير التوظيف، أنا أكتب لأتقدم لوظيفة مساعد المبيعات المعلنة في موقعكم. عندي سنتين خبرة في خدمة العميل وأتكلم الإنجليزي والعربي بطلاقة. أنا منظم وأعتمد علي وحريص أن أتعلم. أرفقت سي في ويسعدني أحضر المقابلة. شكراً. مع الاحترام، نور",
+    "text": "عزيزي مدير التوظيف،\n\nأنا أكتب للتقديم على الوظيفة مترجم صغير المعلن على موقعكم. تخرجت من جامعة في القاهرة في 2025 مع شهادة أدب إنجليزي، وعملت كمترجم حر لثمانية أشهر. أثناء هذا الوقت ترجمت أكثر من 30 مقالات ووصف المنتجات لعملاء محليين. أنا حذر، ألتقي المواعيد، وأتمتع بتعلم المواضيع الجديدة. أرفقت سيرتي وعينتين ترجمة. أنا سأكون سعيد لمقابلتكم.\n\nالمخلص،\nسارة عادل",
     "errors": [
      {
       "code": "REG",
       "note": "عزيزي مدير التوظيف: السيد مدير التوظيف المحترم"
      },
      {
-      "code": "NAT",
-      "note": "أنا أكتب لأتقدم: أتقدم/يسرني التقدم"
+      "code": "TERM",
+      "note": "مترجم صغير: مترجم مبتدئ (junior)"
      },
      {
       "code": "GRAM",
-      "note": "سنتين خبرة: خبرة سنتين"
-     },
-     {
-      "code": "REG",
-      "note": "عندي: لدي (عامية في رسالة رسمية)"
+      "note": "مترجم حر وأفعال مذكر لكاتبة: مترجمة، حرة"
      },
      {
       "code": "TERM",
-      "note": "سي في: السيرة الذاتية"
+      "note": "ألتقي المواعيد: ألتزم بالمواعيد (meet deadlines)"
      },
      {
-      "code": "OMIT",
-      "note": "اسم العائلة (Hassan) ناقص"
+      "code": "TERM",
+      "note": "حذر: دقيقة / حريصة (careful)"
      },
      {
-      "code": "OMIT",
-      "note": "بعد التحية: شكراً لوقتكم واهتمامكم ناقصة"
+      "code": "GRAM",
+      "note": "30 مقالات: ٣٠ مقالاً"
+     },
+     {
+      "code": "NAT",
+      "note": "أنا سأكون سعيد: يسعدني"
+     },
+     {
+      "code": "NAT",
+      "note": "المخلص: وتفضلوا بقبول فائق الاحترام"
      }
     ]
    },
-   "notes_ar": "رسالة التقديم لها شكل ثابت في اللغتين. (L1-47، L1-23)",
-   "notes_en": "A cover letter has a fixed shape in both languages. See L1-47 and L1-23.",
+   "notes_ar": "رسالة تقديم (L1-47) ونبرة رسمية (L1-21).",
+   "notes_en": "A cover letter (L1-47) and a formal tone (L1-21).",
    "audio_source": "L1-P5-S04",
    "audio_model": "L1-P5-M04",
    "storage_key": "tp_practice_L1-P5-04"
@@ -479,135 +495,151 @@
    "id": "L1-P5-05",
    "num": "05",
    "direction": "AR>EN",
-   "approx_words": 55,
+   "approx_words": 80,
    "brief": {
     "reader": {
-     "ar": "أصحاب طلبات",
-     "en": "people with pending requests"
+     "ar": "طلاب جامعة",
+     "en": "university students"
     },
     "purpose": {
-     "ar": "إشعار رسمي",
-     "en": "an official notice"
+     "ar": "إعلان لجذب مشتركين",
+     "en": "an advert to attract members"
     },
     "place": {
-     "ar": "لوحة إعلانات",
-     "en": "a notice board"
+     "ar": "إعلان على صفحة مكتبة",
+     "en": "an advert on a library page"
     }
    },
-   "source_text": "تنويه: يُرجى من أصحاب الطلبات المقدمة قبل الأول من أكتوبر مراجعة شباك الاستقبال خلال أسبوعين من تاريخ هذا الإعلان، مصحوبين بصورة من بطاقة الهوية. ولن تُقبل الطلبات غير المستوفية للمستندات المطلوبة.",
+   "source_text": "هل تبحث عن مكان هادئ للمذاكرة؟ في «مكتبة النيل» ستجد قاعات مريحة وإنترنت سريعاً وقهوة طازجة طوال اليوم. الاشتراك الشهري ٣٠٠ جنيه فقط، والأسبوع الأول مجاني لكل عضو جديد. افتح كتابك، وسنهتم نحن بالباقي. نفتح أبوابنا من الثامنة صباحاً حتى منتصف الليل، ما عدا يوم الجمعة. سجّل الآن عبر موقعنا، واحجز مكانك قبل أن يمتلئ. لدينا أيضاً غرف جماعية للمشاريع، وخصم ٢٠٪ للطلاب الذين يحضرون مع أصدقائهم. الأماكن محدودة، والحجز يتم بالترتيب. ويستطيع الأعضاء استخدام الطابعة وقراءة الكتب والمجلات مجاناً.",
    "models": [
     {
      "label": "A",
-     "text": "Notice: Applicants who submitted requests before 1 October are asked to visit the reception desk within two weeks of the date of this notice, bringing a copy of their ID card. Requests with missing documents will not be accepted.",
-     "why": "الرسمية والمبني للمجهول محفوظين."
+     "text": "Looking for a quiet place to study? At Nile Library you will find comfortable rooms, fast internet and fresh coffee all day. A monthly membership costs only EGP 300, and the first week is free for every new member. Open your book, and we will take care of the rest. We are open from 8 a.m. to midnight, except on Fridays. Sign up now on our website and reserve your seat before it fills up. We also have group rooms for projects, and a 20% discount for students who come with friends. Places are limited, and bookings are taken in order. Members can use the printer and read books and magazines for free.",
+     "why": "الإعلان قصير ومباشر وبصيغة أمر (Sign up, Open your book). الاسم «مكتبة النيل» اتنقل Nile Library من غير تعقيد. الأرقام محفوظة."
     },
     {
      "label": "B",
-     "text": "Notice: If you applied before 1 October, please come to the reception desk within two weeks of this notice with a copy of your ID card. Applications without the required documents will not be accepted.",
-     "why": "أبسط، ومناسب لو الجهة تستخدم لغة بسيطة. القواعد الرسمية الخاصة بالمستندات تُسأل للجهة."
+     "text": "Need somewhere peaceful to study? Nile Library has comfortable halls, quick Wi-Fi and freshly made coffee throughout the day. Membership is just EGP 300 a month, with the first week free for new members. Open your book and leave the rest to us. Our doors are open from 8 a.m. until midnight, every day but Friday. Register today on our site and book your seat before they are all taken. There are also group rooms for projects, and 20% off for students who bring friends. Spaces are limited, and booking is first come, first served. Members may use the printer and read books and magazines at no cost.",
+     "why": "نفس المعنى بكلمات تانية. Wi-Fi مقبولة لـ internet في الإعلان، لكن لازم تتأكد إنها مش إضافة معنى."
     }
    ],
    "weak_version": {
-    "text": "Warning: Owners of the requests presented before the first of October should review the window of reception during two weeks from the date of this advertisement, accompanied by a photo of the identity card. The requests not completing the required papers will not be accepted.",
+    "text": "Do you search for a calm place for the study? In the Nile Library you will find comfortable halls and a fast internet and fresh coffee along the day. The monthly subscription 300 pounds only, and the first week is free for each new member. Open your book, and we will care about the others. We open our doors from the eight morning until the middle of the night, except day Friday. Register now through our site, and reserve your place before it is filled. We have also rooms group for projects and discount 20% to the students who come with their friends. The places are limited, and the booking is in the order. The members can to use the printer and to read books and magazines free.",
     "errors": [
      {
-      "code": "TERM",
-      "note": "Warning: Notice"
+      "code": "NAT",
+      "note": "Do you search for a calm place for the study: Looking for a quiet place to study?"
      },
      {
       "code": "TERM",
-      "note": "Owners of the requests presented: Applicants who submitted requests"
+      "note": "a fast internet: fast internet"
+     },
+     {
+      "code": "GRAM",
+      "note": "along the day: all day"
+     },
+     {
+      "code": "GRAM",
+      "note": "The monthly subscription 300 pounds only: costs only EGP 300"
      },
      {
       "code": "TERM",
-      "note": "review the window of reception: visit the reception desk"
+      "note": "we will care about the others: we will take care of the rest"
      },
      {
-      "code": "TERM",
-      "note": "advertisement: notice"
+      "code": "MECH",
+      "note": "the eight morning: 8 a.m."
      },
      {
-      "code": "TERM",
-      "note": "photo of the identity card: copy of their ID card"
+      "code": "NAT",
+      "note": "discount 20% to the students: a 20% discount for students"
      },
      {
-      "code": "TERM",
-      "note": "completing the required papers: with missing documents/documents"
+      "code": "GRAM",
+      "note": "except day Friday: except on Fridays"
      }
     ]
    },
-   "notes_ar": "تمرين إعادة: نص رسمي. الأمور القانونية تُسأل للجهة.",
-   "notes_en": "Retry: official text. Ask the issuing body about legal formats.",
-   "audio_source": "L1-P5-S05",
-   "audio_model": "L1-P5-M05",
+   "notes_ar": "إعلان (L1-45) وتبسيط الأسلوب (L1-21).",
+   "notes_en": "An advert (L1-45) and keeping the style simple (L1-21).",
+   "audio_source": "L1-P5-SR05",
+   "audio_model": "L1-P5-MR05",
    "storage_key": "tp_practice_L1-P5-05"
   },
   {
    "id": "L1-P5-06",
    "num": "06",
    "direction": "EN>AR",
-   "approx_words": 45,
+   "approx_words": 87,
    "brief": {
     "reader": {
-     "ar": "مشاهدو مسلسل",
-     "en": "viewers of a series"
+     "ar": "قراء قصة قصيرة",
+     "en": "readers of a short story"
     },
     "purpose": {
-     "ar": "ترجمة سطور على الشاشة",
-     "en": "on-screen subtitles"
+     "ar": "نقل جو الحكاية وصورتها",
+     "en": "keep the mood and the image of the story"
     },
     "place": {
-     "ar": "ترجمة سينمائية",
-     "en": "subtitles"
+     "ar": "فقرة من قصة",
+     "en": "a paragraph from a short story"
     }
    },
-   "source_text": "'I can't believe you did that!' 'I had no choice. They were going to close the shop.' 'Then why didn't you tell me?' 'Because you would have stopped me.' 'Of course I would have!'",
+   "source_text": "The old man sat by the window every evening, watching the street slowly empty. \"Patience,\" he used to say, \"is a lamp that does not go out.\" His granddaughter listened to him, though she did not always understand. Years later, in another city and in a different life, she lit that lamp in her own kitchen, and she finally understood. She smiled, closed her eyes, and let the silence stay. The night was quiet, the tea was hot, and somewhere a door closed gently, like a memory.",
    "models": [
     {
      "label": "A",
-     "text": "«لا أصدق أنك فعلت ذلك!» «لم يكن لدي خيار. كانوا سيغلقون المحل.» «إذن لماذا لم تخبرني؟» «لأنك كنت ستمنعني.» «بالطبع كنت سأفعل!»",
-     "why": "سطور قصيرة وطبيعية."
+     "text": "كان الرجل العجوز يجلس عند النافذة كل مساء، يراقب الشارع وهو يخلو ببطء. وكان يقول: «الصبر مصباح لا ينطفئ». كانت حفيدته تصغي إليه وإن لم تفهم دائماً. وبعد سنوات، في مدينة أخرى وحياة مختلفة، أشعلت ذلك المصباح في مطبخها هي، وفهمت أخيراً. ابتسمت وأغمضت عينيها وتركت الصمت يبقى. كان الليل هادئاً والشاي ساخناً، وفي مكان ما أُغلق باب بلطف، كأنه ذكرى.",
+     "why": "الحفاظ على الصورة (المصباح، الباب كأنه ذكرى) بدل تفسيرها. الفصحى هادئة مناسبة للأدب. لا إضافة ولا شرح (L1-25)."
     },
     {
      "label": "B",
-     "text": "«لا أصدق ما فعلته!» «لم يكن أمامي خيار. كانوا سيغلقون المحل.» «لماذا لم تخبرني إذن؟» «لأنك كنت ستمنعني.» «بالطبع كنت سأمنعك!»",
-     "why": "صياغة مختلفة بفصحى مبسطة."
+     "text": "كان العجوز يقعد عند الشباك كل ليلة، يتفرج على الشارع وهو يفضى شوية بشوية. وكان يقول: «الصبر نور ما بيطفيش». حفيدته كانت بتسمعه، وإن كانت مش دايماً بتفهم. وبعد سنين، في مدينة تانية وحياة مختلفة، ولّعت النور ده في مطبخها، وفهمت أخيراً. ابتسمت وغمّضت عينيها وسابت الصمت زي ما هو. الليل كان هادي والشاي سخن، وفي حتة بعيدة باب اتقفل بهدوء زي ذكرى.",
+     "why": "عامية مصرية مقبولة في الحوار والسرد الحديث، لكن لازم تتوافق مع مستوى القارئ. الصورة محفوظة. المصباح بقى نوراً، وهذا تغيير بسيط يتحمل."
     }
    ],
    "weak_version": {
-    "text": "«لا أستطيع أن أصدق أنك قمت بفعل ذلك الشيء!» «لم يكن لدي أي اختيار آخر. هم كانوا سيقومون بإغلاق المحل.» «إذن لأي سبب لم تقل لي؟» «لأنك كنت سوف تقوم بمنعي.» «بكل تأكيد كنت سوف أمنعك!»",
+    "text": "كان الرجل القديم يجلس بجانب الشباك كل المساء، يشاهد الشارع بطيئاً يفرغ. هو يقول: «الصبر هو مصباح الذي لا يخرج». حفيدته استمعت له، لكنها لم تفهم دائماً. سنوات لاحقاً، في مدينة أخرى وحياة مختلفة، هي أضاءت ذلك المصباح في مطبخها الخاص، وهي فهمت في النهاية. هي ابتسمت وأغلقت عيونها وتركت الصمت أن يبقى. الليل كان هادئ، الشاي كان ساخن، وفي مكان ما باب أغلق بلطف مثل ذاكرة.",
     "errors": [
      {
-      "code": "NAT",
-      "note": "قمت بفعل ذلك الشيء: فعلت ذلك"
+      "code": "TERM",
+      "note": "الرجل القديم: الرجل العجوز"
      },
      {
       "code": "NAT",
-      "note": "لا أستطيع أن أصدق: لا أصدق"
+      "note": "يشاهد الشارع بطيئاً يفرغ: يراقب الشارع وهو يخلو ببطء"
+     },
+     {
+      "code": "GRAM",
+      "note": "مصباح الذي لا يخرج: مصباح لا ينطفئ"
      },
      {
       "code": "NAT",
-      "note": "لأي سبب لم تقل لي: لماذا لم تخبرني"
+      "note": "هو يقول / هي أضاءت / هي فهمت: حذف الضمير الزائد"
      },
      {
-      "code": "ADD",
-      "note": "أي ... آخر ... هم: زيادة تطول السطر"
+      "code": "TERM",
+      "note": "مطبخها الخاص: مطبخها هي"
      },
      {
-      "code": "NAT",
-      "note": "كنت سوف تقوم بمنعي: كنت ستمنعني"
+      "code": "GRAM",
+      "note": "هادئ / ساخن: هادئاً / ساخناً (خبر كان)"
+     },
+     {
+      "code": "MECH",
+      "note": "أغلق: أُغلق (مبني للمجهول)"
      }
     ]
    },
-   "notes_ar": "الترجمة على الشاشة بتتكتب قصيرة وواضحة. (L1-26)",
-   "notes_en": "Subtitles are kept short and clear. See L1-26.",
-   "audio_source": "L1-P5-S06",
-   "audio_model": "L1-P5-M06",
+   "notes_ar": "نص أدبي (L1-25): الحفاظ على الصورة والجو.",
+   "notes_en": "A literary text (L1-25): keep the image and the mood.",
+   "audio_source": "L1-P5-SR06",
+   "audio_model": "L1-P5-MR06",
    "storage_key": "tp_practice_L1-P5-06"
   }
  ],
  "back_translation_task": {
-  "passage": "L1-P5-01",
+  "passage": "L1-P5-03",
   "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
   "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
  },
@@ -616,290 +648,290 @@
    "t": "mc",
    "qid": "L1-P5-Q01",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English headline for: 'رئيس الوزراء يزور القاهرة الأسبوع المقبل'</div><div class=\"bi-qa\">اختار أحسن عنوان إنجليزي لـ <span class=\"en\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span></div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English register fits a formal email to a customer?</div><div class=\"bi-qa\">أي مستوى لغة إنجليزي يناسب إيميل رسمي لعميل؟</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">The Prime Minister Is Going to Be Visiting Cairo in the Next Week</span><span class=\"bi-oa\">رئيس الوزراء سيكون في زيارة للقاهرة في الأسبوع التالي</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">PM to Visit Cairo Next Week</span><span class=\"bi-oa\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Prime Minister visited Cairo yesterday</span><span class=\"bi-oa\">رئيس الوزراء زار القاهرة أمس</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Visit Cairo Next Week</span><span class=\"bi-oa\">زوروا القاهرة الأسبوع المقبل</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">Hi! Sorry, your stuff is late.</span><span class=\"bi-oa\">أهلاً! آسفين، حاجتك اتأخرت.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">We apologise for the delay in delivery.</span><span class=\"bi-oa\">نعتذر عن التأخر في التسليم.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Yo, delay happened, my bad.</span><span class=\"bi-oa\">التأخير حصل، غلطتي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Dear friend, relax, it's coming.</span><span class=\"bi-oa\">صديقي العزيز، اهدأ، جاية.</span>"
    ],
    "ans": 1,
-   "why": "العنوان قصير بالمضارع.",
+   "why": "الإيميل الرسمي يحتاج نبرة محترمة وثابتة (L1-21 و L1-23).",
    "ex": [
-    "غلط: طويل ومش بأسلوب العناوين.",
-    "صح: العنوان قصير وبالمضارع.",
-    "غلط: الزمن غلط.",
-    "غلط: تحول لدعوة."
+    "غلط: غير رسمية.",
+    "صح: رسمية ومهذبة.",
+    "غلط: عامية جداً.",
+    "غلط: غير مهنية."
    ],
    "i": 0,
-   "q0": "اختار أحسن عنوان إنجليزي لـ <span class=\"en\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span>",
+   "q0": "أي مستوى لغة إنجليزي يناسب إيميل رسمي لعميل؟",
    "o0": [
-    "رئيس الوزراء سيكون في زيارة للقاهرة في الأسبوع التالي",
-    "رئيس الوزراء يزور القاهرة الأسبوع المقبل",
-    "رئيس الوزراء زار القاهرة أمس",
-    "زوروا القاهرة الأسبوع المقبل"
+    "أهلاً! آسفين، حاجتك اتأخرت.",
+    "نعتذر عن التأخر في التسليم.",
+    "التأخير حصل، غلطتي.",
+    "صديقي العزيز، اهدأ، جاية."
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q02",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the opening: 'السيد المحترم، تحية طيبة وبعد'</div><div class=\"bi-qa\">ترجم افتتاحية الرسالة: <span class=\"en\">السيد المحترم، تحية طيبة وبعد</span></div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">An Arabic headline says: 'الحكومة ترفع سعر الخبز'. The best English headline is:</div><div class=\"bi-qa\">عنوان خبر بالعربي: الحكومة ترفع سعر الخبز. أحسن عنوان بالإنجليزي:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Hi sir, good greeting and after,</span><span class=\"bi-oa\">أهلاً يا سيد، تحية طيبة وبعد،</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Honorable Mister, greetings.</span><span class=\"bi-oa\">السيد المحترم، تحياتي.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Dear Sir,</span><span class=\"bi-oa\">السيد المحترم،</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Hey,</span><span class=\"bi-oa\">يا،</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">Raise, government, bread price</span><span class=\"bi-oa\">رفع، الحكومة، سعر الخبز</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The government has made a raise of the price of the bread</span><span class=\"bi-oa\">الحكومة قامت برفع للسعر الخاص بالخبز</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Government is the one who raises bread</span><span class=\"bi-oa\">الحكومة هي التي ترفع الخبز</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Government Raises Bread Price</span><span class=\"bi-oa\">الحكومة ترفع سعر الخبز</span>"
    ],
-   "ans": 2,
-   "why": "Dear Sir مقابل رسمي.",
+   "ans": 3,
+   "why": "العنوان قصير وبفعل مضارع (L1-22).",
    "ex": [
-    "غلط: حرفي.",
-    "غلط: غير شائعة.",
-    "صح: افتتاحية رسمية مناسبة.",
-    "غلط: غير رسمية."
+    "غلط: مش جملة.",
+    "غلط: طويل وثقيل.",
+    "غلط: المعنى اتغير.",
+    "صح: قصير وواضح."
    ],
    "i": 1,
-   "q0": "ترجم افتتاحية الرسالة: <span class=\"en\">السيد المحترم، تحية طيبة وبعد</span>",
+   "q0": "عنوان خبر بالعربي: الحكومة ترفع سعر الخبز. أحسن عنوان بالإنجليزي:",
    "o0": [
-    "أهلاً يا سيد، تحية طيبة وبعد،",
-    "السيد المحترم، تحياتي.",
-    "السيد المحترم،",
-    "يا،"
+    "رفع، الحكومة، سعر الخبز",
+    "الحكومة قامت برفع للسعر الخاص بالخبز",
+    "الحكومة هي التي ترفع الخبز",
+    "الحكومة ترفع سعر الخبز"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q03",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">You start a letter with 'Dear Sir or Madam' (name unknown). Which closing is usually used in British English?</div><div class=\"bi-qa\">بدأت خطاب بـ <span class=\"en\">Dear Sir or Madam</span> (الاسم مش معروف). إيه الخاتمة المعتادة غالباً في الإنجليزي البريطاني؟</div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">The sign 'Keep off the grass' is mainly which text type?</div><div class=\"bi-qa\">لافتة Keep off the grass من أي نوع نص أساساً؟</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Yours sincerely,</span><span class=\"bi-oa\">مع خالص التحية،</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">See you!</span><span class=\"bi-oa\">نشوفك!</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Yours faithfully,</span><span class=\"bi-oa\">مع فائق الاحترام،</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Cheers!</span><span class=\"bi-oa\">مع السلامة!</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">Informative</span><span class=\"bi-oa\">إخباري</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Expressive</span><span class=\"bi-oa\">تعبيري</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Operative (it tells you what to do)</span><span class=\"bi-oa\">توجيهي (بيقولك تعمل إيه)</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Literary</span><span class=\"bi-oa\">أدبي</span>"
    ],
    "ans": 2,
-   "why": "Yours faithfully مع Dear Sir or Madam.",
+   "why": "النص التوجيهي بيطلب سلوك (L1-45).",
    "ex": [
-    "غلط: غالباً مع اسم معروف.",
-    "غلط: غير رسمية.",
-    "صح: مع Dear Sir or Madam غالباً.",
-    "غلط: غير رسمية."
+    "غلط: مش مجرد معلومة.",
+    "غلط: مفيش مشاعر.",
+    "صح: أمر مباشر.",
+    "غلط: مش قصة."
    ],
    "i": 2,
-   "q0": "بدأت خطاب بـ <span class=\"en\">Dear Sir or Madam</span> (الاسم مش معروف). إيه الخاتمة المعتادة غالباً في الإنجليزي البريطاني؟",
+   "q0": "لافتة Keep off the grass من أي نوع نص أساساً؟",
    "o0": [
-    "مع خالص التحية،",
-    "نشوفك!",
-    "مع فائق الاحترام،",
-    "مع السلامة!"
+    "إخباري",
+    "تعبيري",
+    "توجيهي (بيقولك تعمل إيه)",
+    "أدبي"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q04",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the sign: 'Wet floor'</div><div class=\"bi-qa\">ترجم اللافتة: <span class=\"en\">Wet floor</span></div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">The best Arabic for 'Kind regards' at the end of a business email is:</div><div class=\"bi-qa\">أحسن عربي لـ Kind regards في آخر إيميل عمل:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">This floor is very wet today</span><span class=\"bi-oa\">هذه الأرضية رطبة جداً اليوم</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Wet land for sale</span><span class=\"bi-oa\">أرض مبللة للبيع</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">The floor got wet with water</span><span class=\"bi-oa\">تبللت الأرضية بالماء</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Wet floor</span><span class=\"bi-oa\">الأرضية مبللة</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">مع السلامة يا باشا</span><span class=\"bi-oa\">مع السلامة يا باشا</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">أطيب الأحلام</span><span class=\"bi-oa\">أطيب الأحلام</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">مع خالص التحية</span><span class=\"bi-oa\">مع خالص التحية</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">لطيف جداً</span><span class=\"bi-oa\">لطيف جداً</span>"
    ],
-   "ans": 3,
-   "why": "اللافتة قصيرة.",
+   "ans": 2,
+   "why": "الخاتمة لازم تناسب المناسبة والرسمية (L1-23).",
    "ex": [
-    "غلط: طويلة.",
-    "غلط: معنى مختلف.",
-    "غلط: ليست لافتة.",
-    "صح: لافتة تحذير قصيرة."
+    "غلط: غير رسمية.",
+    "غلط: للنوم.",
+    "صح: ختام رسمي.",
+    "غلط: حرفية."
    ],
    "i": 3,
-   "q0": "ترجم اللافتة: <span class=\"en\">Wet floor</span>",
+   "q0": "أحسن عربي لـ Kind regards في آخر إيميل عمل:",
    "o0": [
-    "هذه الأرضية رطبة جداً اليوم",
-    "أرض مبللة للبيع",
-    "تبللت الأرضية بالماء",
-    "الأرضية مبللة"
+    "مع السلامة يا باشا",
+    "أطيب الأحلام",
+    "مع خالص التحية",
+    "لطيف جداً"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q05",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">A friend writes: 'Hey, wanna grab lunch?' Which Arabic matches the tone?</div><div class=\"bi-qa\">صديق كتب: <span class=\"en\">Hey, wanna grab lunch?</span> أنهي ترجمة عربي تناسب النبرة؟</div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">In a CV, 'I managed a team of five' is best translated as:</div><div class=\"bi-qa\">في سيرة ذاتية، I managed a team of five تترجم أحسن:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Would you like to have lunch with me?</span><span class=\"bi-oa\">هل ترغب بتناول طعام الغداء معي؟</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">We kindly ask you to eat lunch.</span><span class=\"bi-oa\">نرجو تناول وجبة الغداء.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Lunch is forbidden.</span><span class=\"bi-oa\">يُمنع تناول الغداء.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Come, let's have lunch together?</span><span class=\"bi-oa\">تعالَ نتغدى سوا؟</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">أدرت فريقاً من خمسة أشخاص</span><span class=\"bi-oa\">I managed a team of five people.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">تعاملت مع فريق خمسة</span><span class=\"bi-oa\">I dealt with team five.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">أنا مدير الخمسة</span><span class=\"bi-oa\">I am the manager of the five.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">كان عندي فريق صغير</span><span class=\"bi-oa\">I had a small team.</span>"
    ],
-   "ans": 3,
-   "why": "النبرة الودية = لغة ودية.",
+   "ans": 0,
+   "why": "الفعل القوي والرقم محفوظان (L1-47).",
    "ex": [
-    "غلط: رسمية أكثر من اللازم.",
-    "غلط: رسمية جداً.",
-    "غلط: معنى مختلف.",
-    "صح: نبرة ودية."
+    "صح: دقيقة وطبيعية.",
+    "غلط: ركيكة.",
+    "غلط: المعنى اتغير.",
+    "غلط: ضاع الرقم."
    ],
    "i": 4,
-   "q0": "صديق كتب: <span class=\"en\">Hey, wanna grab lunch?</span> أنهي ترجمة عربي تناسب النبرة؟",
+   "q0": "في سيرة ذاتية، I managed a team of five تترجم أحسن:",
    "o0": [
-    "هل ترغب بتناول طعام الغداء معي؟",
-    "نرجو تناول وجبة الغداء.",
-    "يُمنع تناول الغداء.",
-    "تعالَ نتغدى سوا؟"
+    "I managed a team of five people.",
+    "I dealt with team five.",
+    "I am the manager of the five.",
+    "I had a small team."
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q06",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">You must translate a birth certificate for an embassy. What should you do first?</div><div class=\"bi-qa\">لازم تترجم شهادة ميلاد لسفارة. إيه أول حاجة تعملها؟</div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">In the Arabic legal sentence 'يجوز للمستأجر إنهاء العقد' the word 'يجوز' is best translated:</div><div class=\"bi-qa\">في الجملة القانونية: يجوز للمستأجر إنهاء العقد، أحسن ترجمة لـ يجوز:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Choose any format</span><span class=\"bi-oa\">اختار أي صيغة</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Ask the embassy what format it accepts</span><span class=\"bi-oa\">اسأل السفارة عن الصيغة اللي بتقبلها</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Change the dates to look nicer</span><span class=\"bi-oa\">غيّر التواريخ لتبدو أحسن</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Translate only half</span><span class=\"bi-oa\">ترجم نصفها</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">is possible maybe</span><span class=\"bi-oa\">is possible maybe (حرفي)</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">must</span><span class=\"bi-oa\">must (لازم)</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">cannot</span><span class=\"bi-oa\">cannot (لا يجوز)</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">may</span><span class=\"bi-oa\">may (يحق له)</span>"
    ],
-   "ans": 1,
-   "why": "اسأل الجهة.",
+   "ans": 3,
+   "why": "يجوز تعني يُسمح، و may أقرب (L1-24).",
    "ex": [
-    "غلط: ممكن ترفض.",
-    "صح: الجهة هي اللي بتحدد.",
-    "غلط: ده ممنوع.",
-    "غلط: ناقصة."
+    "غلط: ركيك.",
+    "غلط: عكس المعنى (إلزام).",
+    "غلط: عكس المعنى.",
+    "صح: تسمح ولا تلزم."
    ],
    "i": 5,
-   "q0": "لازم تترجم شهادة ميلاد لسفارة. إيه أول حاجة تعملها؟",
+   "q0": "في الجملة القانونية: يجوز للمستأجر إنهاء العقد، أحسن ترجمة لـ يجوز:",
    "o0": [
-    "اختار أي صيغة",
-    "اسأل السفارة عن الصيغة اللي بتقبلها",
-    "غيّر التواريخ لتبدو أحسن",
-    "ترجم نصفها"
+    "is possible maybe (حرفي)",
+    "must (لازم)",
+    "cannot (لا يجوز)",
+    "may (يحق له)"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q07",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the main aim when translating an advertising slogan?</div><div class=\"bi-qa\">إيه الهدف الأساسي لما تترجم شعار إعلاني؟</div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">A literary text contains a religious phrase. The safest care point is:</div><div class=\"bi-qa\">في نص أدبي فيه عبارة دينية، أأمن نقطة:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">To create a similar effect in a short, natural phrase</span><span class=\"bi-oa\">إنك تصنع تأثير مشابه بعبارة قصيرة وطبيعية</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">To translate every word exactly</span><span class=\"bi-oa\">إنك تترجم كل كلمة بدقة</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">To make it as long as possible</span><span class=\"bi-oa\">إنك تخليه أطول ما يمكن</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">To add the translator's name</span><span class=\"bi-oa\">إنك تضيف اسم المترجم</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">Replace it with a modern joke</span><span class=\"bi-oa\">استبدلها بنكتة حديثة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Check the standard wording and keep the tone</span><span class=\"bi-oa\">راجع الصياغة المعتمدة وحافظ على النبرة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Delete it</span><span class=\"bi-oa\">احذفها</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Translate it word by word always</span><span class=\"bi-oa\">ترجمها كلمة بكلمة دايماً</span>"
    ],
-   "ans": 0,
-   "why": "الشعار = تأثير.",
+   "ans": 1,
+   "why": "النصوص الأدبية والدينية تحتاج حذراً (L1-25).",
    "ex": [
-    "صح: الإعلان هدفه التأثير.",
-    "غلط: ممكن يبقى ممل.",
-    "غلط: الشعار لازم يكون قصير.",
-    "غلط: مش مطلوب."
+    "غلط: تغيير النبرة.",
+    "صح: دقة واحترام.",
+    "غلط: حذف.",
+    "غلط: حرفي."
    ],
    "i": 6,
-   "q0": "إيه الهدف الأساسي لما تترجم شعار إعلاني؟",
+   "q0": "في نص أدبي فيه عبارة دينية، أأمن نقطة:",
    "o0": [
-    "إنك تصنع تأثير مشابه بعبارة قصيرة وطبيعية",
-    "إنك تترجم كل كلمة بدقة",
-    "إنك تخليه أطول ما يمكن",
-    "إنك تضيف اسم المترجم"
+    "استبدلها بنكتة حديثة",
+    "راجع الصياغة المعتمدة وحافظ على النبرة",
+    "احذفها",
+    "ترجمها كلمة بكلمة دايماً"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q08",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">When translating a poem, which approach is usually best?</div><div class=\"bi-qa\">لما تترجم قصيدة، أنهي نهج غالباً أحسن؟</div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">For a subtitle, the best choice is:</div><div class=\"bi-qa\">في الترجمة المصاحبة (subtitle) أحسن اختيار:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Replace the poem with a news summary</span><span class=\"bi-oa\">استبدل القصيدة بملخص خبري</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Keep the main image and feeling, and avoid long explanations</span><span class=\"bi-oa\">احتفظ بالصورة والإحساس، وتجنب الشرح الطويل</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Delete every metaphor</span><span class=\"bi-oa\">احذف كل الاستعارات</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Add the translator's opinion</span><span class=\"bi-oa\">أضف رأي المترجم</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">A short line that is easy to read quickly</span><span class=\"bi-oa\">سطر قصير يتقرا بسرعة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">A long explanation of every word</span><span class=\"bi-oa\">شرح طويل لكل كلمة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">A full paragraph on screen</span><span class=\"bi-oa\">فقرة كاملة على الشاشة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Leave blank</span><span class=\"bi-oa\">اتركها فاضية</span>"
    ],
-   "ans": 1,
-   "why": "الصورة والإحساس.",
+   "ans": 0,
+   "why": "الزمن والمساحة محدودان (L1-26).",
    "ex": [
-    "غلط: بيضيع الأدب.",
-    "صح: الأدب فيه صور وإحساس.",
-    "غلط: بيضيع المعنى.",
-    "غلط: مش مطلوب."
+    "صح: اختصار مفهوم.",
+    "غلط: كتير.",
+    "غلط: كتير.",
+    "غلط: مفيش ترجمة."
    ],
    "i": 7,
-   "q0": "لما تترجم قصيدة، أنهي نهج غالباً أحسن؟",
+   "q0": "في الترجمة المصاحبة (subtitle) أحسن اختيار:",
    "o0": [
-    "استبدل القصيدة بملخص خبري",
-    "احتفظ بالصورة والإحساس، وتجنب الشرح الطويل",
-    "احذف كل الاستعارات",
-    "أضف رأي المترجم"
+    "سطر قصير يتقرا بسرعة",
+    "شرح طويل لكل كلمة",
+    "فقرة كاملة على الشاشة",
+    "اتركها فاضية"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q09",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic subtitle is better for the English line 'Where are you going?'</div><div class=\"bi-qa\">أنهي ترجمة شاشة أحسن للسطر <span class=\"en\">Where are you going?</span></div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">'يُحظر التدخين' on a sign is best translated:</div><div class=\"bi-qa\">لافتة يُحظر التدخين تترجم أحسن:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">Where are you going?</span><span class=\"bi-oa\">إلى أين تذهب؟</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Can you please tell me to which place you are going?</span><span class=\"bi-oa\">هل يمكنك أن تخبرني من فضلك إلى أي مكان أنت ذاهب؟</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Where did you go?</span><span class=\"bi-oa\">أين أنت ذهبت؟</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Where exactly are you going at this moment?</span><span class=\"bi-oa\">إلى أين تذهب بالتحديد في هذه اللحظة؟</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">It is better not to smoke maybe</span><span class=\"bi-oa\">الأحسن ماندخنش</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Smoking is a bad thing</span><span class=\"bi-oa\">التدخين حاجة وحشة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">No smoking</span><span class=\"bi-oa\">ممنوع التدخين</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Smoking forbidden in this place of us</span><span class=\"bi-oa\">التدخين محظور في مكاننا</span>"
    ],
-   "ans": 0,
-   "why": "قصيرة وواضحة.",
+   "ans": 2,
+   "why": "اللافتة قصيرة ومباشرة (L1-45).",
    "ex": [
-    "صح: قصيرة وواضحة.",
-    "غلط: طويلة جداً.",
-    "غلط: زمن غلط.",
-    "غلط: طويلة وفيها زيادة."
+    "غلط: ضعيف.",
+    "غلط: مش تعليمات.",
+    "صح: نص قصير ومباشر.",
+    "غلط: حرفي."
    ],
    "i": 8,
-   "q0": "أنهي ترجمة شاشة أحسن للسطر <span class=\"en\">Where are you going?</span>",
+   "q0": "لافتة يُحظر التدخين تترجم أحسن:",
    "o0": [
-    "إلى أين تذهب؟",
-    "هل يمكنك أن تخبرني من فضلك إلى أي مكان أنت ذاهب؟",
-    "أين أنت ذهبت؟",
-    "إلى أين تذهب بالتحديد في هذه اللحظة؟"
+    "الأحسن ماندخنش",
+    "التدخين حاجة وحشة",
+    "ممنوع التدخين",
+    "التدخين محظور في مكاننا"
    ]
   },
   {
    "t": "mc",
    "qid": "L1-P5-Q10",
    "h": "",
-   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate in a CV: 'References available on request.'</div><div class=\"bi-qa\">ترجم في السيرة الذاتية: <span class=\"en\">References available on request.</span></div>",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">An advert says 'Open your book, we will do the rest.' The main goal of the Arabic is to:</div><div class=\"bi-qa\">إعلان بيقول Open your book, we will do the rest. هدف العربي الأساسي:</div>",
    "nq": 1,
    "opts": [
-    "<span class=\"bi-oe\" dir=\"ltr\">References available on request.</span><span class=\"bi-oa\">المراجع متاحة عند الطلب.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">References exist if you ask.</span><span class=\"bi-oa\">المراجع موجودة لو طلبتم.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">Ask for my references.</span><span class=\"bi-oa\">اطلبوا مراجعي.</span>",
-    "<span class=\"bi-oe\" dir=\"ltr\">References are forbidden.</span><span class=\"bi-oa\">المراجع ممنوعة.</span>"
+    "<span class=\"bi-oe\" dir=\"ltr\">Remove the invitation</span><span class=\"bi-oa\">شيل الدعوة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Make it very long and formal</span><span class=\"bi-oa\">اجعله طويلاً ورسمياً جداً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Add facts that are not in the English</span><span class=\"bi-oa\">أضف معلومات مش في الإنجليزي</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Keep the friendly, short style that invites</span><span class=\"bi-oa\">حافظ على الأسلوب الودود والقصير والمشجع</span>"
    ],
-   "ans": 0,
-   "why": "عبارة ثابتة.",
+   "ans": 3,
+   "why": "الإعلان يحافظ على النبرة والنية (L1-45 و L1-21).",
    "ex": [
-    "صح: عبارة ثابتة في السير.",
-    "غلط: عامية وغير رسمية.",
-    "غلط: أمر.",
-    "غلط: معنى مختلف."
+    "غلط: بيضيّع الغرض.",
+    "غلط: بيقتل الأسلوب.",
+    "غلط: إضافة.",
+    "صح."
    ],
    "i": 9,
-   "q0": "ترجم في السيرة الذاتية: <span class=\"en\">References available on request.</span>",
+   "q0": "إعلان بيقول Open your book, we will do the rest. هدف العربي الأساسي:",
    "o0": [
-    "المراجع متاحة عند الطلب.",
-    "المراجع موجودة لو طلبتم.",
-    "اطلبوا مراجعي.",
-    "المراجع ممنوعة."
+    "شيل الدعوة",
+    "اجعله طويلاً ورسمياً جداً",
+    "أضف معلومات مش في الإنجليزي",
+    "حافظ على الأسلوب الودود والقصير والمشجع"
    ]
   }
  ],

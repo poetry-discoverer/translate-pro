@@ -1,0 +1,487 @@
+[
+ {
+  "t": "learn",
+  "h": "<div class=\"lead\">النهاردة هتعرف أدوات المترجم المحترف (CAT) والترجمة الآلية: بتفيد في إيه، وحدودها فين.</div><div class=\"u\">مهم تعرف الاتنين. ناس كتير بتفتكر إن الترجمة الآلية بتلغي المترجم. الحقيقة: هي أداة، ولازم عين بشرية تراجعها.</div>",
+  "n": 2,
+  "a": "L1-30-C001",
+  "x": "6eee0b65",
+  "en": "Today: what translators' software does, what machine translation can and cannot do.",
+  "i": 0
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🧰</span> إيه هي أدوات CAT؟ (<span class=\"en\">CAT tools</span>)",
+  "n": 1,
+  "i": 1
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">CAT</span> اختصار <span class=\"en\">Computer-Assisted Translation</span>: برنامج بيساعد المترجم، مش بيترجم بدالك. بيقسّم النص جمل (<span class=\"en\">segments</span>)، وبيحفظ ترجماتك، وبيقترحها لو جملة اتكررت.</div><div class=\"u\">أمثلة معروفة: Trados Studio و memoQ (مدفوعين) و OmegaT (مجاني، مفتوح المصدر) وأدوات على الإنترنت زي Matecat. اتأكد من الشروط والأسعار الحالية قبل الاستخدام.</div>",
+  "n": 2,
+  "a": "L1-30-C002",
+  "x": "1c1cf903",
+  "en": "CAT does not translate for you. It organizes and remembers.",
+  "i": 2
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Translation memory</span> (ذاكرة الترجمة): قاعدة بيانات بتخزن كل جملة ترجمتها مع ترجمتها. لو الجملة اتكررت في نص تاني، البرنامج يقترح ترجمتك القديمة.</div><div class=\"u\">مثال: دليل مستخدم بيكرر جملة <span class=\"en\">Press the power button.</span> خمسين مرة. تترجمها مرة واحدة: اضغط على زر التشغيل. وبعدين البرنامج يملّي الباقي.</div>",
+  "n": 2,
+  "a": "L1-30-C003",
+  "x": "347f83ab",
+  "en": "Translation memory (TM).",
+  "i": 3
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">لو الجملة قريبة مش مطابقة، بيعرض نسبة تطابق: ١٠٠٪ مطابقة تامة. ٧٥٪ مثلاً (<span class=\"en\">fuzzy match</span>) تعني متشابهة بس لازم تعدّلها.</div><div class=\"u\">مثال: <span class=\"en\">Press the power button.</span> مقابل <span class=\"en\">Press the red button.</span>: جملة تقريباً زي بعض، تغيرت كلمة واحدة. لازم تتأكد: زر التشغيل مش الزر الأحمر.</div>",
+  "n": 2,
+  "a": "L1-30-C004",
+  "x": "3b8aa635",
+  "en": "Match percentage: fuzzy match.",
+  "i": 4
+ },
+ {
+  "qid": "L1-30-Q01",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What does a translation memory store?</div><div class=\"bi-qa\">ذاكرة الترجمة بتخزن إيه؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Only dictionary words</span><span class=\"bi-oa\">كلمات القاموس بس</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Your past sentences and their translations</span><span class=\"bi-oa\">جمل ترجمتها قبل كده مع الترجمة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">The client's password</span><span class=\"bi-oa\">كلمة سر العميل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Pictures</span><span class=\"bi-oa\">صور</span>"
+  ],
+  "ans": 1,
+  "why": "TM بتخزن أزواج الجمل (أصل وترجمة) وتعيد اقتراحها.",
+  "ex": [
+   "مش ده. بتخزن جمل كاملة مع ترجماتها.",
+   "صح. TM بتخزن أزواج الجمل (أصل وترجمة) وتعيد اقتراحها.",
+   "مش ده. مش وظيفتها.",
+   "مش ده. مش وظيفتها."
+  ],
+  "i": 5
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Termbase</span> قايمة مصطلحات داخل البرنامج، بتنبهك لو استخدمت مصطلح غلط. و <span class=\"en\">QA check</span> فحص آلي لأخطاء زي رقم ناقص أو مسافة زيادة أو جملة بدون ترجمة.</div><div class=\"u\">الفحص الآلي مفيد، لكنه ما بيفهمش المعنى. يمسك الأرقام والأشكال، مش الأسلوب.</div>",
+  "n": 2,
+  "a": "L1-30-C005",
+  "x": "5b6b6cd0",
+  "en": "Termbase (glossary) and QA.",
+  "i": 6
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه الفرق بين TM و termbase؟",
+  "a": "TM بتخزن جمل كاملة. termbase بتخزن مصطلحات وكلمات متخصصة.",
+  "i": 7
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🤖</span> الترجمة الآلية (<span class=\"en\">machine translation, MT</span>)",
+  "n": 1,
+  "i": 8
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Machine translation</span> برنامج بيترجم النص كله لوحده (زي Google Translate و DeepL). السرعة عالية، والجمل غالباً سلسة. الخطر: الجملة تبان صح وهي غلط في المعنى، وده صعب تنتبه له.</div><div class=\"u\">عشان كده الترجمة الآلية مش بديل المراجعة، حتى لو بدت ممتازة.</div>",
+  "n": 2,
+  "a": "L1-30-C006",
+  "x": "159759a0",
+  "en": "MT is fast, fluent, and sometimes wrong in a quiet way.",
+  "i": 9
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">مشاكل شائعة (ممكن تحصل، مش دايماً):</div><div class=\"li\">كلمة بمعاني كتير تتاخد بمعنى غلط (<span class=\"en\">bank</span>).</div><div class=\"li\">اصطلاحات: <span class=\"en\">I'm tied up</span> (مشغول) تتحول لمعنى حرفي.</div><div class=\"li\">أرقام أو أسماء تتغير أو تتحذف.</div><div class=\"li\">الجنس والعدد في العربية.</div><div class=\"li\">العربية من غير تشكيل: الكلمة نفسها ممكن تُقرأ بأكتر من معنى.</div>",
+  "n": 6,
+  "a": "L1-30-C007",
+  "x": "7b555101",
+  "en": "Typical MT problems.",
+  "i": 10
+ },
+ {
+  "qid": "L1-30-Q02",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">'I'm tied up at the moment' means...</div><div class=\"bi-qa\">I'm tied up at the moment معناها...</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I am tied with ropes</span><span class=\"bi-oa\">أنا مربوط بالحبال</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I am busy at the moment</span><span class=\"bi-oa\">أنا مشغول حالياً</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I am late</span><span class=\"bi-oa\">أنا متأخر</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I am sad</span><span class=\"bi-oa\">أنا حزين</span>"
+  ],
+  "ans": 1,
+  "why": "tied up هنا اصطلاح معناه مشغول. الترجمة الآلية ممكن تقع في الفخ الحرفي.",
+  "ex": [
+   "مش ده. ده المعنى الحرفي، مش المقصود.",
+   "صح. tied up هنا اصطلاح معناه مشغول. الترجمة الآلية ممكن تقع في الفخ الحرفي.",
+   "مش ده. مش المعنى.",
+   "مش ده. مش المعنى."
+  ],
+  "i": 11
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">تجربة مفيدة: اكتب جملة فيها اصطلاح في أداة ترجمة آلية وقارن بالمعنى الحقيقي. ممكن تنجح في جمل شائعة وتفشل في جمل أقل شيوعاً. النتيجة بتتغير مع تحديث الأدوات، فاعتبر كل مرة تجربة جديدة، وراجع.</div><div class=\"u\"><span class=\"en\">She kicked the bucket.</span> المعنى المقصود: ماتت (اصطلاح عامي)، مش ركلت الدلو. (الاصطلاحات في <span class=\"en\">L1-20</span>).</div>",
+  "n": 2,
+  "a": "L1-30-C008",
+  "x": "c886704a",
+  "en": "Test it yourself.",
+  "i": 12
+ },
+ {
+  "qid": "L1-30-Q03",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: if MT output sounds fluent, it must be accurate.</div><div class=\"bi-qa\">صح ولا غلط: لو الترجمة الآلية سلسة، يبقى أكيد صح.</div>",
+  "ans": false,
+  "why": "السلاسة ما بتضمنش الدقة. ممكن تكون جملة جميلة ومعناها غلط.",
+  "ex": [
+   "الجملة غلط. السلاسة ما بتضمنش الدقة. ممكن تكون جملة جميلة ومعناها غلط.",
+   "صح، الجملة غلط. السلاسة ما بتضمنش الدقة. ممكن تكون جملة جميلة ومعناها غلط."
+  ],
+  "q0": "صح ولا غلط: لو الترجمة الآلية سلسة، يبقى أكيد صح.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 13
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">✍️</span> التحرير بعد الترجمة الآلية (<span class=\"en\">post-editing</span>)",
+  "n": 1,
+  "i": 14
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\"><span class=\"en\">Post-editing</span> (تحرير ما بعد الترجمة الآلية): مترجم بيصلح ناتج الترجمة الآلية. نوعان:</div><div class=\"li\">خفيف (<span class=\"en\">light</span>): يكفي إن المعنى صح ومفهوم.</div><div class=\"li\">كامل (<span class=\"en\">full</span>): جودة قريبة من ترجمة بشرية، أسلوب وتصاحب.</div><div class=\"u\">العميل بيحدد المستوى. ولازم تتفق قبل ما تبدأ، وتعرف الأجر مختلف.</div>",
+  "n": 4,
+  "a": "L1-30-C009",
+  "x": "0d450aac",
+  "en": "Post-editing: a human fixes MT output.",
+  "i": 15
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الأصل: <span class=\"en\">The patient should take the tablet twice a day after meals.</span></div><div class=\"u\">افتراض ناتج آلي ضعيف: ينبغي للمريض أن يأخذ اللوح مرتين في اليوم بعد الوجبات.</div><div class=\"u\">التحرير: <span class=\"en\">tablet</span> هنا قرص دواء مش لوح. الصح: ينبغي للمريض تناول القرص مرتين يومياً بعد الوجبات.</div><div class=\"u\">لو غلطة زي دي في ورقة طبية تبقى خطيرة.</div>",
+  "n": 4,
+  "a": "L1-30-C010",
+  "x": "0f4c5dfc",
+  "en": "Post-editing example.",
+  "i": 16
+ },
+ {
+  "qid": "L1-30-Q04",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the main role of a human in post-editing?</div><div class=\"bi-qa\">إيه دور الإنسان في post-editing؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Press a button</span><span class=\"bi-oa\">يضغط زرار</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Fix errors in meaning, terms and style</span><span class=\"bi-oa\">يصلح أخطاء المعنى والمصطلحات والأسلوب</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Change the colour of the text</span><span class=\"bi-oa\">يغير لون النص</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Delete the source text</span><span class=\"bi-oa\">يمسح النص الأصلي</span>"
+  ],
+  "ans": 1,
+  "why": "الإنسان بيتأكد من الدقة ويصلح المعنى والمصطلحات والأسلوب.",
+  "ex": [
+   "مش ده. مش كده.",
+   "صح. الإنسان بيتأكد من الدقة ويصلح المعنى والمصطلحات والأسلوب.",
+   "مش ده. مش كده.",
+   "مش ده. غلط."
+  ],
+  "i": 17
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه الفرق بين post-editing خفيف وكامل؟",
+  "a": "الخفيف: المعنى صح ومفهوم بس. الكامل: جودة قريبة من الترجمة البشرية في الأسلوب والمصطلحات.",
+  "i": 18
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">🔒</span> السرية والأمان (<span class=\"en\">confidentiality</span>)",
+  "n": 1,
+  "i": 19
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أدوات الترجمة المجانية على الإنترنت ممكن تحتفظ بالنص أو تستخدمه حسب شروطها. لو النص عقد أو ملف طبي أو بيانات عملاء: ما تحطوش في أداة مجانية غير مصرح بيها.</div><div class=\"u\">اقرا شروط الأداة، وخد إذن العميل. لو شك: اسأل. (الأخلاقيات والسرية بالتفصيل في <span class=\"en\">L1-32</span>).</div>",
+  "n": 2,
+  "a": "L1-30-C011",
+  "x": "e40c3eb3",
+  "en": "Do not paste confidential text into free online tools.",
+  "i": 20
+ },
+ {
+  "qid": "L1-30-Q05",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: it is fine to paste a client's contract into any free website without asking.</div><div class=\"bi-qa\">صح ولا غلط: عادي ألصق عقد العميل في أي موقع مجاني من غير ما أسأل.</div>",
+  "ans": false,
+  "why": "ممكن تتسرب بيانات العميل أو تتخزن. لازم إذن العميل وفهم شروط الأداة.",
+  "ex": [
+   "الجملة غلط. ممكن تتسرب بيانات العميل أو تتخزن. لازم إذن العميل وفهم شروط الأداة.",
+   "صح، الجملة غلط. ممكن تتسرب بيانات العميل أو تتخزن. لازم إذن العميل وفهم شروط الأداة."
+  ],
+  "q0": "صح ولا غلط: عادي ألصق عقد العميل في أي موقع مجاني من غير ما أسأل.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 21
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "ليه ما نلصقش ملف سري في أداة مجانية؟",
+  "a": "ممكن النص يتخزن أو يتسرب، وده مخالف للسرية.",
+  "i": 22
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">خطوات عمل بسيطة في أداة CAT:</div><div class=\"li\">افتح الملف، البرنامج يقسمه جمل.</div><div class=\"li\">ترجم جملة جملة، والمصطلحات من الـ termbase.</div><div class=\"li\">راجع كل الجمل، وانتبه أكتر للمطابقة الجزئية والأرقام والسياق.</div><div class=\"li\">شغّل فحص QA، وبعدين قراءة نهائية بنفسك.</div><div class=\"u\">أهم حاجة: القراءة الأخيرة للنص كله، لأن التقسيم لجمل بيخفي السياق.</div>",
+  "n": 6,
+  "a": "L1-30-C012",
+  "x": "368ec53e",
+  "en": "A simple CAT workflow.",
+  "i": 23
+ },
+ {
+  "qid": "L1-30-Q06",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why is a final full read still needed in a CAT tool?</div><div class=\"bi-qa\">ليه لازم قراءة كاملة أخيرة في أداة CAT؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the tool splits the text into segments and hides the flow</span><span class=\"bi-oa\">لأن الأداة بتقسم النص لجمل وبتخفي ترابطه</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because the tool is always wrong</span><span class=\"bi-oa\">لأن الأداة دايماً غلط</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Because it is a rule of the tool</span><span class=\"bi-oa\">لأنه شرط من الأداة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To make the file smaller</span><span class=\"bi-oa\">عشان نصغر الملف</span>"
+  ],
+  "ans": 0,
+  "why": "الجمل المنفصلة ممكن تبقى صح لوحدها وغير مترابطة مع بعض.",
+  "ex": [
+   "صح. الجمل المنفصلة ممكن تبقى صح لوحدها وغير مترابطة مع بعض.",
+   "مش ده. مش دايماً.",
+   "مش ده. مش شرط، ده أمان جودة.",
+   "مش ده. مش الهدف."
+  ],
+  "i": 24
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه معنى fuzzy match ٨٥٪؟",
+  "a": "جملة قريبة جداً من جملة قديمة لكنها مش مطابقة، ولازم أراجعها وأعدلها.",
+  "i": 25
+ },
+ {
+  "qid": "L1-30-Q07",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a 100% match never needs a check.</div><div class=\"bi-qa\">صح ولا غلط: المطابقة ١٠٠٪ مش محتاجة مراجعة أبداً.</div>",
+  "ans": false,
+  "why": "ممكن الجملة نفسها تحتاج ترجمة مختلفة في سياق جديد، فاتأكد.",
+  "ex": [
+   "الجملة غلط. ممكن الجملة نفسها تحتاج ترجمة مختلفة في سياق جديد، فاتأكد.",
+   "صح، الجملة غلط. ممكن الجملة نفسها تحتاج ترجمة مختلفة في سياق جديد، فاتأكد."
+  ],
+  "q0": "صح ولا غلط: المطابقة ١٠٠٪ مش محتاجة مراجعة أبداً.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 26
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الملفات الحقيقية فيها جداول وقوايم. القاعدة: حافظ على نفس الهيكل: نفس عدد الصفوف والأعمدة، ونفس ترتيب البنود. الأرقام في الجداول ما تتغيرش. لو الجدول بالعربي، اتأكد إن اتجاه الكتابة من اليمين لليسار وإن الجدول ما اتقلبش.</div><div class=\"u\">قوايم النقاط: لو الأصل ٥ نقاط، الترجمة ٥ نقاط. وما تدمجش نقطتين من غير سبب.</div>",
+  "n": 2,
+  "a": "L1-30-C013",
+  "x": "7b001160",
+  "en": "Formatting: tables and lists.",
+  "i": 27
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">في ملف Word: حافظ على الخط العريض والعناوين والأرقام والترقيم. في أدوات CAT بتلاقي علامات صغيرة (tags) بتمثل التنسيق: ما تمسحهاش ولا تحرّكها لمكان غلط. بعد الترجمة افتح الملف النهائي وشوفه بعينك: الصفحات، الجداول، الاتجاه.</div><div class=\"u\">مثال: <span class=\"en\">Press Start.</span> لو كلمة Start عريضة، خليها عريضة في العربي: اضغط على ابدأ.</div>",
+  "n": 2,
+  "a": "L1-30-C014",
+  "x": "5a626004",
+  "en": "Formatting: Word files and tags.",
+  "i": 28
+ },
+ {
+  "t": "section",
+  "h": "<span class=\"em\">💡</span> استخدام ذكي للأدوات",
+  "n": 1,
+  "i": 29
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">استخدامات مفيدة وآمنة:</div><div class=\"li\">تفهم المعنى العام لنص مش ضروري (لنفسك).</div><div class=\"li\">تقارن اقتراحك باقتراح الأداة بعد ما تكتب ترجمتك.</div><div class=\"li\">تستخدم CAT لتنظيم المصطلحات والمشروع.</div><div class=\"u\">استخدام خطر: تنسخ ناتج آلي وتسلمه من غير مراجعة.</div>",
+  "n": 5,
+  "a": "L1-30-C015",
+  "x": "1a1fbb75",
+  "en": "Good uses of MT and CAT for a beginner.",
+  "i": 30
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جملة: <span class=\"en\">يرجى مراجعة الملف المرفق وإبلاغنا بأي ملاحظات.</span></div><div class=\"u\">اكتب ترجمتك الأول: <span class=\"en\">Please review the attached file and let us know of any comments.</span></div><div class=\"u\">بعدين قارنها بأداة. لو الأداة اقترحت <span class=\"en\">remarks</span> أو <span class=\"en\">feedback</span>، الاتنين ممكن. لو ترجمت <span class=\"en\">ملف</span> بمعنى <span class=\"en\">folder</span>، انتبه.</div>",
+  "n": 3,
+  "a": "L1-30-C016",
+  "x": "1319d25c",
+  "en": "Direction drill: AR>EN.",
+  "i": 31
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">جملة: <span class=\"en\">The system will back up your files every night.</span></div><div class=\"u\"><span class=\"en\">back up</span> فعل: ينسخ احتياطياً. النسخة: سيقوم النظام بنسخ ملفاتك احتياطياً كل ليلة.</div><div class=\"u\">لاحظ: <span class=\"en\">backup</span> اسم (نسخة احتياطية) و <span class=\"en\">back up</span> فعل. الأداة لازم تتراجع عليها.</div>",
+  "n": 3,
+  "a": "L1-30-C017",
+  "x": "654ead6f",
+  "en": "Direction drill: EN>AR.",
+  "i": 32
+ },
+ {
+  "qid": "L1-30-Q08",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the difference between 'backup' and 'back up'?</div><div class=\"bi-qa\">إيه الفرق بين backup و back up؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">No difference</span><span class=\"bi-oa\">مفيش فرق</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">backup is a noun, back up is a verb</span><span class=\"bi-oa\">backup اسم، back up فعل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">backup is a verb, back up is a noun</span><span class=\"bi-oa\">backup فعل، back up اسم</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Both are adjectives</span><span class=\"bi-oa\">الاتنين صفات</span>"
+  ],
+  "ans": 1,
+  "why": "backup اسم (نسخة احتياطية) و back up فعل (يعمل نسخة احتياطية).",
+  "ex": [
+   "مش ده. فيه: واحدة اسم والتانية فعل.",
+   "صح. backup اسم (نسخة احتياطية) و back up فعل (يعمل نسخة احتياطية).",
+   "مش ده. العكس.",
+   "مش ده. غلط."
+  ],
+  "i": 33
+ },
+ {
+  "t": "recall",
+  "h": "",
+  "q": "إيه الحاجتين اللي لازم تتفق عليهم مع العميل قبل post-editing؟",
+  "a": "مستوى التحرير (خفيف أو كامل) والأجر.",
+  "i": 34
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">الجملة: <span class=\"en\">Please restart the device.</span> الذاكرة اقترحت (٩٥٪): <span class=\"en\">Please restart the computer.</span> ← من فضلك أعد تشغيل الكمبيوتر.</div><div class=\"u\">المراجعة: device هنا جهاز مش كمبيوتر. الصح: من فضلك أعد تشغيل الجهاز. ٩٥٪ مش ١٠٠٪، فلازم تراجع.</div>",
+  "n": 2,
+  "a": "L1-30-C018",
+  "x": "bf0c7132",
+  "en": "Worked case: a CAT segment.",
+  "i": 35
+ },
+ {
+  "qid": "L1-30-Q09",
+  "t": "mc",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">Why must you check a 95% match?</div><div class=\"bi-qa\">ليه لازم تراجع مطابقة ٩٥٪؟</div>",
+  "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">It may differ in one important word</span><span class=\"bi-oa\">ممكن تختلف في كلمة مهمة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It is always perfect</span><span class=\"bi-oa\">هي دايماً مثالية</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To delete the memory</span><span class=\"bi-oa\">عشان تمسح الذاكرة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">To change the file name</span><span class=\"bi-oa\">عشان تغير اسم الملف</span>"
+  ],
+  "ans": 0,
+  "why": "الاختلاف الصغير ممكن يغير المعنى (device / computer).",
+  "ex": [
+   "صح. الاختلاف الصغير ممكن يغير المعنى (device / computer).",
+   "مش ده. لا.",
+   "مش ده. لا.",
+   "مش ده. لا."
+  ],
+  "i": 36
+ },
+ {
+  "t": "learn",
+  "h": "<div class=\"u\">أخطاء الأدوات: ١) تقبل اقتراح من غير قراءة. ٢) تلصق ملف سري في أداة مفتوحة. ٣) تتجاهل تحذير QA. ٤) تفتكر السلاسة = دقة. ٥) ما تراجعش النص كله.</div>",
+  "n": 1,
+  "a": "L1-30-C019",
+  "x": "950cbac4",
+  "en": "Error clinic: tool mistakes.",
+  "i": 37
+ },
+ {
+  "qid": "L1-30-Q10",
+  "t": "tf",
+  "h": "",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a QA check finds every meaning error.</div><div class=\"bi-qa\">صح ولا غلط: فحص QA بيلاقي كل أخطاء المعنى.</div>",
+  "ans": false,
+  "why": "QA بيمسك الأرقام والفراغات، مش كل أخطاء المعنى.",
+  "ex": [
+   "الجملة غلط. QA بيمسك الأرقام والفراغات، مش كل أخطاء المعنى.",
+   "صح، الجملة غلط. QA بيمسك الأرقام والفراغات، مش كل أخطاء المعنى."
+  ],
+  "q0": "صح ولا غلط: فحص QA بيلاقي كل أخطاء المعنى.",
+  "tfo": [
+   "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
+  ],
+  "i": 38
+ },
+ {
+  "t": "write",
+  "q": "اشرح بكلامك الفرق بين CAT والترجمة الآلية، وإزاي نستخدم كل واحد (٣-٤ جمل)",
+  "key": "L1-30:1",
+  "a": "<div class=\"u\">CAT برنامج بيساعد المترجم: بيقسم النص ويحفظ ترجماتي ومصطلحاتي. هو مش بيترجم لوحده.</div><div class=\"u\">الترجمة الآلية بتترجم النص كله لوحدها بسرعة، لكن ممكن تغلط في المعنى.</div><div class=\"u\">استخدم CAT لتنظيم شغلي، والترجمة الآلية كاقتراح أراجعه، ومش لنص سري إلا بإذن.</div>",
+  "h": "",
+  "i": 39
+ },
+ {
+  "t": "write",
+  "q": "خد المثال: <span class=\"en\">The patient should take the tablet twice a day.</span> وقل إيه الغلطة المحتملة في ترجمة آلية، وصححها (٣ جمل)",
+  "key": "L1-30:2",
+  "a": "<div class=\"u\">الغلطة المحتملة: ترجمة tablet بـ لوح بدل قرص.</div><div class=\"u\">المراجعة: دوّر المصطلح في قاموس طبي أو في نشرة دواء.</div><div class=\"u\">الصح: ينبغي للمريض تناول القرص مرتين يومياً.</div>",
+  "h": "",
+  "i": 40
+ },
+ {
+  "t": "end",
+  "h": "",
+  "teaser": "<span class=\"em\">⏳</span> الدرس الجاي (<span class=\"en\">L1-31</span>): الاختصارات في النصوص الحقيقية.",
+  "extra": "",
+  "terms": [
+   {
+    "t": "CAT tool",
+    "a": "أداة الترجمة بمساعدة الحاسوب",
+    "e": "Software that helps a translator but does not translate alone."
+   },
+   {
+    "t": "translation memory",
+    "a": "ذاكرة الترجمة",
+    "e": "A database of your past translations."
+   },
+   {
+    "t": "machine translation",
+    "a": "الترجمة الآلية",
+    "e": "Automatic translation by a program."
+   },
+   {
+    "t": "post-editing",
+    "a": "التحرير بعد الترجمة الآلية",
+    "e": "Fixing machine translation output."
+   },
+   {
+    "t": "segment",
+    "a": "جملة أو مقطع",
+    "e": "A sentence or a unit in a CAT tool."
+   }
+  ],
+  "src": "Concepts (TM, termbase, fuzzy match, post-editing) from free professional introductions to CAT tools; examples original. Tool names and prices to be rechecked before publication. MT behaviours are described as possible, not as tested outputs of any named tool. Reviewer to verify.",
+  "i": 41
+ }
+]
