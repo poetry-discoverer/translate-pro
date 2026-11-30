@@ -1,5 +1,5 @@
 // Translate Pro service worker. Private to this site: registered only from /translate-pro/ with its own scope.
-const V='translate-pro-v2', OFFLINE='translate-pro-offline';
+const V='translate-pro-v3', OFFLINE='translate-pro-offline';
 const SHELL=["./", "index.html", "placement.html", "glossary.html", "settings.html", "404.html", "track-foundation.html", "track-builder.html", "track-professional.html", "track-expert.html", "assets/tokens.css", "assets/style.css", "assets/tp.css", "assets/player.css", "assets/app.js", "assets/player.js", "assets/search-data.js", "assets/icons/logo-128.png", "assets/icons/logo-192.png", "assets/fonts/arabic-400.ttf", "assets/fonts/arabic-700.ttf", "assets/fonts/arabic-900.ttf", "assets/fonts/nunito-700.ttf", "assets/fonts/nunito-800.ttf", "manifest.webmanifest"];
 self.addEventListener('install',e=>{ e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting())); });
 self.addEventListener('activate',e=>{ e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.indexOf('translate-pro-')===0&&k!==V&&k!==OFFLINE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });

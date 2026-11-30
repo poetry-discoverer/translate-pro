@@ -19,5 +19,11 @@ nav+=f'<a class="btn ghost" href="../track-{d["level"]}.html">كل الدروس<
 if d.get('next'): nav+=f'<a class="btn ghost" href="tp-{d["next"]}.html">الدرس اللي بعده <span class="em">←</span></a>'
 tags=f'<span class="tag">{html.escape(d["level"])}</span>'
 H=T.replace('__TITLE__',html.escape(d['title'])).replace('__H1__',html.escape(d['title'])).replace('__EMOJI__',d.get('emoji','📘')).replace('__TAGS__',tags).replace('__LID__',LID).replace('__NAV__',nav)
+files=[]
+_fp=R+'/factory/lesson_files.json'
+if os.path.exists(_fp): files=json.load(open(_fp,encoding='utf-8')).get(d['id'],[])
+if files:
+    rows=''.join(f'<div class="fl-row"><div class="fl-t">{html.escape(f["label"])}<small class="en" dir="ltr">{html.escape(f.get("en",""))}</small></div><a class="fl-b" href="../pdf/{f["file"]}" target="_blank" rel="noopener">👁 معاينة</a><a class="fl-b dl" href="../pdf/{f["file"]}" download>⬇ تحميل</a></div>' for f in files)
+    H=H.replace('<div class="navrow">','<details class="appendix fl" open><summary>📎 ملحقات الدرس</summary>'+rows+'</details>\n<div class="navrow">',1)
 a=H.find('window.STEPS=')+13;b=H.find(';</script>',a);H=H[:a]+js+H[b:]
 os.makedirs(R+'/lessons',exist_ok=True); open(f'{R}/lessons/{LID}.html','w',encoding='utf-8').write(H); print('built',LID)

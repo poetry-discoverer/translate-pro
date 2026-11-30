@@ -63,3 +63,12 @@ html body .btn.ghost{background:#fff!important;color:#0a5a63!important;border:2p
 .card>div:nth-child(2){min-width:0;flex:1}
 button.pl-listen,button#lhlisten{display:block;width:100%;max-width:340px;margin:10px auto;min-height:48px;padding:10px 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:#0a5a63;font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;box-shadow:0 3px 0 var(--line)}
 button.pl-listen:active{transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+details.fl{margin:14px 0;padding:12px 14px;border:2px solid var(--line);border-radius:18px;background:#fff}
+details.fl summary{font-weight:900;font-size:1.05rem;cursor:pointer;padding:4px 0}
+.fl-row{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.fl-row:first-of-type{border-top:0}
+.fl-t{font-weight:800;line-height:1.4}.fl-t small{display:block;color:var(--ink-2);font-weight:500;font-size:.8rem}
+.fl-t small.en{border:0!important;background:none!important;padding:0!important;margin:0!important}
+.fl-b{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:44px;padding:8px 12px;border-radius:12px;border:2px solid var(--line);background:#fff;color:#0a5a63!important;font-weight:800;font-size:.9rem;white-space:nowrap}
+.fl-b.dl{background:#0a7480;border-color:#0a7480;color:#fff!important}
+@media(max-width:400px){.fl-row{grid-template-columns:1fr 1fr}.fl-t{grid-column:1/-1}}
