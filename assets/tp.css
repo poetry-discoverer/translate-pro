@@ -129,3 +129,12 @@ html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-t
 .lesson-head:not(#lhead) h1{margin:0 0 8px!important}
 html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-top:30px!important;padding-bottom:30px!important}
 .lesson-head .tag .ov-c{margin-inline-end:4px}
+/* v-fix: home layout */
+.card .sub.en{overflow:visible!important;text-overflow:clip!important;-webkit-line-clamp:unset!important;display:block!important;max-height:none!important;overflow-wrap:break-word!important;word-break:normal!important;text-align:start}
+.card>div:not(.meta):not(.icon){overflow:visible!important}
+.hero p.en{display:block!important;text-align:center!important;margin-inline:auto!important;width:auto!important;max-width:32em}
+.hero p{text-align:center!important}
+.hero{padding-bottom:6px!important}
+.hero .overall{margin-bottom:0!important}
+.tracks{padding-top:10px!important}
+.card .sub.en bdi,.card .sub bdi,.hero p bdi{white-space:normal!important}
