@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-base="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الإعدادات | مترجم برو · Translate Pro</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/tp.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0e9aa7"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Translate Pro"><link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="assets/icons/logo-192.png">
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<header class="topbar"><div class="wrap">
+  <a class="logo" href="index.html"><span class="owl img"><img src="assets/icons/logo-128.png" alt="" width="56" height="56"></span><span class="lt"><b>مترجم برو</b><small class="en" dir="ltr">Translate Pro</small></span></a>
+  <div class="stats">
+    <span class="pill xp"><span class="em">⭐</span> <span class="xp-val">0</span></span>
+    <span class="pill streak"><span class="em">🔥</span> ابدأ سلسلتك</span>
+    <a class="pill" href="settings.html" aria-label="الإعدادات"><span class="em">⚙️</span> الإعدادات</a>
+  </div>
+</div></header>
+<main class="wrap">
+<div class="lesson-head fade in"><div class="emoji"><span class="em">⚙️</span></div><h1>الإعدادات</h1></div>
+<section class="set-box"><h2>حجم الخط <span class="en" dir="ltr">Font size</span></h2><div class="set-row"><button class="btn ghost" type="button" data-z="0.9">أصغر</button><button class="btn ghost" type="button" data-z="1">عادي</button><button class="btn ghost" type="button" data-z="1.15">أكبر</button><button class="btn ghost" type="button" data-z="1.3">كبير جدًا</button></div></section>
+<section class="set-box"><h2>الصوت <span class="en" dir="ltr">Sound effects</span></h2><div class="set-row"><button class="btn ghost" type="button" id="snd">…</button></div></section>
+<section class="set-box" id="backup"><h2>كود التقدم <span class="en" dir="ltr">Progress code</span></h2><p>تقدمك محفوظ على جهازك بس. انسخ الكود ده عشان تنقله لجهاز تاني.</p><textarea id="pcode" rows="3" readonly dir="ltr"></textarea><div class="set-row"><button class="btn" type="button" id="pcopy">انسخ الكود</button></div><p>استرجاع من كود:</p><textarea id="pin" rows="3" dir="ltr" placeholder="TP1-…"></textarea><div class="set-row"><button class="btn blue" type="button" id="prest">استرجع</button></div><div id="pmsg" role="status"></div></section>
+<section class="set-box" id="badges"><h2>أوسمتي <span class="en" dir="ltr">Badges</span></h2><div class="badges" id="badges-list"></div></section>
+<section class="set-box"><h2>مسح التقدم</h2><p>بيمسح النقاط والدروس المخلصة من الجهاز ده.</p><div class="set-row"><button class="btn ghost" type="button" id="preset">امسح التقدم</button></div></section>
+<div class="navrow"><a class="btn ghost" href="index.html"><span class="em">→</span> الرئيسية</a></div></main>
+<footer class="footer">دروس جديدة بتتضاف باستمرار <span class="em">💚</span> · <a href="glossary.html">المصطلحات</a> · <a href="settings.html">الإعدادات</a></footer>
+<script src="assets/app.js"></script><script>(function(){var $=function(i){return document.getElementById(i)};
+[].forEach.call(document.querySelectorAll('[data-z]'),function(b){b.onclick=function(){tpSetZoom(parseFloat(b.dataset.z))}});
+function snd(){var s=state();$('snd').textContent=s.mute===true?'🔇 الصوت مقفول (اضغط للتشغيل)':'🔊 الصوت شغال (اضغط للكتم)'}snd();
+$('snd').onclick=function(){var s=state();s.mute=!(s.mute===true);save(s);snd()};
+$('pcode').value=tpExport();
+$('pcopy').onclick=function(){var t=$('pcode');t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand('copy')}$('pmsg').textContent='اتنسخ ✅'};
+$('prest').onclick=function(){$('pmsg').textContent=tpImport($('pin').value)?'اتسترجع ✅ هيتعمل تحديث للصفحة':'الكود مش صح ❌';if(tpImport($('pin').value)===true)setTimeout(function(){location.reload()},900)};
+$('preset').onclick=function(){if(confirm('تمسح كل التقدم؟')){localStorage.removeItem('tp_state');location.reload()}};
+})();</script>
+</body></html>

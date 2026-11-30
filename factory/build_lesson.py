@@ -1,0 +1,23 @@
+# usage (from site root): python3 factory/build_lesson.py lesson.json   or   python3 factory/build_lesson.py steps.json <id> <level> <title> [emoji]
+# lesson.json: {"id":"f-01","level":"foundation","title":"...","emoji":"📘","prev":null,"next":null,"steps":[...]}
+# steps follow the player schema: {"t":"section","h":..} {"t":"learn","h":html,"a":audioId} {"t":"mc","q":html,"opts":[html],"ans":0,"why":"","ex":[..]} ; an end step is appended.
+import sys,json,os,html
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+d=json.load(open(sys.argv[1],encoding='utf-8'))
+if isinstance(d,list):  # bare steps list: meta from extra args id level title
+    d={'id':sys.argv[2],'level':sys.argv[3],'title':sys.argv[4],'emoji':sys.argv[5] if len(sys.argv)>5 else '📘','steps':d}
+assert d['id'].replace('-','').isalnum()
+LID='tp-'+d['id']
+T=open(R+'/factory/lesson_template.html',encoding='utf-8').read()
+st=list(d['steps'])
+if not st or st[-1].get('t')!='end': st.append({'t':'end','h':'','teaser':d.get('teaser',''),'extra':''})
+for i,x in enumerate(st): x['i']=i
+js=json.dumps(st,ensure_ascii=False).replace('</','<\\/')
+nav=''
+if d.get('prev'): nav+=f'<a class="btn ghost" href="tp-{d["prev"]}.html"><span class="em">→</span> الدرس اللي قبله</a>'
+nav+=f'<a class="btn ghost" href="../track-{d["level"]}.html">كل الدروس</a>'
+if d.get('next'): nav+=f'<a class="btn ghost" href="tp-{d["next"]}.html">الدرس اللي بعده <span class="em">←</span></a>'
+tags=f'<span class="tag">{html.escape(d["level"])}</span>'
+H=T.replace('__TITLE__',html.escape(d['title'])).replace('__H1__',html.escape(d['title'])).replace('__EMOJI__',d.get('emoji','📘')).replace('__TAGS__',tags).replace('__LID__',LID).replace('__NAV__',nav)
+a=H.find('window.STEPS=')+13;b=H.find(';</script>',a);H=H[:a]+js+H[b:]
+os.makedirs(R+'/lessons',exist_ok=True); open(f'{R}/lessons/{LID}.html','w',encoding='utf-8').write(H); print('built',LID)
