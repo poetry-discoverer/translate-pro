@@ -7,6 +7,13 @@ d=json.load(open(sys.argv[1],encoding='utf-8'))
 if isinstance(d,list):  # bare steps list: meta from extra args id level title
     d={'id':sys.argv[2],'level':sys.argv[3],'title':sys.argv[4],'emoji':sys.argv[5] if len(sys.argv)>5 else '📘','steps':d}
 assert d['id'].replace('-','').isalnum()
+try:
+    _L=json.load(open(R+'/factory/lessons.json',encoding='utf-8')); _ids=[x['id'] for x in _L]
+    if d['id'] in _ids:
+        _i=_ids.index(d['id'])
+        if _i>0 and not d.get('prev'): d['prev']=_ids[_i-1]
+        if _i<len(_ids)-1 and not d.get('next'): d['next']=_ids[_i+1]
+except Exception: pass
 LID='tp-'+d['id']
 T=open(R+'/factory/lesson_template.html',encoding='utf-8').read()
 st=list(d['steps'])
@@ -23,7 +30,7 @@ files=[]
 _fp=R+'/factory/lesson_files.json'
 if os.path.exists(_fp): files=json.load(open(_fp,encoding='utf-8')).get(d['id'],[])
 if files:
-    rows=''.join(f'<div class="fl-row"><div class="fl-t">{html.escape(f["label"])}<small class="en" dir="ltr">{html.escape(f.get("en",""))}</small></div><a class="fl-b" href="../pdf/{f["file"]}" target="_blank" rel="noopener">👁 معاينة</a><a class="fl-b dl" href="../pdf/{f["file"]}" download>⬇ تحميل</a></div>' for f in files)
-    H=H.replace('<div id="player"','<details class="fl"><summary><span class="em">☰</span> ملحقات الدرس</summary>'+rows+'</details>\n\n<div id="player"',1)
+    links=' '.join(f'<a download class="pdf-link" href="../pdf/{f["file"]}" rel="noopener">📝 {html.escape(f["label"])}</a>' for f in files)
+    H=H.replace('<div class="tags">'+tags+'</div>\n</div>','<div class="tags">'+tags+'</div>\n'+links+'\n</div>',1)
 a=H.find('window.STEPS=')+13;b=H.find(';</script>',a);H=H[:a]+js+H[b:]
 os.makedirs(R+'/lessons',exist_ok=True); open(f'{R}/lessons/{LID}.html','w',encoding='utf-8').write(H); print('built',LID)

@@ -1,0 +1,895 @@
+{
+ "id": "L1-P2",
+ "title": "Practice Unit 2: The sentence (lessons 42, 06-08, 11, 35, 36, 09, 37, 38, 10)",
+ "source_note": "Written by the W1 writer to the canon scopes of the unit; texts and sentence pairs are original. The unit's lessons are written by other writers, so the reviewer should check that the rules used in the models match the final lessons L1-06 to L1-11, L1-35 to L1-38, L1-42.",
+ "rubric": {
+  "name_ar": "روبريك تدريبي داخلي",
+  "name_en": "Internal training rubric",
+  "total": 100,
+  "criteria": [
+   {
+    "id": "meaning",
+    "ar": "المعنى والدقة",
+    "en": "Meaning and accuracy",
+    "max": 40,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "36-40",
+      "desc_en": "All meaning kept. Nothing added or left out.",
+      "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "28-35",
+      "desc_en": "Small gaps that do not change the message.",
+      "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "20-27",
+      "desc_en": "One or two real meaning errors.",
+      "desc_ar": "غلطة أو اتنين في المعنى."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-19",
+      "desc_en": "Many meaning errors. The reader may be misled.",
+      "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
+     }
+    ]
+   },
+   {
+    "id": "natural",
+    "ar": "اللغة الطبيعية",
+    "en": "Natural target language",
+    "max": 30,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "27-30",
+      "desc_en": "Reads like a text written in the target language.",
+      "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "21-26",
+      "desc_en": "Mostly natural, a few stiff phrases.",
+      "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "15-20",
+      "desc_en": "Understandable but often word by word.",
+      "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-14",
+      "desc_en": "Hard to read. Grammar or order often wrong.",
+      "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
+     }
+    ]
+   },
+   {
+    "id": "terms",
+    "ar": "المصطلح والأسلوب",
+    "en": "Terms and register",
+    "max": 20,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "18-20",
+      "desc_en": "Right words and one steady level of formality.",
+      "desc_ar": "كلمات صح ومستوى رسمية ثابت."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "14-17",
+      "desc_en": "One or two weak word choices.",
+      "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "10-13",
+      "desc_en": "Several wrong words or mixed formality.",
+      "desc_ar": "كلمات غلط أو خلط مستويات."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-9",
+      "desc_en": "Wrong terms and wrong tone for the reader.",
+      "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
+     }
+    ]
+   },
+   {
+    "id": "mechanics",
+    "ar": "الكتابة",
+    "en": "Mechanics",
+    "max": 10,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "9-10",
+      "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
+      "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "7-8",
+      "desc_en": "One or two small slips.",
+      "desc_ar": "هفوة أو اتنين صغيرين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "5-6",
+      "desc_en": "Several slips.",
+      "desc_ar": "هفوات كتير."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-4",
+      "desc_en": "Many slips. The text is hard to trust.",
+      "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
+     }
+    ]
+   }
+  ],
+  "codes": {
+   "MEAN": "wrong meaning",
+   "OMIT": "something missing",
+   "ADD": "something added",
+   "GRAM": "grammar",
+   "NAT": "unnatural, translated-sounding",
+   "TERM": "wrong term or word choice",
+   "REG": "wrong formality",
+   "MECH": "spelling, punctuation, numbers, names"
+  },
+  "pass_mark": 70,
+  "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
+  "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
+  "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
+  "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
+  "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
+  "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
+ },
+ "checklist": [
+  {
+   "ar": "بدأت الجملة العربي من الفعل أو الاسم الصح، ورتبتها بشكل طبيعي في اللغة الهدف.",
+   "en": "My sentences are in a natural order for the target language."
+  },
+  {
+   "ar": "الأزمنة متسقة وبتعبر عن الوقت الصح (ماضي، مضارع تام، مستقبل).",
+   "en": "My tenses match the time and agree with each other."
+  },
+  {
+   "ar": "راجعت أدوات a/the وis/are والجمع والتذكير والتأنيث.",
+   "en": "I checked a/the, is/are, plurals, and gender."
+  },
+  {
+   "ar": "الضمائر واضحة ومربوطة بالاسم الصح.",
+   "en": "Pronouns are clear and point to the right noun."
+  },
+  {
+   "ar": "قسمت أو جمعت الجمل الطويلة لما احتجت.",
+   "en": "I split or joined long sentences when needed."
+  },
+  {
+   "ar": "المبني للمجهول والشرط والكلام المنقول اتترجموا بشكل طبيعي.",
+   "en": "Passive, if-sentences, and reported speech sound natural."
+  },
+  {
+   "ar": "قريت الترجمة بصوت عالي وصلحت الحاجات اللي بتبان مترجمة.",
+   "en": "I read it aloud and fixed anything that sounded translated."
+  }
+ ],
+ "passages": [
+  {
+   "id": "L1-P2-01",
+   "num": "01",
+   "direction": "AR>EN",
+   "approx_words": 50,
+   "brief": {
+    "reader": {
+     "ar": "قراء جريدة",
+     "en": "newspaper readers"
+    },
+    "purpose": {
+     "ar": "إبلاغ بخبر",
+     "en": "report a news item"
+    },
+    "place": {
+     "ar": "خبر قصير في الصفحة الداخلية",
+     "en": "a short news item"
+    }
+   },
+   "source_text": "افتتحت وزارة الصحة أمس مركزاً جديداً لعلاج مرضى السكري في مدينة الإسكندرية. وقال مدير المركز إن الخدمة مجانية لجميع المواطنين، وإن المركز يستقبل المرضى من الثامنة صباحاً حتى الثانية ظهراً. وقد عالج المركز أكثر من مئتي مريض منذ افتتاحه.",
+   "models": [
+    {
+     "label": "A",
+     "text": "The Ministry of Health opened a new centre for treating diabetes patients in Alexandria yesterday. The centre's director said the service is free for all citizens and that the centre receives patients from 8 a.m. to 2 p.m. The centre has treated more than 200 patients since it opened.",
+     "why": "الفعل بعد الفاعل، وhas treated مع since، وإزالة the قبل diabetes."
+    },
+    {
+     "label": "B",
+     "text": "Yesterday the Ministry of Health opened a new diabetes treatment centre in Alexandria. The director said the service is free for all citizens and that patients are welcome from 8 a.m. to 2 p.m. More than 200 patients have been treated there since it opened.",
+     "why": "تحويل الجملة لمبني للمجهول في الأخيرة، والمعنى نفسه."
+    }
+   ],
+   "weak_version": {
+    "text": "The Ministry of Health opened yesterday a new center of treatment of the patients of the diabetes in the city of Alexandria. The manager of the center said that the service free for all the citizens, and the center receives the patients from the eight morning until the two noon. The center treated more than two hundred patient since its opening.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "opened yesterday a new center: ترتيب غلط، الأفضل opened a new centre ... yesterday"
+     },
+     {
+      "code": "GRAM",
+      "note": "the diabetes: diabetes من غير the"
+     },
+     {
+      "code": "GRAM",
+      "note": "the service free: ناقصة is"
+     },
+     {
+      "code": "GRAM",
+      "note": "patient: patients"
+     },
+     {
+      "code": "GRAM",
+      "note": "treated ... since: has treated"
+     },
+     {
+      "code": "NAT",
+      "note": "from the eight morning: from 8 a.m."
+     }
+    ]
+   },
+   "notes_ar": "اللي بيتكرر: ترتيب الظرف، والمضارع التام مع since، وإسقاط is. (L1-06، L1-07، L1-11)",
+   "notes_en": "Common problems: place of the time word, present perfect with since, a missing is. See L1-06, L1-07, L1-11.",
+   "audio_source": "L1-P2-S01",
+   "audio_model": "L1-P2-M01",
+   "storage_key": "tp_practice_L1-P2-01"
+  },
+  {
+   "id": "L1-P2-02",
+   "num": "02",
+   "direction": "AR>EN",
+   "approx_words": 55,
+   "brief": {
+    "reader": {
+     "ar": "قراء قصة قصيرة",
+     "en": "readers of a short story"
+    },
+    "purpose": {
+     "ar": "حكاية بتسلسل زمني",
+     "en": "tell events in time order"
+    },
+    "place": {
+     "ar": "فقرة من نص تعليمي",
+     "en": "a paragraph from a study text"
+    }
+   },
+   "source_text": "كان أحمد يعمل في شركة صغيرة قبل أن ينتقل إلى القاهرة. وعندما وصل، كان قد باع سيارته، ولذلك اضطر إلى استخدام المترو. إذا وجد وظيفة جيدة، فسيستأجر شقة قريبة من العمل. وقالت له أمه إنها ستزوره في الصيف.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Ahmed was working for a small company before he moved to Cairo. When he arrived, he had already sold his car, so he had to use the metro. If he finds a good job, he will rent a flat near his work. His mother told him that she would visit him in the summer.",
+     "why": "كان يعمل = was working/used to work حسب السياق، وhad sold للسابق، وإذا وجد = If he finds."
+    },
+    {
+     "label": "B",
+     "text": "Ahmed worked for a small company before moving to Cairo. By the time he arrived, he had sold his car, so he had to take the metro. If he finds a good job, he will rent a flat near work. His mother told him she would visit in the summer.",
+     "why": "نفس الأزمنة بصياغة أقصر."
+    }
+   ],
+   "weak_version": {
+    "text": "Ahmed was working in a small company before he moves to Cairo. When he arrived, he sold his car, therefore he must use the metro. If he will find a good job, he rents an apartment near of the work. His mother said him that she will visit him in the summer.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "before he moves: before he moved"
+     },
+     {
+      "code": "GRAM",
+      "note": "he sold: he had sold"
+     },
+     {
+      "code": "TERM",
+      "note": "must use: had to use (ماضي)"
+     },
+     {
+      "code": "GRAM",
+      "note": "If he will find: If he finds"
+     },
+     {
+      "code": "GRAM",
+      "note": "rents: will rent"
+     },
+     {
+      "code": "GRAM",
+      "note": "near of: near"
+     },
+     {
+      "code": "GRAM",
+      "note": "said him: told him"
+     },
+     {
+      "code": "GRAM",
+      "note": "will visit: would visit"
+     }
+    ]
+   },
+   "notes_ar": "الأزمنة في الجملة الواحدة لازم تتفق (L1-07، L1-08، L1-37، L1-38).",
+   "notes_en": "Tenses in one story must agree. See L1-07, L1-08, L1-37, L1-38.",
+   "audio_source": "L1-P2-S02",
+   "audio_model": "L1-P2-M02",
+   "storage_key": "tp_practice_L1-P2-02"
+  },
+  {
+   "id": "L1-P2-03",
+   "num": "03",
+   "direction": "EN>AR",
+   "approx_words": 58,
+   "brief": {
+    "reader": {
+     "ar": "عملاء تطبيق",
+     "en": "app customers"
+    },
+    "purpose": {
+     "ar": "إعلان بميزات وطمأنة",
+     "en": "announce features and give comfort"
+    },
+    "place": {
+     "ar": "إيميل لعملاء",
+     "en": "a customer email"
+    }
+   },
+   "source_text": "Dear customers, our new app has been launched. It lets you order food, track your delivery and pay online. Your account details are protected, and they will never be shared with anyone. If you cannot log in, tell us and we will fix the problem as soon as possible.",
+   "models": [
+    {
+     "label": "A",
+     "text": "عملاءنا الكرام، تم إطلاق تطبيقنا الجديد. يتيح لكم التطبيق طلب الطعام وتتبع الطلب والدفع عبر الإنترنت. بيانات حسابكم محمية ولن تتم مشاركتها مع أي جهة. وإذا لم تتمكنوا من تسجيل الدخول، فأخبرونا وسنحل المشكلة في أقرب وقت ممكن.",
+     "why": "المبني للمجهول والضمائر الجمع للاحترام، وlets you = يتيح لكم."
+    },
+    {
+     "label": "B",
+     "text": "عملاءنا الأعزاء، أطلقنا تطبيقنا الجديد. من خلاله تستطيعون طلب الطعام ومتابعة التوصيل والدفع إلكترونياً. بيانات حسابكم في أمان ولن نشاركها مع أحد. إذا واجهتم مشكلة في تسجيل الدخول، فراسلونا وسنعالجها بأسرع وقت.",
+     "why": "تحويل المبني للمجهول لمعلوم وهو طبيعي في العربي."
+    }
+   ],
+   "weak_version": {
+    "text": "أعزائنا الزبائن، لقد تم إطلاق تطبيق جديدنا. هو يجعلك تطلب الطعام، تتبع التوصيل وتدفع على الإنترنت. تفاصيل حسابك محمية ولن يتم أبداً مشاركتها مع أي أحد. إذا أنت لا تستطيع تسجيل الدخول، قل لنا وسنصلح المشكلة بأسرع ما يمكن.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "تطبيق جديدنا: تطبيقنا الجديد"
+     },
+     {
+      "code": "NAT",
+      "note": "هو يجعلك تطلب: يتيح لكم طلب"
+     },
+     {
+      "code": "REG",
+      "note": "جمع في أول الرسالة ومفرد بعدها: وحّد الخطاب"
+     },
+     {
+      "code": "TERM",
+      "note": "على الإنترنت: عبر الإنترنت/إلكترونياً"
+     },
+     {
+      "code": "NAT",
+      "note": "إذا أنت لا تستطيع: إذا لم تتمكنوا"
+     },
+     {
+      "code": "NAT",
+      "note": "أي أحد: أحد"
+     }
+    ]
+   },
+   "notes_ar": "وحّد ضمير المخاطب (جمع للاحترام). شوف L1-10 للمبني للمجهول وL1-35 للضمائر.",
+   "notes_en": "Keep the same 'you' form. See L1-10 for the passive and L1-35 for pronouns.",
+   "audio_source": "L1-P2-S03",
+   "audio_model": "L1-P2-M03",
+   "storage_key": "tp_practice_L1-P2-03"
+  },
+  {
+   "id": "L1-P2-04",
+   "num": "04",
+   "direction": "EN>AR",
+   "approx_words": 68,
+   "brief": {
+    "reader": {
+     "ar": "موظفون في اجتماع",
+     "en": "staff in a meeting"
+    },
+    "purpose": {
+     "ar": "نقل خبر وتعليمات",
+     "en": "pass on news and instructions"
+    },
+    "place": {
+     "ar": "إيميل داخلي",
+     "en": "an internal email"
+    }
+   },
+   "source_text": "The manager said that the meeting had been moved to Thursday because two of the speakers were ill. \"If you cannot attend, please tell me by Wednesday,\" he added. The documents that were sent yesterday must be signed and returned, and nobody should share them.",
+   "models": [
+    {
+     "label": "A",
+     "text": "قال المدير إن الاجتماع نُقل إلى يوم الخميس لأن اثنين من المتحدثين مريضان. وأضاف: \"إذا لم تتمكنوا من الحضور، فيُرجى إبلاغي بحلول الأربعاء\". ويجب توقيع المستندات التي أُرسلت أمس وإعادتها، وينبغي ألا يشاركها أحد.",
+     "why": "المبني للمجهول (had been moved، were sent) وreported speech والجملة الشرطية."
+    },
+    {
+     "label": "B",
+     "text": "قال المدير إن موعد الاجتماع انتقل إلى الخميس لمرض اثنين من المتحدثين، وأضاف: \"من لا يستطيع الحضور فليخبرني بحلول الأربعاء\". ويجب توقيع المستندات المرسلة أمس وإعادتها. وينبغي ألا يشاركها أحد.",
+     "why": "تحويل المبني للمجهول لاسم مفعول وتغيير الصياغة."
+    }
+   ],
+   "weak_version": {
+    "text": "قال المدير أن الاجتماع كان قد حرّك إلى الخميس لأن اثنان من المتحدثين كانوا مرضى. هو أضاف إذا لا تستطيع الحضور رجاءً قل لي بحلول الأربعاء. المستندات التي كانت ترسل أمس يجب أن توقع وتعاد وليس أحد يشاركها.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "قال أن: قال إن"
+     },
+     {
+      "code": "GRAM",
+      "note": "كان قد حرّك: نُقل (مبني للمجهول)"
+     },
+     {
+      "code": "GRAM",
+      "note": "اثنان: اثنين"
+     },
+     {
+      "code": "NAT",
+      "note": "هو أضاف: وأضاف"
+     },
+     {
+      "code": "MECH",
+      "note": "علامات الاقتباس وعلامة الترقيم ناقصة"
+     },
+     {
+      "code": "NAT",
+      "note": "وليس أحد يشاركها: وينبغي ألا يشاركها أحد"
+     }
+    ]
+   },
+   "notes_ar": "المبني للمجهول بالإنجليزي كتير بيبقى مبني للمعلوم أو للمجهول بالعربي حسب الجملة. (L1-10، L1-37، L1-38)",
+   "notes_en": "English passives often become Arabic passive or active, depending on the sentence. See L1-10, L1-37, L1-38.",
+   "audio_source": "L1-P2-S04",
+   "audio_model": "L1-P2-M04",
+   "storage_key": "tp_practice_L1-P2-04"
+  }
+ ],
+ "retry_passages": [
+  {
+   "id": "L1-P2-05",
+   "num": "05",
+   "direction": "AR>EN",
+   "approx_words": 45,
+   "brief": {
+    "reader": {
+     "ar": "قراء جريدة",
+     "en": "newspaper readers"
+    },
+    "purpose": {
+     "ar": "خبر عن الصيف",
+     "en": "a news item about summer"
+    },
+    "place": {
+     "ar": "خبر قصير",
+     "en": "a short news item"
+    }
+   },
+   "source_text": "الجو في القاهرة حار جداً في الصيف. يخرج الناس مبكراً إلى أعمالهم، وتغلق بعض المحلات أبوابها في الظهيرة. وقد قررت البلدية زراعة آلاف الأشجار في الشوارع الرئيسية لتخفيف الحرارة. وسيبدأ العمل الشهر القادم.",
+   "models": [
+    {
+     "label": "A",
+     "text": "The weather in Cairo is very hot in summer. People leave early for work, and some shops close at midday. The municipality has decided to plant thousands of trees on the main streets to reduce the heat. The work will start next month.",
+     "why": "الجمل الاسمية بتحتاج is، والمضارع التام للقرار."
+    },
+    {
+     "label": "B",
+     "text": "Summer in Cairo is very hot. People go to work early and some shops close at midday. The local council has decided to plant thousands of trees along the main streets to cool the city. The work will begin next month.",
+     "why": "صياغة أقصر."
+    }
+   ],
+   "weak_version": {
+    "text": "The weather in Cairo hot very in the summer. The people go out early to their works, and closes some shops its doors in the noon. The municipality decided plant thousands of trees in the streets main to reduce the heat. The work will start the next month.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "hot very: is very hot"
+     },
+     {
+      "code": "GRAM",
+      "note": "their works: their work"
+     },
+     {
+      "code": "GRAM",
+      "note": "closes some shops: some shops close"
+     },
+     {
+      "code": "NAT",
+      "note": "in the noon: at midday"
+     },
+     {
+      "code": "GRAM",
+      "note": "decided plant: decided to plant"
+     },
+     {
+      "code": "NAT",
+      "note": "streets main: main streets"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة لنفس مهارات P2.",
+   "notes_en": "Retry for the same P2 skills.",
+   "audio_source": "L1-P2-S05",
+   "audio_model": "L1-P2-M05",
+   "storage_key": "tp_practice_L1-P2-05"
+  },
+  {
+   "id": "L1-P2-06",
+   "num": "06",
+   "direction": "EN>AR",
+   "approx_words": 48,
+   "brief": {
+    "reader": {
+     "ar": "طلاب",
+     "en": "students"
+    },
+    "purpose": {
+     "ar": "تعليمات وتسليم",
+     "en": "instructions and deadlines"
+    },
+    "place": {
+     "ar": "إشعار من المدرسة",
+     "en": "a notice from school"
+    }
+   },
+   "source_text": "Several students were asked to write a short report about their city. They were told to use at least three sources, and the reports must be handed in before the end of the month. Teachers will mark them and give feedback next week.",
+   "models": [
+    {
+     "label": "A",
+     "text": "طُلب من عدد من الطلاب كتابة تقرير قصير عن مدينتهم، وطُلب منهم أن يستخدموا ثلاثة مصادر على الأقل. ويجب تسليم التقارير قبل نهاية الشهر. وسيصحح المعلمون التقارير ويقدمون ملاحظاتهم الأسبوع القادم.",
+     "why": "المبني للمجهول محافَظ عليه، وfeedback = ملاحظات."
+    },
+    {
+     "label": "B",
+     "text": "كُلِّف عدد من الطلاب بكتابة تقرير قصير عن مدينتهم باستخدام ثلاثة مصادر على الأقل وتسليمه قبل نهاية الشهر. وسيصحح المعلمون التقارير ويقدمون ملاحظاتهم الأسبوع القادم.",
+     "why": "الجملة الأولى للمجهول والثانية للمعلوم، زي النص الأصلي."
+    }
+   ],
+   "weak_version": {
+    "text": "عدة طلاب سُئلوا أن يكتبوا تقرير قصير عن مدينتهم. قيل لهم أن استخدم ثلاثة مصادر على الأقل والتقارير يجب أن تسلم قبل نهاية الشهر. المعلمين سيعلمونها ويعطون ردود فعل الأسبوع القادم.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "تقرير قصير: تقريراً قصيراً"
+     },
+     {
+      "code": "GRAM",
+      "note": "أن استخدم: أن يستخدموا"
+     },
+     {
+      "code": "GRAM",
+      "note": "المعلمين سيعلمونها: المعلمون"
+     },
+     {
+      "code": "TERM",
+      "note": "سيعلمونها: سيصححونها"
+     },
+     {
+      "code": "TERM",
+      "note": "ردود فعل: ملاحظات"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة.",
+   "notes_en": "Retry.",
+   "audio_source": "L1-P2-S06",
+   "audio_model": "L1-P2-M06",
+   "storage_key": "tp_practice_L1-P2-06"
+  }
+ ],
+ "back_translation_task": {
+  "passage": "L1-P2-01",
+  "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
+  "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
+ },
+ "mcqs": [
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q01",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'يدرس الطلاب في المكتبة كل يوم.'</div><div class=\"bi-qa\">ترجم إلى الإنجليزي: \"يدرس الطلاب في المكتبة كل يوم.\"</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Study the students in the library every day.</span><span class=\"bi-oa\">يدرس الطلاب في المكتبة كل يوم.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The students studies in the library every day.</span><span class=\"bi-oa\">الطلاب بيدرس.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The students studying in the library every day.</span><span class=\"bi-oa\">الطلاب بيدرسوا.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The students study in the library every day.</span><span class=\"bi-oa\">الطلاب بيدرسوا في المكتبة كل يوم.</span>"
+   ],
+   "ans": 3,
+   "why": "فاعل + فعل، والفعل بيتفق مع الجمع.",
+   "ex": [
+    "غلط: ترتيب عربي في الإنجليزي.",
+    "غلط: الفعل لازم يتفق مع الجمع.",
+    "غلط: ناقصة are.",
+    "صح: فاعل ثم فعل والفعل متفق مع الجمع."
+   ],
+   "i": 0,
+   "q0": "ترجم إلى الإنجليزي: \"يدرس الطلاب في المكتبة كل يوم.\"",
+   "o0": [
+    "يدرس الطلاب في المكتبة كل يوم.",
+    "الطلاب بيدرس.",
+    "الطلاب بيدرسوا.",
+    "الطلاب بيدرسوا في المكتبة كل يوم."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q02",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'لقد انتهيت من التقرير للتو.'</div><div class=\"bi-qa\">ترجم: \"لقد انتهيت من التقرير للتو.\"</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">I finish the report just now.</span><span class=\"bi-oa\">أنا بخلص التقرير دلوقتي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">I have just finished the report.</span><span class=\"bi-oa\">أنا لسه خلصت التقرير.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">I am finishing just the report.</span><span class=\"bi-oa\">أنا بخلص التقرير بس.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">I have just finish the report.</span><span class=\"bi-oa\">أنا خلصت التقرير للتو (الفعل غلط).</span>"
+   ],
+   "ans": 1,
+   "why": "have just + الفعل الثالث.",
+   "ex": [
+    "غلط: مضارع بسيط، المعنى مش قريب.",
+    "صح: have just + الفعل الثالث للحدث القريب.",
+    "غلط: معنى مختلف.",
+    "غلط: finish لازم finished."
+   ],
+   "i": 1,
+   "q0": "ترجم: \"لقد انتهيت من التقرير للتو.\"",
+   "o0": [
+    "أنا بخلص التقرير دلوقتي.",
+    "أنا لسه خلصت التقرير.",
+    "أنا بخلص التقرير بس.",
+    "أنا خلصت التقرير للتو (الفعل غلط)."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q03",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'She has been studying English for two years.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">She has been studying English for two years.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">She will study English for two years.</span><span class=\"bi-oa\">هي ستدرس الإنجليزية سنتين.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">She has been studying English for two years.</span><span class=\"bi-oa\">هي تدرس الإنجليزية منذ سنتين.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">She has not been studying English for two years.</span><span class=\"bi-oa\">هي لا تدرس الإنجليزية منذ سنتين.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">She studied English two years ago and stopped.</span><span class=\"bi-oa\">هي كانت تدرس الإنجليزية قبل سنتين وتوقفت.</span>"
+   ],
+   "ans": 1,
+   "why": "has been + -ing + for = لسه مستمر.",
+   "ex": [
+    "غلط: مستقبل.",
+    "صح: المضارع التام المستمر = لسه مستمر.",
+    "غلط: نفي، عكس المعنى.",
+    "غلط: ده ماضي منتهي."
+   ],
+   "i": 2,
+   "q0": "ترجم: <span class=\"en\">She has been studying English for two years.</span>",
+   "o0": [
+    "هي ستدرس الإنجليزية سنتين.",
+    "هي تدرس الإنجليزية منذ سنتين.",
+    "هي لا تدرس الإنجليزية منذ سنتين.",
+    "هي كانت تدرس الإنجليزية قبل سنتين وتوقفت."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q04",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'الأخبار سارة.'</div><div class=\"bi-qa\">ترجم: \"الأخبار سارة.\"</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">The news is good.</span><span class=\"bi-oa\">الأخبار حلوة.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The news are good.</span><span class=\"bi-oa\">الأخبار حلوة (are).</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The newses is good.</span><span class=\"bi-oa\">الأخبار حلوة.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">News is a good.</span><span class=\"bi-oa\">الأخبار حاجة حلوة.</span>"
+   ],
+   "ans": 0,
+   "why": "news مفرد.",
+   "ex": [
+    "صح: news اسم غير معدود ومعاه فعل مفرد.",
+    "غلط: news مش جمع.",
+    "غلط: مفيش جمع لـ news.",
+    "غلط: a زيادة."
+   ],
+   "i": 3,
+   "q0": "ترجم: \"الأخبار سارة.\"",
+   "o0": [
+    "الأخبار حلوة.",
+    "الأخبار حلوة (are).",
+    "الأخبار حلوة.",
+    "الأخبار حاجة حلوة."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q05",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'ابني طبيب ويعمل في مستشفى كبير.'</div><div class=\"bi-qa\">ترجم: \"ابني طبيب ويعمل في مستشفى كبير.\"</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">My son is doctor and works in big hospital.</span><span class=\"bi-oa\">ابني دكتور.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">My son is the doctor and works in the big hospital.</span><span class=\"bi-oa\">ابني هو الدكتور.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">My son is a doctor and works in a big hospital.</span><span class=\"bi-oa\">ابني دكتور وبيشتغل في مستشفى كبير.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">My son doctor works in a big hospital.</span><span class=\"bi-oa\">ابني دكتور بيشتغل.</span>"
+   ],
+   "ans": 2,
+   "why": "a/the ضرورية، والعربي ما فيهاش.",
+   "ex": [
+    "غلط: ناقصة a قبل المهنة والمستشفى.",
+    "غلط: the بتحدد حاجة معروفة وتغير المعنى.",
+    "صح: a مع المهنة، وa مع مستشفى غير محدد.",
+    "غلط: ناقصة is."
+   ],
+   "i": 4,
+   "q0": "ترجم: \"ابني طبيب ويعمل في مستشفى كبير.\"",
+   "o0": [
+    "ابني دكتور.",
+    "ابني هو الدكتور.",
+    "ابني دكتور وبيشتغل في مستشفى كبير.",
+    "ابني دكتور بيشتغل."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q06",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">What should a translator do when 'she' in 'Sara told Mona that she passed' is unclear?</div><div class=\"bi-qa\">إيه اللي يعمله المترجم لما \"she\" مش واضحة في <span class=\"en\">Sara told Mona that she passed</span>؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Check the context or ask the client</span><span class=\"bi-oa\">يشوف السياق أو يسأل العميل</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Choose the first name always</span><span class=\"bi-oa\">يختار أول اسم دايماً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Delete the pronoun</span><span class=\"bi-oa\">يمسح الضمير</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Use 'they'</span><span class=\"bi-oa\">يستخدم they</span>"
+   ],
+   "ans": 0,
+   "why": "الضمير لازم يكون واضح قبل الترجمة.",
+   "ex": [
+    "صح: الضمير لازم يتربط بالاسم الصح.",
+    "غلط: تخمين.",
+    "غلط: ممكن يضيع المعنى.",
+    "غلط: غلط نحوي هنا."
+   ],
+   "i": 5,
+   "q0": "إيه اللي يعمله المترجم لما \"she\" مش واضحة في <span class=\"en\">Sara told Mona that she passed</span>؟",
+   "o0": [
+    "يشوف السياق أو يسأل العميل",
+    "يختار أول اسم دايماً",
+    "يمسح الضمير",
+    "يستخدم they"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q07",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'You must not enter.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">You must not enter.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">You must enter.</span><span class=\"bi-oa\">يجب أن تدخل.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">You may enter.</span><span class=\"bi-oa\">ربما تدخل.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">You must not enter.</span><span class=\"bi-oa\">يجب ألا تدخل.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">You do not need to enter.</span><span class=\"bi-oa\">لا تحتاج أن تدخل.</span>"
+   ],
+   "ans": 2,
+   "why": "must not ≠ don't have to.",
+   "ex": [
+    "غلط: عكس المعنى.",
+    "غلط: معنى مختلف.",
+    "صح: must not = ممنوع.",
+    "غلط: ده don't have to مش must not."
+   ],
+   "i": 6,
+   "q0": "ترجم: <span class=\"en\">You must not enter.</span>",
+   "o0": [
+    "يجب أن تدخل.",
+    "ربما تدخل.",
+    "يجب ألا تدخل.",
+    "لا تحتاج أن تدخل."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q08",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'تم تسليم الطرود أمس.'</div><div class=\"bi-qa\">ترجم: \"تم تسليم الطرود أمس.\"</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">The parcels were delivered yesterday.</span><span class=\"bi-oa\">الطرود اتسلمت امبارح.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The parcels delivered yesterday.</span><span class=\"bi-oa\">الطرود سلمت امبارح.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The parcels are delivered yesterday.</span><span class=\"bi-oa\">الطرود بتتسلم امبارح.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">They were delivered the parcels yesterday.</span><span class=\"bi-oa\">هم اتسلموا الطرود.</span>"
+   ],
+   "ans": 0,
+   "why": "were + الفعل الثالث.",
+   "ex": [
+    "صح: مبني للمجهول ماضي.",
+    "غلط: ناقصة were.",
+    "غلط: are مع yesterday غلط.",
+    "غلط: المفعول غلط."
+   ],
+   "i": 7,
+   "q0": "ترجم: \"تم تسليم الطرود أمس.\"",
+   "o0": [
+    "الطرود اتسلمت امبارح.",
+    "الطرود سلمت امبارح.",
+    "الطرود بتتسلم امبارح.",
+    "هم اتسلموا الطرود."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q09",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'If it rains tomorrow, we will stay at home.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">If it rains tomorrow, we will stay at home.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">If it had rained tomorrow...</span><span class=\"bi-oa\">لو أمطرت غداً لكنا بقينا في البيت.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">If it rains tomorrow, we will stay at home.</span><span class=\"bi-oa\">إذا أمطرت غداً، سنبقى في البيت.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">If it rained yesterday, we stayed at home.</span><span class=\"bi-oa\">إذا أمطرت أمس، بقينا في البيت.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">When it rained we were at home.</span><span class=\"bi-oa\">عندما أمطرت كنا في البيت.</span>"
+   ],
+   "ans": 1,
+   "why": "if + مضارع، will + فعل.",
+   "ex": [
+    "غلط: ده شرط مستحيل في الماضي.",
+    "صح: شرط ممكن في المستقبل.",
+    "غلط: ماضي.",
+    "غلط: ماضي."
+   ],
+   "i": 8,
+   "q0": "ترجم: <span class=\"en\">If it rains tomorrow, we will stay at home.</span>",
+   "o0": [
+    "لو أمطرت غداً لكنا بقينا في البيت.",
+    "إذا أمطرت غداً، سنبقى في البيت.",
+    "إذا أمطرت أمس، بقينا في البيت.",
+    "عندما أمطرت كنا في البيت."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P2-Q10",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Ahmed said yesterday: 'I will travel tomorrow.' Today, report his words in indirect speech.</div><div class=\"bi-qa\">قال أحمد أمس: \"سأسافر غداً\". اليوم مرّ الوقت، وتنقل كلامه بشكل غير مباشر. ترجم إلى الإنجليزية:</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">He said him will travel tomorrow.</span><span class=\"bi-oa\">قال له سأسافر.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">He says he travelled yesterday.</span><span class=\"bi-oa\">هو بيقول إنه سافر امبارح.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">He said he traveled the day before.</span><span class=\"bi-oa\">قال إنه سافر اليوم السابق.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">He said he would travel the next day.</span><span class=\"bi-oa\">قال إنه سيسافر في اليوم التالي.</span>"
+   ],
+   "ans": 3,
+   "why": "reported speech: would + the next day.",
+   "ex": [
+    "غلط: him غلط.",
+    "غلط: وقت مختلف.",
+    "غلط: ماضي مش مستقبل.",
+    "صح: الكلام المنقول: will تبقى would وtomorrow تبقى the next day."
+   ],
+   "i": 9,
+   "q0": "قال أحمد أمس: \"سأسافر غداً\". اليوم مرّ الوقت، وتنقل كلامه بشكل غير مباشر. ترجم إلى الإنجليزية:",
+   "o0": [
+    "قال له سأسافر.",
+    "هو بيقول إنه سافر امبارح.",
+    "قال إنه سافر اليوم السابق.",
+    "قال إنه سيسافر في اليوم التالي."
+   ]
+  }
+ ],
+ "pass_to_next_unit": 70
+}

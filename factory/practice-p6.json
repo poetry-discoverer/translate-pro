@@ -1,0 +1,915 @@
+{
+ "id": "L1-P6",
+ "title": "Practice Unit 6: Process and profession (lessons 27-34)",
+ "source_note": "Written by the W1 writer to the canon scopes of the unit; texts are original and fictional (names, prices, and dates are examples). Rules come from lessons written by other writers, so the reviewer should check them against final L1-27 to L1-34. Dates checked: 11 Nov 2026 is a Wednesday and 20 Nov 2026 is a Friday. The rate (EGP 1.20 per word) is only an example inside a practice text, not market advice.",
+ "rubric": {
+  "name_ar": "روبريك تدريبي داخلي",
+  "name_en": "Internal training rubric",
+  "total": 100,
+  "criteria": [
+   {
+    "id": "meaning",
+    "ar": "المعنى والدقة",
+    "en": "Meaning and accuracy",
+    "max": 40,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "36-40",
+      "desc_en": "All meaning kept. Nothing added or left out.",
+      "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "28-35",
+      "desc_en": "Small gaps that do not change the message.",
+      "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "20-27",
+      "desc_en": "One or two real meaning errors.",
+      "desc_ar": "غلطة أو اتنين في المعنى."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-19",
+      "desc_en": "Many meaning errors. The reader may be misled.",
+      "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
+     }
+    ]
+   },
+   {
+    "id": "natural",
+    "ar": "اللغة الطبيعية",
+    "en": "Natural target language",
+    "max": 30,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "27-30",
+      "desc_en": "Reads like a text written in the target language.",
+      "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "21-26",
+      "desc_en": "Mostly natural, a few stiff phrases.",
+      "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "15-20",
+      "desc_en": "Understandable but often word by word.",
+      "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-14",
+      "desc_en": "Hard to read. Grammar or order often wrong.",
+      "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
+     }
+    ]
+   },
+   {
+    "id": "terms",
+    "ar": "المصطلح والأسلوب",
+    "en": "Terms and register",
+    "max": 20,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "18-20",
+      "desc_en": "Right words and one steady level of formality.",
+      "desc_ar": "كلمات صح ومستوى رسمية ثابت."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "14-17",
+      "desc_en": "One or two weak word choices.",
+      "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "10-13",
+      "desc_en": "Several wrong words or mixed formality.",
+      "desc_ar": "كلمات غلط أو خلط مستويات."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-9",
+      "desc_en": "Wrong terms and wrong tone for the reader.",
+      "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
+     }
+    ]
+   },
+   {
+    "id": "mechanics",
+    "ar": "الكتابة",
+    "en": "Mechanics",
+    "max": 10,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "9-10",
+      "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
+      "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "7-8",
+      "desc_en": "One or two small slips.",
+      "desc_ar": "هفوة أو اتنين صغيرين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "5-6",
+      "desc_en": "Several slips.",
+      "desc_ar": "هفوات كتير."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-4",
+      "desc_en": "Many slips. The text is hard to trust.",
+      "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
+     }
+    ]
+   }
+  ],
+  "codes": {
+   "MEAN": "wrong meaning",
+   "OMIT": "something missing",
+   "ADD": "something added",
+   "GRAM": "grammar",
+   "NAT": "unnatural, translated-sounding",
+   "TERM": "wrong term or word choice",
+   "REG": "wrong formality",
+   "MECH": "spelling, punctuation, numbers, names"
+  },
+  "pass_mark": 70,
+  "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
+  "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
+  "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
+  "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
+  "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
+  "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
+ },
+ "checklist": [
+  {
+   "ar": "قريت النص كله قبل ما أبدأ، وحددت القارئ والغرض.",
+   "en": "I read the whole text first and named the reader and purpose."
+  },
+  {
+   "ar": "استخدمت قاموساً أو قائمة مصطلحات وتأكدت من المعنى المناسب للسياق.",
+   "en": "I used a dictionary or glossary and checked the sense in context."
+  },
+  {
+   "ar": "الاختصارات اتفهمت واتنقلت بمقابلها المناسب.",
+   "en": "Abbreviations are understood and moved to the right equivalent."
+  },
+  {
+   "ar": "الرموز والأرقام والتواريخ والأسماء اتحافظ عليها وراجعتها.",
+   "en": "Tags, numbers, dates, and names are kept and checked."
+  },
+  {
+   "ar": "لو استخدمت ترجمة آلية فراجعتها بنفسي ومحطتش نص سري على موقع مش مصرح بيه.",
+   "en": "If I used machine translation, I reviewed it myself and did not upload confidential text."
+  },
+  {
+   "ar": "التزامي بالموعد والسعر والسرية واضح ومكتوب.",
+   "en": "My promises about deadline, rate, and confidentiality are clear and written."
+  },
+  {
+   "ar": "راجعت الترجمة بعد استراحة وقريتها بصوت عالي.",
+   "en": "I revised after a break and read it aloud."
+  }
+ ],
+ "passages": [
+  {
+   "id": "L1-P6-01",
+   "num": "01",
+   "direction": "AR>EN",
+   "approx_words": 105,
+   "brief": {
+    "reader": {
+     "ar": "عميلة اسمها السيدة هالة",
+     "en": "a client, Ms Hala"
+    },
+    "purpose": {
+     "ar": "تأكيد مشروع (موعد وسعر وسرية)",
+     "en": "confirm a job (deadline, rate, confidentiality)"
+    },
+    "place": {
+     "ar": "إيميل مهني",
+     "en": "a professional email"
+    }
+   },
+   "source_text": "عزيزتي السيدة هالة، شكراً لثقتك بي. استلمتُ الملف المكوّن من ٢٥٠٠ كلمة، وسأسلّم الترجمة يوم الأربعاء ١١ نوفمبر ٢٠٢٦ قبل الخامسة مساءً. السعر ١٫٢ جنيه مصري للكلمة، أي ٣٠٠٠ جنيه إجمالاً، ويشمل المراجعة النهائية. أتعهد بالمحافظة على سرية الملف وعدم مشاركته مع أي طرف آخر. وإذا وجدت أثناء العمل مصطلحاً غير واضح، فسأسألك قبل أن أخمّن. كما أرجو إرسال قائمة المصطلحات المعتمدة لديكم إن وُجدت. مع الشكر، منى.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Dear Ms Hala, Thank you for your trust. I have received the 2,500-word file and will deliver the translation on Wednesday, 11 November 2026, before 5 p.m. The rate is EGP 1.20 per word, which comes to EGP 3,000 in total, including a final review. I promise to keep the file confidential and not share it with anyone else. If I come across an unclear term while working, I will ask you before I guess. Please also send your approved glossary, if you have one. Thanks, Mona",
+     "why": "الرقم والتاريخ والمبلغ محفوظين، وتعهد السرية واضح بصيغة مهنية."
+    },
+    {
+     "label": "B",
+     "text": "Dear Ms Hala, Thank you for choosing me. I have received your 2,500-word file and will deliver the translation before 5 p.m. on Wednesday 11 November 2026. My rate is EGP 1.20 per word (EGP 3,000 in total), final review included. I will keep the file strictly confidential and will not share it with anyone. If a term is unclear, I will check with you rather than guess. If you have an approved glossary, please send it to me. Many thanks, Mona",
+     "why": "نفس الالتزامات بصياغة أخف."
+    }
+   ],
+   "weak_version": {
+    "text": "Dear Mrs Hala, Thanks for your trust in me. I received the file composed of 2500 words, and I will hand over the translation on Wednesday 11/11/2026 before the five evening. The price is 1.2 pound for the word, that is 3000 pound total, and includes the final review. I pledge to keep the secrecy of the file and not participate it with any other side. If I found during work a term not clear, I will ask you before I guess. Also I hope to send the list of the terms approved with you if existed.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "composed of 2500 words: 2,500-word"
+     },
+     {
+      "code": "NAT",
+      "note": "before the five evening: before 5 p.m."
+     },
+     {
+      "code": "TERM",
+      "note": "price / pound / for the word: rate / EGP / per word"
+     },
+     {
+      "code": "MECH",
+      "note": "1.2 pound: EGP 1.20 والمبلغ الكلي EGP 3,000"
+     },
+     {
+      "code": "NAT",
+      "note": "keep the secrecy / not participate it with any other side: keep it confidential / not share it with anyone"
+     },
+     {
+      "code": "GRAM",
+      "note": "If I found: If I find / come across"
+     },
+     {
+      "code": "NAT",
+      "note": "Also I hope to send ... if existed: Please send ... if you have one"
+     }
+    ]
+   },
+   "notes_ar": "بريد المترجم: التزام واضح بالموعد والسعر والسرية. (L1-32، L1-33، L1-29)",
+   "notes_en": "A translator's email: clear promises about deadline, rate, and confidentiality. See L1-32, L1-33, and L1-29.",
+   "audio_source": "L1-P6-S01",
+   "audio_model": "L1-P6-M01",
+   "storage_key": "tp_practice_L1-P6-01"
+  },
+  {
+   "id": "L1-P6-02",
+   "num": "02",
+   "direction": "AR>EN",
+   "approx_words": 100,
+   "brief": {
+    "reader": {
+     "ar": "طلاب ترجمة",
+     "en": "translation students"
+    },
+    "purpose": {
+     "ar": "نصيحة عن استخدام الترجمة الآلية",
+     "en": "advice about using machine translation"
+    },
+    "place": {
+     "ar": "مقال قصير",
+     "en": "a short article"
+    }
+   },
+   "source_text": "تساعدنا برامج الترجمة الآلية على فهم النص بسرعة، لكنها قد تخطئ في المعنى، خصوصاً مع الكلمات متعددة المعاني والتعابير الاصطلاحية. لذلك لا ينبغي الاعتماد عليها دون مراجعة، وخاصة في النصوص الطبية أو القانونية. ينصح المترجمون بقراءة الناتج كاملاً ومقارنته بالنص الأصلي جملة جملة، وبتصحيح الأرقام والأسماء بأنفسهم. وإذا كان النص سرياً، فلا يجوز رفعه إلى أي موقع إلا بإذن العميل وباستخدام أداة مسموح بها في الاتفاق، بعد فحص سياسة البيانات فيها. وتبقى المسؤولية على المترجم لا على البرنامج.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Machine translation tools help us understand a text quickly, but they can make mistakes in meaning, especially with words that have several meanings and with idioms. For that reason, we should not rely on them without review, especially for medical or legal texts. Translators recommend reading the whole output, comparing it with the source sentence by sentence, and correcting numbers and names themselves. If a text is confidential, it should not be uploaded to any website unless the client has given permission and the tool is allowed under the agreement, after its data policy has been checked. The responsibility stays with the translator, not the program.",
+     "why": "الجمل الطويلة اتقسمت في الإنجليزي، والتحذيرات محفوظة بدون مبالغة، وشرط إذن العميل واضح."
+    },
+    {
+     "label": "B",
+     "text": "Machine translation helps us grasp a text fast, but it can get the meaning wrong, particularly with polysemous words and idioms. So it should not be used without review, especially for medical or legal material. Translators recommend reading the full output, comparing it with the source sentence by sentence, and checking numbers and names themselves. A confidential text should be uploaded only with the client's permission, to a tool the agreement allows, and after its data policy has been checked. The translator, not the software, remains responsible.",
+     "why": "صياغة أقصر، وpolysemous ممكن تبدلها بـ having many meanings للمستوى الأبسط."
+    }
+   ],
+   "weak_version": {
+    "text": "The programs of the automatic translation help us to understand the text quickly, but they may do mistake in the meaning, especially with the words of many meanings and the idiomatic expressions. Therefore it is not appropriate to depend on it without review, and especially in the medical or legal texts. The translators advise to read the output complete and compare it with the original text sentence sentence, and to correct the numbers and names by themselves. If the text is secret, it is not permissible to lift it to any site except with the permission of the client and with a tool allowed in the agreement, after checking the policy of the data. And the responsibility remains on the translator not on the program.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "programs of the automatic translation: machine translation tools"
+     },
+     {
+      "code": "GRAM",
+      "note": "may do mistake: can make mistakes"
+     },
+     {
+      "code": "NAT",
+      "note": "words of many meanings: words with several meanings"
+     },
+     {
+      "code": "GRAM",
+      "note": "depend on it: rely on them (الجمع)"
+     },
+     {
+      "code": "GRAM",
+      "note": "advise to read: recommend reading"
+     },
+     {
+      "code": "NAT",
+      "note": "sentence sentence: sentence by sentence"
+     },
+     {
+      "code": "TERM",
+      "note": "secret: confidential"
+     },
+     {
+      "code": "TERM",
+      "note": "lift: upload"
+     },
+     {
+      "code": "NAT",
+      "note": "lift it to any site except with the permission ...: upload it only with the client's permission to an allowed tool, after checking its data policy"
+     },
+     {
+      "code": "NAT",
+      "note": "remains on the translator: stays with the translator"
+     }
+    ]
+   },
+   "notes_ar": "الترجمة الآلية مساعد ومش بديل. (L1-30، L1-32)",
+   "notes_en": "Machine translation is a helper, not a replacement. See L1-30 and L1-32.",
+   "audio_source": "L1-P6-S02",
+   "audio_model": "L1-P6-M02",
+   "storage_key": "tp_practice_L1-P6-02"
+  },
+  {
+   "id": "L1-P6-03",
+   "num": "03",
+   "direction": "EN>AR",
+   "approx_words": 105,
+   "brief": {
+    "reader": {
+     "ar": "مترجم يعمل لدى وكالة",
+     "en": "a translator working for an agency"
+    },
+    "purpose": {
+     "ar": "تعليمات مشروع",
+     "en": "project instructions"
+    },
+    "place": {
+     "ar": "إيميل من مديرة المشروع الدكتورة رنا علي (امرأة)",
+     "en": "an email from the project manager, Dr Rana Ali (a woman)"
+    }
+   },
+   "source_text": "Project brief: Please translate the attached user guide (approx. 1,800 words) from English into Arabic by 3 p.m. on Friday, 20 November 2026. Use the glossary provided; e.g., 'dashboard' = لوحة المعلومات. Keep product names as they are. Keep the tables and numbering as in the original. The file is open in a CAT tool, so please do not edit the tags in curly brackets, such as {1}. If anything is unclear, contact the project manager, Dr. Rana Ali. Thank you.",
+   "models": [
+    {
+     "label": "A",
+     "text": "نبذة عن المشروع: يُرجى ترجمة دليل المستخدم المرفق (نحو ١٨٠٠ كلمة) من الإنجليزية إلى العربية بحلول الساعة الثالثة عصراً يوم الجمعة ٢٠ نوفمبر ٢٠٢٦. استخدم قائمة المصطلحات المرفقة، مثلاً: dashboard = لوحة المعلومات. أبقِ أسماء المنتجات كما هي. حافظ على الجداول والترقيم كما في الأصل. الملف مفتوح في أداة ترجمة بمساعدة الحاسوب، فلا تعدّل الرموز الموجودة بين الأقواس المعقوفة، مثل {1}. وإذا كان أي شيء غير واضح، فتواصل مع مديرة المشروع د. رنا علي. شكراً لك.",
+     "why": "الاختصارات (approx., e.g., Dr.) اتنقلت بمقابلها العربي، والتاريخ والوقت والأسماء محفوظة."
+    },
+    {
+     "label": "B",
+     "text": "ملخص المشروع: المطلوب ترجمة دليل المستخدم المرفق، وهو نحو ١٨٠٠ كلمة، من الإنجليزية إلى العربية، وتسليمها بحلول الساعة ٣ عصراً يوم الجمعة ٢٠ نوفمبر ٢٠٢٦. التزم بقائمة المصطلحات المرفقة (مثل dashboard = لوحة المعلومات)، وأبقِ أسماء المنتجات بلا ترجمة، وحافظ على الجداول والترقيم. الملف مفتوح في أداة CAT، لذا لا تغيّر الرموز بين الأقواس المعقوفة، مثل {1}. للاستفسار تواصل مع مديرة المشروع الدكتورة رنا علي. شكراً.",
+     "why": "الدكتورة بدل د. مناسبة، وبقيت أداة CAT كما هي لأنها معروفة للمترجمين."
+    }
+   ],
+   "weak_version": {
+    "text": "ملخص المشروع: من فضلك ترجم دليل المستخدم المرفق، حوالي ١٨٠٠ كلمة، من الإنجليزي للعربي بحلول ٣ مساءً يوم الجمعة ٢٠ نوفمبر ٢٠٢٦. استخدم قاموس المصطلحات المقدم؛ مثلاً dashboard = لوحة القيادة. لا تترجم أسماء المنتجات. احتفظ بالطاولات والترقيم كما الأصلي. الملف في أداة CAT لذلك من فضلك لا تحرر العلامات {١}. اتصل بالمدير الدكتور رنا علي لو أي شيء غير واضح.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "لوحة القيادة: لوحة المعلومات حسب قائمة المصطلحات المرفقة"
+     },
+     {
+      "code": "TERM",
+      "note": "الطاولات: الجداول"
+     },
+     {
+      "code": "GRAM",
+      "note": "المدير الدكتور رنا: مديرة المشروع الدكتورة رنا (رنا امرأة)"
+     },
+     {
+      "code": "MECH",
+      "note": "العلامات {١}: لا تغيّر الرموز كما هي ({1})"
+     },
+     {
+      "code": "REG",
+      "note": "لو أي شيء: إذا كان أي شيء (خلط عامية وفصحى)"
+     },
+     {
+      "code": "NAT",
+      "note": "احتفظ بالطاولات والترقيم كما الأصلي: حافظ على الجداول والترقيم كما في الأصل"
+     }
+    ]
+   },
+   "notes_ar": "الاختصارات والمصطلحات المعتمدة وعدم لمس الرموز في أداة CAT. (L1-31، L1-30، L1-28)",
+   "notes_en": "Abbreviations, approved terms, and not touching tags in a CAT tool. See L1-31, L1-30, and L1-28.",
+   "audio_source": "L1-P6-S03",
+   "audio_model": "L1-P6-M03",
+   "storage_key": "tp_practice_L1-P6-03"
+  },
+  {
+   "id": "L1-P6-04",
+   "num": "04",
+   "direction": "EN>AR",
+   "approx_words": 105,
+   "brief": {
+    "reader": {
+     "ar": "مترجمون مبتدئون",
+     "en": "beginner translators"
+    },
+    "purpose": {
+     "ar": "نصائح لبدء العمل الحر",
+     "en": "advice for starting freelance work"
+    },
+    "place": {
+     "ar": "مقال في مدونة",
+     "en": "a blog article"
+    }
+   },
+   "source_text": "Starting as a freelance translator can feel difficult, because you have no portfolio yet. A good first step is to translate a few short texts for free, with permission, for example for a charity or a student project, and to keep them in a folder with the source text. Before you show any sample to a client, use only texts you are allowed to share, and get clear permission before showing work you did for another client. When you accept a job, confirm the deadline, the word count, and the rate in writing. Never promise a deadline you cannot meet, and ask more experienced colleagues for help when you are stuck.",
+   "models": [
+    {
+     "label": "A",
+     "text": "قد يبدو البدء كمترجم مستقل صعباً لأنه لا يوجد لديك ملف أعمال بعد. من الخطوات الجيدة أن تترجم بضعة نصوص قصيرة مجاناً وبإذن أصحابها، مثلاً لجمعية خيرية أو لمشروع طلابي، وأن تحفظها في مجلد مع النص الأصلي. وقبل أن تعرض أي عينة على عميل، استخدم نصوصاً يُسمح لك بمشاركتها، واطلب إذناً صريحاً قبل عرض عمل أنجزته لعميل آخر. وعندما تقبل عملاً، أكّد الموعد وعدد الكلمات والسعر كتابةً. ولا تعد بموعد لا تستطيع الالتزام به، واطلب المساعدة من زملاء أكثر خبرة حين تتعثر.",
+     "why": "portfolio = ملف أعمال، freelance = مستقل، وconfidential = سري."
+    },
+    {
+     "label": "B",
+     "text": "الدخول إلى العمل الحر في الترجمة قد يبدو صعباً لأنك لا تملك ملف أعمال بعد. ابدأ بترجمة بضعة نصوص قصيرة تطوعاً وبإذن أصحابها، لجمعية خيرية أو لمشروع طلابي مثلاً، واحفظها مع نصوصها الأصلية. وقبل عرض أي عينة على عميل، استخدم نصوصاً يُسمح لك بمشاركتها، واطلب إذناً صريحاً قبل عرض عمل أنجزته لعميل آخر. وعند قبول المهمة، ثبّت الموعد وعدد الكلمات والسعر كتابةً. لا تقطع وعداً بموعد لا تقدر عليه، واستعن بزملاء أكثر خبرة عند الحاجة.",
+     "why": "صياغة مختلفة بنفس المعلومات."
+    }
+   ],
+   "weak_version": {
+    "text": "أن تبدأ كمترجم فري لانسر ممكن أن يشعر صعب، لأنك لا تملك حقيبة بعد. خطوة أولى جيدة هي أن تترجم بعض نصوص قصيرة مجاناً، مثل لجمعية الخير أو مشروع طالب، وتحتفظ بها في ملف مع النص المصدر. قبل أن تظهر أي عينة لعميل، استخدم نصوص مسموح مشاركتها واطلب إذن صريح لو الشغل لعميل ثاني. عندما تقبل شغل، أكد الميعاد وعدد الكلمات والسعر بالكتابة. أبداً لا تعد بميعاد لا تقدر عليه، واسأل الزملاء الأخبر لمساعدة عندما تكون عالق.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "فري لانسر: مترجم مستقل"
+     },
+     {
+      "code": "TERM",
+      "note": "حقيبة: ملف أعمال"
+     },
+     {
+      "code": "GRAM",
+      "note": "بعض نصوص قصيرة: بعض النصوص القصيرة (أو بضعة نصوص قصيرة)"
+     },
+     {
+      "code": "NAT",
+      "note": "جمعية الخير: جمعية خيرية"
+     },
+     {
+      "code": "REG",
+      "note": "لو / شغل / الميعاد: إذا كان / عملاً / الموعد"
+     },
+     {
+      "code": "GRAM",
+      "note": "عالق: عالقاً/حين تتعثر"
+     }
+    ]
+   },
+   "notes_ar": "ملف الأعمال بيتبني بالتطوع والاحتفاظ بالأصل والتصريح بالسرية. (L1-33، L1-32)",
+   "notes_en": "A portfolio can be built with volunteer work, keeping the source, and respecting confidentiality. See L1-33 and L1-32.",
+   "audio_source": "L1-P6-S04",
+   "audio_model": "L1-P6-M04",
+   "storage_key": "tp_practice_L1-P6-04"
+  }
+ ],
+ "retry_passages": [
+  {
+   "id": "L1-P6-05",
+   "num": "05",
+   "direction": "AR>EN",
+   "approx_words": 70,
+   "brief": {
+    "reader": {
+     "ar": "طلاب ترجمة",
+     "en": "translation students"
+    },
+    "purpose": {
+     "ar": "نصائح مراجعة",
+     "en": "revision tips"
+    },
+    "place": {
+     "ar": "ورقة نصائح",
+     "en": "a tips sheet"
+    }
+   },
+   "source_text": "بعد أن تنتهي من الترجمة، لا تسلّمها فوراً. اقرأ النص مرة أخرى بعد استراحة قصيرة، وقارن الأرقام والتواريخ بالأصل، وتأكد من عدم نسيان أي جملة. ثم اقرأه بصوت عالٍ لتكتشف العبارات الثقيلة. وأخيراً، راجع الإملاء والترقيم قبل الإرسال.",
+   "models": [
+    {
+     "label": "A",
+     "text": "After you finish translating, do not deliver it immediately. Read the text again after a short break, compare the numbers and dates with the source, and make sure no sentence has been left out. Then read it aloud to find awkward phrases. Finally, check spelling and punctuation before sending.",
+     "why": "الأوامر بتفضل أوامر، والترتيب محفوظ."
+    },
+    {
+     "label": "B",
+     "text": "When you have finished translating, do not send it right away. Take a short break and read the text again. Check numbers and dates against the original, and make sure you have not skipped a sentence. Reading it aloud will show you awkward phrases. Last, check spelling and punctuation before you send.",
+     "why": "نفس الخطوات بصياغة مختلفة."
+    }
+   ],
+   "weak_version": {
+    "text": "After you end from the translation, do not hand over it immediately. Read the text again after a short rest, and compare the numbers and the dates with the origin, and be sure of not forgetting any sentence. Then read it with loud voice to discover the heavy phrases. At the end, review the dictation and the punctuation before the sending.",
+    "errors": [
+     {
+      "code": "GRAM",
+      "note": "end from the translation: finish translating"
+     },
+     {
+      "code": "GRAM",
+      "note": "hand over it: hand it over"
+     },
+     {
+      "code": "TERM",
+      "note": "origin: source/original"
+     },
+     {
+      "code": "NAT",
+      "note": "be sure of not forgetting: make sure no sentence is left out"
+     },
+     {
+      "code": "NAT",
+      "note": "with loud voice: aloud"
+     },
+     {
+      "code": "TERM",
+      "note": "dictation: spelling"
+     },
+     {
+      "code": "GRAM",
+      "note": "before the sending: before sending"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة: المراجعة. (L1-29)",
+   "notes_en": "Retry: revision. See L1-29.",
+   "audio_source": "L1-P6-S05",
+   "audio_model": "L1-P6-M05",
+   "storage_key": "tp_practice_L1-P6-05"
+  },
+  {
+   "id": "L1-P6-06",
+   "num": "06",
+   "direction": "EN>AR",
+   "approx_words": 75,
+   "brief": {
+    "reader": {
+     "ar": "طلاب مهتمون بالترجمة الشفوية",
+     "en": "students interested in interpreting"
+    },
+    "purpose": {
+     "ar": "شرح نوعين من الترجمة الشفوية",
+     "en": "explain two types of interpreting"
+    },
+    "place": {
+     "ar": "فقرة تعليمية",
+     "en": "a study paragraph"
+    }
+   },
+   "source_text": "An interpreter works with spoken language. In consecutive interpreting, the speaker talks for a short time, then stops, and the interpreter gives the message in the other language. In simultaneous interpreting, the interpreter speaks almost at the same time as the speaker, usually from a booth. Both need good listening, a strong memory, and calm nerves.",
+   "models": [
+    {
+     "label": "A",
+     "text": "يعمل المترجم الشفوي مع الكلام المنطوق. في الترجمة التتابعية يتحدث المتحدث مدة قصيرة ثم يتوقف، فينقل المترجم الرسالة إلى اللغة الأخرى. أما في الترجمة الفورية (التزامنية) فيتحدث المترجم تقريباً في الوقت نفسه مع المتحدث، وغالباً من داخل كابينة. وكلاهما يتطلب مهارة جيدة في الاستماع وذاكرة قوية وهدوءاً.",
+     "why": "consecutive = تتابعية وsimultaneous = فورية، وbooth = كابينة."
+    },
+    {
+     "label": "B",
+     "text": "المترجم الشفوي يتعامل مع الكلام المنطوق. في الترجمة التتابعية يتكلم المتحدث لفترة قصيرة ثم يتوقف، فينقل المترجم المعنى إلى اللغة الأخرى. وفي الترجمة الفورية يتكلم المترجم تقريباً مع المتحدث في اللحظة نفسها، عادةً من كابينة صوتية. ويحتاج النوعان إلى حسن الاستماع وذاكرة قوية وأعصاب هادئة.",
+     "why": "صياغة مختلفة بنفس المعنى."
+    }
+   ],
+   "weak_version": {
+    "text": "المترجم يشتغل مع لغة منطوقة. في الترجمة المتتالية المتحدث يتحدث وقت قصير ثم يوقف والمترجم يعطي الرسالة في اللغة الثانية. في الترجمة المتزامنة المترجم يتكلم تقريباً في نفس الوقت للمتحدث، عادة من كشك. الاثنين يحتاجون استماع جيد وذاكرة قوية وأعصاب هادئة.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "المترجم: المترجم الشفوي"
+     },
+     {
+      "code": "TERM",
+      "note": "كشك: كابينة"
+     },
+     {
+      "code": "GRAM",
+      "note": "ثم يوقف: ثم يتوقف"
+     },
+     {
+      "code": "GRAM",
+      "note": "في نفس الوقت للمتحدث: في الوقت نفسه مع المتحدث"
+     },
+     {
+      "code": "NAT",
+      "note": "يعطي الرسالة: ينقل الرسالة"
+     },
+     {
+      "code": "REG",
+      "note": "يشتغل/الاثنين: يعمل/كلاهما (خلط عامية وفصحى)"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة: الترجمة الشفوية. (L1-34)",
+   "notes_en": "Retry: interpreting. See L1-34.",
+   "audio_source": "L1-P6-S06",
+   "audio_model": "L1-P6-M06",
+   "storage_key": "tp_practice_L1-P6-06"
+  }
+ ],
+ "back_translation_task": {
+  "passage": "L1-P6-01",
+  "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
+  "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
+ },
+ "mcqs": [
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q01",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">What should you do before you start translating a text?</div><div class=\"bi-qa\">إيه اللي تعمله قبل ما تبدأ تترجم نص؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Start with the first word at once</span><span class=\"bi-oa\">ابدأ بأول كلمة فوراً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Translate only the titles</span><span class=\"bi-oa\">ترجم العناوين بس</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Read the whole text and find the reader and purpose</span><span class=\"bi-oa\">اقرأ النص كله وحدد القارئ والغرض</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Send it to the client</span><span class=\"bi-oa\">ابعته للعميل</span>"
+   ],
+   "ans": 2,
+   "why": "اقرأ ثم حلل ثم ترجم.",
+   "ex": [
+    "غلط: ممكن تفوتك معلومة.",
+    "غلط: النص أكبر من عناوينه.",
+    "صح: ده أول خطوة في العملية.",
+    "غلط: ده في الآخر."
+   ],
+   "i": 0,
+   "q0": "إيه اللي تعمله قبل ما تبدأ تترجم نص؟",
+   "o0": [
+    "ابدأ بأول كلمة فوراً",
+    "ترجم العناوين بس",
+    "اقرأ النص كله وحدد القارئ والغرض",
+    "ابعته للعميل"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q02",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">In a dictionary entry, a word has several meanings. What is the best step?</div><div class=\"bi-qa\">في مدخل قاموس، الكلمة ليها معاني كتيرة. إيه أحسن خطوة؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Check the part of speech and the example sentences to choose the sense</span><span class=\"bi-oa\">شوف نوع الكلمة والجمل المثال واختار المعنى</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Always pick the first meaning</span><span class=\"bi-oa\">اختار أول معنى دايماً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Pick the shortest meaning</span><span class=\"bi-oa\">اختار أقصر معنى</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Pick the meaning you like</span><span class=\"bi-oa\">اختار المعنى اللي يعجبك</span>"
+   ],
+   "ans": 0,
+   "why": "النوع والأمثلة.",
+   "ex": [
+    "صح: السياق بيحدد المعنى.",
+    "غلط: ممكن يكون غلط.",
+    "غلط: الطول مش معيار.",
+    "غلط: الاختيار بالسياق."
+   ],
+   "i": 1,
+   "q0": "في مدخل قاموس، الكلمة ليها معاني كتيرة. إيه أحسن خطوة؟",
+   "o0": [
+    "شوف نوع الكلمة والجمل المثال واختار المعنى",
+    "اختار أول معنى دايماً",
+    "اختار أقصر معنى",
+    "اختار المعنى اللي يعجبك"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q03",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">A sentence in the source is missing from the translation. Which error code fits?</div><div class=\"bi-qa\">جملة من النص الأصلي مش موجودة في الترجمة. أنهي رمز خطأ مناسب؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">OMIT</span><span class=\"bi-oa\">حذف</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">ADD</span><span class=\"bi-oa\">إضافة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">REG</span><span class=\"bi-oa\">أسلوب</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">MECH</span><span class=\"bi-oa\">كتابة</span>"
+   ],
+   "ans": 0,
+   "why": "OMIT = ناقص.",
+   "ex": [
+    "صح: جملة ناقصة.",
+    "غلط: ADD معناها زيادة.",
+    "غلط: REG للرسمية.",
+    "غلط: MECH للإملاء والأرقام."
+   ],
+   "i": 2,
+   "q0": "جملة من النص الأصلي مش موجودة في الترجمة. أنهي رمز خطأ مناسب؟",
+   "o0": [
+    "حذف",
+    "إضافة",
+    "أسلوب",
+    "كتابة"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q04",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">How should you treat machine translation output?</div><div class=\"bi-qa\">إزاي تتعامل مع ناتج الترجمة الآلية؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">As a final text</span><span class=\"bi-oa\">كنص نهائي</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">As a legal document</span><span class=\"bi-oa\">كوثيقة قانونية</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">As a secret key</span><span class=\"bi-oa\">كمفتاح سري</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">As a draft that you must review</span><span class=\"bi-oa\">كمسودة لازم تراجعها</span>"
+   ],
+   "ans": 3,
+   "why": "مسودة تتراجع.",
+   "ex": [
+    "غلط: ممكن يكون فيه أخطاء.",
+    "غلط: مش كده.",
+    "غلط: مش مرتبط.",
+    "صح: المسؤولية على المترجم."
+   ],
+   "i": 3,
+   "q0": "إزاي تتعامل مع ناتج الترجمة الآلية؟",
+   "o0": [
+    "كنص نهائي",
+    "كوثيقة قانونية",
+    "كمفتاح سري",
+    "كمسودة لازم تراجعها"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q05",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">In a CAT tool you see a tag like {1} inside a segment. What should you do?</div><div class=\"bi-qa\">في أداة CAT شفت رمز زي {1} جوه جملة. إيه اللي تعمله؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Keep it in the right place and do not change it</span><span class=\"bi-oa\">سيبه في مكانه الصح وما تغيروش</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Translate it into Arabic</span><span class=\"bi-oa\">ترجمه للعربي</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Delete it</span><span class=\"bi-oa\">امسحه</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Write it twice</span><span class=\"bi-oa\">اكتبه مرتين</span>"
+   ],
+   "ans": 0,
+   "why": "الرموز بتفضل.",
+   "ex": [
+    "صح: الرمز بيحافظ على التنسيق.",
+    "غلط: الرموز مش كلام.",
+    "غلط: هتبوّظ التنسيق.",
+    "غلط: غلط."
+   ],
+   "i": 4,
+   "q0": "في أداة CAT شفت رمز زي {1} جوه جملة. إيه اللي تعمله؟",
+   "o0": [
+    "سيبه في مكانه الصح وما تغيروش",
+    "ترجمه للعربي",
+    "امسحه",
+    "اكتبه مرتين"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q06",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">What does 'e.g.' mean?</div><div class=\"bi-qa\">إيه معنى <span class=\"en\">e.g.</span>؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">That is</span><span class=\"bi-oa\">أي</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">For example</span><span class=\"bi-oa\">مثلاً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">And so on</span><span class=\"bi-oa\">وهكذا</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">About</span><span class=\"bi-oa\">حوالي</span>"
+   ],
+   "ans": 1,
+   "why": "e.g. = مثلاً.",
+   "ex": [
+    "غلط: ده i.e.",
+    "صح: e.g. = for example.",
+    "غلط: ده etc.",
+    "غلط: ده approx."
+   ],
+   "i": 5,
+   "q0": "إيه معنى <span class=\"en\">e.g.</span>؟",
+   "o0": [
+    "أي",
+    "مثلاً",
+    "وهكذا",
+    "حوالي"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q07",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">A client sends a confidential contract. Can you paste it into a free online translator?</div><div class=\"bi-qa\">عميل بعتلك عقد سري. تقدر تحطه في مترجم مجاني على الإنترنت؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Yes, always</span><span class=\"bi-oa\">أيوه دايماً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Yes, if the site is fast</span><span class=\"bi-oa\">أيوه لو الموقع سريع</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Yes, after deleting the title</span><span class=\"bi-oa\">أيوه بعد مسح العنوان</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Not before getting the client's permission and checking the site's privacy policy</span><span class=\"bi-oa\">لا قبل ما تاخد إذن العميل وتتأكد من سياسة الخصوصية</span>"
+   ],
+   "ans": 3,
+   "why": "إذن وسياسة خصوصية.",
+   "ex": [
+    "غلط: غلط.",
+    "غلط: السرعة مش معيار.",
+    "غلط: ده مش كفاية.",
+    "صح: السرية التزام."
+   ],
+   "i": 6,
+   "q0": "عميل بعتلك عقد سري. تقدر تحطه في مترجم مجاني على الإنترنت؟",
+   "o0": [
+    "أيوه دايماً",
+    "أيوه لو الموقع سريع",
+    "أيوه بعد مسح العنوان",
+    "لا قبل ما تاخد إذن العميل وتتأكد من سياسة الخصوصية"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q08",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">A client asks for your offer. What is best to confirm in writing?</div><div class=\"bi-qa\">عميل طلب عرضك. إيه الأفضل تأكده كتابةً؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Only your favorite color</span><span class=\"bi-oa\">لونك المفضل بس</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The deadline, the word count, and the rate</span><span class=\"bi-oa\">الموعد وعدد الكلمات والسعر</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Only the font</span><span class=\"bi-oa\">الخط بس</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Nothing, trust is enough</span><span class=\"bi-oa\">ولا حاجة، الثقة تكفي</span>"
+   ],
+   "ans": 1,
+   "why": "اكتب الشروط.",
+   "ex": [
+    "غلط: مش مهم.",
+    "صح: ده بيمنع الخلاف.",
+    "غلط: مش كفاية.",
+    "غلط: الكتابة بتحمي الطرفين."
+   ],
+   "i": 7,
+   "q0": "عميل طلب عرضك. إيه الأفضل تأكده كتابةً؟",
+   "o0": [
+    "لونك المفضل بس",
+    "الموعد وعدد الكلمات والسعر",
+    "الخط بس",
+    "ولا حاجة، الثقة تكفي"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q09",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">In consecutive interpreting, when does the interpreter speak?</div><div class=\"bi-qa\">في الترجمة التتابعية، إمتى بيتكلم المترجم؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">At the same time as the speaker, from a booth</span><span class=\"bi-oa\">في نفس وقت المتحدث من كابينة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Never</span><span class=\"bi-oa\">أبداً</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">After the speaker stops for a short time</span><span class=\"bi-oa\">بعد ما المتحدث يتوقف فترة قصيرة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Before the speaker starts</span><span class=\"bi-oa\">قبل ما المتحدث يبدأ</span>"
+   ],
+   "ans": 2,
+   "why": "تتابعية = بعد المتحدث.",
+   "ex": [
+    "غلط: ده الفوري.",
+    "غلط: غلط.",
+    "صح: ده معنى التتابعية.",
+    "غلط: غلط."
+   ],
+   "i": 8,
+   "q0": "في الترجمة التتابعية، إمتى بيتكلم المترجم؟",
+   "o0": [
+    "في نفس وقت المتحدث من كابينة",
+    "أبداً",
+    "بعد ما المتحدث يتوقف فترة قصيرة",
+    "قبل ما المتحدث يبدأ"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P6-Q10",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">How can a beginner build a portfolio?</div><div class=\"bi-qa\">إزاي مترجم مبتدئ يبني ملف أعمال؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Copy a famous translation</span><span class=\"bi-oa\">انسخ ترجمة مشهورة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Translate a few short texts for a charity, with its permission, and keep them with the source</span><span class=\"bi-oa\">ترجم نصوص قصيرة لجمعية خيرية بإذنها واحتفظ بيها مع الأصل</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Use a client's confidential text without asking</span><span class=\"bi-oa\">استخدم نص سري لعميل من غير إذن</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Wait for ten years</span><span class=\"bi-oa\">استنى عشر سنين</span>"
+   ],
+   "ans": 1,
+   "why": "عينات من تطوع.",
+   "ex": [
+    "غلط: ده نسخ.",
+    "صح: ده بيبني عينات.",
+    "غلط: ده مخالف للسرية.",
+    "غلط: مش حل."
+   ],
+   "i": 9,
+   "q0": "إزاي مترجم مبتدئ يبني ملف أعمال؟",
+   "o0": [
+    "انسخ ترجمة مشهورة",
+    "ترجم نصوص قصيرة لجمعية خيرية بإذنها واحتفظ بيها مع الأصل",
+    "استخدم نص سري لعميل من غير إذن",
+    "استنى عشر سنين"
+   ]
+  }
+ ],
+ "pass_to_next_unit": 70
+}

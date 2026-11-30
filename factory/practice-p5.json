@@ -1,0 +1,907 @@
+{
+ "id": "L1-P5",
+ "title": "Practice Unit 5: Register and text types (lessons 21, 22, 45, 23, 47, 24-26)",
+ "source_note": "Written by the W1 writer to the canon scopes of the unit; texts are original and fictional. Rules come from lessons written by other writers, so the reviewer should check them against final L1-21 to L1-26, L1-45, L1-47. Letter conventions (Dear Sir or Madam with Yours faithfully) are British practice and should be confirmed. For official and legal texts the course says to ask the issuing body.",
+ "rubric": {
+  "name_ar": "روبريك تدريبي داخلي",
+  "name_en": "Internal training rubric",
+  "total": 100,
+  "criteria": [
+   {
+    "id": "meaning",
+    "ar": "المعنى والدقة",
+    "en": "Meaning and accuracy",
+    "max": 40,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "36-40",
+      "desc_en": "All meaning kept. Nothing added or left out.",
+      "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "28-35",
+      "desc_en": "Small gaps that do not change the message.",
+      "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "20-27",
+      "desc_en": "One or two real meaning errors.",
+      "desc_ar": "غلطة أو اتنين في المعنى."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-19",
+      "desc_en": "Many meaning errors. The reader may be misled.",
+      "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
+     }
+    ]
+   },
+   {
+    "id": "natural",
+    "ar": "اللغة الطبيعية",
+    "en": "Natural target language",
+    "max": 30,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "27-30",
+      "desc_en": "Reads like a text written in the target language.",
+      "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "21-26",
+      "desc_en": "Mostly natural, a few stiff phrases.",
+      "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "15-20",
+      "desc_en": "Understandable but often word by word.",
+      "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-14",
+      "desc_en": "Hard to read. Grammar or order often wrong.",
+      "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
+     }
+    ]
+   },
+   {
+    "id": "terms",
+    "ar": "المصطلح والأسلوب",
+    "en": "Terms and register",
+    "max": 20,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "18-20",
+      "desc_en": "Right words and one steady level of formality.",
+      "desc_ar": "كلمات صح ومستوى رسمية ثابت."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "14-17",
+      "desc_en": "One or two weak word choices.",
+      "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "10-13",
+      "desc_en": "Several wrong words or mixed formality.",
+      "desc_ar": "كلمات غلط أو خلط مستويات."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-9",
+      "desc_en": "Wrong terms and wrong tone for the reader.",
+      "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
+     }
+    ]
+   },
+   {
+    "id": "mechanics",
+    "ar": "الكتابة",
+    "en": "Mechanics",
+    "max": 10,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "9-10",
+      "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
+      "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "7-8",
+      "desc_en": "One or two small slips.",
+      "desc_ar": "هفوة أو اتنين صغيرين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "5-6",
+      "desc_en": "Several slips.",
+      "desc_ar": "هفوات كتير."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-4",
+      "desc_en": "Many slips. The text is hard to trust.",
+      "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
+     }
+    ]
+   }
+  ],
+  "codes": {
+   "MEAN": "wrong meaning",
+   "OMIT": "something missing",
+   "ADD": "something added",
+   "GRAM": "grammar",
+   "NAT": "unnatural, translated-sounding",
+   "TERM": "wrong term or word choice",
+   "REG": "wrong formality",
+   "MECH": "spelling, punctuation, numbers, names"
+  },
+  "pass_mark": 70,
+  "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
+  "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
+  "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
+  "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
+  "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
+  "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
+ },
+ "checklist": [
+  {
+   "ar": "حددت نوع النص (إيميل، خبر، تعليمات، رسالة تقديم، إشعار) والتزمت بشكله.",
+   "en": "I named the text type and followed its shape."
+  },
+  {
+   "ar": "مستوى الرسمية ثابت من أول النص لآخره.",
+   "en": "One steady level of formality from start to end."
+  },
+  {
+   "ar": "التحية والخاتمة مناسبتين للغة والجهة.",
+   "en": "Greeting and closing fit the language and the reader."
+  },
+  {
+   "ar": "العنوان قصير وبأسلوب الأخبار (لو فيه عنوان).",
+   "en": "A headline is short and in news style."
+  },
+  {
+   "ar": "الأسماء بالإملاء المعتمد والأرقام صح.",
+   "en": "Names use the approved spelling. Numbers are right."
+  },
+  {
+   "ar": "النصوص الرسمية والقانونية ما اتغيرتش حسب تخميني، وسألت الجهة لما احتجت.",
+   "en": "I did not guess official or legal wording; I would ask the body."
+  },
+  {
+   "ar": "قريت الترجمة بصوت عالي وحسيت إنها طبيعية للقارئ.",
+   "en": "I read it aloud and it sounds natural for the reader."
+  }
+ ],
+ "passages": [
+  {
+   "id": "L1-P5-01",
+   "num": "01",
+   "direction": "AR>EN",
+   "approx_words": 85,
+   "brief": {
+    "reader": {
+     "ar": "عميل اسمه السيد محمود الحسيني",
+     "en": "a client, Mr Mahmoud El-Husseiny"
+    },
+    "purpose": {
+     "ar": "إرسال عرض ومتابعته",
+     "en": "send a proposal and ask for feedback"
+    },
+    "place": {
+     "ar": "إيميل رسمي. الإملاء المعتمد: Mahmoud El-Husseiny",
+     "en": "a formal email. Approved spelling: Mahmoud El-Husseiny"
+    }
+   },
+   "source_text": "السيد محمود الحسيني المحترم، تحية طيبة وبعد، بالإشارة إلى اجتماعنا يوم الثلاثاء الماضي، يسعدني أن أرسل لكم مرفقاً العرض الفني والمالي لمشروع تطوير الموقع الإلكتروني للشركة. يرجى التكرم بمراجعته وإبلاغنا بملاحظاتكم بحلول نهاية الأسبوع، حتى نتمكن من البدء في التنفيذ في الموعد المتفق عليه. ولكم جزيل الشكر والتقدير. مع أطيب التحيات، سمر عادل، مديرة المشاريع، شركة النور للحلول الرقمية.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Dear Mr El-Husseiny, Further to our meeting last Tuesday, I am pleased to attach the technical and financial proposal for the company website development project. Please review it and send us your comments by the end of the week so that we can start on the agreed date. Thank you very much. Kind regards, Samar Adel, Project Manager, Al-Nour Digital Solutions.",
+     "why": "رسمي بدون مبالغة، وتحية \"تحية طيبة وبعد\" اتحولت لـ Dear، وخاتمة Kind regards."
+    },
+    {
+     "label": "B",
+     "text": "Dear Mr Mahmoud El-Husseiny, Following our meeting last Tuesday, I have attached our technical and financial proposal for the company's website project. We would be grateful if you could review it and let us know your feedback by the end of the week, so that we can begin work on the agreed date. Many thanks. Best regards, Samar Adel, Project Manager, Al-Nour Digital Solutions.",
+     "why": "نفس الرسمية بصياغة أسهل (we would be grateful if you could)."
+    }
+   ],
+   "weak_version": {
+    "text": "Mr. Mahmoud Alhussiny the respected, Good greeting and after, With reference to our meeting the last Tuesday, it pleases me to send to you attached the technical and financial offer of the project of developing the electronic site of the company. Please be kind to review it and tell us your notes before the end of the week, until we are able to start the implementation at the agreed appointment. Many thanks and appreciation. With best greetings.",
+    "errors": [
+     {
+      "code": "REG",
+      "note": "the respected / Good greeting and after: Dear Mr ... (التحية العربية الرسمية بتتحول لـ Dear)"
+     },
+     {
+      "code": "MECH",
+      "note": "Alhussiny: الإملاء المعتمد El-Husseiny"
+     },
+     {
+      "code": "TERM",
+      "note": "offer: proposal"
+     },
+     {
+      "code": "TERM",
+      "note": "electronic site: website"
+     },
+     {
+      "code": "NAT",
+      "note": "it pleases me to send to you attached: I am pleased to attach"
+     },
+     {
+      "code": "TERM",
+      "note": "notes: comments/feedback"
+     },
+     {
+      "code": "NAT",
+      "note": "until we are able: so that we can"
+     },
+     {
+      "code": "TERM",
+      "note": "appointment: date"
+     },
+     {
+      "code": "OMIT",
+      "note": "الاسم والمنصب والشركة ناقصين في الخاتمة"
+     }
+    ]
+   },
+   "notes_ar": "الإيميل الرسمي: تحية وخاتمة مناسبتين، ولغة مؤدبة بدون حشو. (L1-21، L1-23)",
+   "notes_en": "Formal email: a suitable greeting and closing, and polite language without filler. See L1-21 and L1-23.",
+   "audio_source": "L1-P5-S01",
+   "audio_model": "L1-P5-M01",
+   "storage_key": "tp_practice_L1-P5-01"
+  },
+  {
+   "id": "L1-P5-02",
+   "num": "02",
+   "direction": "AR>EN",
+   "approx_words": 85,
+   "brief": {
+    "reader": {
+     "ar": "قراء موقع أخبار",
+     "en": "readers of a news site"
+    },
+    "purpose": {
+     "ar": "خبر قصير بعنوان",
+     "en": "a short news item with a headline"
+    },
+    "place": {
+     "ar": "موقع أخبار",
+     "en": "a news website"
+    }
+   },
+   "source_text": "افتتاح معرض الكتاب بمشاركة ٣٠ دولة. افتتح وزير الثقافة أمس الدورة الجديدة لمعرض الكتاب بمشاركة ٣٠ دولة وأكثر من ٥٠٠ ناشر. وقال الوزير في كلمته إن القراءة أساس نهضة المجتمعات، وإن المعرض سيستمر عشرة أيام. وتشمل الفعاليات ندوات وورش عمل للأطفال وحفلات توقيع كتب، والدخول مجاني للطلاب.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Book Fair Opens With 30 Countries Taking Part. The Minister of Culture opened the new edition of the book fair yesterday, with 30 countries and more than 500 publishers taking part. In his speech, the minister said reading is the basis of a society's progress, and that the fair will run for ten days. Events include talks, children's workshops, and book signings. Entry is free for students.",
+     "why": "العنوان قصير بصيغة المضارع والمتن بالماضي، وفصلنا الجملة الطويلة."
+    },
+    {
+     "label": "B",
+     "text": "Book Fair Opens With 30 Countries. The culture minister yesterday launched the new edition of the book fair, which brings together 30 countries and over 500 publishers. He said reading is the foundation of a nation's progress and that the fair would run for ten days, with talks, children's workshops, and book signings. Students enter free.",
+     "why": "نسخة أقصر بأسلوب خبر. كل الأرقام موجودة."
+    }
+   ],
+   "weak_version": {
+    "text": "The Opening of the Book Fair with the Participation of 30 Countries. The Minister of the Culture opened yesterday the new session of the book fair with participation of 30 countries and more than 500 publishers. The minister said in his word that the reading is the base of the renaissance of the societies, and that the fair will continue for ten days. The activities include seminars and workshops for children and ceremonies of book signing, and the entrance is free for the students.",
+    "errors": [
+     {
+      "code": "REG",
+      "note": "The Opening of the Book Fair with the Participation of: Book Fair Opens With (أسلوب العنوان)"
+     },
+     {
+      "code": "TERM",
+      "note": "session: edition"
+     },
+     {
+      "code": "NAT",
+      "note": "opened yesterday the new session: opened the new edition yesterday"
+     },
+     {
+      "code": "TERM",
+      "note": "word: speech"
+     },
+     {
+      "code": "NAT",
+      "note": "the base of the renaissance of the societies: the basis of society's progress"
+     },
+     {
+      "code": "TERM",
+      "note": "ceremonies of book signing: book signings"
+     },
+     {
+      "code": "GRAM",
+      "note": "the reading / the students: reading / students"
+     }
+    ]
+   },
+   "notes_ar": "العنوان الإخباري بالإنجليزي قصير ومباشر بالمضارع. (L1-22)",
+   "notes_en": "An English headline is short and direct, often in the present tense. See L1-22.",
+   "audio_source": "L1-P5-S02",
+   "audio_model": "L1-P5-M02",
+   "storage_key": "tp_practice_L1-P5-02"
+  },
+  {
+   "id": "L1-P5-03",
+   "num": "03",
+   "direction": "EN>AR",
+   "approx_words": 90,
+   "brief": {
+    "reader": {
+     "ar": "مستخدمو غلاية كهربائية",
+     "en": "users of an electric kettle"
+    },
+    "purpose": {
+     "ar": "تعليمات تشغيل وسلامة",
+     "en": "operating and safety instructions"
+    },
+    "place": {
+     "ar": "ورقة داخل العلبة",
+     "en": "a leaflet in the box"
+    }
+   },
+   "source_text": "How to use your kettle. Fill the kettle with water up to the MAX line. Close the lid firmly. Place it on its base and press the button. The kettle switches off by itself when the water boils. Never use the kettle without water. Do not touch the metal surface while it is hot. Keep it out of reach of children. If the kettle does not work, check that it is plugged in before you call the helpline.",
+   "models": [
+    {
+     "label": "A",
+     "text": "طريقة استخدام الغلاية: املأ الغلاية بالماء حتى خط الحد الأقصى (MAX). أغلق الغطاء جيداً. ضعها على قاعدتها واضغط على الزر. تنطفئ الغلاية تلقائياً عند غليان الماء. لا تشغّل الغلاية وهي فارغة. لا تلمس السطح المعدني وهو ساخن. أبعدها عن متناول الأطفال. وإذا لم تعمل، فتأكد من توصيلها بالكهرباء قبل الاتصال بخط المساعدة.",
+     "why": "الأمر المباشر هو الشائع في التعليمات، وMAX ظاهرة على الغلاية فاتحفظت."
+    },
+    {
+     "label": "B",
+     "text": "طريقة الاستخدام: يُملأ الماء حتى خط الحد الأقصى (MAX)، ويُغلق الغطاء بإحكام. توضع الغلاية على قاعدتها ويُضغط الزر. وتنطفئ تلقائياً عند الغليان. يُمنع تشغيلها دون ماء، ويُمنع لمس السطح المعدني الساخن. تُحفظ بعيداً عن متناول الأطفال. وإذا تعطلت، يُتأكد من توصيلها بالكهرباء قبل الاتصال بخط المساعدة.",
+     "why": "أسلوب المبني للمجهول المعتاد في الكتيبات، وكله مقبول."
+    }
+   ],
+   "weak_version": {
+    "text": "كيف تستخدم غلايتك: املي الغلاية ماء لحد خط ماكس. اقفل الغطاء. حطها على القاعدة وكبس الزر. الغلاية بتطفي نفسها لما الماء يغلي. أبداً لا تستخدم الغلاية بدون ماء. لا تلمس السطح الحديد وهو سخن. خليها بعيدة من الأولاد. لو الغلاية ما اشتغلتش، شوف إنها موصلة قبل ما تتصل.",
+    "errors": [
+     {
+      "code": "REG",
+      "note": "املي/حطها/كبس/لو: عامية في كتيب رسمي، خلط مع فصحى"
+     },
+     {
+      "code": "TERM",
+      "note": "ماكس: الحد الأقصى (MAX)"
+     },
+     {
+      "code": "NAT",
+      "note": "أبداً لا تستخدم: لا تشغّل الغلاية وهي فارغة"
+     },
+     {
+      "code": "TERM",
+      "note": "الحديد: المعدني"
+     },
+     {
+      "code": "TERM",
+      "note": "الأولاد: الأطفال"
+     },
+     {
+      "code": "OMIT",
+      "note": "helpline ناقصة"
+     }
+    ]
+   },
+   "notes_ar": "التعليمات في العربي غالباً بالأمر أو بالمبني للمجهول، والمستوى ثابت. (L1-45، L1-21)",
+   "notes_en": "Arabic instructions are often in the imperative or the passive, with one steady register. See L1-45 and L1-21.",
+   "audio_source": "L1-P5-S03",
+   "audio_model": "L1-P5-M03",
+   "storage_key": "tp_practice_L1-P5-03"
+  },
+  {
+   "id": "L1-P5-04",
+   "num": "04",
+   "direction": "EN>AR",
+   "approx_words": 80,
+   "brief": {
+    "reader": {
+     "ar": "مدير توظيف في شركة",
+     "en": "a hiring manager"
+    },
+    "purpose": {
+     "ar": "التقدم لوظيفة",
+     "en": "apply for a job"
+    },
+    "place": {
+     "ar": "رسالة تقديم مرفقة بسيرة ذاتية",
+     "en": "a cover letter with a CV"
+    }
+   },
+   "source_text": "Dear Hiring Manager, I am writing to apply for the position of Sales Assistant advertised on your website. I have two years of experience in customer service, and I speak fluent English and Arabic. I am organised, reliable, and eager to learn. I have attached my CV, and I would be glad to attend an interview at your convenience. Thank you for your time and consideration. Yours faithfully, Nour Hassan",
+   "models": [
+    {
+     "label": "A",
+     "text": "السيد مدير التوظيف المحترم، تحية طيبة وبعد، يسرني التقدم لشغل وظيفة مساعد مبيعات المعلن عنها على موقعكم الإلكتروني. لدي خبرة سنتين في خدمة العملاء، وأتحدث الإنجليزية والعربية بطلاقة. وأتمتع بالتنظيم والموثوقية والرغبة في التعلم. أرفق سيرتي الذاتية، ويسعدني الحضور لمقابلة في الوقت الذي يناسبكم. أشكر لكم وقتكم واهتمامكم. وتفضلوا بقبول فائق الاحترام. نور حسن",
+     "why": "الرسالة الرسمية العربية بتبدأ بـ تحية طيبة وبعد وتنتهي بتحية احترام."
+    },
+    {
+     "label": "B",
+     "text": "السيد مدير التوظيف المحترم، تحية طيبة، أتقدم بطلبي لوظيفة مساعد مبيعات التي أعلنتم عنها على موقعكم. أمتلك خبرة عامين في خدمة العملاء، وأجيد الإنجليزية والعربية بطلاقة. وأتميز بالتنظيم والالتزام والرغبة في التعلم. أرفقت سيرتي الذاتية وأتشرف بحضور مقابلة في أي وقت يناسبكم. وشكراً لوقتكم ونظركم في طلبي. وتفضلوا بقبول وافر الاحترام. نور حسن",
+     "why": "نفس الرسمية وبنفس المعلومات."
+    }
+   ],
+   "weak_version": {
+    "text": "عزيزي مدير التوظيف، أنا أكتب لأتقدم لوظيفة مساعد المبيعات المعلنة في موقعكم. عندي سنتين خبرة في خدمة العميل وأتكلم الإنجليزي والعربي بطلاقة. أنا منظم وأعتمد علي وحريص أن أتعلم. أرفقت سي في ويسعدني أحضر المقابلة. شكراً. مع الاحترام، نور",
+    "errors": [
+     {
+      "code": "REG",
+      "note": "عزيزي مدير التوظيف: السيد مدير التوظيف المحترم"
+     },
+     {
+      "code": "NAT",
+      "note": "أنا أكتب لأتقدم: أتقدم/يسرني التقدم"
+     },
+     {
+      "code": "GRAM",
+      "note": "سنتين خبرة: خبرة سنتين"
+     },
+     {
+      "code": "REG",
+      "note": "عندي: لدي (عامية في رسالة رسمية)"
+     },
+     {
+      "code": "TERM",
+      "note": "سي في: السيرة الذاتية"
+     },
+     {
+      "code": "OMIT",
+      "note": "اسم العائلة (Hassan) ناقص"
+     },
+     {
+      "code": "OMIT",
+      "note": "بعد التحية: شكراً لوقتكم واهتمامكم ناقصة"
+     }
+    ]
+   },
+   "notes_ar": "رسالة التقديم لها شكل ثابت في اللغتين. (L1-47، L1-23)",
+   "notes_en": "A cover letter has a fixed shape in both languages. See L1-47 and L1-23.",
+   "audio_source": "L1-P5-S04",
+   "audio_model": "L1-P5-M04",
+   "storage_key": "tp_practice_L1-P5-04"
+  }
+ ],
+ "retry_passages": [
+  {
+   "id": "L1-P5-05",
+   "num": "05",
+   "direction": "AR>EN",
+   "approx_words": 55,
+   "brief": {
+    "reader": {
+     "ar": "أصحاب طلبات",
+     "en": "people with pending requests"
+    },
+    "purpose": {
+     "ar": "إشعار رسمي",
+     "en": "an official notice"
+    },
+    "place": {
+     "ar": "لوحة إعلانات",
+     "en": "a notice board"
+    }
+   },
+   "source_text": "تنويه: يُرجى من أصحاب الطلبات المقدمة قبل الأول من أكتوبر مراجعة شباك الاستقبال خلال أسبوعين من تاريخ هذا الإعلان، مصحوبين بصورة من بطاقة الهوية. ولن تُقبل الطلبات غير المستوفية للمستندات المطلوبة.",
+   "models": [
+    {
+     "label": "A",
+     "text": "Notice: Applicants who submitted requests before 1 October are asked to visit the reception desk within two weeks of the date of this notice, bringing a copy of their ID card. Requests with missing documents will not be accepted.",
+     "why": "الرسمية والمبني للمجهول محفوظين."
+    },
+    {
+     "label": "B",
+     "text": "Notice: If you applied before 1 October, please come to the reception desk within two weeks of this notice with a copy of your ID card. Applications without the required documents will not be accepted.",
+     "why": "أبسط، ومناسب لو الجهة تستخدم لغة بسيطة. القواعد الرسمية الخاصة بالمستندات تُسأل للجهة."
+    }
+   ],
+   "weak_version": {
+    "text": "Warning: Owners of the requests presented before the first of October should review the window of reception during two weeks from the date of this advertisement, accompanied by a photo of the identity card. The requests not completing the required papers will not be accepted.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "Warning: Notice"
+     },
+     {
+      "code": "TERM",
+      "note": "Owners of the requests presented: Applicants who submitted requests"
+     },
+     {
+      "code": "TERM",
+      "note": "review the window of reception: visit the reception desk"
+     },
+     {
+      "code": "TERM",
+      "note": "advertisement: notice"
+     },
+     {
+      "code": "TERM",
+      "note": "photo of the identity card: copy of their ID card"
+     },
+     {
+      "code": "TERM",
+      "note": "completing the required papers: with missing documents/documents"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة: نص رسمي. الأمور القانونية تُسأل للجهة.",
+   "notes_en": "Retry: official text. Ask the issuing body about legal formats.",
+   "audio_source": "L1-P5-S05",
+   "audio_model": "L1-P5-M05",
+   "storage_key": "tp_practice_L1-P5-05"
+  },
+  {
+   "id": "L1-P5-06",
+   "num": "06",
+   "direction": "EN>AR",
+   "approx_words": 45,
+   "brief": {
+    "reader": {
+     "ar": "مشاهدو مسلسل",
+     "en": "viewers of a series"
+    },
+    "purpose": {
+     "ar": "ترجمة سطور على الشاشة",
+     "en": "on-screen subtitles"
+    },
+    "place": {
+     "ar": "ترجمة سينمائية",
+     "en": "subtitles"
+    }
+   },
+   "source_text": "'I can't believe you did that!' 'I had no choice. They were going to close the shop.' 'Then why didn't you tell me?' 'Because you would have stopped me.' 'Of course I would have!'",
+   "models": [
+    {
+     "label": "A",
+     "text": "«لا أصدق أنك فعلت ذلك!» «لم يكن لدي خيار. كانوا سيغلقون المحل.» «إذن لماذا لم تخبرني؟» «لأنك كنت ستمنعني.» «بالطبع كنت سأفعل!»",
+     "why": "سطور قصيرة وطبيعية."
+    },
+    {
+     "label": "B",
+     "text": "«لا أصدق ما فعلته!» «لم يكن أمامي خيار. كانوا سيغلقون المحل.» «لماذا لم تخبرني إذن؟» «لأنك كنت ستمنعني.» «بالطبع كنت سأمنعك!»",
+     "why": "صياغة مختلفة بفصحى مبسطة."
+    }
+   ],
+   "weak_version": {
+    "text": "«لا أستطيع أن أصدق أنك قمت بفعل ذلك الشيء!» «لم يكن لدي أي اختيار آخر. هم كانوا سيقومون بإغلاق المحل.» «إذن لأي سبب لم تقل لي؟» «لأنك كنت سوف تقوم بمنعي.» «بكل تأكيد كنت سوف أمنعك!»",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "قمت بفعل ذلك الشيء: فعلت ذلك"
+     },
+     {
+      "code": "NAT",
+      "note": "لا أستطيع أن أصدق: لا أصدق"
+     },
+     {
+      "code": "NAT",
+      "note": "لأي سبب لم تقل لي: لماذا لم تخبرني"
+     },
+     {
+      "code": "ADD",
+      "note": "أي ... آخر ... هم: زيادة تطول السطر"
+     },
+     {
+      "code": "NAT",
+      "note": "كنت سوف تقوم بمنعي: كنت ستمنعني"
+     }
+    ]
+   },
+   "notes_ar": "الترجمة على الشاشة بتتكتب قصيرة وواضحة. (L1-26)",
+   "notes_en": "Subtitles are kept short and clear. See L1-26.",
+   "audio_source": "L1-P5-S06",
+   "audio_model": "L1-P5-M06",
+   "storage_key": "tp_practice_L1-P5-06"
+  }
+ ],
+ "back_translation_task": {
+  "passage": "L1-P5-01",
+  "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
+  "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
+ },
+ "mcqs": [
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q01",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English headline for: 'رئيس الوزراء يزور القاهرة الأسبوع المقبل'</div><div class=\"bi-qa\">اختار أحسن عنوان إنجليزي لـ <span class=\"en\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">The Prime Minister Is Going to Be Visiting Cairo in the Next Week</span><span class=\"bi-oa\">رئيس الوزراء سيكون في زيارة للقاهرة في الأسبوع التالي</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">PM to Visit Cairo Next Week</span><span class=\"bi-oa\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Prime Minister visited Cairo yesterday</span><span class=\"bi-oa\">رئيس الوزراء زار القاهرة أمس</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Visit Cairo Next Week</span><span class=\"bi-oa\">زوروا القاهرة الأسبوع المقبل</span>"
+   ],
+   "ans": 1,
+   "why": "العنوان قصير بالمضارع.",
+   "ex": [
+    "غلط: طويل ومش بأسلوب العناوين.",
+    "صح: العنوان قصير وبالمضارع.",
+    "غلط: الزمن غلط.",
+    "غلط: تحول لدعوة."
+   ],
+   "i": 0,
+   "q0": "اختار أحسن عنوان إنجليزي لـ <span class=\"en\">رئيس الوزراء يزور القاهرة الأسبوع المقبل</span>",
+   "o0": [
+    "رئيس الوزراء سيكون في زيارة للقاهرة في الأسبوع التالي",
+    "رئيس الوزراء يزور القاهرة الأسبوع المقبل",
+    "رئيس الوزراء زار القاهرة أمس",
+    "زوروا القاهرة الأسبوع المقبل"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q02",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the opening: 'السيد المحترم، تحية طيبة وبعد'</div><div class=\"bi-qa\">ترجم افتتاحية الرسالة: <span class=\"en\">السيد المحترم، تحية طيبة وبعد</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Hi sir, good greeting and after,</span><span class=\"bi-oa\">أهلاً يا سيد، تحية طيبة وبعد،</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Honorable Mister, greetings.</span><span class=\"bi-oa\">السيد المحترم، تحياتي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Dear Sir,</span><span class=\"bi-oa\">السيد المحترم،</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Hey,</span><span class=\"bi-oa\">يا،</span>"
+   ],
+   "ans": 2,
+   "why": "Dear Sir مقابل رسمي.",
+   "ex": [
+    "غلط: حرفي.",
+    "غلط: غير شائعة.",
+    "صح: افتتاحية رسمية مناسبة.",
+    "غلط: غير رسمية."
+   ],
+   "i": 1,
+   "q0": "ترجم افتتاحية الرسالة: <span class=\"en\">السيد المحترم، تحية طيبة وبعد</span>",
+   "o0": [
+    "أهلاً يا سيد، تحية طيبة وبعد،",
+    "السيد المحترم، تحياتي.",
+    "السيد المحترم،",
+    "يا،"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q03",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">You start a letter with 'Dear Sir or Madam' (name unknown). Which closing is usually used in British English?</div><div class=\"bi-qa\">بدأت خطاب بـ <span class=\"en\">Dear Sir or Madam</span> (الاسم مش معروف). إيه الخاتمة المعتادة غالباً في الإنجليزي البريطاني؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Yours sincerely,</span><span class=\"bi-oa\">مع خالص التحية،</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">See you!</span><span class=\"bi-oa\">نشوفك!</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Yours faithfully,</span><span class=\"bi-oa\">مع فائق الاحترام،</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Cheers!</span><span class=\"bi-oa\">مع السلامة!</span>"
+   ],
+   "ans": 2,
+   "why": "Yours faithfully مع Dear Sir or Madam.",
+   "ex": [
+    "غلط: غالباً مع اسم معروف.",
+    "غلط: غير رسمية.",
+    "صح: مع Dear Sir or Madam غالباً.",
+    "غلط: غير رسمية."
+   ],
+   "i": 2,
+   "q0": "بدأت خطاب بـ <span class=\"en\">Dear Sir or Madam</span> (الاسم مش معروف). إيه الخاتمة المعتادة غالباً في الإنجليزي البريطاني؟",
+   "o0": [
+    "مع خالص التحية،",
+    "نشوفك!",
+    "مع فائق الاحترام،",
+    "مع السلامة!"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q04",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the sign: 'Wet floor'</div><div class=\"bi-qa\">ترجم اللافتة: <span class=\"en\">Wet floor</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">This floor is very wet today</span><span class=\"bi-oa\">هذه الأرضية رطبة جداً اليوم</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Wet land for sale</span><span class=\"bi-oa\">أرض مبللة للبيع</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The floor got wet with water</span><span class=\"bi-oa\">تبللت الأرضية بالماء</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Wet floor</span><span class=\"bi-oa\">الأرضية مبللة</span>"
+   ],
+   "ans": 3,
+   "why": "اللافتة قصيرة.",
+   "ex": [
+    "غلط: طويلة.",
+    "غلط: معنى مختلف.",
+    "غلط: ليست لافتة.",
+    "صح: لافتة تحذير قصيرة."
+   ],
+   "i": 3,
+   "q0": "ترجم اللافتة: <span class=\"en\">Wet floor</span>",
+   "o0": [
+    "هذه الأرضية رطبة جداً اليوم",
+    "أرض مبللة للبيع",
+    "تبللت الأرضية بالماء",
+    "الأرضية مبللة"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q05",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">A friend writes: 'Hey, wanna grab lunch?' Which Arabic matches the tone?</div><div class=\"bi-qa\">صديق كتب: <span class=\"en\">Hey, wanna grab lunch?</span> أنهي ترجمة عربي تناسب النبرة؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Would you like to have lunch with me?</span><span class=\"bi-oa\">هل ترغب بتناول طعام الغداء معي؟</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">We kindly ask you to eat lunch.</span><span class=\"bi-oa\">نرجو تناول وجبة الغداء.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Lunch is forbidden.</span><span class=\"bi-oa\">يُمنع تناول الغداء.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Come, let's have lunch together?</span><span class=\"bi-oa\">تعالَ نتغدى سوا؟</span>"
+   ],
+   "ans": 3,
+   "why": "النبرة الودية = لغة ودية.",
+   "ex": [
+    "غلط: رسمية أكثر من اللازم.",
+    "غلط: رسمية جداً.",
+    "غلط: معنى مختلف.",
+    "صح: نبرة ودية."
+   ],
+   "i": 4,
+   "q0": "صديق كتب: <span class=\"en\">Hey, wanna grab lunch?</span> أنهي ترجمة عربي تناسب النبرة؟",
+   "o0": [
+    "هل ترغب بتناول طعام الغداء معي؟",
+    "نرجو تناول وجبة الغداء.",
+    "يُمنع تناول الغداء.",
+    "تعالَ نتغدى سوا؟"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q06",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">You must translate a birth certificate for an embassy. What should you do first?</div><div class=\"bi-qa\">لازم تترجم شهادة ميلاد لسفارة. إيه أول حاجة تعملها؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Choose any format</span><span class=\"bi-oa\">اختار أي صيغة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Ask the embassy what format it accepts</span><span class=\"bi-oa\">اسأل السفارة عن الصيغة اللي بتقبلها</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Change the dates to look nicer</span><span class=\"bi-oa\">غيّر التواريخ لتبدو أحسن</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Translate only half</span><span class=\"bi-oa\">ترجم نصفها</span>"
+   ],
+   "ans": 1,
+   "why": "اسأل الجهة.",
+   "ex": [
+    "غلط: ممكن ترفض.",
+    "صح: الجهة هي اللي بتحدد.",
+    "غلط: ده ممنوع.",
+    "غلط: ناقصة."
+   ],
+   "i": 5,
+   "q0": "لازم تترجم شهادة ميلاد لسفارة. إيه أول حاجة تعملها؟",
+   "o0": [
+    "اختار أي صيغة",
+    "اسأل السفارة عن الصيغة اللي بتقبلها",
+    "غيّر التواريخ لتبدو أحسن",
+    "ترجم نصفها"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q07",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">What is the main aim when translating an advertising slogan?</div><div class=\"bi-qa\">إيه الهدف الأساسي لما تترجم شعار إعلاني؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">To create a similar effect in a short, natural phrase</span><span class=\"bi-oa\">إنك تصنع تأثير مشابه بعبارة قصيرة وطبيعية</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">To translate every word exactly</span><span class=\"bi-oa\">إنك تترجم كل كلمة بدقة</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">To make it as long as possible</span><span class=\"bi-oa\">إنك تخليه أطول ما يمكن</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">To add the translator's name</span><span class=\"bi-oa\">إنك تضيف اسم المترجم</span>"
+   ],
+   "ans": 0,
+   "why": "الشعار = تأثير.",
+   "ex": [
+    "صح: الإعلان هدفه التأثير.",
+    "غلط: ممكن يبقى ممل.",
+    "غلط: الشعار لازم يكون قصير.",
+    "غلط: مش مطلوب."
+   ],
+   "i": 6,
+   "q0": "إيه الهدف الأساسي لما تترجم شعار إعلاني؟",
+   "o0": [
+    "إنك تصنع تأثير مشابه بعبارة قصيرة وطبيعية",
+    "إنك تترجم كل كلمة بدقة",
+    "إنك تخليه أطول ما يمكن",
+    "إنك تضيف اسم المترجم"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q08",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">When translating a poem, which approach is usually best?</div><div class=\"bi-qa\">لما تترجم قصيدة، أنهي نهج غالباً أحسن؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Replace the poem with a news summary</span><span class=\"bi-oa\">استبدل القصيدة بملخص خبري</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Keep the main image and feeling, and avoid long explanations</span><span class=\"bi-oa\">احتفظ بالصورة والإحساس، وتجنب الشرح الطويل</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Delete every metaphor</span><span class=\"bi-oa\">احذف كل الاستعارات</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Add the translator's opinion</span><span class=\"bi-oa\">أضف رأي المترجم</span>"
+   ],
+   "ans": 1,
+   "why": "الصورة والإحساس.",
+   "ex": [
+    "غلط: بيضيع الأدب.",
+    "صح: الأدب فيه صور وإحساس.",
+    "غلط: بيضيع المعنى.",
+    "غلط: مش مطلوب."
+   ],
+   "i": 7,
+   "q0": "لما تترجم قصيدة، أنهي نهج غالباً أحسن؟",
+   "o0": [
+    "استبدل القصيدة بملخص خبري",
+    "احتفظ بالصورة والإحساس، وتجنب الشرح الطويل",
+    "احذف كل الاستعارات",
+    "أضف رأي المترجم"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q09",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic subtitle is better for the English line 'Where are you going?'</div><div class=\"bi-qa\">أنهي ترجمة شاشة أحسن للسطر <span class=\"en\">Where are you going?</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Where are you going?</span><span class=\"bi-oa\">إلى أين تذهب؟</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Can you please tell me to which place you are going?</span><span class=\"bi-oa\">هل يمكنك أن تخبرني من فضلك إلى أي مكان أنت ذاهب؟</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Where did you go?</span><span class=\"bi-oa\">أين أنت ذهبت؟</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Where exactly are you going at this moment?</span><span class=\"bi-oa\">إلى أين تذهب بالتحديد في هذه اللحظة؟</span>"
+   ],
+   "ans": 0,
+   "why": "قصيرة وواضحة.",
+   "ex": [
+    "صح: قصيرة وواضحة.",
+    "غلط: طويلة جداً.",
+    "غلط: زمن غلط.",
+    "غلط: طويلة وفيها زيادة."
+   ],
+   "i": 8,
+   "q0": "أنهي ترجمة شاشة أحسن للسطر <span class=\"en\">Where are you going?</span>",
+   "o0": [
+    "إلى أين تذهب؟",
+    "هل يمكنك أن تخبرني من فضلك إلى أي مكان أنت ذاهب؟",
+    "أين أنت ذهبت؟",
+    "إلى أين تذهب بالتحديد في هذه اللحظة؟"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P5-Q10",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate in a CV: 'References available on request.'</div><div class=\"bi-qa\">ترجم في السيرة الذاتية: <span class=\"en\">References available on request.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">References available on request.</span><span class=\"bi-oa\">المراجع متاحة عند الطلب.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">References exist if you ask.</span><span class=\"bi-oa\">المراجع موجودة لو طلبتم.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Ask for my references.</span><span class=\"bi-oa\">اطلبوا مراجعي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">References are forbidden.</span><span class=\"bi-oa\">المراجع ممنوعة.</span>"
+   ],
+   "ans": 0,
+   "why": "عبارة ثابتة.",
+   "ex": [
+    "صح: عبارة ثابتة في السير.",
+    "غلط: عامية وغير رسمية.",
+    "غلط: أمر.",
+    "غلط: معنى مختلف."
+   ],
+   "i": 9,
+   "q0": "ترجم في السيرة الذاتية: <span class=\"en\">References available on request.</span>",
+   "o0": [
+    "المراجع متاحة عند الطلب.",
+    "المراجع موجودة لو طلبتم.",
+    "اطلبوا مراجعي.",
+    "المراجع ممنوعة."
+   ]
+  }
+ ],
+ "pass_to_next_unit": 70
+}

@@ -1,0 +1,218 @@
+[
+ {
+  "n": 1,
+  "q": "Choose the best Arabic meaning of: \"She has been living here for five years.\"",
+  "old_o": [
+   "تسكن هنا منذ خمس سنوات.",
+   "سكنت هنا خمس سنوات ثم رحلت.",
+   "ستسكن هنا لمدة خمس سنوات.",
+   "تسكن مع خمس سنوات."
+  ],
+  "old_a": 0,
+  "o": [
+   "سكنت هنا خمس سنوات ثم رحلت.",
+   "ستسكن هنا لمدة خمس سنوات.",
+   "تسكن هنا منذ خمس سنوات.",
+   "تسكن مع خمس سنوات."
+  ],
+  "a": 2
+ },
+ {
+  "n": 2,
+  "q": "Choose the correct English translation of: \"أنا أحب القراءة كل يوم.\"",
+  "old_o": [
+   "I like reading every day.",
+   "I am liking read every day.",
+   "I like to reads every day.",
+   "Me love reading each day."
+  ],
+  "old_a": 0,
+  "o": [
+   "I am liking read every day.",
+   "I like reading every day.",
+   "I like to reads every day.",
+   "Me love reading each day."
+  ],
+  "a": 1
+ },
+ {
+  "n": 3,
+  "q": "In English, \"actually\" usually means:",
+  "old_o": [
+   "حاليًا",
+   "في الواقع",
+   "أحيانًا",
+   "أخيرًا"
+  ],
+  "old_a": 1,
+  "o": [
+   "حاليًا",
+   "في الواقع",
+   "أحيانًا",
+   "أخيرًا"
+  ],
+  "a": 1
+ },
+ {
+  "n": 4,
+  "q": "Which is the best translation of the idiom: \"It's raining cats and dogs.\"?",
+  "old_o": [
+   "تمطر قططًا وكلابًا.",
+   "تمطر بغزارة.",
+   "السماء تمطر حيوانات أليفة.",
+   "الجو مشمس جدًا."
+  ],
+  "old_a": 1,
+  "o": [
+   "تمطر قططًا وكلابًا.",
+   "السماء تمطر حيوانات أليفة.",
+   "الجو مشمس جدًا.",
+   "تمطر بغزارة."
+  ],
+  "a": 3
+ },
+ {
+  "n": 5,
+  "q": "Choose the most natural English translation: \"يجب على الطلاب تسليم الواجب قبل يوم الخميس.\"",
+  "old_o": [
+   "Students must hand in the homework before Thursday.",
+   "Students should to deliver the duty before day Thursday.",
+   "The students must submit the homework on before Thursday.",
+   "Students must giving homework before Thursday."
+  ],
+  "old_a": 0,
+  "o": [
+   "Students should to deliver the duty before day Thursday.",
+   "The students must submit the homework on before Thursday.",
+   "Students must hand in the homework before Thursday.",
+   "Students must giving homework before Thursday."
+  ],
+  "a": 2
+ },
+ {
+  "n": 6,
+  "q": "Which method follows the source words and structure very closely?",
+  "old_o": [
+   "Literal translation",
+   "Free translation",
+   "Adaptation",
+   "Summary"
+  ],
+  "old_a": 0,
+  "o": [
+   "Free translation",
+   "Adaptation",
+   "Summary",
+   "Literal translation"
+  ],
+  "a": 3
+ },
+ {
+  "n": 7,
+  "q": "\"He swam across the river\" becomes \"عبر النهر سباحةً\". The verb \"swam\" became a noun. This procedure is called:",
+  "old_o": [
+   "Transposition",
+   "Borrowing",
+   "Calque",
+   "Omission"
+  ],
+  "old_a": 0,
+  "o": [
+   "Borrowing",
+   "Transposition",
+   "Calque",
+   "Omission"
+  ],
+  "a": 1
+ },
+ {
+  "n": 8,
+  "q": "Choose the best English for: \"هذا الأمر لا يخلو من فائدة.\"",
+  "old_o": [
+   "This matter does not empty of benefit.",
+   "This is not without some benefit.",
+   "This matter has no benefit at all.",
+   "This is only full of benefits."
+  ],
+  "old_a": 1,
+  "o": [
+   "This is not without some benefit.",
+   "This matter does not empty of benefit.",
+   "This matter has no benefit at all.",
+   "This is only full of benefits."
+  ],
+  "a": 0
+ },
+ {
+  "n": 9,
+  "q": "The word \"sanction\" can mean \"approve\" or \"punish\". What should the translator do first?",
+  "old_o": [
+   "Use the first dictionary meaning",
+   "Use the context to decide the meaning",
+   "Use the meaning that is most common in Arabic",
+   "Leave it untranslated"
+  ],
+  "old_a": 1,
+  "o": [
+   "Use the first dictionary meaning",
+   "Use the meaning that is most common in Arabic",
+   "Use the context to decide the meaning",
+   "Leave it untranslated"
+  ],
+  "a": 2
+ },
+ {
+  "n": 10,
+  "q": "Which text type needs the translator to keep sound, rhythm and images as much as meaning?",
+  "old_o": [
+   "Poetry",
+   "A bank statement",
+   "A user manual",
+   "A weather report"
+  ],
+  "old_a": 0,
+  "o": [
+   "Poetry",
+   "A bank statement",
+   "A user manual",
+   "A weather report"
+  ],
+  "a": 0
+ },
+ {
+  "n": 11,
+  "q": "Skopos theory says the translation method should depend on:",
+  "old_o": [
+   "The purpose of the translation",
+   "The length of the source text",
+   "The translator's mood",
+   "The number of dictionaries used"
+  ],
+  "old_a": 0,
+  "o": [
+   "The length of the source text",
+   "The translator's mood",
+   "The number of dictionaries used",
+   "The purpose of the translation"
+  ],
+  "a": 3
+ },
+ {
+  "n": 12,
+  "q": "A client sends you a confidential contract. What is the professional choice?",
+  "old_o": [
+   "Share it with a friend for a second opinion without asking",
+   "Keep it confidential and use only tools the client approved",
+   "Post the hard sentences on a public forum with the names",
+   "Paste it into any free website"
+  ],
+  "old_a": 1,
+  "o": [
+   "Share it with a friend for a second opinion without asking",
+   "Post the hard sentences on a public forum with the names",
+   "Keep it confidential and use only tools the client approved",
+   "Paste it into any free website"
+  ],
+  "a": 2
+ }
+]

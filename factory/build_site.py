@@ -88,6 +88,12 @@ PLACE=[
   "Confidentiality is a core duty of the profession.","السرية واجب أساسي في المهنة."),
 ]
 
+# quiz-reviewer patch: shuffled options and corrected answers (matched by question text)
+_pp=os.path.join(ROOT,'factory','placement_patch.json')
+if os.path.exists(_pp):
+    _P={x['q']:x for x in json.load(open(_pp,encoding='utf-8'))}
+    PLACE=[(lv,q,qa,[(o,'') for o in _P[q]['o']],_P[q]['a'],w,wa) if q in _P else (lv,q,qa,opts,ans,w,wa) for lv,q,qa,opts,ans,w,wa in PLACE]
+
 def head(title,rel='',extra=''):
     return f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl" data-base="{rel}">
@@ -121,8 +127,8 @@ def foot(rel='',scripts=''):
 <script src="{rel}assets/app.js"></script>{scripts}
 </body></html>
 '''
-def page(name,title,body,scripts='',home=False,extra=''):
-    t=head(title,'',extra)+top('').replace('{BODYATTR}',' data-home="1"' if home else '')+body+foot('',scripts)
+def page(name,title,body,scripts='',home=False,extra='',attr=''):
+    t=head(title,'',extra)+top('').replace('{BODYATTR}',' data-home="1"' if home else attr)+body+foot('',scripts)
     open(os.path.join(ROOT,name),'w',encoding='utf-8').write(t)
 
 def level_cards():
@@ -132,16 +138,22 @@ def level_cards():
     return '\n'.join(out)
 
 # ---------- index
-body=f'''<section class="hero"><div class="mascot" aria-hidden="true"><span class="em">🌍</span></div>
+body=f'''<section class="hero"><div class="mascot" aria-hidden="true"><img src="assets/icons/logo-128.png" alt="" width="112" height="112"></div>
 <h1>{BRAND_AR}</h1><p class="en" dir="ltr" style="font-weight:800">{BRAND_EN} · Professional Arabic ⇄ English translation</p>
 <p>{TAG_AR}. من الصفر لحد مترجم محترف، خطوة بخطوة.</p>
 <div class="tpsearch"><input id="tpsearch" type="search" placeholder="ابحث…  Search" autocomplete="off" aria-label="بحث"><div id="tpresults" class="tpresults" hidden></div></div>
-<p style="margin-top:14px"><a class="btn big" href="placement.html">🧭 اعرف مستواك (اختبار تحديد المستوى)</a></p>
+<!-- placement test button parked (SHOW_PLACEMENT=False) -->
 <div class="overall" data-overall=""><div class="bar"><i></i></div></div></section>
 <section class="tracks">
 {level_cards()}
 <a class="card fade" href="glossary.html" style="text-decoration:none;color:inherit"><div class="icon c-blue"><span class="em">📖</span></div><div><h2>قاموس المصطلحات</h2><div class="sub en" dir="ltr">Translation glossary</div></div></a>
+<a class="card fade" href="review.html"><span class="icon c-green"><span class="em">📚</span></span><span><h2>المراجعة</h2><p>أسئلتك الغلط بترجعلك بعد يوم وبعد أسبوع</p></span></a>
+<a class="card fade" href="studied.html"><span class="icon c-green"><span class="em">📝</span></span><span><h2>امتحان على اللي ذاكرته</h2><p>أسئلة من الدروس والكروت اللي خلصتها بس</p></span></a>
+<a class="card fade" href="exam.html"><span class="icon c-gold"><span class="em">📝</span></span><span><h2>الامتحانات</h2><p>تدريب وامتحان تجريبي بوقت، مع شرح كل إجابة</p></span></a>
+<a class="card fade" href="offline.html" id="offcard"><span class="icon c-purple"><span class="em">📥</span></span><span><h2>الدروس المتحملة</h2><p id="offsub">لو النت فصل، افتح من هنا الدروس اللي نزّلتها</p></span></a>
+<a class="card fade" href="how-to.html"><span class="icon c-gold"><span class="em">🎬</span></span><span><h2>كيفية استخدام الموقع</h2><p>فيديوهات تشرح الموقع خطوة بخطوة</p></span></a>
 </section>
+<p style="text-align:center;margin:18px 0"><a href="progress.html" style="font-weight:900;color:#0a7480">💾 حفظ تقدمي ونقله لجهاز تاني</a></p>
 '''
 page('index.html','الرئيسية',body,'<script src="assets/search-data.js"></script>',home=True)
 
@@ -154,12 +166,26 @@ for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1):
 <div class="tags"><span class="tag en" dir="ltr">{cefr}</span><span class="tag">المستوى {i}</span><span class="tag"><span data-count>0 من 0</span> درس</span></div></div>
 <p style="text-align:center">{da}</p><p class="en" dir="ltr" style="text-align:center">{de}</p>
 <div class="overall" data-overall=""><div class="bar"><i></i></div></div>
-<div class="path">{{NODES}}<div class="tp-empty"{{HID}}><div class="em" style="font-size:3rem">🛠️</div><h2>الدروس بتتجهّز</h2><p class="en" dir="ltr">Lessons are being prepared for this level.</p><p>تقدر تعرف مستواك الأول من اختبار تحديد المستوى.</p><a class="btn" href="placement.html">🧭 اختبار تحديد المستوى</a></div></div>
+<div class="path">{{NODES}}<div class="tp-empty"{{HID}}><div class="em" style="font-size:3rem">🛠️</div><h2>الدروس بتتجهّز</h2><p class="en" dir="ltr">Lessons are being prepared for this level.</p><p>تقدر تعرف مستواك الأول من اختبار تحديد المستوى.</p></div></div>
 <div class="navrow"><a class="btn ghost" href="index.html"><span class="em">→</span> الرئيسية</a>{'<a class="btn ghost" href="track-'+LEVELS[i][0]+'.html">المستوى التالي <span class="em">←</span></a>' if i<4 else ''}</div>'''
     mine=[l for l in LESSONS if l['level']==k]
     nodes=''.join(f'<div class="node-row fade in"><a class="node" data-id="tp-{l["id"]}" href="lessons/tp-{l["id"]}.html" aria-label="{E(l["title"])}"><span class="em">{l.get("emoji","📘")}</span></a><div class="node-label">{E(l["title"])}<small>{E(l.get("sub",""))}</small></div></div>' for l in mine)
-    ids=','.join('tp-'+l['id'] for l in mine)
-    b=b.replace('{NODES}',nodes).replace('{HID}',' hidden' if mine else '').replace('data-overall=""','data-overall="'+ids+'"').replace('<span data-count>0 من 0</span>','<span data-count>0 من '+str(len(mine))+'</span>')
+    try:
+        _pr=[u for u in json.load(open(os.path.join(ROOT,'factory','practice.json'),encoding='utf-8')) if u['level']==k]
+    except Exception: _pr=[]
+    _ids=[l['id'] for l in mine]
+    def _pn(u): return f'<div class="node-row fade in"><a class="node" data-id="tp-{u["id"]}" href="practice-{u["id"]}.html" aria-label="{E(u["title_ar"])}"><span class="em">📝</span></a><div class="node-label">{E(u["title_ar"])}<small>{E(u["title_en"])} · {E(u["sub"])}</small></div></div>'
+    _out=[]
+    for _n,l in enumerate(mine,1):
+        _out.append(f'<div class="node-row fade in"><a class="node" data-id="tp-{l["id"]}" href="lessons/tp-{l["id"]}.html" aria-label="{E(l["title"])}"><span class="em">{l.get("emoji","📘")}</span></a><div class="node-label">{E(l["title"])}<small>{E(l.get("sub",""))}</small></div></div>')
+        for u in _pr:
+            if u['after']==l['id']: _out.append(_pn(u))
+    for u in _pr:
+        if u['after'] not in _ids: _out.append(_pn(u))
+    if _pr or mine: nodes=''.join(_out)
+    ids=','.join('tp-'+l['id'] for l in mine)+(','+','.join('tp-'+u['id'] for u in _pr) if _pr else '')
+    ids=ids.strip(',')
+    b=b.replace('{NODES}',nodes).replace('{HID}',' hidden' if (mine or _pr) else '').replace('data-overall=""','data-overall="'+ids+'"').replace('<span data-count>0 من 0</span>','<span data-count>0 من '+str(len(mine)+len(_pr))+'</span>')
     page(f'track-{k}.html',ar+' '+en,b)
 
 # ---------- glossary
@@ -218,7 +244,13 @@ page('404.html','الصفحة مش موجودة','<div class="tp-empty" style="m
 idx=[]
 for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1): idx.append({'t':en,'a':ar,'d':da+' '+de,'u':f'track-{k}.html','k':'المستوى '+str(i)+' · '+cefr})
 for t,a,d in GLOSS: idx.append({'t':t,'a':a,'d':d,'u':'glossary.html','k':'مصطلح'})
-idx.append({'t':'Placement test','a':'اختبار تحديد المستوى','d':'اعرف مستواك','u':'placement.html','k':'اختبار'})
+pass  # placement test parked
+try:
+    import importlib.util as _iu
+    _sp=_iu.spec_from_file_location('build_practice',os.path.join(ROOT,'factory','build_practice.py')); _bp=_iu.module_from_spec(_sp); _sp.loader.exec_module(_bp); _bp.build(page)
+    _PR=json.load(open(os.path.join(ROOT,'factory','practice.json'),encoding='utf-8'))
+    for u in _PR: idx.append({'t':u['title_en'],'a':u['title_ar'],'d':u['sub'],'u':f'practice-{u["id"]}.html','k':'تدريب'})
+except FileNotFoundError: _PR=[]
 idx.append({'t':'Settings','a':'الإعدادات','d':'حجم الخط الصوت كود التقدم','u':'settings.html','k':'إعدادات'})
 open(os.path.join(ROOT,'assets/search-data.js'),'w',encoding='utf-8').write('window.TP_INDEX='+json.dumps(idx,ensure_ascii=False)+';')
 
@@ -227,14 +259,15 @@ man={'name':BRAND_AR+' · '+BRAND_EN,'short_name':BRAND_AR,'id':'./','start_url'
  'icons':[{'src':'assets/icons/logo-192.png','sizes':'192x192','type':'image/png','purpose':'any'},{'src':'assets/icons/logo-512.png','sizes':'512x512','type':'image/png','purpose':'any maskable'}]}
 open(os.path.join(ROOT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps(man,ensure_ascii=False,indent=1))
 # ---------- sw
-shell=['./','index.html','placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/nunito-400.woff2','assets/fonts/nunito-700.woff2','assets/fonts/nunito-800.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
+exec(open(os.path.join(ROOT,'factory','build_adab_pages.py'),encoding='utf-8').read())
+shell=['./','index.html','progress.html','how-to.html','offline.html','review.html','studied.html','exam.html','assets/bank.js','assets/exams.js','assets/qz.js','assets/titles.js']+[f'practice-{u["id"]}.html' for u in _PR]+['assets/practice.js']+['placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/ui.css','assets/header.css','assets/fonts/playfair-700i.woff2','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/nunito-400.woff2','assets/fonts/nunito-700.woff2','assets/fonts/nunito-800.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
 sw='''// Translate Pro service worker. Private to this site: registered only from /translate-pro/ with its own scope.
 const V='translate-pro-v1', OFFLINE='translate-pro-offline';
 const SHELL=%s;
 self.addEventListener('install',e=>{ e.waitUntil(caches.open(V).then(c=>Promise.all(SHELL.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting())); });
 self.addEventListener('activate',e=>{ e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.indexOf('translate-pro-')===0&&k!==V&&k!==OFFLINE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });
 self.addEventListener('fetch',e=>{ const r=e.request; if(r.method!=='GET') return; const u=new URL(r.url); if(u.origin!==location.origin) return;
-  if(r.headers.has('range')) return;
+  if(r.headers.has('range')){ e.respondWith((async()=>{ const hit=await caches.match(r.url,{ignoreSearch:true}); if(!hit){ try{ return await fetch(r); }catch(err){ return Response.error(); } } const m=/bytes=(\\d*)-(\\d*)/.exec(r.headers.get('range')||''); const b=await hit.blob(); const n=b.size; let a=m&&m[1]!==''?+m[1]:0, z=m&&m[2]!==''?Math.min(+m[2],n-1):n-1; if(m&&m[1]===''&&m[2]!==''){ a=Math.max(0,n-(+m[2])); z=n-1; } if(a>=n) return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+n}}); return new Response(b.slice(a,z+1),{status:206,headers:{'Content-Type':hit.headers.get('Content-Type')||'audio/mpeg','Content-Range':'bytes '+a+'-'+z+'/'+n,'Content-Length':String(z-a+1),'Accept-Ranges':'bytes'}}); })()); return; }
   e.respondWith((async()=>{ const hit=await caches.match(r,{ignoreSearch:true}); 
     if(r.mode==='navigate'||/\\.(html|js|css)$/.test(u.pathname)){ try{ const n=await fetch(r); if(n&&n.ok){ const c=await caches.open(V); c.put(r,n.clone()); } return n; }catch(err){ return hit||(await caches.match('index.html'))||Response.error(); } }
     if(hit) return hit; try{ const n=await fetch(r); return n; }catch(err){ return Response.error(); } })()); });

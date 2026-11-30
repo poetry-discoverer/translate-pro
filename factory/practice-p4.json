@@ -1,0 +1,883 @@
+{
+ "id": "L1-P4",
+ "title": "Practice Unit 4: Beyond literal (lessons 18-20, 46, 43, 44)",
+ "source_note": "Written by the W1 writer to the canon scopes of the unit; texts are original. Rules used come from lessons written by other writers, so the reviewer should check them against the final L1-18 to L1-20, L1-43, L1-44, L1-46. The Arabic proverb equivalents and the date check (15 November 2026 is a Sunday) are included for the reviewer to confirm.",
+ "rubric": {
+  "name_ar": "روبريك تدريبي داخلي",
+  "name_en": "Internal training rubric",
+  "total": 100,
+  "criteria": [
+   {
+    "id": "meaning",
+    "ar": "المعنى والدقة",
+    "en": "Meaning and accuracy",
+    "max": 40,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "36-40",
+      "desc_en": "All meaning kept. Nothing added or left out.",
+      "desc_ar": "كل المعنى محفوظ. من غير إضافة أو حذف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "28-35",
+      "desc_en": "Small gaps that do not change the message.",
+      "desc_ar": "فجوات صغيرة مش بتغير الرسالة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "20-27",
+      "desc_en": "One or two real meaning errors.",
+      "desc_ar": "غلطة أو اتنين في المعنى."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-19",
+      "desc_en": "Many meaning errors. The reader may be misled.",
+      "desc_ar": "أخطاء كتير في المعنى وممكن تضلل القارئ."
+     }
+    ]
+   },
+   {
+    "id": "natural",
+    "ar": "اللغة الطبيعية",
+    "en": "Natural target language",
+    "max": 30,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "27-30",
+      "desc_en": "Reads like a text written in the target language.",
+      "desc_ar": "بتقرا كأنها مكتوبة أصلاً باللغة الهدف."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "21-26",
+      "desc_en": "Mostly natural, a few stiff phrases.",
+      "desc_ar": "طبيعية في الأغلب مع جمل جامدة قليلة."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "15-20",
+      "desc_en": "Understandable but often word by word.",
+      "desc_ar": "مفهومة بس غالباً كلمة بكلمة."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-14",
+      "desc_en": "Hard to read. Grammar or order often wrong.",
+      "desc_ar": "صعبة القراءة ونحو أو ترتيب غلط كتير."
+     }
+    ]
+   },
+   {
+    "id": "terms",
+    "ar": "المصطلح والأسلوب",
+    "en": "Terms and register",
+    "max": 20,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "18-20",
+      "desc_en": "Right words and one steady level of formality.",
+      "desc_ar": "كلمات صح ومستوى رسمية ثابت."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "14-17",
+      "desc_en": "One or two weak word choices.",
+      "desc_ar": "اختيار كلمة ضعيف مرة أو مرتين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "10-13",
+      "desc_en": "Several wrong words or mixed formality.",
+      "desc_ar": "كلمات غلط أو خلط مستويات."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-9",
+      "desc_en": "Wrong terms and wrong tone for the reader.",
+      "desc_ar": "مصطلحات غلط ونبرة مش مناسبة للقارئ."
+     }
+    ]
+   },
+   {
+    "id": "mechanics",
+    "ar": "الكتابة",
+    "en": "Mechanics",
+    "max": 10,
+    "levels": [
+     {
+      "level": "ممتاز / Excellent",
+      "points": "9-10",
+      "desc_en": "Numbers, names, dates, spelling, and punctuation are right.",
+      "desc_ar": "الأرقام والأسماء والتواريخ والإملاء والترقيم صح."
+     },
+     {
+      "level": "جيد / Good",
+      "points": "7-8",
+      "desc_en": "One or two small slips.",
+      "desc_ar": "هفوة أو اتنين صغيرين."
+     },
+     {
+      "level": "مقبول / Fair",
+      "points": "5-6",
+      "desc_en": "Several slips.",
+      "desc_ar": "هفوات كتير."
+     },
+     {
+      "level": "ضعيف / Weak",
+      "points": "0-4",
+      "desc_en": "Many slips. The text is hard to trust.",
+      "desc_ar": "هفوات كتير والنص صعب الاعتماد عليه."
+     }
+    ]
+   }
+  ],
+  "codes": {
+   "MEAN": "wrong meaning",
+   "OMIT": "something missing",
+   "ADD": "something added",
+   "GRAM": "grammar",
+   "NAT": "unnatural, translated-sounding",
+   "TERM": "wrong term or word choice",
+   "REG": "wrong formality",
+   "MECH": "spelling, punctuation, numbers, names"
+  },
+  "pass_mark": 70,
+  "pass_rule_en": "Each text is scored out of 100. Pass is 70 or more on each text and no uncorrected critical error. No criterion goes below 0.",
+  "pass_rule_ar": "كل نص من ١٠٠. النجاح ٧٠ أو أكتر في كل نص ومن غير خطأ حرج لسه ما اتصلحش. مفيش معيار ينزل تحت صفر.",
+  "critical_rule_en": "A critical error is one that spoils or reverses the meaning (for example, a wrong number, a missing 'not', or the opposite instruction). A critical error means you redo the task, even if the score is 70 or more.",
+  "critical_rule_ar": "الخطأ الحرج هو اللي بيبوّظ المعنى أو يعكسه (زي رقم غلط أو \"لا\" ناقصة أو تعليمات عكسية). الخطأ الحرج معناه إنك تعيد المهمة حتى لو الدرجة ٧٠ أو أكتر.",
+  "how_to_score_ar": "اختار لكل معيار مستوى الأداء الأقرب لترجمتك، واكتب الدرجة جوه النطاق (السقف ٤٠ و٣٠ و٢٠ و١٠). سجّل كل خطأ في معيار واحد بس، حسب تأثيره الأساسي. المجموع من ١٠٠. النجاح ٧٠ أو أكتر ومن غير خطأ حرج. ده تدريب داخلي في الكورس.",
+  "how_to_score_en": "For each criterion, pick the performance level that fits your translation and give a score inside its range (up to 40, 30, 20, and 10). Record each error under one criterion only, by its main effect. The total is out of 100. Pass is 70 or more with no uncorrected critical error. This is internal training for this course."
+ },
+ "checklist": [
+  {
+   "ar": "الأمثال والتعبيرات المجازية اتنقلت بمعناها، مش كلمة بكلمة.",
+   "en": "Idioms and proverbs are moved by meaning."
+  },
+  {
+   "ar": "العناصر الثقافية اتشرحت أو اتغيرت بما يناسب القارئ.",
+   "en": "Culture-specific items are explained or adapted for the reader."
+  },
+  {
+   "ar": "الإضافة أو الحذف قرار واعي ومش بيغير المعلومات المهمة.",
+   "en": "Any addition or omission is a clear choice and keeps the key information."
+  },
+  {
+   "ar": "الأرقام والتواريخ والأسماء كاملة وصح.",
+   "en": "Numbers, dates, and names are complete and right."
+  },
+  {
+   "ar": "الجمل مختصرة ومباشرة، من غير حشو أو \"يتم\" و\"حقيقة أن\".",
+   "en": "Sentences are short and direct, with no filler."
+  },
+  {
+   "ar": "الإحساس (فرح، خوف، قلق) محفوظ.",
+   "en": "The feeling (joy, fear, worry) is kept."
+  },
+  {
+   "ar": "الترجمة بتقرا كأنها مكتوبة أصلاً باللغة الهدف.",
+   "en": "It reads as if it were written in the target language."
+  }
+ ],
+ "passages": [
+  {
+   "id": "L1-P4-01",
+   "num": "01",
+   "direction": "AR>EN",
+   "approx_words": 85,
+   "brief": {
+    "reader": {
+     "ar": "قراء مدونة",
+     "en": "blog readers"
+    },
+    "purpose": {
+     "ar": "حكاية شخصية ملهمة",
+     "en": "an encouraging personal story"
+    },
+    "place": {
+     "ar": "مدونة",
+     "en": "a blog"
+    }
+   },
+   "source_text": "في بيتنا، لا تبدأ الأسرة العمل قبل أن يشرب الجميع الشاي. تقول جدتي: «من جدّ وجد»، وتضيف أن الصباح المبكر بركة. حين قررتُ فتح مشروعي الصغير لبيع الحلويات المنزلية، كنت خائفاً جداً وكاد قلبي يقفز من صدري. لكن أمي قالت لي: «توكل على الله»، فبدأتُ في الصباح التالي. اليوم، بعد ستة أشهر، صار لدي أكثر من خمسين زبوناً، وما زلتُ أشرب الشاي مع جدتي قبل أن أبدأ العمل.",
+   "models": [
+    {
+     "label": "A",
+     "text": "In our house, nobody starts work until everyone has had tea. My grandmother says, 'Whoever works hard succeeds,' and she adds that early morning is a blessing. When I decided to open my small business selling home-baked desserts, I was very scared and my heart was pounding. But my mother told me, 'Put your trust in God,' so I started the next morning. Today, six months later, I have more than fifty customers, and I still have tea with my grandmother before I start work.",
+     "why": "المثل اتنقل بمعناه (مش كلمة بكلمة)، وheart was pounding بدل الحرفية."
+    },
+    {
+     "label": "B",
+     "text": "At home, the family does not begin work until everybody has finished their tea. Grandma likes to say, 'No pain, no gain,' and she says mornings bring a blessing. When I decided to start my little business selling homemade sweet treats, I was terrified, my heart racing. My mother said, 'Go ahead and trust in God,' so I began the next morning. Six months on, I have over fifty customers, and I still drink tea with her before work.",
+     "why": "No pain, no gain مقابل إنجليزي قريب في سياق التشجيع، مش تطابق حرفي للمثل."
+    }
+   ],
+   "weak_version": {
+    "text": "In our house, the family does not start the work before all drink the tea. My grandmother says: 'Who works finds', and she adds that the early morning is a blessing. When I decided to open my small project for selling home sweets, I was afraid very much and my heart almost jumped from my chest. But my mother told me: 'Rely on God', so I started the next morning. Today, after six months, I have more than fifty customers, and I still drink the tea with my grandmother before I begin the work.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "Who works finds: المثل لازم يتنقل بمعناه، مش حرفياً"
+     },
+     {
+      "code": "TERM",
+      "note": "project: business"
+     },
+     {
+      "code": "TERM",
+      "note": "sweets: desserts (sweets في البريطاني معناها candy)"
+     },
+     {
+      "code": "GRAM",
+      "note": "afraid very much: very afraid"
+     },
+     {
+      "code": "GRAM",
+      "note": "the tea / the work: tea / work"
+     }
+    ]
+   },
+   "notes_ar": "الأمثال والمشاعر بتتنقل بمعناها. (L1-20، L1-46)",
+   "notes_en": "Proverbs and feelings move by meaning. See L1-20 and L1-46.",
+   "audio_source": "L1-P4-S01",
+   "audio_model": "L1-P4-M01",
+   "storage_key": "tp_practice_L1-P4-01"
+  },
+  {
+   "id": "L1-P4-02",
+   "num": "02",
+   "direction": "AR>EN",
+   "approx_words": 80,
+   "brief": {
+    "reader": {
+     "ar": "أعضاء مكتبة عامة",
+     "en": "members of a public library"
+    },
+    "purpose": {
+     "ar": "دعوة وتعليمات تسجيل",
+     "en": "an invitation with registration details"
+    },
+    "place": {
+     "ar": "إعلان بريدي",
+     "en": "an email announcement"
+    }
+   },
+   "source_text": "تتشرف إدارة المكتبة العامة بدعوة السادة الأعضاء الكرام إلى حضور الندوة الثقافية التي ستعقدها المكتبة بعنوان «القراءة في عصر الشاشات»، وذلك يوم الأحد الموافق ١٥ نوفمبر ٢٠٢٦ في تمام الساعة السادسة مساءً بقاعة المحاضرات الكبرى بالطابق الأول. ويسر الإدارة أن تعلن أن الدخول مجاني لجميع الأعضاء، وأن باب التسجيل المسبق مفتوح عبر الموقع الإلكتروني حتى مساء يوم الخميس. ونتمنى لكم جميعاً وقتاً ممتعاً ومفيداً.",
+   "models": [
+    {
+     "label": "A",
+     "text": "The public library invites members to a talk, 'Reading in the Age of Screens', on Sunday, 15 November 2026, at 6 p.m. in the main lecture hall on the first floor. Entry is free for members. Please register on our website by Thursday evening. We hope you find it enjoyable and useful.",
+     "why": "الإنجليزي أقصر من العربي، فاتحذفت المجاملات الزائدة (تتشرف، السادة الكرام) من غير ما نخسر معلومة."
+    },
+    {
+     "label": "B",
+     "text": "Members are invited to a cultural talk titled 'Reading in the Age of Screens' on Sunday 15 November 2026 at 6 p.m., in the main lecture hall (first floor). Free entry for all members. Online registration is open until Thursday evening. We hope you find it enjoyable and useful.",
+     "why": "نسخة أقصر بأسلوب إعلان، وبتحتفظ بالتاريخ والوقت والمكان وشرط التسجيل وتمني المتعة والفائدة."
+    }
+   ],
+   "weak_version": {
+    "text": "The administration of the public library is honored to invite the respected honorable members to attend the cultural seminar that the library will hold entitled 'Reading in the Era of Screens', and that on Sunday corresponding to 15 November 2026 exactly at six in the evening in the great lectures hall in the first floor. The administration is pleased to announce that the entrance is free for all the members and that the door of the pre-registration is open through the website until Thursday evening. We wish you all an enjoyable and useful time.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "The administration ... is honored to invite the respected honorable members: The library invites members"
+     },
+     {
+      "code": "NAT",
+      "note": "Sunday corresponding to: on Sunday"
+     },
+     {
+      "code": "GRAM",
+      "note": "the great lectures hall: the main lecture hall"
+     },
+     {
+      "code": "GRAM",
+      "note": "in the first floor: on the first floor"
+     },
+     {
+      "code": "NAT",
+      "note": "the door of the pre-registration is open: registration is open"
+     }
+    ]
+   },
+   "notes_ar": "التضخيم العربي الرسمي يتضغط في الإنجليزي، والمعلومات (تاريخ، وقت، مكان) لا تتغير. (L1-18، L1-44)",
+   "notes_en": "Formal Arabic can be shortened in English. Dates, times, and places do not change. See L1-18 and L1-44.",
+   "audio_source": "L1-P4-S02",
+   "audio_model": "L1-P4-M02",
+   "storage_key": "tp_practice_L1-P4-02"
+  },
+  {
+   "id": "L1-P4-03",
+   "num": "03",
+   "direction": "EN>AR",
+   "approx_words": 95,
+   "brief": {
+    "reader": {
+     "ar": "قراء مجلة عائلية",
+     "en": "readers of a family magazine"
+    },
+    "purpose": {
+     "ar": "حكاية فرح بتعابير مجازية",
+     "en": "a happy story with figurative expressions"
+    },
+    "place": {
+     "ar": "مجلة",
+     "en": "a magazine"
+    }
+   },
+   "source_text": "When I heard the news, I was over the moon. My brother had passed his exam at last, after months of burning the midnight oil. He had been feeling under the weather all week, but nothing could dampen his spirits. 'It was a piece of cake in the end,' he joked, though we all knew how hard he had worked. We decided to celebrate with a small dinner, and my mother, as always, cooked far too much food.",
+   "models": [
+    {
+     "label": "A",
+     "text": "عندما سمعت الخبر طِرتُ من الفرح. فقد نجح أخي أخيراً في امتحانه بعد شهور من السهر على المذاكرة. ظل متوعكاً طوال الأسبوع، لكن شيئاً لم يُطفئ حماسه. قال مازحاً: «كان الأمر سهلاً في النهاية»، مع أننا جميعاً نعرف كم تعب. قررنا الاحتفال بعشاء صغير، وطبخت أمي أكثر مما نحتاج، كعادتها.",
+     "why": "الأمثال والمجاز اتنقلوا بمعناهم: over the moon = طرت من الفرح، piece of cake = سهل."
+    },
+    {
+     "label": "B",
+     "text": "حين وصلني الخبر كنت في غاية الفرح. نجح أخي أخيراً في امتحانه بعد شهور من الدراسة الليلية. كان متوعكاً طوال الأسبوع، لكن لا شيء كسر معنوياته. قال ضاحكاً: «كان الأمر سهلاً في النهاية»، ونحن نعلم كم اجتهد. فقررنا أن نحتفل بعشاء بسيط، وأعدّت أمي، كالعادة، أكثر مما نحتاج بكثير.",
+     "why": "صياغة مختلفة بنفس الإحساس ومن غير إضافة."
+    }
+   ],
+   "weak_version": {
+    "text": "عندما سمعت الأخبار كنت فوق القمر. أخي نجح في الاختبار أخيراً بعد أشهر من حرق زيت منتصف الليل. كان يشعر تحت الطقس طوال الأسبوع، لكن لا شيء يستطيع أن يبلل روحه. قال: «كان قطعة كعك»، رغم أننا نعرف كم عمل بصعوبة. قررنا نحتفل بعشاء صغير، وأمي مثل دائماً طبخت طعاماً كثيراً جداً.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "كنت فوق القمر: طرت من الفرح"
+     },
+     {
+      "code": "NAT",
+      "note": "حرق زيت منتصف الليل: السهر على المذاكرة"
+     },
+     {
+      "code": "NAT",
+      "note": "تحت الطقس: متوعكاً"
+     },
+     {
+      "code": "NAT",
+      "note": "يبلل روحه: يُطفئ حماسه"
+     },
+     {
+      "code": "NAT",
+      "note": "قطعة كعك: سهلاً جداً"
+     },
+     {
+      "code": "REG",
+      "note": "قررنا نحتفل: قررنا الاحتفال (خلط عامية وفصحى)"
+     },
+     {
+      "code": "NAT",
+      "note": "مثل دائماً: كعادتها"
+     }
+    ]
+   },
+   "notes_ar": "المجاز لا يُنقل حرفياً، بل بمعناه وإحساسه. (L1-20، L1-46)",
+   "notes_en": "Figurative language is moved by meaning and feeling, not word by word. See L1-20 and L1-46.",
+   "audio_source": "L1-P4-S03",
+   "audio_model": "L1-P4-M03",
+   "storage_key": "tp_practice_L1-P4-03"
+  },
+  {
+   "id": "L1-P4-04",
+   "num": "04",
+   "direction": "EN>AR",
+   "approx_words": 90,
+   "brief": {
+    "reader": {
+     "ar": "قراء جريدة عربية",
+     "en": "readers of an Arabic newspaper"
+    },
+    "purpose": {
+     "ar": "خبر عن مهرجان في بلد أجنبي",
+     "en": "news about a festival abroad"
+    },
+    "place": {
+     "ar": "صفحة المجتمع",
+     "en": "the society page"
+    }
+   },
+   "source_text": "Every October, our town holds a pumpkin festival. Families bring their children in costumes to go trick-or-treating, and local bakers sell pumpkin pie. The mayor gives a short speech, and then a high-school band plays. This year, the festival raised $4,500 for the town's library. Many people say it is the best part of autumn, and children wait for it all year.",
+   "models": [
+    {
+     "label": "A",
+     "text": "تقيم بلدتنا في أكتوبر من كل عام مهرجاناً للقرع. تصطحب الأسر أطفالها بأزياء تنكرية ليطوفوا على البيوت ويجمعوا الحلوى، ويبيع الخبازون المحليون فطيرة القرع. ويلقي رئيس البلدية كلمة قصيرة، ثم تعزف فرقة من مدرسة ثانوية. وجمع المهرجان هذا العام ٤٬٥٠٠ دولار لمكتبة البلدة. ويقول كثيرون إنه أجمل ما في الخريف، وينتظره الأطفال طوال العام.",
+     "why": "trick-or-treating اتشرح باختصار (يطوفوا على البيوت ويجمعوا الحلوى) لأن القارئ العربي غالباً مش عارفها."
+    },
+    {
+     "label": "B",
+     "text": "تحتفل بلدتنا كل عام في أكتوبر بمهرجان القرع. تحضر العائلات مع أطفالها بملابس تنكرية، حيث يطرق الأطفال أبواب الجيران طلباً للحلوى، ويبيع أصحاب المخابز فطائر القرع. ويلقي رئيس البلدية كلمة قصيرة، ثم تعزف فرقة من مدرسة في المرحلة الثانوية. وقد جمع المهرجان هذا العام ٤٥٠٠ دولار لصالح مكتبة البلدة، ويرى كثيرون أنه أفضل ما في الخريف، وينتظره الأطفال طوال العام.",
+     "why": "الشرح جوه الجملة من غير هامش، وكل المعلومات محفوظة."
+    }
+   ],
+   "weak_version": {
+    "text": "كل أكتوبر، بلدتنا تقيم مهرجان اليقطين. العائلات تحضر أطفالها بأزياء ليذهبوا خدعة أو علاج، والخبازين المحليين يبيعون فطيرة القرع. العمدة يعطي كلمة قصيرة، وبعدها فرقة مدرسة ثانوية تلعب. هذا العام، المهرجان رفع ٤٥٠٠ دولار لمكتبة البلدة. كثير من الناس يقولون إنه أفضل جزء من الخريف، والأطفال ينتظرون طوال السنة.",
+    "errors": [
+     {
+      "code": "TERM",
+      "note": "خدعة أو علاج: الطواف على البيوت لجمع الحلوى (trick-or-treat اسم عادة)"
+     },
+     {
+      "code": "NAT",
+      "note": "العمدة يعطي كلمة: يلقي رئيس البلدية كلمة (حسب السياق)"
+     },
+     {
+      "code": "GRAM",
+      "note": "والخبازين: والخبازون"
+     },
+     {
+      "code": "NAT",
+      "note": "فرقة مدرسة ثانوية تلعب: فرقة من مدرسة ثانوية تعزف"
+     },
+     {
+      "code": "NAT",
+      "note": "رفع ٤٥٠٠ دولار: جمع ٤٥٠٠ دولار"
+     }
+    ]
+   },
+   "notes_ar": "العنصر الثقافي (culture-specific item) لازم يتشرح باختصار لقارئ مش عارفه. (L1-19، L1-18)",
+   "notes_en": "A culture-specific item needs a short explanation for a reader who does not know it. See L1-19 and L1-18.",
+   "audio_source": "L1-P4-S04",
+   "audio_model": "L1-P4-M04",
+   "storage_key": "tp_practice_L1-P4-04"
+  }
+ ],
+ "retry_passages": [
+  {
+   "id": "L1-P4-05",
+   "num": "05",
+   "direction": "AR>EN",
+   "approx_words": 80,
+   "brief": {
+    "reader": {
+     "ar": "قراء مجلة",
+     "en": "magazine readers"
+    },
+    "purpose": {
+     "ar": "وصف حي وعاداته",
+     "en": "describe a neighbourhood and its habits"
+    },
+    "place": {
+     "ar": "مقال قصير",
+     "en": "a short article"
+    }
+   },
+   "source_text": "نسكن في حي قديم في القاهرة، والجيران عندنا مثل الأهل. إذا مرض أحدهم زاره الجميع، وإذا أقام أحدهم فرحاً حضر الحي كله. يقول المثل: «الجار قبل الدار». وفي رمضان نتبادل الأطباق قبل الإفطار، وفي العيد نزور بعضنا. وقد ثقل علي الانتقال إلى شقة جديدة في حي بعيد، لأنني أخاف أن أفتقد هذا الدفء.",
+   "models": [
+    {
+     "label": "A",
+     "text": "We live in an old neighbourhood in Cairo, where neighbours are like family. When someone falls ill, everyone visits him, and when someone has a wedding, the whole neighbourhood comes. As the saying goes, 'Choose your neighbour before your house.' In Ramadan we swap dishes of food before iftar, the meal that ends the daily fast, and at Eid we visit one another. Moving to a new flat in a distant district weighs on me, because I fear losing this warmth.",
+     "why": "iftar اتشرحت بجملة قصيرة، و\"الجار قبل الدار\" اتنقلت ترجمة معنى مش مثل إنجليزي ثابت."
+    },
+    {
+     "label": "B",
+     "text": "We live in an old district of Cairo where neighbours feel like family. If someone is ill, everyone visits; if someone has a wedding, the whole street comes. We have a saying: a good neighbour matters more than a good house. In Ramadan we share food before iftar, the evening meal that breaks the fast, and at Eid we visit each other. I am uneasy about moving to a flat far away, as I would miss this warmth.",
+     "why": "قصّرنا وغيّرنا الصياغة، ولا شيء مهم ضاع."
+    }
+   ],
+   "weak_version": {
+    "text": "We live in an old quarter in Cairo, and the neighbours with us are like the family. If one of them gets sick everybody visits him, and if one makes a joy the whole quarter attends. The proverb says: 'The neighbour before the house'. In Ramadan we exchange the plates before the breakfast, and in the Eid we visit each other. The moving to a new apartment in a far quarter was heavy on me because I fear to miss this warmth.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "the neighbours with us: our neighbours"
+     },
+     {
+      "code": "TERM",
+      "note": "makes a joy: has a wedding"
+     },
+     {
+      "code": "NAT",
+      "note": "The neighbour before the house: Choose your neighbour before your house (المعنى)"
+     },
+     {
+      "code": "TERM",
+      "note": "the breakfast: iftar (مع شرح)"
+     },
+     {
+      "code": "GRAM",
+      "note": "the Eid / The moving: Eid / Moving"
+     },
+     {
+      "code": "NAT",
+      "note": "was heavy on me: weighs on me"
+     }
+    ]
+   },
+   "notes_ar": "تمرين إعادة: ثقافة ومثل.",
+   "notes_en": "Retry: culture and proverb.",
+   "audio_source": "L1-P4-S05",
+   "audio_model": "L1-P4-M05",
+   "storage_key": "tp_practice_L1-P4-05"
+  },
+  {
+   "id": "L1-P4-06",
+   "num": "06",
+   "direction": "EN>AR",
+   "approx_words": 60,
+   "brief": {
+    "reader": {
+     "ar": "زوار مبنى",
+     "en": "visitors to a building"
+    },
+    "purpose": {
+     "ar": "إشعار بإغلاق مدخل",
+     "en": "a notice about a closed entrance"
+    },
+    "place": {
+     "ar": "إشعار على باب",
+     "en": "a notice on a door"
+    }
+   },
+   "source_text": "Please be advised that, due to the fact that the building is currently undergoing renovation work, the main entrance will be closed from Monday to Friday of next week. In order to reach the offices, visitors are kindly requested to make use of the side entrance located on the left of the building.",
+   "models": [
+    {
+     "label": "A",
+     "text": "بسبب أعمال الترميم، سيُغلق المدخل الرئيسي من الاثنين إلى الجمعة من الأسبوع القادم. نرجو من الزوار استخدام المدخل الجانبي على يسار المبنى للوصول إلى المكاتب.",
+     "why": "اتقصّرت العبارات الطويلة (Please be advised, due to the fact that) والمعنى نفسه."
+    },
+    {
+     "label": "B",
+     "text": "يُغلق المدخل الرئيسي للمبنى من الاثنين إلى الجمعة من الأسبوع القادم بسبب أعمال الترميم. للوصول إلى المكاتب، يرجى استخدام المدخل الجانبي على يسار المبنى.",
+     "why": "نفس المعلومات بترتيب مختلف."
+    }
+   ],
+   "weak_version": {
+    "text": "يرجى العلم أنه بسبب حقيقة أن المبنى حالياً يمر بأعمال تجديد، سيتم إغلاق المدخل الرئيسي من الاثنين إلى الجمعة من الأسبوع القادم. من أجل الوصول إلى المكاتب، الزوار مطلوب منهم بلطف أن يقوموا باستخدام المدخل الجانبي الموجود على يسار المبنى.",
+    "errors": [
+     {
+      "code": "NAT",
+      "note": "بسبب حقيقة أن: بسبب"
+     },
+     {
+      "code": "NAT",
+      "note": "يمر بأعمال تجديد حالياً: تجري فيه أعمال ترميم"
+     },
+     {
+      "code": "NAT",
+      "note": "سيتم إغلاق: سيُغلق"
+     },
+     {
+      "code": "NAT",
+      "note": "من أجل الوصول: للوصول"
+     },
+     {
+      "code": "NAT",
+      "note": "مطلوب منهم بلطف أن يقوموا باستخدام: نرجو من الزوار استخدام"
+     },
+     {
+      "code": "NAT",
+      "note": "الموجود على يسار: على يسار"
+     }
+    ]
+   },
+   "notes_ar": "العربي الواضح أقصر: احذف \"يتم\" و\"يقوموا بـ\" و\"حقيقة أن\". (L1-43، L1-44)",
+   "notes_en": "Clear Arabic is shorter: cut passive fillers such as يتم and يقوم بـ, and 'the fact that'. See L1-43 and L1-44.",
+   "audio_source": "L1-P4-S06",
+   "audio_model": "L1-P4-M06",
+   "storage_key": "tp_practice_L1-P4-06"
+  }
+ ],
+ "back_translation_task": {
+  "passage": "L1-P4-01",
+  "instruction_ar": "اختياري: ترجم الترجمة النموذجية (أ) رجوع للغة الأصل من غير ما تبص على النص الأصلي، وقارن. الفروق اللي في المعنى هي اللي تهمك.",
+  "instruction_en": "Optional: translate model A back into the first language without looking at the original. Compare. Only differences in meaning matter."
+ },
+ "mcqs": [
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q01",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the idiom: 'He kicked the bucket.' (informal)</div><div class=\"bi-qa\">ترجم التعبير: <span class=\"en\">He kicked the bucket.</span> (مش رسمي)</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">He kicked the pail.</span><span class=\"bi-oa\">ركل الدلو.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The bucket fell.</span><span class=\"bi-oa\">سقط الدلو.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">He died.</span><span class=\"bi-oa\">مات.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">He went to the bathroom.</span><span class=\"bi-oa\">ذهب إلى الحمام.</span>"
+   ],
+   "ans": 2,
+   "why": "الاصطلاح بيتنقل بمعناه.",
+   "ex": [
+    "غلط: ترجمة حرفية.",
+    "غلط: معنى مختلف.",
+    "صح: التعبير معناه مات، بأسلوب غير رسمي.",
+    "غلط: معنى غير موجود."
+   ],
+   "i": 0,
+   "q0": "ترجم التعبير: <span class=\"en\">He kicked the bucket.</span> (مش رسمي)",
+   "o0": [
+    "ركل الدلو.",
+    "سقط الدلو.",
+    "مات.",
+    "ذهب إلى الحمام."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q02",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'Let's break the ice.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">Let's break the ice.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Let's end the awkward silence.</span><span class=\"bi-oa\">لنكسر الجمود.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Let's break the frozen water.</span><span class=\"bi-oa\">لنكسر الثلج.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Let's eat ice.</span><span class=\"bi-oa\">لنأكل الثلج.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Let's buy ice.</span><span class=\"bi-oa\">لنشتري ثلجاً.</span>"
+   ],
+   "ans": 0,
+   "why": "break the ice = كسر الجمود.",
+   "ex": [
+    "صح: كسر الجمود = تبسيط التعارف.",
+    "غلط: حرفي.",
+    "غلط: غير منطقي.",
+    "غلط: غير منطقي."
+   ],
+   "i": 1,
+   "q0": "ترجم: <span class=\"en\">Let's break the ice.</span>",
+   "o0": [
+    "لنكسر الجمود.",
+    "لنكسر الثلج.",
+    "لنأكل الثلج.",
+    "لنشتري ثلجاً."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q03",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Your English reader does not know 'عيد الأضحى'. What is the best translation?</div><div class=\"bi-qa\">القارئ الإنجليزي لا يعرف \"عيد الأضحى\". إيه أحسن ترجمة؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Eid al-Adha, the Muslim festival of sacrifice</span><span class=\"bi-oa\">عيد الأضحى، مهرجان التضحية عند المسلمين</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Big Eid</span><span class=\"bi-oa\">العيد الكبير</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The Sacrifice Day party</span><span class=\"bi-oa\">حفل يوم الأضحية</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">A holiday</span><span class=\"bi-oa\">إجازة</span>"
+   ],
+   "ans": 0,
+   "why": "العنصر الثقافي يتشرح باختصار.",
+   "ex": [
+    "صح: الاسم محفوظ مع شرح قصير.",
+    "غلط: مش واضح للغريب.",
+    "غلط: تغيير في المعنى والنبرة.",
+    "غلط: بيضيّع التفاصيل."
+   ],
+   "i": 2,
+   "q0": "القارئ الإنجليزي لا يعرف \"عيد الأضحى\". إيه أحسن ترجمة؟",
+   "o0": [
+    "عيد الأضحى، مهرجان التضحية عند المسلمين",
+    "العيد الكبير",
+    "حفل يوم الأضحية",
+    "إجازة"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q04",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic sentence is the most natural for 'The manager held the meeting.'?</div><div class=\"bi-qa\">أنهي جملة عربي أطبع لـ <span class=\"en\">The manager held the meeting.</span>؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">The meeting was held by the manager.</span><span class=\"bi-oa\">الاجتماع عُقد من قبل المدير.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The manager held the meeting.</span><span class=\"bi-oa\">عقد المدير الاجتماع.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The manager did the holding of the meeting.</span><span class=\"bi-oa\">المدير قام بعقد الاجتماع.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The holding of the meeting was done by the manager.</span><span class=\"bi-oa\">تم عقد الاجتماع بواسطة المدير.</span>"
+   ],
+   "ans": 1,
+   "why": "العربي الواضح بيفضل الفعل المباشر.",
+   "ex": [
+    "غلط: تركيب مترجم.",
+    "صح: فعل ثم فاعل وبدون زيادة.",
+    "غلط: قام بـ زيادة.",
+    "غلط: يتم + بواسطة ثقيلة."
+   ],
+   "i": 3,
+   "q0": "أنهي جملة عربي أطبع لـ <span class=\"en\">The manager held the meeting.</span>؟",
+   "o0": [
+    "الاجتماع عُقد من قبل المدير.",
+    "عقد المدير الاجتماع.",
+    "المدير قام بعقد الاجتماع.",
+    "تم عقد الاجتماع بواسطة المدير."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q05",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'She has a heart of gold.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">She has a heart of gold.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Her heart is really made of gold metal.</span><span class=\"bi-oa\">قلبها مصنوع فعلاً من معدن الذهب.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">She is very kind.</span><span class=\"bi-oa\">قلبها طيب جداً.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">She wears a gold necklace.</span><span class=\"bi-oa\">ترتدي قلادة ذهبية.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Her heart is heavy.</span><span class=\"bi-oa\">قلبها ثقيل.</span>"
+   ],
+   "ans": 1,
+   "why": "المجاز بيتنقل بمعناه.",
+   "ex": [
+    "غلط: حرفي.",
+    "صح: المعنى الإيحائي = طيبة.",
+    "غلط: حرفي.",
+    "غلط: معنى مختلف."
+   ],
+   "i": 4,
+   "q0": "ترجم: <span class=\"en\">She has a heart of gold.</span>",
+   "o0": [
+    "قلبها مصنوع فعلاً من معدن الذهب.",
+    "قلبها طيب جداً.",
+    "ترتدي قلادة ذهبية.",
+    "قلبها ثقيل."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q06",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">When is it good to add a short explanation in the translation?</div><div class=\"bi-qa\">إمتى يكون من الأفضل نضيف شرح قصير في الترجمة؟</div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">When we want a longer text</span><span class=\"bi-oa\">لما نحب النص يبقى أطول</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">When the text has numbers</span><span class=\"bi-oa\">لما النص فيه أرقام</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">When the translator is unsure about the grammar</span><span class=\"bi-oa\">لما المترجم يتلخبط في النحو</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">When the reader does not know a culture-specific item</span><span class=\"bi-oa\">لما القارئ ما يعرفش عنصر ثقافي</span>"
+   ],
+   "ans": 3,
+   "why": "الإضافة المفيدة بتخدم القارئ.",
+   "ex": [
+    "غلط: الطول مش هدف.",
+    "غلط: الأرقام ما تحتاجش شرح.",
+    "غلط: الشرح مش حل للنحو.",
+    "صح: الشرح هنا يخدم الفهم."
+   ],
+   "i": 5,
+   "q0": "إمتى يكون من الأفضل نضيف شرح قصير في الترجمة؟",
+   "o0": [
+    "لما نحب النص يبقى أطول",
+    "لما النص فيه أرقام",
+    "لما المترجم يتلخبط في النحو",
+    "لما القارئ ما يعرفش عنصر ثقافي"
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q07",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the feeling: 'My heart sank.'</div><div class=\"bi-qa\">ترجم الإحساس: <span class=\"en\">My heart sank.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">My heart drowned.</span><span class=\"bi-oa\">غرق قلبي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">My heart went down to the floor.</span><span class=\"bi-oa\">نزل قلبي إلى الأرض.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">I felt a sudden sadness.</span><span class=\"bi-oa\">انقبض قلبي.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">My heart was happy.</span><span class=\"bi-oa\">فرح قلبي.</span>"
+   ],
+   "ans": 2,
+   "why": "الإحساس بيتنقل بتعبير عربي طبيعي.",
+   "ex": [
+    "غلط: حرفي.",
+    "غلط: حرفي.",
+    "صح: بيعبر عن حزن مفاجئ.",
+    "غلط: عكس المعنى."
+   ],
+   "i": 6,
+   "q0": "ترجم الإحساس: <span class=\"en\">My heart sank.</span>",
+   "o0": [
+    "غرق قلبي.",
+    "نزل قلبي إلى الأرض.",
+    "انقبض قلبي.",
+    "فرح قلبي."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q08",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the proverb: 'A friend in need is a friend indeed.'</div><div class=\"bi-qa\">ترجم المثل: <span class=\"en\">A friend in need is a friend indeed.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">A friend in need is a friend really.</span><span class=\"bi-oa\">صديق في الحاجة صديق فعلاً.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">A friend needs a friend.</span><span class=\"bi-oa\">الصديق بحاجة صديق.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Necessity is the mother of invention.</span><span class=\"bi-oa\">الحاجة أم الاختراع.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">A true friend helps you when you are in trouble.</span><span class=\"bi-oa\">الصديق وقت الضيق.</span>"
+   ],
+   "ans": 3,
+   "why": "للمثل مقابل جاهز.",
+   "ex": [
+    "غلط: حرفي.",
+    "غلط: معنى مختلف.",
+    "غلط: مثل آخر.",
+    "صح: مقابل عربي جاهز."
+   ],
+   "i": 7,
+   "q0": "ترجم المثل: <span class=\"en\">A friend in need is a friend indeed.</span>",
+   "o0": [
+    "صديق في الحاجة صديق فعلاً.",
+    "الصديق بحاجة صديق.",
+    "الحاجة أم الاختراع.",
+    "الصديق وقت الضيق."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q09",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best short English for: 'Due to the fact that it was raining, the match was cancelled.'</div><div class=\"bi-qa\">اختار أحسن إنجليزي مختصر لـ <span class=\"en\">Due to the fact that it was raining, the match was cancelled.</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">The match was cancelled because of rain.</span><span class=\"bi-oa\">اتلغت المباراة بسبب المطر.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The match was cancelled.</span><span class=\"bi-oa\">اتلغت المباراة.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">It rained.</span><span class=\"bi-oa\">أمطرت.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">The match was cancelled for rain fact.</span><span class=\"bi-oa\">اتلغت المباراة لحقيقة المطر.</span>"
+   ],
+   "ans": 0,
+   "why": "الاختصار يحتفظ بالسبب والنتيجة.",
+   "ex": [
+    "صح: نفس المعنى وأقصر.",
+    "غلط: ضاع السبب.",
+    "غلط: ضاعت المباراة.",
+    "غلط: ركيكة."
+   ],
+   "i": 8,
+   "q0": "اختار أحسن إنجليزي مختصر لـ <span class=\"en\">Due to the fact that it was raining, the match was cancelled.</span>",
+   "o0": [
+    "اتلغت المباراة بسبب المطر.",
+    "اتلغت المباراة.",
+    "أمطرت.",
+    "اتلغت المباراة لحقيقة المطر."
+   ]
+  },
+  {
+   "t": "mc",
+   "qid": "L1-P4-Q10",
+   "h": "",
+   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate the Arabic proverb 'ليس كل ما يلمع ذهباً' into English.</div><div class=\"bi-qa\">ترجم المثل <span class=\"en\">ليس كل ما يلمع ذهباً</span></div>",
+   "nq": 1,
+   "opts": [
+    "<span class=\"bi-oe\" dir=\"ltr\">Not everything is gold in the shop.</span><span class=\"bi-oa\">مش كل حاجة دهب في المحل.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">All that glitters is not gold.</span><span class=\"bi-oa\">ليس كل ما يلمع ذهباً.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Gold shines.</span><span class=\"bi-oa\">الذهب يلمع.</span>",
+    "<span class=\"bi-oe\" dir=\"ltr\">Do not buy gold.</span><span class=\"bi-oa\">لا تشتري ذهباً.</span>"
+   ],
+   "ans": 1,
+   "why": "المثل له مقابل جاهز.",
+   "ex": [
+    "غلط: بعيدة عن المعنى.",
+    "صح: المقابل الإنجليزي الجاهز.",
+    "غلط: ناقص المعنى.",
+    "غلط: غير موجود في المثل."
+   ],
+   "i": 9,
+   "q0": "ترجم المثل <span class=\"en\">ليس كل ما يلمع ذهباً</span>",
+   "o0": [
+    "مش كل حاجة دهب في المحل.",
+    "ليس كل ما يلمع ذهباً.",
+    "الذهب يلمع.",
+    "لا تشتري ذهباً."
+   ]
+  }
+ ],
+ "pass_to_next_unit": 70
+}
