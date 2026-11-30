@@ -139,3 +139,10 @@
 .bi-oa{display:block;direction:rtl;text-align:right;font-size:.8em;font-weight:600;color:#566570;margin-top:2px}
 
 .ar-sub{display:block;font-size:.88em;color:#4a6a85;font-weight:700;margin-top:3px;line-height:1.6}
+
+/* progress dots: one clean circle for the active card (no scale, no clipping), one colour family */
+html body #plrail{padding:9px 5px!important;margin:9px 0 -7px!important;box-sizing:content-box}
+html body #plrail i,html body #plrail i.c{flex:0 0 10px!important;width:10px!important;height:10px!important;transform:none!important;border-radius:50%!important}
+html body #plrail i{background:#dbe9f3!important;box-shadow:none!important}
+html body #plrail i.d,html body #plrail i.d:nth-of-type(n){background:#4fc3a1!important}
+html body #plrail i.c{background:#2fa56e!important;box-shadow:0 0 0 3px rgba(47,165,110,.28)!important}
