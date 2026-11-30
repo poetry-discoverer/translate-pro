@@ -1480,3 +1480,18 @@ p.addEventListener('click',function(e){e.stopPropagation();var s=state();s.nosfx
 function ready(f){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f()}
 ready(function(){pill();document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.btn,a.card,a.node,.node-label');if(t&&!t.closest('#player,#qz'))C.click()},true)});
 return C})();
+
+/* tp: keep plain Latin runs inside Arabic feedback/review text as LTR units (fixes "ناقصة the و is ,مش جملة") */
+(function(){try{
+var RE=/([A-Za-z][A-Za-z0-9'\u2019\-]*(?:[ ,&\/\-]+[A-Za-z0-9'\u2019\-]+)*)/g;
+function esc(t){return t.replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+function fix(root){
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|BDI|TEXTAREA|CODE|BUTTON)$/.test(p.nodeName))return 3;if(p.closest&&p.closest('.en,bdi,[dir="ltr"],.bi-qe,.bi-oe'))return 3;return /[A-Za-z]/.test(n.nodeValue)&&/[\u0600-\u06FF]/.test(n.nodeValue)?1:3}});
+  var ns=[],n;while((n=w.nextNode()))ns.push(n);
+  ns.forEach(function(node){var t=node.nodeValue,out='',last=0,m;RE.lastIndex=0;
+    while((m=RE.exec(t))){var run=m[1].replace(/[ ,]+$/,'');out+=esc(t.slice(last,m.index))+'<bdi dir="ltr" class="tpb">'+esc(run)+'</bdi>';last=m.index+run.length;RE.lastIndex=last}
+    if(!last)return;out+=esc(t.slice(last));var s=document.createElement('span');s.innerHTML=out;node.parentNode.replaceChild(s,node)});
+}
+var T=null;function run(){T=null;try{document.querySelectorAll('.pl-fb,.fb-t,#qz .pl-q,.pl-why,.pl-text').forEach(fix)}catch(e){}}
+new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.documentElement,{childList:true,subtree:true});
+}catch(e){}})();

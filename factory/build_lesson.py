@@ -18,6 +18,12 @@ LID='tp-'+d['id']
 T=open(R+'/factory/lesson_template.html',encoding='utf-8').read()
 st=list(d['steps'])
 import re as _re
+_V=_re.compile(r'^\s*(?:<[^>]+>)*\s*(?:غلط|صح)\s*[.:،!؟]\s*')
+for _x in st:
+    if _x.get('t')=='tf':
+        if isinstance(_x.get('why'),str): _x['why']=_V.sub('',_x['why'],1)
+        if isinstance(_x.get('ex'),list):
+            _x['ex']=[(_re.sub(r'^((?:غلط|صح)\s*:\s*)(?:غلط|صح)\s*[.:،!؟]\s*',r'\1',e) if isinstance(e,str) else e) for e in _x['ex']]
 for _x in st:
     if _x.get('t')=='end' and _x.get('teaser'): _x['teaser']=_re.sub(r'\s*\((?:<span[^>]*>)?L1-[A-Z]*\d+(?:</span>)?\)','',_x['teaser'])
 if not st or st[-1].get('t')!='end': st.append({'t':'end','h':'','teaser':d.get('teaser',''),'extra':''})

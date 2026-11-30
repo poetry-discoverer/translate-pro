@@ -138,3 +138,12 @@ html body header.topbar+main.wrap>.lesson-head:not(#lhead):first-child{padding-t
 .hero .overall{margin-bottom:0!important}
 .tracks{padding-top:10px!important}
 .card .sub.en bdi,.card .sub bdi,.hero p bdi{white-space:normal!important}
+/* one compact feedback block for wrong answers */
+.pl-fb.fb1{position:static!important;background:#fff6f6!important;color:#3a3a3a!important;border:1.5px solid #f1c3c6;border-radius:14px!important;margin:10px 0 0!important;padding:10px 12px!important;font-size:.82rem!important;font-weight:600;line-height:1.65!important}
+.pl-fb.fb1 .fb-row b{font-size:.8rem;font-weight:900}
+.pl-fb.fb1 .fb-row.bad b{color:#b30000}
+.pl-fb.fb1 .fb-row.good{border-top:1px dashed #e6c9cb;margin-top:6px;padding-top:6px}
+.pl-fb.fb1 .fb-row.good b{color:#0a6a73}
+.pl-fb.fb1 .fb-t{font-size:.84rem!important;margin:2px 0 0!important}
+.pl-fb.fb1 .fb-note{font-size:.7rem;color:#888;margin-top:4px}
+.pl-fb.fb1 .pl-next{margin-top:8px!important;padding:11px 14px!important}
