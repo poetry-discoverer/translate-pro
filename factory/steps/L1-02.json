@@ -30,24 +30,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Who is right for situation 1: a written 8-page contract?</div><div class=\"bi-qa\">مين المناسب للموقف الأول: عقد مكتوب ٨ صفحات؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري (interpreter)</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A translator</span><span class=\"bi-oa\">مترجم (translator)</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري (interpreter)</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A tour guide</span><span class=\"bi-oa\">مرشد سياحي</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Nobody, just use any friend</span><span class=\"bi-oa\">أي صديق يعرف إنجليزي</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "المكتوب = translator. المنطوق = interpreter.",
   "ex": [
-   "غلط: المترجم الفوري بيشتغل على الكلام المنطوق، مش النص المكتوب.",
    "صح: الشغل مكتوب ومعاه وقت، فده شغل المترجم.",
+   "غلط: المترجم الفوري بيشتغل على الكلام المنطوق، مش النص المكتوب.",
    "غلط: المرشد بيشرح أماكن، مش بيترجم عقود.",
    "غلط: العقد مهم قانونياً، ومحتاج خبرة."
   ],
   "i": 3,
   "q0": "مين المناسب للموقف الأول: عقد مكتوب ٨ صفحات؟",
   "o0": [
-   "مترجم فوري (interpreter)",
    "مترجم (translator)",
+   "مترجم فوري (interpreter)",
    "مرشد سياحي",
    "أي صديق يعرف إنجليزي"
   ]
@@ -68,25 +68,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Who works with spoken language?</div><div class=\"bi-qa\">مين بيشتغل على الكلام المنطوق؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A translator</span><span class=\"bi-oa\">مترجم تحريري</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A proofreader</span><span class=\"bi-oa\">مراجع لغوي</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A librarian</span><span class=\"bi-oa\">أمين مكتبة</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "interpreter = منطوق.",
   "ex": [
+   "صح: الـ interpreter بيشتغل شفهي.",
    "غلط: الـ translator بيشتغل مكتوب.",
    "غلط: المراجع بيصلّح نصوص مكتوبة.",
-   "صح: الـ interpreter بيشتغل شفهي.",
-   "غلط: أمين المكتبة بينظم الكتب ومش بيترجم كلام منطوق."
+   "غلط: مش شغله الترجمة."
   ],
   "i": 5,
   "q0": "مين بيشتغل على الكلام المنطوق؟",
   "o0": [
+   "مترجم فوري",
    "مترجم تحريري",
    "مراجع لغوي",
-   "مترجم فوري",
    "أمين مكتبة"
   ]
  },
@@ -106,26 +106,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">In which type does the interpreter speak after the speaker pauses?</div><div class=\"bi-qa\">في أنهي نوع المترجم بيتكلم بعد ما المتكلم يسكت؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Consecutive</span><span class=\"bi-oa\">تتابعية</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Simultaneous</span><span class=\"bi-oa\">متزامنة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Written</span><span class=\"bi-oa\">تحريرية</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Silent</span><span class=\"bi-oa\">صامتة</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Consecutive</span><span class=\"bi-oa\">تتابعية</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Silent</span><span class=\"bi-oa\">صامتة</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "consecutive = بالتناوب.",
   "ex": [
-   "غلط: المتزامنة المترجم بيتكلم فيها وهو سامع المتكلم، مش بعد ما يسكت.",
-   "غلط: التحريرية للنصوص المكتوبة، ومفيهاش متكلم بيسكت.",
-   "غلط: صامتة مش نوع من أنواع الترجمة الفورية المعروفة.",
-   "صح: consecutive = واحد بعد التاني."
+   "صح: consecutive = واحد بعد التاني.",
+   "غلط: دي في نفس الوقت.",
+   "غلط: دي بتكون للنصوص.",
+   "غلط: مش نوع معروف."
   ],
   "i": 7,
   "q0": "في أنهي نوع المترجم بيتكلم بعد ما المتكلم يسكت؟",
   "o0": [
+   "تتابعية",
    "متزامنة",
    "تحريرية",
-   "صامتة",
-   "تتابعية"
+   "صامتة"
   ]
  },
  {
@@ -159,25 +159,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">In a contract, 'shall' usually shows...</div><div class=\"bi-qa\">في العقود، كلمة <span class=\"en\">shall</span> غالباً بتعبر عن...</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">An obligation</span><span class=\"bi-oa\">التزام</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A guess</span><span class=\"bi-oa\">تخمين</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A past action</span><span class=\"bi-oa\">فعل ماضي</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">An obligation</span><span class=\"bi-oa\">التزام</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A joke</span><span class=\"bi-oa\">نكتة</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "في العقود shall = يلتزم / يجب.",
   "ex": [
-   "غلط: التخمين بتعبر عنه may أو might، مش shall.",
-   "غلط: الماضي بيتعبر عنه بفعل ماضي زي was أو paid، وshall للمستقبل والالتزام.",
    "صح: هي كلمة بتفرض على الطرف يعمل حاجة.",
-   "غلط: العقود لغة قانونية دقيقة، وshall فيها بتحدد التزام مش مزاح."
+   "غلط: ده معنى maybe.",
+   "غلط: مفيش علاقة.",
+   "غلط: لا."
   ],
   "i": 11,
   "q0": "في العقود، كلمة <span class=\"en\">shall</span> غالباً بتعبر عن...",
   "o0": [
+   "التزام",
    "تخمين",
    "فعل ماضي",
-   "التزام",
    "نكتة"
   ]
  },
@@ -191,8 +191,8 @@
   "n": 1,
   "i": 12,
   "ex": [
-   "غلط: محتاج كمان كتابة قوية، ومعرفة بالمجال، وبحث، ومراجعة.",
-   "صح: محتاج كمان كتابة قوية، ومعرفة بالمجال، وبحث، ومراجعة."
+   "غلط: غلط. محتاج كمان كتابة قوية، ومعرفة بالمجال، وبحث، ومراجعة.",
+   "صح: غلط. محتاج كمان كتابة قوية، ومعرفة بالمجال، وبحث، ومراجعة."
   ],
   "q0": "صح ولا غلط: معرفة لغتين كفاية عشان تبقى مترجم محترف.",
   "tfo": [
@@ -225,26 +225,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which field uses subtitles?</div><div class=\"bi-qa\">أنهي مجال بيستخدم السبتايتل؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Media</span><span class=\"bi-oa\">إعلام</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Medical</span><span class=\"bi-oa\">طب</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Legal</span><span class=\"bi-oa\">قانون</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Accounting</span><span class=\"bi-oa\">محاسبة</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Media</span><span class=\"bi-oa\">إعلام</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Accounting</span><span class=\"bi-oa\">محاسبة</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "subtitling = مجال الإعلام.",
   "ex": [
-   "غلط: الطب بيترجم تقارير وأدوية ونشرات، وسبتايتل مش مجاله الأساسي.",
-   "غلط: القانون بيترجم عقود ومستندات، مش سبتايتل.",
-   "غلط: المحاسبة بتترجم قوائم وتقارير مالية، مش سبتايتل.",
-   "صح: الأفلام والمسلسلات بتتعمل لها سبتايتل في مجال الإعلام."
+   "صح: الأفلام والمسلسلات.",
+   "غلط: مفيش سبتايتل.",
+   "غلط: مفيش سبتايتل.",
+   "غلط: لا."
   ],
   "i": 15,
   "q0": "أنهي مجال بيستخدم السبتايتل؟",
   "o0": [
+   "إعلام",
    "طب",
    "قانون",
-   "محاسبة",
-   "إعلام"
+   "محاسبة"
   ]
  },
  {
@@ -269,24 +269,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which person works for himself and finds his own clients?</div><div class=\"bi-qa\">مين بيشتغل لنفسه وبيدور على عملائه؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">In-house translator</span><span class=\"bi-oa\">مترجم موظف</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Freelance translator</span><span class=\"bi-oa\">مترجم حر</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">In-house translator</span><span class=\"bi-oa\">مترجم موظف</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Agency manager</span><span class=\"bi-oa\">مدير وكالة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Interpreter only</span><span class=\"bi-oa\">مترجم فوري بس</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "freelance = حر.",
   "ex": [
-   "غلط: المترجم الموظف بيشتغل في شركة واحدة ومعاه مرتب منها.",
-   "صح: المترجم الحر بيشتغل لحسابه وبيدور على عملائه بنفسه.",
-   "غلط: مدير الوكالة بيدير فريق مترجمين ومشاريع، مش بيشتغل لحسابه.",
-   "غلط: كلمة interpreter بتوصف نوع الشغل (كلام منطوق) مش طريقة التعاقد."
+   "صح: freelance = بيشتغل بنفسه.",
+   "غلط: ده تبع شركة.",
+   "غلط: بيدير فريق.",
+   "غلط: ممكن يبقى حر أو لا."
   ],
   "i": 18,
   "q0": "مين بيشتغل لنفسه وبيدور على عملائه؟",
   "o0": [
-   "مترجم موظف",
    "مترجم حر",
+   "مترجم موظف",
    "مدير وكالة",
    "مترجم فوري بس"
   ]
@@ -307,24 +307,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">What should you do before translating an official paper for an embassy?</div><div class=\"bi-qa\">إيه اللي تعمله قبل ما تترجم ورقة رسمية لسفارة؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Use the cheapest app and send</span><span class=\"bi-oa\">استخدم أرخص تطبيق وابعت</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Ask the embassy what kind of translation it accepts</span><span class=\"bi-oa\">اسأل السفارة عن نوع الترجمة المقبولة</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Use the cheapest app and send</span><span class=\"bi-oa\">استخدم أرخص تطبيق وابعت</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Guess the rules</span><span class=\"bi-oa\">خمّن القواعد</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Copy someone's old translation</span><span class=\"bi-oa\">انسخ ترجمة قديمة</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "اسأل الجهة.",
   "ex": [
-   "غلط: ترجمة تطبيق رخيص ممكن تترفض وتضيع وقتك وفلوسك.",
-   "صح: كل سفارة ليها شروط، زي ختم أو مترجم معتمد، فاسأل قبل ما تبدأ.",
-   "غلط: التخمين بيخليك تترجم بشكل ممكن السفارة ما تقبلوش.",
+   "صح: كل جهة ليها شروطها.",
+   "غلط: ممكن ترجمتك تترفض.",
+   "غلط: التخمين بيضيع وقت وفلوس.",
    "غلط: ممكن تحتوي بيانات شخص تاني."
   ],
   "i": 20,
   "q0": "إيه اللي تعمله قبل ما تترجم ورقة رسمية لسفارة؟",
   "o0": [
-   "استخدم أرخص تطبيق وابعت",
    "اسأل السفارة عن نوع الترجمة المقبولة",
+   "استخدم أرخص تطبيق وابعت",
    "خمّن القواعد",
    "انسخ ترجمة قديمة"
   ]
@@ -351,25 +351,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English: 'نرد على رسائلكم خلال يومين.'</div><div class=\"bi-qa\">اختار أحسن ترجمة: \"نرد على رسائلكم خلال يومين.\"</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">We reply to your messages within two days.</span><span class=\"bi-oa\">بنرد على رسائلكم خلال يومين.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">We answer your messages in two days ago.</span><span class=\"bi-oa\">بنرد على رسائلكم في يومين مضت.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">We reply your messages within two days.</span><span class=\"bi-oa\">بنرد رسائلكم خلال يومين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">We reply to your messages within two days.</span><span class=\"bi-oa\">بنرد على رسائلكم خلال يومين.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Our messages reply you in two days.</span><span class=\"bi-oa\">رسائلنا بترد عليكم في يومين.</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "reply to + within.",
   "ex": [
+   "صح: within = خلال.",
    "غلط: ago للماضي، مش مناسبة هنا.",
    "غلط: الفعل reply لازم ييجي بعده to.",
-   "صح: within two days = خلال يومين، وreply to مع الرسائل.",
    "غلط: الفاعل غلط، الرسائل مش بترد."
   ],
   "i": 23,
   "q0": "اختار أحسن ترجمة: \"نرد على رسائلكم خلال يومين.\"",
   "o0": [
+   "بنرد على رسائلكم خلال يومين.",
    "بنرد على رسائلكم في يومين مضت.",
    "بنرد رسائلكم خلال يومين.",
-   "بنرد على رسائلكم خلال يومين.",
    "رسائلنا بترد عليكم في يومين."
   ]
  },
@@ -389,26 +389,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which habit helps a beginner translator most?</div><div class=\"bi-qa\">أنهي عادة بتساعد المبتدئ أكتر؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Reading and writing in both languages every day</span><span class=\"bi-oa\">القراءة والكتابة بالاتنين كل يوم</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Waiting to be perfect first</span><span class=\"bi-oa\">استنى لحد ما تبقى مثالي</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Using only a dictionary</span><span class=\"bi-oa\">القاموس بس</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Translating without checking</span><span class=\"bi-oa\">الترجمة من غير تأكد</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Reading and writing in both languages every day</span><span class=\"bi-oa\">القراءة والكتابة بالاتنين كل يوم</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Translating without checking</span><span class=\"bi-oa\">الترجمة من غير تأكد</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "الممارسة اليومية.",
   "ex": [
-   "غلط: لو استنيت الكمال مش هتبدأ، والمهارة بتتبني بالممارسة.",
-   "غلط: القاموس مهم لكن مش كفاية، لازم قراءة وكتابة وسياق.",
-   "غلط: الترجمة من غير مراجعة بتسيب أخطاء تتكرر.",
-   "صح: الممارسة اليومية بتبني اللغة."
+   "صح: الممارسة اليومية بتبني اللغة.",
+   "غلط: مش هتبدأ.",
+   "غلط: مش كفاية.",
+   "غلط: ده يعمل أخطاء."
   ],
   "i": 25,
   "q0": "أنهي عادة بتساعد المبتدئ أكتر؟",
   "o0": [
+   "القراءة والكتابة بالاتنين كل يوم",
    "استنى لحد ما تبقى مثالي",
    "القاموس بس",
-   "الترجمة من غير تأكد",
-   "القراءة والكتابة بالاتنين كل يوم"
+   "الترجمة من غير تأكد"
   ]
  },
  {
@@ -441,10 +441,10 @@
   "ans": 2,
   "why": "مكتوب + تقني = مترجم تقني.",
   "ex": [
-   "غلط: الترجمة الفورية للكلام المنطوق، والدليل نص مكتوب ومعاه أسبوع.",
-   "غلط: السبتايتل لفيديو، والدليل نص مكتوب من غير صوت.",
+   "غلط: مفيش كلام منطوق.",
+   "غلط: مفيش فيديو.",
    "صح: نص مكتوب في مجال تقني ومعاه وقت.",
-   "غلط: الدليل نص تقني، مش شعر، ومحتاج مصطلحات دقيقة."
+   "غلط: مش المطلوب."
   ],
   "i": 28,
   "q0": "عميل بعتلك دليل استخدام ٢٠ صفحة لغسالة ومحتاجه في أسبوع. مين المطلوب؟",
@@ -462,42 +462,42 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Two business owners meet today and do not share a language. They want to talk now. Who helps?</div><div class=\"bi-qa\">صاحبين شغل هيتقابلوا النهاردة ومعندهمش لغة مشتركة وعايزين يتكلموا دلوقتي. مين بيساعد؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A translator who needs 3 days</span><span class=\"bi-oa\">مترجم محتاج ٣ أيام</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">A proofreader</span><span class=\"bi-oa\">مراجع</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">A librarian</span><span class=\"bi-oa\">أمين مكتبة</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">An interpreter</span><span class=\"bi-oa\">مترجم فوري</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">A librarian</span><span class=\"bi-oa\">أمين مكتبة</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "منطوق ومباشر = interpreter.",
   "ex": [
-   "غلط: المترجم التحريري بيحتاج وقت لنص مكتوب، ومش هينفع لاجتماع بيحصل دلوقتي.",
-   "غلط: المراجع بيصحح نص موجود، مش بيترجم كلام بين اتنين.",
-   "غلط: أمين المكتبة مش شغله ترجمة الكلام.",
-   "صح: الكلام منطوق ومباشر، فمحتاجين مترجم فوري يترجم في اللحظة."
+   "صح: الكلام منطوق ومباشر.",
+   "غلط: ده مش مناسب لموقف مباشر.",
+   "غلط: مش مناسب.",
+   "غلط: مش مناسب."
   ],
   "i": 29,
   "q0": "صاحبين شغل هيتقابلوا النهاردة ومعندهمش لغة مشتركة وعايزين يتكلموا دلوقتي. مين بيساعد؟",
   "o0": [
+   "مترجم فوري",
    "مترجم محتاج ٣ أيام",
    "مراجع",
-   "أمين مكتبة",
-   "مترجم فوري"
+   "أمين مكتبة"
   ]
  },
  {
   "t": "tf",
   "qid": "L1-02-Q13",
   "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a freelance translator's income can change from month to month.</div><div class=\"bi-qa\">صح ولا غلط: دخل المترجم الحر ممكن يتغير من شهر للتاني.</div>",
-  "ans": true,
-  "why": "المترجم الحر بيتحاسب على المشاريع، فدخله بيتغير حسب الشغل.",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a freelance translator always has a monthly fixed salary.</div><div class=\"bi-qa\">صح ولا غلط: المترجم الحر دايماً بياخد مرتب شهري ثابت.</div>",
+  "ans": false,
+  "why": "غلط. الحر دخله بيتغير حسب المشاريع.",
   "n": 1,
   "i": 30,
   "ex": [
-   "صح: المترجم الحر بيتحاسب على المشاريع، فدخله بيتغير حسب الشغل.",
-   "غلط: العبارة صحيحة، لأن الحر مش بياخد مرتب ثابت من شركة."
+   "غلط: غلط. الحر دخله بيتغير حسب المشاريع.",
+   "صح: غلط. الحر دخله بيتغير حسب المشاريع."
   ],
-  "q0": "صح ولا غلط: دخل المترجم الحر ممكن يتغير من شهر للتاني.",
+  "q0": "صح ولا غلط: المترجم الحر دايماً بياخد مرتب شهري ثابت.",
   "tfo": [
    "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
@@ -537,10 +537,10 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best Arabic: 'The Buyer shall pay within 10 days.'</div><div class=\"bi-qa\">اختار أحسن ترجمة: <span class=\"en\">The Buyer shall pay within 10 days.</span></div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">The buyer will pay in 10 days.</span><span class=\"bi-oa\">المشتري هيدفع في ١٠ أيام.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The Buyer is obliged to pay within 10 days.</span><span class=\"bi-oa\">يلتزم المشتري بالدفع خلال ١٠ أيام.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The buyer may pay after 10 days.</span><span class=\"bi-oa\">ممكن المشتري يدفع بعد ١٠ أيام.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The buyer paid 10 days ago.</span><span class=\"bi-oa\">المشتري دفع من ١٠ أيام.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">المشتري هيدفع في ١٠ أيام.</span><span class=\"bi-oa\">The buyer will pay in 10 days.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">يلتزم المشتري بالدفع خلال ١٠ أيام.</span><span class=\"bi-oa\">The Buyer is obliged to pay within 10 days.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">ممكن المشتري يدفع بعد ١٠ أيام.</span><span class=\"bi-oa\">The buyer may pay after 10 days.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">المشتري دفع من ١٠ أيام.</span><span class=\"bi-oa\">The buyer paid 10 days ago.</span>"
   ],
   "ans": 1,
   "why": "shall في العقود = يلتزم.",
@@ -548,15 +548,15 @@
    "غلط: ده وعد عادي مش التزام قانوني.",
    "صح: shall في العقد معناها التزام.",
    "غلط: ده عكس المعنى (بعد بدل خلال).",
-   "غلط: paid ماضي، لكن shall بتفرض التزام في المستقبل."
+   "غلط: ماضي، والأصل التزام."
   ],
   "i": 34,
   "q0": "اختار أحسن ترجمة: <span class=\"en\">The Buyer shall pay within 10 days.</span>",
   "o0": [
-   "المشتري هيدفع في ١٠ أيام.",
-   "يلتزم المشتري بالدفع خلال ١٠ أيام.",
-   "ممكن المشتري يدفع بعد ١٠ أيام.",
-   "المشتري دفع من ١٠ أيام."
+   "The buyer will pay in 10 days.",
+   "The Buyer is obliged to pay within 10 days.",
+   "The buyer may pay after 10 days.",
+   "The buyer paid 10 days ago."
   ]
  },
  {
@@ -596,7 +596,7 @@
  {
   "t": "end",
   "h": "",
-  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي: المعنى. الكلمة والجملة والرسالة والسياق.",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-03): المعنى. الكلمة والجملة والرسالة والسياق.",
   "extra": "",
   "i": 39
  }

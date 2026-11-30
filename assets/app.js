@@ -1,3 +1,4 @@
+window.lsk=window.lsk||function(k){return 'tp_'+k};
 const SITE={ls:'tp_state',cn:'translate-pro-offline',sets:['foundation','all']};
 // Translate Pro: progress + gamification (local only, no accounts, no server)
 const LS_KEY = SITE.ls;
@@ -1367,3 +1368,115 @@ var z=null;
 setInterval(function(){try{if(document.visibilityState==='hidden')return;if(busy())return;if(!z){z=new Audio(base+'salawat.mp3');z.preload='auto'}z.currentTime=0;var q=z.play();if(q&&q.catch)q.catch(function(){})}catch(e){}},30000);
 }catch(e){}})();
 
+
+/* Adab: update banner + praise (voice clips, quotes, confetti) */
+/* update banner: when a newer version of the app is installed, offer one tap to reload */
+(function(){
+  if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller) return;
+  var shown=false;
+  navigator.serviceWorker.addEventListener('controllerchange',function(){
+    if(shown) return; shown=true;
+    var b=document.createElement('button'); b.type='button'; b.className='swbar';
+    b.textContent='🔄 في تحديث جديد للموقع · اضغط هنا';
+    var anchor=document.querySelector('header')||document.body.firstElementChild;
+    anchor.parentNode.insertBefore(b, anchor.nextSibling);
+    b.onclick=function(){ location.reload(); };
+    setTimeout(function(){ if(b.parentNode) b.remove(); },12000);
+  });
+  try{ navigator.serviceWorker.getRegistration().then(function(r){ if(r) r.update(); }); }catch(e){}
+})();
+
+;(function(){
+var TG=100,last=0;
+var Q=[
+["A journey of a thousand miles begins with a single step.","رحلة الألف ميل بتبدأ بخطوة واحدة.","Lao Tzu"],
+["Genius is one per cent inspiration, ninety-nine per cent perspiration.","العبقرية واحد في المية إلهام وتسعة وتسعين في المية عرق وشغل.","Thomas Edison"],
+["Education is the most powerful weapon which you can use to change the world.","التعليم أقوى سلاح تقدر تغيّر بيه العالم.","Nelson Mandela"],
+["The beautiful thing about learning is that no one can take it away from you.","أجمل حاجة في التعلم إن محدش يقدر ياخده منك.","B. B. King"],
+["The more that you read, the more things you will know. The more that you learn, the more places you'll go.","كل ما تقرا أكتر هتعرف حاجات أكتر، وكل ما تتعلم أكتر هتروح أماكن أكتر.","Dr. Seuss"],
+["Fall seven times, stand up eight.","وقع سبع مرات، وقف تمانية.","Japanese proverb"],
+["Success is the sum of small efforts, repeated day in and day out.","النجاح هو مجموع مجهودات صغيرة بتتكرر كل يوم.","Robert Collier"],
+["He who strives, finds.","من جدّ وجد.","مثل عربي"]];
+var P=['🎉 برافو عليك!','👏 شغل ممتاز!','🔥 كمّل كده!','⭐ أحسنت!'];
+function base(){return location.pathname.indexOf('/lessons/')>-1?'../':''}
+function st(){try{return JSON.parse(localStorage.getItem(LS_KEY))||{}}catch(e){return {}}}
+function tgt(x){var n=(Math.floor((x||0)/TG)+1)*TG;document.querySelectorAll('.pill.xp').forEach(function(p){var t=p.querySelector('.tgt');if(!t){t=document.createElement('span');t.className='tgt';p.appendChild(t)}t.textContent='🎯'+n;t.title='الهدف الجاي: '+n+' نقطة'})}
+function snd(){try{if(window.CHIP&&CHIP.on&&!CHIP.on())return;var n,L=0;try{L=+localStorage.getItem(lsk('praiseLast'))||0}catch(e){/* storage blocked or full: keep going without saving */}do{n=1+Math.floor(Math.random()*20)}while(n===L);try{localStorage.setItem(lsk('praiseLast'),n)}catch(e){/* storage blocked or full: keep going without saving */}var a=new Audio(base()+'assets/praise/praise-'+(n<10?'0':'')+n+'.mp3');a.volume=.9;var p=a.play();if(p&&p.catch)p.catch(function(){})}catch(e){}}
+function show(kind,xp){
+ if(Date.now()-last<8000)return;last=Date.now();
+ var q=Q[Math.floor(Math.random()*Q.length)],h=(kind==='exam'&&window.__lastPct!=null)?(window.__lastPct<50?'📚 محتاج مراجعة':window.__lastPct<85?'💪 كويس، كمّل':'🎉 ممتاز!'):P[Math.floor(Math.random()*P.length)];
+ var msg=kind==='lesson'?'خلّصت الدرس! 🏁':kind==='exam'?'خلّصت الامتحان! 📝':'وصلت '+xp+' نقطة! 🎯';
+ var d=document.createElement('div');d.className='praise';d.setAttribute('role','status');d.setAttribute('aria-live','polite');
+ d.innerHTML='<button type="button" class="px" aria-label="إغلاق">×</button><div class="ph">'+h+'</div><div class="pm">'+msg+'</div><div class="pq" dir="ltr">“'+q[0]+'”</div><div class="pa">'+q[1]+'</div><div class="pw">— '+q[2]+'</div>';
+ var conf=document.createElement('div');conf.className='pconf';conf.setAttribute('aria-hidden','true');
+ ['🎉','⭐','✨','🎊','🌟','💫'].forEach(function(e,i){for(var j=0;j<2;j++){var s=document.createElement('span');s.textContent=e;s.style.left=(8+((i*2+j)*7.5))+'%';s.style.animationDelay=(j*.12+i*.05)+'s';conf.appendChild(s)}});
+ (function(){var pl=function(){var rs=document.getElementById('qagain'),qz=document.getElementById('qz');if(rs&&qz){d.classList.add('inline');qz.insertBefore(d,qz.firstChild)}else{document.body.appendChild(conf);document.body.appendChild(d)}};if(kind==='exam'||kind==='points'){setTimeout(pl,400)}else pl()})();
+ var rm=function(){try{d.remove();conf.remove()}catch(e){}};d.querySelector('.px').onclick=rm;setTimeout(rm,kind==='exam'?5200:6500);if(!(kind==='exam'&&window.__lastPct<50))snd();}
+window.PRAISE=function(p,s){
+ try{tgt(s.xp);
+ var kd=Object.keys(s.done||{}).length>Object.keys(p.done||{}).length;
+ var ke=JSON.stringify(s.exams||{})!==JSON.stringify(p.exams||{})&&Object.keys(s.exams||{}).length>=Object.keys(p.exams||{}).length&&Object.keys(s.exams||{}).length>0;
+ var km=Math.floor((s.xp||0)/TG)>Math.floor((p.xp||0)/TG)&&(s.xp||0)>(p.xp||0);
+ if(kd)show('lesson');else if(ke)show('exam');else if(km)show('points',Math.floor(s.xp/TG)*TG);}catch(e){}};
+function r(){tgt(st().xp);if(/[?&]praisedemo/.test(location.search))setTimeout(function(){show('points',100)},1200)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',r);else r();
+})();
+
+
+/* Adab: force-download + jump-to-match */
+/* force-download */
+(function(){try{
+var RX=/\.(pdf|xlsx|mp3|zip|docx)(\?|#|$)/i;
+function fix(a){if(!a||a.dataset.dlx)return;var h=a.getAttribute('href')||'';if(!RX.test(h))return;a.dataset.dlx='1';a.setAttribute('download','');if(a.getAttribute('target')==='_blank')a.removeAttribute('target');
+if(/\.(pdf|xlsx)(\?|#|$)/i.test(h)&&!a.classList.contains('vw')){var b=document.createElement('a');b.className=a.className.replace(/\bmp3-link\b/,'')+' vw';b.dataset.dlx='1';var u=new URL(h,location.href).href;b.href=/\.xlsx/i.test(h)?'https://docs.google.com/viewer?url='+encodeURIComponent(u):u;b.target='_blank';b.rel='noopener';if(a.getAttribute('dir'))b.setAttribute('dir',a.getAttribute('dir'));b.setAttribute('style',(a.getAttribute('style')||'')+';margin-inline-start:8px');b.textContent='\uD83D\uDC41 \u0641\u062A\u062D';a.parentNode.insertBefore(b,a.nextSibling)}}
+function all(r){[].forEach.call((r||document).querySelectorAll('a.pdf-link,a.course-pdf,a.course-audio,a.course-sheet,a.mp3-link,a.mm-link'),fix)}
+function go(){all();new MutationObserver(function(m){all()}).observe(document.body,{childList:true,subtree:true})}
+if(document.body)go();else addEventListener('DOMContentLoaded',go);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a.pdf-link');if(a)fix(a)},true);
+}catch(e){}})();
+
+/* jump-to-match: highlight search words inside the opened lesson card */
+(function(){try{var m=location.hash.match(/[#&]q=([^&]+)/);if(!m||!/\/lessons\//.test(location.pathname))return;
+var q=decodeURIComponent(m[1]);
+function norm(s){s=String(s||'').toLowerCase().replace(/[\u064b-\u0652\u0670\u0640]/g,'');return s.replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647')}
+var ts=norm(q).split(/[^a-z0-9\u0600-\u06ff]+/).filter(function(w){return w.length>1}).map(function(w){return w.length>3&&w.indexOf('\u0627\u0644')===0?w.slice(2):w});if(!ts.length)return;
+var busy=false,done=0;
+function run(){if(busy)return;var P=document.getElementById('player');if(!P)return;busy=true;
+try{var w=document.createTreeWalker(P,NodeFilter.SHOW_TEXT,null),nodes=[],n;while(n=w.nextNode()){if(n.parentNode.closest&&n.parentNode.closest('mark.srhit,button,script,style'))continue;nodes.push(n)}
+var first=null;nodes.forEach(function(n){var t=n.nodeValue,nt=norm(t);if(nt.length!==t.length)return;var marks=[];ts.forEach(function(x){var f=0,i;while((i=nt.indexOf(x,f))>-1){marks.push([i,i+x.length]);f=i+x.length}});if(!marks.length)return;marks.sort(function(a,b){return a[0]-b[0]});var fr=document.createDocumentFragment(),last=0;marks.forEach(function(k){if(k[0]<last)return;fr.appendChild(document.createTextNode(t.slice(last,k[0])));var el=document.createElement('mark');el.className='srhit';el.setAttribute('style','background:#fff1a8;color:inherit;border-radius:3px;padding:0 1px');el.textContent=t.slice(k[0],k[1]);fr.appendChild(el);if(!first)first=el;last=k[1]});fr.appendChild(document.createTextNode(t.slice(last)));n.parentNode.replaceChild(fr,n)});
+if(first){done=1;first.scrollIntoView({block:'center',behavior:'smooth'})}}catch(e){}
+busy=false}
+var mo=new MutationObserver(function(){if(!done&&!busy)setTimeout(run,60)});
+function start(){var P=document.getElementById('player');if(!P){setTimeout(start,200);return}mo.observe(P,{childList:true,subtree:true});run();setTimeout(function(){mo.disconnect()},8000)}
+if(document.readyState==='loading')addEventListener('DOMContentLoaded',start);else start();
+}catch(e){}})();
+
+
+/* Adab: CHIP sound effects */
+;window.CHIP=(function(){
+var ctx=null;
+function on(){try{var s=state();return s.mute!==true&&s.nosfx!==true}catch(e){return true}}
+function ac(){if(!ctx){try{ctx=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(ctx&&ctx.state==='suspended')try{ctx.resume()}catch(e){}return ctx}
+function k(){try{return(window.CHIP&&CHIP.voice&&CHIP.voice())?0.45:1}catch(e){return 1}}
+function n(f,t0,d,type,vol,to){var c=ac();if(!c)return;var o=c.createOscillator(),g=c.createGain(),t=c.currentTime+t0,v=(vol||.08)*k();
+o.type=type||'square';o.frequency.setValueAtTime(f,t);if(to)o.frequency.linearRampToValueAtTime(to,t+d);
+g.gain.setValueAtTime(v,t);g.gain.setValueAtTime(v,t+d*.55);g.gain.linearRampToValueAtTime(0.0001,t+d);
+o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+d+.03)}
+var X={
+click:function(){n(1400,0,.03,'square',.045)},
+jump:function(){n(260,0,.13,'square',.08,640)},
+right:function(){n(988,0,.07,'square',.09);n(1319,.07,.36,'square',.09)},
+wrong:function(){n(150,0,.08,'square',.11,95);n(82,.08,.14,'triangle',.22)},
+xp:function(){n(1760,0,.04,'square',.035)},
+power:function(){[523,659,784,1047,1319,1568,2093,2637].forEach(function(f,i){n(f,i*.05,.06,'square',.07)})},
+combo:function(c){var s=Math.pow(1.06,Math.min(c||3,8)-3);[523,659,784,1047,1319,1568].forEach(function(f,i){n(f*s,i*.05,.07,'square',.075);n(f*s/2,i*.05,.07,'triangle',.12)})},
+done:function(){[[392,0,.1],[523,.12,.1],[659,.24,.1],[784,.36,.22],[659,.62,.1],[784,.74,.1],[1047,.86,.6]].forEach(function(a){n(a[0],a[1],a[2],'square',.08)});
+[[196,0,.34],[262,.36,.22],[330,.62,.2],[392,.86,.6]].forEach(function(a){n(a[0],a[1],a[2],'triangle',.2)});n(2093,1.0,.3,'square',.04)}};
+var C={on:on,ac:ac,voice:null};
+Object.keys(X).forEach(function(nm){C[nm]=function(a){if(!on())return;try{X[nm](a)}catch(e){}}});
+function pill(){var st=document.querySelector('.stats');if(!st||document.getElementById('sfxp'))return;var p=document.createElement('button');p.type='button';p.id='sfxp';p.className='pill sfxp';p.setAttribute('role','button');p.setAttribute('aria-label','مؤثرات الصوت');p.style.cursor='pointer';
+function lab(){var s=state();p.setAttribute('aria-pressed',s.nosfx===true?'false':'true');p.setAttribute('aria-label',s.nosfx===true?'تشغيل المؤثرات الصوتية':'إيقاف المؤثرات الصوتية');p.innerHTML='<span class="em">'+(s.nosfx===true?'🔇':'🔊')+'</span>'}lab();
+p.addEventListener('click',function(e){e.stopPropagation();var s=state();s.nosfx=s.nosfx!==true;save(s);lab();if(s.nosfx!==true){ac();X.right()}});st.insertBefore(p,st.firstChild)}
+function ready(f){if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',f);else f()}
+ready(function(){pill();document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('.btn,a.card,a.node,.node-label');if(t&&!t.closest('#player,#qz'))C.click()},true)});
+return C})();

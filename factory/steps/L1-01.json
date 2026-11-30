@@ -77,25 +77,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">'Push' on a door means...</div><div class=\"bi-qa\">كلمة <span class=\"en\">Push</span> على الباب معناها...</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Open the door by pushing it away from you</span><span class=\"bi-oa\">افتح الباب بإنك تدفعه بعيد عنك</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">The door is heavy</span><span class=\"bi-oa\">الباب تقيل</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Close the door gently</span><span class=\"bi-oa\">اقفل الباب بهدوء</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Open the door by pushing it away from you</span><span class=\"bi-oa\">افتح الباب بإنك تدفعه بعيد عنك</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Do not open</span><span class=\"bi-oa\">ممنوع الفتح</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "<span class=\"en\">Push</span> = ادفع، أمر بيقول للقارئ يعمل إيه.",
   "ex": [
+   "صح: ادفع. ده أمر للاستعمال.",
    "غلط: ممكن يبقى تقيل بس اللافتة بتقول تعمل إيه.",
-   "غلط: اقفل الباب بهدوء ده أمر تاني، واللافتة مش بتتكلم عن القفل.",
-   "صح: Push على الباب أمر: ادفع الباب بعيد عنك عشان يتفتح.",
-   "غلط: Do not open عكس الفكرة، لأن Push بتقول افتح بالدفع."
+   "غلط: ده مش معناها.",
+   "غلط: ده عكس الفكرة."
   ],
   "i": 6,
   "q0": "كلمة <span class=\"en\">Push</span> على الباب معناها...",
   "o0": [
+   "افتح الباب بإنك تدفعه بعيد عنك",
    "الباب تقيل",
    "اقفل الباب بهدوء",
-   "افتح الباب بإنك تدفعه بعيد عنك",
    "ممنوع الفتح"
   ]
  },
@@ -121,26 +121,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English for 'تشرفنا' when you meet someone.</div><div class=\"bi-qa\">اختار أحسن ترجمة لـ \"تشرفنا\" وإنت بتتعرف على حد.</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Nice to meet you.</span><span class=\"bi-oa\">تشرفت بمعرفتك.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">We were honoured.</span><span class=\"bi-oa\">إحنا اتشرفنا.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Honour us please.</span><span class=\"bi-oa\">شرّفونا من فضلكم.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Thanks for the honour.</span><span class=\"bi-oa\">شكراً على التكريم.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Nice to meet you.</span><span class=\"bi-oa\">تشرفت بمعرفتك.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Thanks for the honour.</span><span class=\"bi-oa\">شكراً على التكريم.</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "فيه عبارة جاهزة بالإنجليزي للموقف، والمترجم بيستخدمها.",
   "ex": [
+   "صح: دي العبارة الطبيعية بالإنجليزي عند التعارف.",
    "غلط: الكلمات صح لكن مش بتتقال في التعارف العادي، وشكلها غريب.",
-   "غلط: شرّفونا من فضلكم دعوة لزيارة، مش عبارة تعارف.",
-   "غلط: ده شكر على تكريم، موقف مختلف.",
-   "صح: دي العبارة الطبيعية بالإنجليزي عند التعارف."
+   "غلط: ده طلب، ومش معنى الجملة.",
+   "غلط: ده شكر على تكريم، موقف مختلف."
   ],
   "i": 9,
   "q0": "اختار أحسن ترجمة لـ \"تشرفنا\" وإنت بتتعرف على حد.",
   "o0": [
+   "تشرفت بمعرفتك.",
    "إحنا اتشرفنا.",
    "شرّفونا من فضلكم.",
-   "شكراً على التكريم.",
-   "تشرفت بمعرفتك."
+   "شكراً على التكريم."
   ]
  },
  {
@@ -170,7 +170,7 @@
    "غلط: حنون بتتقال للناس، مش اللحم.",
    "غلط: ده معنى tender لما تقول عن جزء من الجسم.",
    "صح: هنا tender معناها طري وسهل المضغ.",
-   "غلط: thin بتوصف رقة الشكل، ومش معنى tender مع اللحم."
+   "غلط: مفيش علاقة بالمعنى."
   ],
   "i": 11,
   "q0": "ترجم: <span class=\"en\">The meat is tender.</span>",
@@ -194,16 +194,16 @@
   "t": "tf",
   "qid": "L1-01-Q05",
   "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a translator should use the context to choose between the dictionary meanings of a word.</div><div class=\"bi-qa\">صح ولا غلط: المترجم لازم يستخدم السياق عشان يختار بين معاني الكلمة في القاموس.</div>",
-  "ans": true,
-  "why": "المعنى بيتحدد من السياق، فالمترجم بيختار من معاني القاموس اللي تناسب الجملة.",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: a translator should always use the first meaning in the dictionary.</div><div class=\"bi-qa\">صح ولا غلط: المترجم لازم يستخدم أول معنى في القاموس دايماً.</div>",
+  "ans": false,
+  "why": "المعنى بيتحدد من السياق، وأول معنى في القاموس ممكن يبقى غلط في جملتك.",
   "n": 1,
   "i": 13,
   "ex": [
-   "صح: المعنى بيتحدد من السياق، فالمترجم بيختار من معاني القاموس اللي تناسب الجملة.",
-   "غلط: العبارة صحيحة، لأن أول معنى في القاموس ممكن يبقى غلط في جملتك."
+   "غلط: المعنى بيتحدد من السياق، وأول معنى في القاموس ممكن يبقى غلط في جملتك.",
+   "صح: المعنى بيتحدد من السياق، وأول معنى في القاموس ممكن يبقى غلط في جملتك."
   ],
-  "q0": "صح ولا غلط: المترجم لازم يستخدم السياق عشان يختار بين معاني الكلمة في القاموس.",
+  "q0": "صح ولا غلط: المترجم لازم يستخدم أول معنى في القاموس دايماً.",
   "tfo": [
    "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
@@ -240,26 +240,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which is the correct first step before translating a text?</div><div class=\"bi-qa\">إيه أول خطوة قبل ما تبدأ تترجم نص؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Read the whole text and understand it</span><span class=\"bi-oa\">اقرأ النص كله واتأكد إنك فاهمه</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Open the dictionary for every word</span><span class=\"bi-oa\">افتح القاموس لكل كلمة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Start writing the first sentence at once</span><span class=\"bi-oa\">ابدأ اكتب أول جملة فوراً</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Use the longest words you know</span><span class=\"bi-oa\">استخدم أطول الكلمات اللي تعرفها</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Read the whole text and understand it</span><span class=\"bi-oa\">اقرأ النص كله واتأكد إنك فاهمه</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Use the longest words you know</span><span class=\"bi-oa\">استخدم أطول الكلمات اللي تعرفها</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "الخطوة الأولى دايماً فهم النص كله.",
   "ex": [
+   "صح: الفهم أولاً. من غير فهم هتترجم كلمات بس.",
    "غلط: القاموس مفيد بعد ما تفهم الصورة العامة، مش قبلها.",
    "غلط: ممكن تقع في فخ كلمة متفهمهاش.",
-   "غلط: الطول مش معيار. الوضوح هو المطلوب.",
-   "صح: الفهم أولاً. من غير فهم هتترجم كلمات بس."
+   "غلط: الطول مش معيار. الوضوح هو المطلوب."
   ],
   "i": 17,
   "q0": "إيه أول خطوة قبل ما تبدأ تترجم نص؟",
   "o0": [
+   "اقرأ النص كله واتأكد إنك فاهمه",
    "افتح القاموس لكل كلمة",
    "ابدأ اكتب أول جملة فوراً",
-   "استخدم أطول الكلمات اللي تعرفها",
-   "اقرأ النص كله واتأكد إنك فاهمه"
+   "استخدم أطول الكلمات اللي تعرفها"
   ]
  },
  {
@@ -278,24 +278,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">A translation can be correct in meaning but still bad because...</div><div class=\"bi-qa\">ممكن تبقى الترجمة معناها صح بس تبقى وحشة ليه؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">It uses too few words</span><span class=\"bi-oa\">كلماتها قليلة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">It sounds unnatural in the target language</span><span class=\"bi-oa\">بتبان غير طبيعية في لغة الهدف</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">It uses too few words</span><span class=\"bi-oa\">كلماتها قليلة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">It uses the correct meaning</span><span class=\"bi-oa\">استخدمت المعنى الصح</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">It is printed in a small font</span><span class=\"bi-oa\">مكتوبة بخط صغير</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "الطبيعية في لغة الهدف جزء من الجودة.",
   "ex": [
-   "غلط: القصر مش عيب لو المعنى كامل.",
    "صح: الترجمة الجيدة لازم تبان كأنها اتكتبت بلغة الهدف.",
-   "غلط: المعنى الصح مش عيب، العيب إن الصياغة تبان غريبة.",
-   "غلط: حجم الخط تنسيق وطباعة، مش جودة الترجمة."
+   "غلط: القصر مش عيب لو المعنى كامل.",
+   "غلط: ده مش عيب.",
+   "غلط: ده شكل، مش جودة الترجمة."
   ],
   "i": 19,
   "q0": "ممكن تبقى الترجمة معناها صح بس تبقى وحشة ليه؟",
   "o0": [
-   "كلماتها قليلة",
    "بتبان غير طبيعية في لغة الهدف",
+   "كلماتها قليلة",
    "استخدمت المعنى الصح",
    "مكتوبة بخط صغير"
   ]
@@ -331,24 +331,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English for: 'أنا بشتغل في القاهرة.'</div><div class=\"bi-qa\">اختار أحسن ترجمة إنجليزي لـ: \"أنا بشتغل في القاهرة.\"</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I am work in Cairo.</span><span class=\"bi-oa\">أنا بكون شغل في القاهرة.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">I work in Cairo.</span><span class=\"bi-oa\">أنا باشتغل في القاهرة.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">I am work in Cairo.</span><span class=\"bi-oa\">أنا بكون شغل في القاهرة.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Work I in Cairo.</span><span class=\"bi-oa\">أشتغل أنا في القاهرة.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">I work at Cairo.</span><span class=\"bi-oa\">أنا باشتغل عند القاهرة.</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "فاعل + فعل + in + المدينة.",
   "ex": [
+   "صح: جملة صحيحة وطبيعية.",
    "غلط: مفيش am مع work هنا. الفعل لوحده.",
-   "صح: I work in Cairo جملة كاملة، الفعل work بعد الفاعل، وin مع المدن.",
    "غلط: ترتيب الإنجليزي: فاعل ثم فعل.",
    "غلط: مع المدن بنستخدم in مش at."
   ],
   "i": 23,
   "q0": "اختار أحسن ترجمة إنجليزي لـ: \"أنا بشتغل في القاهرة.\"",
   "o0": [
-   "أنا بكون شغل في القاهرة.",
    "أنا باشتغل في القاهرة.",
+   "أنا بكون شغل في القاهرة.",
    "أشتغل أنا في القاهرة.",
    "أنا باشتغل عند القاهرة."
   ]
@@ -360,25 +360,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best Arabic for: 'The shop opens at nine.'</div><div class=\"bi-qa\">اختار أحسن ترجمة عربي لـ <span class=\"en\">The shop opens at nine.</span></div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">المحل بيفتح الساعة تسعة.</span><span class=\"bi-oa\">The shop opens at nine o'clock.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">المحل بيفتح تسعة أرقام.</span><span class=\"bi-oa\">The shop opens nine numbers.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">المحل مفتوح على تسعة.</span><span class=\"bi-oa\">The shop is open on nine.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">المحل بيفتح الساعة تسعة.</span><span class=\"bi-oa\">The shop opens at nine o'clock.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">المحل يفتح الأرض تسعة.</span><span class=\"bi-oa\">The shop opens the ground nine.</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "at + الوقت = في الساعة / الساعة.",
   "ex": [
+   "صح: صح وطبيعي بالعامية. بالفصحى: يفتح المتجر في التاسعة.",
    "غلط: nine هنا ساعة مش عدد أرقام.",
    "غلط: مفهومة بس مش دقيقة ومش طبيعية.",
-   "صح: صح وطبيعي بالعامية. بالفصحى: يفتح المتجر في التاسعة.",
-   "غلط: opens the ground nine مجرد كلمات مرصوصة من غير معنى."
+   "غلط: ملهاش معنى."
   ],
   "i": 24,
   "q0": "اختار أحسن ترجمة عربي لـ <span class=\"en\">The shop opens at nine.</span>",
   "o0": [
+   "The shop opens at nine o'clock.",
    "The shop opens nine numbers.",
    "The shop is open on nine.",
-   "The shop opens at nine o'clock.",
    "The shop opens the ground nine."
   ]
  },
@@ -413,26 +413,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate for a customer email: 'We regret to inform you that your order is delayed.'</div><div class=\"bi-qa\">ترجم لإيميل عميل: <span class=\"en\">We regret to inform you that your order is delayed.</span></div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">نأسف لإبلاغكم بتأخر طلبكم.</span><span class=\"bi-oa\">We are sorry to tell you that your order is delayed.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">إحنا بنندم نقولك إن طلبك اتأخر.</span><span class=\"bi-oa\">We regret telling you about your delayed order.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">طلبك اتأخر يا صاحبي.</span><span class=\"bi-oa\">Your order is late, my friend.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">نأسف بإبلاغك عن تأخير طلبك الغالي أوي.</span><span class=\"bi-oa\">We are very sorry that your valued order is delayed.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">نأسف لإبلاغكم بتأخر طلبكم.</span><span class=\"bi-oa\">We are sorry to tell you that your order is delayed.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">نأسف بإبلاغك عن تأخير طلبك الغالي أوي.</span><span class=\"bi-oa\">We are very sorry that your valued order is delayed.</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "القارئ والغرض بيحددوا مستوى الأدب.",
   "ex": [
+   "صح: مهذبة ومناسبة لإيميل شركة.",
    "غلط: كلمة بنندم بتبان غريبة، ومش مناسبة لعميل.",
    "غلط: أسلوب صحابي مش مناسب لشركة.",
-   "غلط: زودنا كلمات مش موجودة في الأصل.",
-   "صح: مهذبة ومناسبة لإيميل شركة."
+   "غلط: زودنا كلمات مش موجودة في الأصل."
   ],
   "i": 28,
   "q0": "ترجم لإيميل عميل: <span class=\"en\">We regret to inform you that your order is delayed.</span>",
   "o0": [
+   "We are sorry to tell you that your order is delayed.",
    "We regret telling you about your delayed order.",
    "Your order is late, my friend.",
-   "We are very sorry that your valued order is delayed.",
-   "We are sorry to tell you that your order is delayed."
+   "We are very sorry that your valued order is delayed."
   ]
  },
  {
@@ -466,25 +466,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Fix the translation: 'He is a big fish in the company' → 'هو سمكة كبيرة في الشركة'.</div><div class=\"bi-qa\">صلّح الترجمة: <span class=\"en\">He is a big fish in the company</span> → \"هو سمكة كبيرة في الشركة\".</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">هو شخصية مهمة في الشركة.</span><span class=\"bi-oa\">He is an important person in the company.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">هو بيحب السمك في الشركة.</span><span class=\"bi-oa\">He likes fish.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">هو حوت في الشركة.</span><span class=\"bi-oa\">He is a whale.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">هو شخصية مهمة في الشركة.</span><span class=\"bi-oa\">He is an important person in the company.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">هو سمكة صغيرة في الشركة.</span><span class=\"bi-oa\">He is a small fish in the company.</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "التعبير الاصطلاحي بيتترجم بمعناه.",
   "ex": [
-   "غلط: الترجمة دي بتغير المعنى، الجملة مش عن حب السمك.",
-   "غلط: هو حوت ترجمة حرفية تانية للتعبير، من غير نقل معناه (شخص مهم).",
    "صح: big fish تعبير معناه شخص مهم.",
-   "غلط: سمكة صغيرة عكس big fish، يعني شخص مش مهم."
+   "غلط: معنى جديد مفيش في الأصل.",
+   "غلط: ده كمان حرفي.",
+   "غلط: ده عكس المعنى."
   ],
   "i": 32,
   "q0": "صلّح الترجمة: <span class=\"en\">He is a big fish in the company</span> → \"هو سمكة كبيرة في الشركة\".",
   "o0": [
+   "He is an important person in the company.",
    "He likes fish.",
    "He is a whale.",
-   "He is an important person in the company.",
    "He is a small fish in the company."
   ]
  },
@@ -495,26 +495,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">The best habit for a beginner translator is...</div><div class=\"bi-qa\">أفضل عادة للمترجم المبتدئ هي...</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Check any word or phrase you are not sure about</span><span class=\"bi-oa\">اتأكد من أي كلمة أو تعبير مش متأكد منه</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Guess when you do not know</span><span class=\"bi-oa\">خمّن لما متعرفش</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Skip hard sentences</span><span class=\"bi-oa\">اتخطى الجمل الصعبة</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Translate as fast as possible</span><span class=\"bi-oa\">ترجم بأسرع ما تقدر</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Check any word or phrase you are not sure about</span><span class=\"bi-oa\">اتأكد من أي كلمة أو تعبير مش متأكد منه</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">Translate as fast as possible</span><span class=\"bi-oa\">ترجم بأسرع ما تقدر</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "المترجم بيبحث ويتأكد.",
   "ex": [
-   "غلط: التخمين ممكن يدي معنى غلط يوصل للقارئ من غير ما حد ياخد باله.",
-   "غلط: تخطي الجملة الصعبة بيسيب فجوة في المعنى في النص المترجم.",
-   "غلط: السرعة من غير دقة بتعمل أخطاء.",
-   "صح: المترجم الجيد بيتأكد من اللي مش متأكد منه قبل ما يسلم الترجمة."
+   "صح: البحث جزء من الشغل.",
+   "غلط: التخمين خطر.",
+   "غلط: ده بيضيع معنى في النص.",
+   "غلط: السرعة من غير دقة بتعمل أخطاء."
   ],
   "i": 33,
   "q0": "أفضل عادة للمترجم المبتدئ هي...",
   "o0": [
+   "اتأكد من أي كلمة أو تعبير مش متأكد منه",
    "خمّن لما متعرفش",
    "اتخطى الجمل الصعبة",
-   "ترجم بأسرع ما تقدر",
-   "اتأكد من أي كلمة أو تعبير مش متأكد منه"
+   "ترجم بأسرع ما تقدر"
   ]
  },
  {
@@ -540,24 +540,24 @@
   "nq": 1,
   "opts": [
    "<span class=\"bi-oe\" dir=\"ltr\">الأشياء ممكن ترجع ١٤ يوم.</span><span class=\"bi-oa\">Things may go back 14 days.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">يمكن إرجاع المنتجات خلال ١٤ يوماً.</span><span class=\"bi-oa\">Products can be returned within 14 days.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">ارجع المنتجات في ١٤ يوماً فقط!</span><span class=\"bi-oa\">Return the products only in 14 days!</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">يمكن إرجاع المنتجات خلال ١٤ يوماً.</span><span class=\"bi-oa\">Products can be returned within 14 days.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">المنتجات رجعت من ١٤ يوماً.</span><span class=\"bi-oa\">The products came back 14 days ago.</span>"
   ],
-  "ans": 1,
+  "ans": 2,
   "why": "النص الرسمي بيحتاج لغة واضحة ومحايدة.",
   "ex": [
    "غلط: كلمة الأشياء مش مناسبة لمحل، وبتبان غريبة.",
-   "صح: واضحة وطبيعية وبتنقل within بـ خلال.",
    "غلط: ده أمر قوي، والأصل مش أمر.",
+   "صح: واضحة وطبيعية وبتنقل within بـ خلال.",
    "غلط: ده ماضي، والأصل عن المستقبل والإمكانية."
   ],
   "i": 36,
   "q0": "أنهي ترجمة أحسن لـ <span class=\"en\">Items can be returned within 14 days.</span>؟",
   "o0": [
    "Things may go back 14 days.",
-   "Products can be returned within 14 days.",
    "Return the products only in 14 days!",
+   "Products can be returned within 14 days.",
    "The products came back 14 days ago."
   ]
  },
@@ -607,7 +607,7 @@
  {
   "t": "end",
   "h": "",
-  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي: الفرق بين المترجم والمترجم الفوري وشخص بيعرف لغتين، وأنواع الشغل في المجال.",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-02): الفرق بين المترجم والمترجم الفوري وشخص بيعرف لغتين، وأنواع الشغل في المجال.",
   "extra": "",
   "i": 42
  }

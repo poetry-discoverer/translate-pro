@@ -30,26 +30,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate 'He runs a small company.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">He runs a small company.</span></div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">He races a company.</span><span class=\"bi-oa\">هو بيجري شركة صغيرة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He manages a small company.</span><span class=\"bi-oa\">هو بيدير شركة صغيرة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He flows a company.</span><span class=\"bi-oa\">هو بيسيل شركة صغيرة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">He extends a company.</span><span class=\"bi-oa\">هو بيمتد شركة صغيرة.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">هو بيدير شركة صغيرة.</span><span class=\"bi-oa\">He manages a small company.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">هو بيجري شركة صغيرة.</span><span class=\"bi-oa\">He races a company.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">هو بيسيل شركة صغيرة.</span><span class=\"bi-oa\">He flows a company.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">هو بيمتد شركة صغيرة.</span><span class=\"bi-oa\">He extends a company.</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "الكلمة التانية في الجملة (company) بتحدد المعنى.",
   "ex": [
-   "غلط: الجري ملوش علاقة بالشركة.",
    "صح: run مع company معناها يدير.",
-   "غلط: flows بتتقال عن الماء، مش عن إدارة شركة.",
-   "غلط: extends بتتقال عن الطريق أو الخط لما يمتد."
+   "غلط: الجري ملوش علاقة بالشركة.",
+   "غلط: ده معنى تاني (سيلان).",
+   "غلط: ده معنى الطريق."
   ],
   "i": 3,
   "q0": "ترجم: <span class=\"en\">He runs a small company.</span>",
   "o0": [
-   "هو بيجري شركة صغيرة.",
-   "هو بيدير شركة صغيرة.",
-   "هو بيسيل شركة صغيرة.",
-   "هو بيمتد شركة صغيرة."
+   "He manages a small company.",
+   "He races a company.",
+   "He flows a company.",
+   "He extends a company."
   ]
  },
  {
@@ -59,26 +59,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate 'The film runs for two hours.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">The film runs for two hours.</span></div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">The film races.</span><span class=\"bi-oa\">الفيلم بيجري ساعتين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The film manages.</span><span class=\"bi-oa\">الفيلم بيدير ساعتين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The film lasts two hours.</span><span class=\"bi-oa\">الفيلم بيستمر ساعتين.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The film flows.</span><span class=\"bi-oa\">الفيلم بيسيل ساعتين.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">الفيلم بيجري ساعتين.</span><span class=\"bi-oa\">The film races.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الفيلم بيستمر ساعتين.</span><span class=\"bi-oa\">The film lasts two hours.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الفيلم بيدير ساعتين.</span><span class=\"bi-oa\">The film manages.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الفيلم بيسيل ساعتين.</span><span class=\"bi-oa\">The film flows.</span>"
   ],
-  "ans": 2,
+  "ans": 1,
   "why": "<span class=\"en\">runs for</span> + مدة = بيستمر.",
   "ex": [
-   "غلط: races بتتقال عن سباق، والفيلم مش بيجري.",
-   "غلط: manages بتتقال عن إدارة شخص أو شركة، مش مدة فيلم.",
-   "صح: runs for مع الفيلم معناها بيستمر المدة دي.",
-   "غلط: flows بتتقال عن الماء، والفيلم بيستمر مدة مش بيسيل."
+   "غلط: حرفي ومش مفهوم.",
+   "صح: runs for = بيستمر مدة.",
+   "غلط: غلط.",
+   "غلط: غلط."
   ],
   "i": 4,
   "q0": "ترجم: <span class=\"en\">The film runs for two hours.</span>",
   "o0": [
-   "الفيلم بيجري ساعتين.",
-   "الفيلم بيدير ساعتين.",
-   "الفيلم بيستمر ساعتين.",
-   "الفيلم بيسيل ساعتين."
+   "The film races.",
+   "The film lasts two hours.",
+   "The film manages.",
+   "The film flows."
   ]
  },
  {
@@ -112,26 +112,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which word sounds most positive for a person's body?</div><div class=\"bi-qa\">أنهي كلمة بتدي إحساس إيجابي أكتر لجسم الشخص؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">slim</span><span class=\"bi-oa\">slim (رشيق)</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">skinny</span><span class=\"bi-oa\">skinny (هزيل)</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">bony</span><span class=\"bi-oa\">bony (عضمه باين)</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">scrawny</span><span class=\"bi-oa\">scrawny (ضعيف نحيل)</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">slim</span><span class=\"bi-oa\">slim (رشيق)</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">scrawny</span><span class=\"bi-oa\">scrawny (ضعيف نحيل)</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "الاختيار بيغير إحساس القارئ.",
   "ex": [
-   "غلط: skinny نحيف جداً وغالباً بتتقال بإحساس سلبي.",
-   "غلط: bony معناها عضمه باين، وإحساسها سلبي.",
-   "غلط: scrawny نحيل وضعيف، من أكتر الكلمات سلبية.",
-   "صح: slim معناها نحيف بشكل حلو."
+   "صح: slim معناها نحيف بشكل حلو.",
+   "غلط: غالباً سلبية.",
+   "غلط: سلبية.",
+   "غلط: سلبية جداً."
   ],
   "i": 8,
   "q0": "أنهي كلمة بتدي إحساس إيجابي أكتر لجسم الشخص؟",
   "o0": [
+   "slim (رشيق)",
    "skinny (هزيل)",
    "bony (عضمه باين)",
-   "scrawny (ضعيف نحيل)",
-   "slim (رشيق)"
+   "scrawny (ضعيف نحيل)"
   ]
  },
  {
@@ -150,42 +150,42 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which translation of 'inexpensive' is closest in feeling?</div><div class=\"bi-qa\">أنهي ترجمة لـ <span class=\"en\">inexpensive</span> أقرب في الإحساس؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">very cheap</span><span class=\"bi-oa\">رخيصة أوي</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">worthless</span><span class=\"bi-oa\">تافهة</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">reasonable price</span><span class=\"bi-oa\">سعرها مناسب</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">free</span><span class=\"bi-oa\">مجانية</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">سعرها مناسب</span><span class=\"bi-oa\">reasonable price</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">رخيصة أوي</span><span class=\"bi-oa\">very cheap</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">تافهة</span><span class=\"bi-oa\">worthless</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">مجانية</span><span class=\"bi-oa\">free</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "لازم نحافظ على الإحساس.",
   "ex": [
-   "غلط: رخيصة أوي ممكن توحي بإنها قليلة الجودة.",
-   "غلط: تافهة معناها قليل القيمة، إحساس سلبي جداً.",
-   "صح: سعرها مناسب بتنقل الحياد الإيجابي لـ inexpensive.",
-   "غلط: مجانية معناها من غير سعر خالص، ودي حاجة مختلفة عن inexpensive."
+   "صح: نفس الحياد الإيجابي.",
+   "غلط: ممكن تبان سلبية.",
+   "غلط: سلبية جداً.",
+   "غلط: معنى مختلف."
   ],
   "i": 10,
   "q0": "أنهي ترجمة لـ <span class=\"en\">inexpensive</span> أقرب في الإحساس؟",
   "o0": [
-   "رخيصة أوي",
-   "تافهة",
-   "سعرها مناسب",
-   "مجانية"
+   "reasonable price",
+   "very cheap",
+   "worthless",
+   "free"
   ]
  },
  {
   "t": "tf",
   "qid": "L1-03-Q05",
   "h": "",
-  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: two words with the same dictionary meaning can give a different feeling.</div><div class=\"bi-qa\">صح ولا غلط: كلمتين ليهم نفس المعنى في القاموس ممكن يدّوا إحساس مختلف.</div>",
-  "ans": true,
-  "why": "الإحساس (connotation) ممكن يختلف حتى لو المعنى واحد، زي slim وskinny.",
+  "q": "<div class=\"bi-qe\" dir=\"ltr\">True or false: two words with the same dictionary meaning always give the same feeling.</div><div class=\"bi-qa\">صح ولا غلط: كلمتين ليهم نفس المعنى في القاموس دايماً بيدّوا نفس الإحساس.</div>",
+  "ans": false,
+  "why": "غلط. الإحساس (connotation) ممكن يختلف زي slim و skinny.",
   "n": 1,
   "i": 11,
   "ex": [
-   "صح: الإحساس (connotation) ممكن يختلف حتى لو المعنى واحد، زي slim وskinny.",
-   "غلط: العبارة صحيحة، لأن slim إيجابية وskinny غالباً سلبية."
+   "غلط: غلط. الإحساس (connotation) ممكن يختلف زي slim و skinny.",
+   "صح: غلط. الإحساس (connotation) ممكن يختلف زي slim و skinny."
   ],
-  "q0": "صح ولا غلط: كلمتين ليهم نفس المعنى في القاموس ممكن يدّوا إحساس مختلف.",
+  "q0": "صح ولا غلط: كلمتين ليهم نفس المعنى في القاموس دايماً بيدّوا نفس الإحساس.",
   "tfo": [
    "<span class=\"bi-oe\" dir=\"ltr\">True</span><span class=\"bi-oa\">صح ✅</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">False</span><span class=\"bi-oa\">غلط ❌</span>"
@@ -213,26 +213,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate 'The man bit the dog.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">The man bit the dog.</span></div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">The dog bit the man.</span><span class=\"bi-oa\">الكلب عض الراجل.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Both bit each other.</span><span class=\"bi-oa\">الكلب والراجل عضوا بعض.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The man saw the dog.</span><span class=\"bi-oa\">الراجل شاف الكلب.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">The man bit the dog.</span><span class=\"bi-oa\">الراجل عض الكلب.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">الراجل عض الكلب.</span><span class=\"bi-oa\">The man bit the dog.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الكلب عض الراجل.</span><span class=\"bi-oa\">The dog bit the man.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الكلب والراجل عضوا بعض.</span><span class=\"bi-oa\">Both bit each other.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الراجل شاف الكلب.</span><span class=\"bi-oa\">The man saw the dog.</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "الفاعل قبل الفعل في الإنجليزي.",
   "ex": [
-   "غلط: الترجمة دي عكست الفاعل والمفعول.",
-   "غلط: الأصل مفيهوش عض متبادل، الراجل هو اللي عض.",
-   "غلط: saw غير bit، فالفعل اتغير.",
-   "صح: الفاعل هو The man، فالراجل هو اللي عض."
+   "صح: الفاعل هو الراجل.",
+   "غلط: عكسنا الفاعل.",
+   "غلط: مش المعنى.",
+   "غلط: فعل مختلف."
   ],
   "i": 14,
   "q0": "ترجم: <span class=\"en\">The man bit the dog.</span>",
   "o0": [
-   "الكلب عض الراجل.",
-   "الكلب والراجل عضوا بعض.",
-   "الراجل شاف الكلب.",
-   "الراجل عض الكلب."
+   "The man bit the dog.",
+   "The dog bit the man.",
+   "Both bit each other.",
+   "The man saw the dog."
   ]
  },
  {
@@ -251,24 +251,24 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">What should a translator do with an ambiguous sentence?</div><div class=\"bi-qa\">إيه اللي المترجم يعمله مع جملة غامضة؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Choose randomly</span><span class=\"bi-oa\">يختار عشوائي</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Check the context or ask the client</span><span class=\"bi-oa\">يشوف السياق أو يسأل العميل</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Choose randomly</span><span class=\"bi-oa\">يختار عشوائي</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Delete the sentence</span><span class=\"bi-oa\">يمسح الجملة</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Make it longer</span><span class=\"bi-oa\">يطوّلها</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "السياق أو السؤال.",
   "ex": [
-   "غلط: الاختيار العشوائي ممكن يوصل معنى مختلف للقارئ.",
-   "صح: السياق أو سؤال العميل بيحدد المعنى المقصود قبل ما تترجم.",
-   "غلط: حذف الجملة بيشيل معلومة من النص الأصلي.",
-   "غلط: التطويل ما بيشيلش الغموض، بيزوده أو بيغير المعنى."
+   "صح: ده الحل الأفضل.",
+   "غلط: ممكن يبوظ المعنى.",
+   "غلط: ده حذف للمعنى.",
+   "غلط: مش بيحل المشكلة."
   ],
   "i": 16,
   "q0": "إيه اللي المترجم يعمله مع جملة غامضة؟",
   "o0": [
-   "يختار عشوائي",
    "يشوف السياق أو يسأل العميل",
+   "يختار عشوائي",
    "يمسح الجملة",
    "يطوّلها"
   ]
@@ -295,26 +295,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which Arabic best translates 'Can you open the window?' (a polite request)?</div><div class=\"bi-qa\">أنهي ترجمة عربي أحسن لـ <span class=\"en\">Can you open the window?</span> (طلب مؤدب)؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Do you have the ability?</span><span class=\"bi-oa\">هل لديك القدرة على فتح النافذة؟</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Could you open the window?</span><span class=\"bi-oa\">ممكن تفتح الشباك؟</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">You open the window.</span><span class=\"bi-oa\">إنت تفتح الشباك.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Does the window open?</span><span class=\"bi-oa\">الشباك بيفتح؟</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">ممكن تفتح الشباك؟</span><span class=\"bi-oa\">Could you open the window?</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">هل لديك القدرة على فتح النافذة؟</span><span class=\"bi-oa\">Do you have the ability?</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">إنت تفتح الشباك.</span><span class=\"bi-oa\">You open the window.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">الشباك بيفتح؟</span><span class=\"bi-oa\">Does the window open?</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "الوظيفة: طلب مؤدب.",
   "ex": [
-   "غلط: بتسأل عن القدرة حرفياً، والجملة الأصلية طلب مؤدب.",
-   "صح: ممكن تفتح الشباك؟ طلب مؤدب طبيعي بالعربي.",
-   "غلط: أمر مباشر، ومؤدبش زي Can you.",
-   "غلط: الشباك بيفتح؟ سؤال عن الشباك نفسه، مش طلب."
+   "صح: طلب طبيعي ومؤدب.",
+   "غلط: بتسأل عن القدرة، غريبة.",
+   "غلط: أمر مباشر، مش مؤدب.",
+   "غلط: معنى تاني."
   ],
   "i": 19,
   "q0": "أنهي ترجمة عربي أحسن لـ <span class=\"en\">Can you open the window?</span> (طلب مؤدب)؟",
   "o0": [
-   "هل لديك القدرة على فتح النافذة؟",
-   "ممكن تفتح الشباك؟",
-   "إنت تفتح الشباك.",
-   "الشباك بيفتح؟"
+   "Could you open the window?",
+   "Do you have the ability?",
+   "You open the window.",
+   "Does the window open?"
   ]
  },
  {
@@ -333,25 +333,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Choose the best English: after a meal someone says 'تسلم إيدك'.</div><div class=\"bi-qa\">اختار أحسن ترجمة: بعد الأكل حد قال \"تسلم إيدك\".</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Thank you, that was delicious.</span><span class=\"bi-oa\">شكراً، كان لذيذ جداً.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">May your hand be safe.</span><span class=\"bi-oa\">ربنا يسلم إيدك.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Your hand is safe.</span><span class=\"bi-oa\">إيدك سليمة.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Thank you, that was delicious.</span><span class=\"bi-oa\">شكراً، كان لذيذ جداً.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Give me your hand.</span><span class=\"bi-oa\">اديني إيدك.</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "ننقل الرسالة.",
   "ex": [
-   "غلط: ترجمة حرفية بتبان غريبة في الإنجليزي.",
-   "غلط: Your hand is safe ترجمة حرفية لكلمة سليمة، ومش شكر على الأكل.",
    "صح: بتنقل الرسالة (شكر على الأكل).",
-   "غلط: Give me your hand طلب إيد، ومفيش علاقة بالشكر."
+   "غلط: حرفية ومش طبيعية.",
+   "غلط: معنى مختلف.",
+   "غلط: مفيش علاقة."
   ],
   "i": 21,
   "q0": "اختار أحسن ترجمة: بعد الأكل حد قال \"تسلم إيدك\".",
   "o0": [
+   "شكراً، كان لذيذ جداً.",
    "ربنا يسلم إيدك.",
    "إيدك سليمة.",
-   "شكراً، كان لذيذ جداً.",
    "اديني إيدك."
   ]
  },
@@ -377,26 +377,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Someone says 'يا سلام!' after a disaster in a sarcastic tone. Best English?</div><div class=\"bi-qa\">حد قال \"يا سلام!\" بسخرية بعد مصيبة. أنهي ترجمة أنسب؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">Oh, great...</span><span class=\"bi-oa\">Oh, great... (sarcastic)</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Wow, I am so happy!</span><span class=\"bi-oa\">يا سلام، أنا مبسوط أوي!</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Peace be upon you!</span><span class=\"bi-oa\">السلام عليكم!</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">It is a peaceful day!</span><span class=\"bi-oa\">النهاردة يوم هادي!</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Oh, great.</span><span class=\"bi-oa\">يا سلام (بسخرية).</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">It is a peaceful day!</span><span class=\"bi-oa\">النهاردة يوم هادي!</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "السياق بيحدد النبرة.",
   "ex": [
-   "غلط: Wow, I am so happy! إعجاب حقيقي، والنبرة هنا ساخرة بعد مصيبة.",
-   "غلط: Peace be upon you ترجمة حرفية لكلمة سلام وبتغير الموقف.",
-   "غلط: It is a peaceful day ترجمة حرفية وملهاش علاقة بالسخرية.",
-   "صح: النبرة ساخرة، فنترجمها بسخرية."
+   "صح: النبرة ساخرة، فنترجمها بسخرية.",
+   "غلط: ده إعجاب حقيقي.",
+   "غلط: ده حرفي من كلمة سلام.",
+   "غلط: غلط تماماً."
   ],
   "i": 24,
   "q0": "حد قال \"يا سلام!\" بسخرية بعد مصيبة. أنهي ترجمة أنسب؟",
   "o0": [
+   "Oh, great... (sarcastic)",
    "يا سلام، أنا مبسوط أوي!",
    "السلام عليكم!",
-   "النهاردة يوم هادي!",
-   "يا سلام (بسخرية)."
+   "النهاردة يوم هادي!"
   ]
  },
  {
@@ -415,25 +415,25 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Which English fits best: a friend says 'هتيجي الحفلة؟' and you reply 'إن شاء الله' meaning you hope to come.</div><div class=\"bi-qa\">أنهي إنجليزي أنسب: صاحبك سألك \"هتيجي الحفلة؟\" وانت قلت \"إن شاء الله\" وانت قاصد إنك تتمنى تيجي؟</div>",
   "nq": 1,
   "opts": [
+   "<span class=\"bi-oe\" dir=\"ltr\">I hope so.</span><span class=\"bi-oa\">أتمنى كده.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">God is willing.</span><span class=\"bi-oa\">ربنا موافق.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">Never.</span><span class=\"bi-oa\">أبداً.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I hope so.</span><span class=\"bi-oa\">أتمنى كده.</span>",
    "<span class=\"bi-oe\" dir=\"ltr\">I will not come.</span><span class=\"bi-oa\">مش هاجي.</span>"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "الأمل = hope so.",
   "ex": [
-   "غلط: God is willing حرفية وبتبان غريبة، ومش بتنقل الأمل.",
-   "غلط: Never رفض قاطع، وده عكس إن شاء الله هنا.",
-   "صح: I hope so بتنقل إن الشخص عايز ييجي لكن مش متأكد.",
-   "غلط: I will not come رفض صريح، والمقصود إنه يتمنى ييجي."
+   "صح: ده المعنى المقصود.",
+   "غلط: حرفية غريبة.",
+   "غلط: عكس المعنى.",
+   "غلط: عكس المعنى."
   ],
   "i": 26,
   "q0": "أنهي إنجليزي أنسب: صاحبك سألك \"هتيجي الحفلة؟\" وانت قلت \"إن شاء الله\" وانت قاصد إنك تتمنى تيجي؟",
   "o0": [
+   "أتمنى كده.",
    "ربنا موافق.",
    "أبداً.",
-   "أتمنى كده.",
    "مش هاجي."
   ]
  },
@@ -456,8 +456,8 @@
   "n": 1,
   "i": 28,
   "ex": [
-   "غلط: الكلمات مهمة، بس بنفهمها جوه السياق ونختار اللي ينقل الرسالة.",
-   "صح: الكلمات مهمة، بس بنفهمها جوه السياق ونختار اللي ينقل الرسالة."
+   "غلط: غلط. الكلمات مهمة، بس بنفهمها جوه السياق ونختار اللي ينقل الرسالة.",
+   "صح: غلط. الكلمات مهمة، بس بنفهمها جوه السياق ونختار اللي ينقل الرسالة."
   ],
   "q0": "صح ولا غلط: ترجمة الرسالة معناها نتجاهل الكلمات تماماً.",
   "tfo": [
@@ -472,26 +472,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Translate: 'I need more light to read.'</div><div class=\"bi-qa\">ترجم: <span class=\"en\">I need more light to read.</span></div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">I need a lighter weight to read.</span><span class=\"bi-oa\">محتاج وزن أخف عشان أقرا.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I need a light color to read.</span><span class=\"bi-oa\">محتاج لون فاتح عشان أقرا.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I need a light for a cigarette</span><span class=\"bi-oa\">محتاج ولاعة لسيجارة عشان أقرا.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">I need more light to read.</span><span class=\"bi-oa\">محتاج نور أكتر عشان أقرا.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">محتاج نور أكتر عشان أقرا.</span><span class=\"bi-oa\">I need more light to read.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">محتاج وزن أخف عشان أقرا.</span><span class=\"bi-oa\">I need a lighter weight to read.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">محتاج لون فاتح عشان أقرا.</span><span class=\"bi-oa\">I need a light color to read.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">محتاج سيجارة عشان أقرا.</span><span class=\"bi-oa\">I need a light for a cigarette.</span>"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "الكلمة هنا اسم (إضاءة) بسبب read.",
   "ex": [
-   "غلط: light weight معناها وزن خفيف، لكن في الجملة الضوء هو المقصود.",
+   "صح: light هنا اسم معناه إضاءة.",
+   "غلط: ده معنى light = خفيف.",
    "غلط: ده معنى light = فاتح اللون.",
-   "غلط: ده معنى مختلف وملوش علاقة.",
-   "صح: light هنا اسم معناه إضاءة."
+   "غلط: ده معنى مختلف وملوش علاقة."
   ],
   "i": 29,
   "q0": "ترجم: <span class=\"en\">I need more light to read.</span>",
   "o0": [
-   "محتاج وزن أخف عشان أقرا.",
-   "محتاج لون فاتح عشان أقرا.",
-   "محتاج ولاعة لسيجارة عشان أقرا.",
-   "محتاج نور أكتر عشان أقرا."
+   "I need more light to read.",
+   "I need a lighter weight to read.",
+   "I need a light color to read.",
+   "I need a light for a cigarette."
   ]
  },
  {
@@ -516,26 +516,26 @@
   "q": "<div class=\"bi-qe\" dir=\"ltr\">Fix: 'He is stubborn' translated as 'هو ثابت على رأيه' (positive). Is it faithful?</div><div class=\"bi-qa\">صلّح: ترجمنا <span class=\"en\">He is stubborn</span> بـ \"هو ثابت على رأيه\" (إيجابية). هل الترجمة أمينة؟</div>",
   "nq": 1,
   "opts": [
-   "<span class=\"bi-oe\" dir=\"ltr\">Yes, they are exactly the same</span><span class=\"bi-oa\">أيوه، الاتنين نفس الإحساس.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">No, stubborn is negative; use 'عنيد'</span><span class=\"bi-oa\">لا، stubborn سلبية، فاستخدم \"عنيد\".</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">Yes, because both are Arabic words</span><span class=\"bi-oa\">أيوه، لأن الاتنين كلمات عربي.</span>",
-   "<span class=\"bi-oe\" dir=\"ltr\">No, use 'ضعيف' instead</span><span class=\"bi-oa\">لا، استخدم \"ضعيف\" بدلها.</span>"
+   "<span class=\"bi-oe\" dir=\"ltr\">No, stubborn is negative; use 'عنيد'</span><span class=\"bi-oa\">No, stubborn is negative, so use عنيد.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Yes, they are exactly the same</span><span class=\"bi-oa\">Yes, same feeling.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">Yes, because both are Arabic words</span><span class=\"bi-oa\">Yes, both Arabic.</span>",
+   "<span class=\"bi-oe\" dir=\"ltr\">No, use 'ضعيف' instead</span><span class=\"bi-oa\">No, use weak.</span>"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "stubborn = عنيد (سلبي).",
   "ex": [
-   "غلط: ثابت على رأيه إيجابية، وstubborn سلبية، فالإحساس مختلف.",
    "صح: الإحساس السلبي لازم يتنقل.",
-   "غلط: كونهم الاتنين كلمات عربي مش معيار، المعيار الإحساس.",
-   "غلط: ضعيف معناها قلة قوة، وstubborn معناها عنيد، فالمعنى مختلف."
+   "غلط: لا، الإحساس مختلف.",
+   "غلط: اللغة مش معيار.",
+   "غلط: ضعيف معنى تاني."
   ],
   "i": 32,
   "q0": "صلّح: ترجمنا <span class=\"en\">He is stubborn</span> بـ \"هو ثابت على رأيه\" (إيجابية). هل الترجمة أمينة؟",
   "o0": [
-   "أيوه، الاتنين نفس الإحساس.",
-   "لا، stubborn سلبية، فاستخدم \"عنيد\".",
-   "أيوه، لأن الاتنين كلمات عربي.",
-   "لا، استخدم \"ضعيف\" بدلها."
+   "No, stubborn is negative, so use عنيد.",
+   "Yes, same feeling.",
+   "Yes, both Arabic.",
+   "No, use weak."
   ]
  },
  {
@@ -557,8 +557,8 @@
   "n": 1,
   "i": 34,
   "ex": [
-   "غلط: slim إيجابية و skinny غالباً سلبية.",
-   "صح: slim إيجابية و skinny غالباً سلبية."
+   "غلط: غلط. slim إيجابية و skinny غالباً سلبية.",
+   "صح: غلط. slim إيجابية و skinny غالباً سلبية."
   ],
   "q0": "صح ولا غلط: <span class=\"en\">skinny</span> و<span class=\"en\">slim</span> بيدّوا القارئ نفس الإحساس.",
   "tfo": [
@@ -603,7 +603,7 @@
  {
   "t": "end",
   "h": "",
-  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي: ترجمة حرفية ولا حرة؟ وإزاي تبقى أمين وطبيعي في نفس الوقت.",
+  "teaser": "<span class=\"em\"><span class=\"em\">⏳</span></span> الدرس الجاي (L1-04): ترجمة حرفية ولا حرة؟ وإزاي تبقى أمين وطبيعي في نفس الوقت.",
   "extra": "",
   "i": 39
  }

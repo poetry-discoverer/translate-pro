@@ -189,6 +189,7 @@ for i,(k,en,ar,cefr,ic,cc,da,de) in enumerate(LEVELS,1):
     page(f'track-{k}.html',ar+' '+en,b)
 
 # ---------- glossary
+open(os.path.join(ROOT,'assets','glossary.js'),'w',encoding='utf-8').write('window.GLOSSARY='+json.dumps([{'t':t.lower(),'a':a,'d':d} for t,a,d in GLOSS],ensure_ascii=False)+';')
 items=''.join(f'<div class="gl-item fade in"><div class="gl-t en" dir="ltr">{E(t)}</div><div class="gl-a">{E(a)}</div><div class="gl-d en" dir="ltr">{E(d)}</div></div>' for t,a,d in GLOSS)
 b=f'''<div class="lesson-head fade in"><div class="emoji"><span class="em">📖</span></div><h1>قاموس المصطلحات</h1><div class="tags"><span class="tag en" dir="ltr">{len(GLOSS)} terms</span></div></div>
 <div class="tpsearch"><input id="glfilter" type="search" placeholder="فلتر المصطلحات…  Filter" autocomplete="off" aria-label="فلتر"></div>
@@ -260,7 +261,7 @@ man={'name':BRAND_AR+' · '+BRAND_EN,'short_name':BRAND_AR,'id':'./','start_url'
 open(os.path.join(ROOT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps(man,ensure_ascii=False,indent=1))
 # ---------- sw
 exec(open(os.path.join(ROOT,'factory','build_adab_pages.py'),encoding='utf-8').read())
-shell=['./','index.html','progress.html','how-to.html','offline.html','review.html','studied.html','exam.html','assets/bank.js','assets/basmala.mp3','assets/salawat.mp3','assets/alhamdulillah.mp3','assets/exams.js','assets/qz.js','assets/titles.js']+[f'practice-{u["id"]}.html' for u in _PR]+['assets/practice.js']+['placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/ui.css','assets/header.css','assets/fonts/playfair-700i.woff2','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/inter-400.woff2','assets/fonts/inter-600.woff2','assets/fonts/inter-700.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
+shell=['./','index.html','progress.html','how-to.html','offline.html','review.html','studied.html','exam.html','assets/bank.js','assets/glossary.js']+['assets/praise/praise-%02d.mp3'%i for i in range(1,21)]+['assets/bank.js','assets/basmala.mp3','assets/salawat.mp3','assets/alhamdulillah.mp3','assets/exams.js','assets/qz.js','assets/titles.js']+[f'practice-{u["id"]}.html' for u in _PR]+['assets/practice.js']+['placement.html','glossary.html','settings.html','404.html']+[f'track-{l[0]}.html' for l in LEVELS]+['assets/tokens.css','assets/style.css','assets/tp.css','assets/ui.css','assets/header.css','assets/fonts/playfair-700i.woff2','assets/player.css','assets/app.js','assets/player.js','assets/search-data.js','assets/icons/logo-128.png','assets/icons/logo-192.png','assets/fonts/thmanyah-sans-regular.woff2','assets/fonts/thmanyah-sans-medium.woff2','assets/fonts/thmanyah-sans-bold.woff2','assets/fonts/thmanyah-sans-black.woff2','assets/fonts/inter-400.woff2','assets/fonts/inter-600.woff2','assets/fonts/inter-700.woff2','assets/fonts/emoji/emoji-0.woff2','assets/fonts/emoji/emoji-1.woff2','assets/fonts/emoji/emoji-2.woff2','assets/fonts/emoji/emoji-3.woff2','assets/fonts/emoji/emoji-4.woff2','assets/fonts/emoji/emoji-5.woff2','assets/fonts/emoji/emoji-6.woff2','assets/fonts/emoji/emoji-7.woff2','assets/fonts/emoji/emoji-8.woff2','assets/fonts/emoji/emoji-9.woff2','assets/fonts/emoji/emoji-10.woff2','manifest.webmanifest']
 sw='''// Translate Pro service worker. Private to this site: registered only from /translate-pro/ with its own scope.
 const V='translate-pro-v1', OFFLINE='translate-pro-offline';
 const SHELL=%s;
@@ -272,6 +273,13 @@ self.addEventListener('fetch',e=>{ const r=e.request; if(r.method!=='GET') retur
     if(r.mode==='navigate'||/\\.(html|js|css)$/.test(u.pathname)){ try{ const n=await fetch(r); if(n&&n.ok){ const c=await caches.open(V); c.put(r,n.clone()); } return n; }catch(err){ return hit||(await caches.match('index.html'))||Response.error(); } }
     if(hit) return hit; try{ const n=await fetch(r); return n; }catch(err){ return Response.error(); } })()); });
 ''' % json.dumps(shell)
+import hashlib as _h
+_hh=_h.sha1()
+for _f in sorted(set(shell)|{'sw-seed'}):
+    _p=os.path.join(ROOT,_f)
+    if os.path.isfile(_p): _hh.update(open(_p,'rb').read())
+for _f in sorted(__import__('glob').glob(os.path.join(ROOT,'lessons','*.html'))): _hh.update(open(_f,'rb').read())
+sw=sw.replace("'translate-pro-v1'","'translate-pro-v'+'"+_hh.hexdigest()[:8]+"'")
 open(os.path.join(ROOT,'sw.js'),'w',encoding='utf-8').write(sw)
 for f in ('appendix.js',): open(os.path.join(ROOT,'assets',f),'w').write('window.APPENDIX={};')
 open(os.path.join(ROOT,'assets/langmap.json'),'w').write('{}'); open(os.path.join(ROOT,'assets/lessonexam.json'),'w').write('{}')
