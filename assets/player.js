@@ -305,7 +305,7 @@ function render0(){
         document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
       } else { sfx('wrong'); tries++; if(missed.indexOf(s)<0){ missed.push(s); try{ const _q=st(); _q.sr=_q.sr||{}; const _id=LID+':'+S.indexOf(s); if(!_q.sr[_id]){ _q.sr[_id]={st:0,due:Date.now()}; save(_q); } }catch(e){} } b.classList.add('wrong'); const q=st(); q.combo=0; save(q);
         if(s.ex){ done=true; card.querySelectorAll('.pl-opt').forEach(o=>{ o.disabled=true; if(+o.dataset.k===(s.t==='tf'?(s.ans?0:1):dA)) o.classList.add('right'); });
-          const ra=(s.t==='tf'?(s.ans?0:1):s.ans); fb.innerHTML='<div class="pl-fb no fb1"><div class="fb-row bad"><b>❌ إجابتك مش صح</b><div class="fb-t">'+(s.ex[oi(k)]||'')+'</div></div><div class="fb-row good"><b>✅ الإجابة الصح</b><div class="fb-t">'+(s.ex[ra]||s.why||'')+'</div></div><div class="fb-note">📘 الشرح من إعداد الموقع</div><button class="pl-next" id="plgo">فهمت، كمّل</button></div>';
+          const ra=(s.t==='tf'?(s.ans?0:1):s.ans); fb.innerHTML='<div class="pl-fb no fb1"><div class="fb-row bad"><b>❌ إجابتك مش صح</b><div class="fb-t">'+(s.ex[oi(k)]||'')+'</div></div><div class="fb-row good"><b>✅ الإجابة الصح</b><div class="fb-t">'+(s.ex[ra]||s.why||'')+'</div></div>'+((s.ex[ra]||s.why)?'<div class="fb-note">📘 الشرح من إعداد الموقع</div>':'')+'<button class="pl-next" id="plgo">فهمت، كمّل</button></div>';
           document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
         } else { fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); } }
     });

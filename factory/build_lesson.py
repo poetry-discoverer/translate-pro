@@ -35,11 +35,21 @@ nav+=f'<a class="btn ghost" href="../track-{d["level"]}.html">كل الدروس<
 if d.get('next'): nav+=f'<a class="btn ghost" href="tp-{d["next"]}.html">الدرس اللي بعده <span class="em">←</span></a>'
 tags=f'<span class="tag">{html.escape(d["level"])}</span>'
 H=T.replace('__TITLE__',html.escape(d['title'])).replace('__H1__',html.escape(d['title'])).replace('__EMOJI__',d.get('emoji','📘')).replace('__TAGS__',tags).replace('__LID__',LID).replace('__NAV__',nav)
-files=[]
-_fp=R+'/factory/lesson_files.json'
-if os.path.exists(_fp): files=json.load(open(_fp,encoding='utf-8')).get(d['id'],[])
-if files:
-    links=' '.join(f'<a download class="pdf-link" href="../pdf/{f["file"]}" rel="noopener">📝 {html.escape(f["label"])}</a>' for f in files)
-    H=H.replace('<div class="tags">'+tags+'</div>\n</div>','<div class="tags">'+tags+'</div>\n'+links+'\n</div>',1)
+# lesson attachments panel: same slots, labels and order as Adab. A slot is rendered only when its file exists.
+def _ex(rel): return os.path.isfile(os.path.join(R,rel))
+_p=[]
+if _ex(f'pdf/{LID}.pdf'): _p.append(f'<a download class="pdf-link" href="../pdf/{LID}.pdf" rel="noopener">📄 حمّل PDF الدرس</a>')
+if _ex(f'full-audio/{LID}.mp3'):
+    _mb=max(1,round(os.path.getsize(os.path.join(R,f'full-audio/{LID}.mp3'))/1048576))
+    _p.append(f'<a class="pdf-link mp3-link" href="../full-audio/{LID}.mp3" download rel="noopener">🎧 حمّل تسجيل الدرس كامل (MP3 · {_mb} MB)</a>')
+_s=''
+if _ex(f'pdf/{LID}-summary-ar.pdf'): _s+=f'<a download class="pdf-link" href="../pdf/{LID}-summary-ar.pdf" rel="noopener">📝 ملخص الدرس &#8207;(عربي)&#8207; &#8206;PDF</a>'
+if _ex(f'pdf/{LID}-summary-en.pdf'): _s+=(' ' if _s else '')+f'<a download class="pdf-link" href="../pdf/{LID}-summary-en.pdf" rel="noopener" dir="ltr">📝 Lesson Summary (English) PDF</a>'
+if _s: _p.append(_s)
+if _ex(f'mindmaps/{LID}.pdf'): _p.append(f'<a download class="pdf-link mm-link" href="../mindmaps/{LID}.pdf" rel="noopener">🧠 الخريطة الذهنية PDF</a>')
+if _ex(f'pdf/{LID}-extra.pdf'): _p.append(f'<a download class="pdf-link" href="../pdf/{LID}-extra.pdf" rel="noopener">📄 ملف الدرس PDF</a>')
+if _ex(f'mindmaps/{LID}.png'): _p.append(f'<details class="mm"><summary>🧠 شوف الخريطة الذهنية للدرس</summary><a href="../mindmaps/{LID}.png" target="_blank" rel="noopener"><img src="../mindmaps/{LID}.png" alt="الخريطة الذهنية للدرس" loading="lazy" style="width:100%;height:auto;border-radius:14px;margin-top:10px"></a></details>')
+if _p:
+    H=H.replace('<div class="tags">'+tags+'</div>\n</div>','<div class="tags">'+tags+'</div>\n'+'\n'.join(_p)+'\n</div>',1)
 a=H.find('window.STEPS=')+13;b=H.find(';</script>',a);H=H[:a]+js+H[b:]
 os.makedirs(R+'/lessons',exist_ok=True); open(f'{R}/lessons/{LID}.html','w',encoding='utf-8').write(H); print('built',LID)
