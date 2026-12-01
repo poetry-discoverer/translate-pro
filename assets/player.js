@@ -242,9 +242,10 @@ function render0(){
   }
   else if(s.t==='recall'){ h+='<div class="pl-q">'+s.q+'</div><div class="pl-hint" style="color:#666;margin-bottom:10px">اكتب إجابتك بإيدك الأول، وبعدين اضغط.</div><textarea class="pl-write" id="plrw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea><button class="pl-next" id="plshow" style="background:#0e9aa7;box-shadow:0 6px 0 #0a7480">اعرض الإجابة النموذجية</button><div id="plfb"></div>'; }
   else if(s.t==='write'){ h+='<div class="pl-q">'+s.q+'</div>'+(s.a?'<div id="plmodel"></div>':'')+'<textarea class="pl-write" id="plw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea>'+(s.a?'<button class="pl-next" id="plsub" style="background:#0e9aa7;box-shadow:0 6px 0 #0a7480">سلّم إجابتي وقارنها</button><button class="pl-btn2" id="plshowm" style="margin-top:8px">اعرض الإجابة النموذجية</button>':'')+'<div class="pl-nav"'+(s.a?' style="display:none" id="plnavw"':'')+'>'+(idx>0?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>'; }
+  else if(s.t==='typed'){ h+='<div class="pl-q">'+s.q+'</div><input type="text" class="pl-write" id="pltyp" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false" style="min-height:0;height:52px;font-size:20px" placeholder="اكتب إجابتك / Type your answer"><button class="pl-next" id="pltchk">تحقق / Check</button><div id="plfb"></div>'; }
   else if(s.t==='end'){
     const pdf=M.pdf&&M.pdf[LID];
-    const _tot=S.filter(x=>x.t==='mc'||x.t==='tf').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf').length, _ok=Math.max(0,_tot-_bad);
+    const _tot=S.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='typed').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='typed').length, _ok=Math.max(0,_tot-_bad);
     h+='<div class="big">🏆</div><h2>برافو! خلصت الدرس</h2><div class="xps">⭐ كسبت '+gained+' نقطة في الدرس ده'+(_tot?'<br>✅ إجابات صح: <bdi dir="ltr">'+_ok+' / '+_tot+'</bdi>':'')+'</div>';
     if(pdf) h+='<a class="pl-btn2" href="../pdf/'+pdf+'" target="_blank" rel="noopener">📄 حمّل PDF الدرس كامل بالتمارين</a>';
     if(s.teaser) h+='<div class="pl-text" style="font-size:20px;line-height:1.9;margin:8px 0">'+s.teaser+'</div>';
@@ -285,6 +286,19 @@ function render0(){
           document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
         } else { fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); } }
     });
+  }
+  if(s.t==='typed'){
+    const ti=document.getElementById('pltyp'), tb=document.getElementById('pltchk'), tf=document.getElementById('plfb'); let tdone=false;
+    const chk=()=>{ if(tdone) return; unlocked=true; ac(); const r=(window.TPTyped?window.TPTyped.mark(ti.value,{answers:s.answers}):{status:'wrong',model:s.answers[0]});
+      if(r.status==='empty'){ tf.innerHTML='<div class="pl-fb no">'+r.note+'</div>'; return; }
+      tdone=true; ti.readOnly=true; tb.remove();
+      const why=s.why?'<div style="font-size:17px;font-weight:600;margin-top:4px">'+s.why+'</div>':'';
+      if(r.status==='correct'||r.status==='close'){ const q=st(); q.combo=(q.combo||0)+1; save(q); sfx('right'); const pts=r.status==='correct'?10:5; if(!q.sx[LID+':'+idx]){ q.sx[LID+':'+idx]=1; save(q); xp(pts,''); }
+        tf.innerHTML='<div class="pl-fb ok">'+(r.status==='correct'?'✅ صح! / Correct':'🟡 قريب جداً / Almost (نص النقط، half credit)')+'<div dir="ltr" style="margin-top:4px"><b>'+r.model+'</b></div>'+(r.note?'<div style="font-size:15px">'+r.note+'</div>':'')+why+'<button class="pl-next" id="plgo">كمّل</button></div>'; }
+      else { sfx('wrong'); const q=st(); q.combo=0; save(q); if(missed.indexOf(s)<0) missed.push(s);
+        tf.innerHTML='<div class="pl-fb no">❌ مش صح / Not correct<div style="margin-top:4px">الإجابة الصح / Answer: <b dir="ltr">'+r.model+'</b></div>'+why+'<button class="pl-next" id="plgo">فهمت، كمّل</button></div>'; }
+      document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); }; };
+    tb.onclick=chk; ti.addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); chk(); } });
   }
   if(s.t==='recall'){
     const rw=document.getElementById('plrw'),rk=LID+':r'+idx; { const q0=st(); q0.answers=q0.answers||{}; if(q0.answers[rk]) rw.value=q0.answers[rk]; }
