@@ -36,8 +36,8 @@ document.getElementById('ptfb').innerHTML='<div class="pt-w '+(k===q.a?'ok':'no'
 document.getElementById('ptn').onclick=function(){i++;if(i<Q.length)show();else done()}}
 var N=[['foundation','التأسيس','Foundation','A2 – B1'],['builder','البنّاء','Builder','B1 – B2'],['professional','المحترف','Professional','B2 – C1'],['expert','الخبير','Expert','C1 – C2']];
 function done(){var rec=0;for(var l=1;l<=4;l++){if(tot[l]&&right[l]/tot[l]>=0.67)rec=l;else break}
-var pick=Math.min(rec+1,4)-1;if(rec===4)pick=3;var lvl=N[pick];var tt=0,rr=0;for(var l=1;l<=4;l++){tt+=tot[l];rr+=right[l]}
+var pick=Math.min(rec+1,4)-1;if(rec===4)pick=3;var want=N[pick],lvl=N[0],soon=pick>0;var tt=0,rr=0;for(var l=1;l<=4;l++){tt+=tot[l];rr+=right[l]}
 try{var s=state();s.placement={lv:lvl[0],score:rr,of:tt,at:Date.now()};save(s)}catch(e){}
-box.innerHTML='<div class="pt-res"><div class="em" style="font-size:3.5rem">🎯</div><h2>مستواك المقترح: '+lvl[1]+' <span class="en" dir="ltr">'+lvl[2]+'</span></h2><p class="en" dir="ltr">'+lvl[3]+' · score '+rr+' / '+tt+'</p><p>النتيجة: '+rr+' من '+tt+'. ده اقتراح بس، تقدر تدخل أي مستوى.</p><a class="btn big" href="track-'+lvl[0]+'.html">ادخل مستوى '+lvl[1]+'</a><p style="margin-top:10px"><button class="btn ghost" type="button" onclick="location.reload()">إعادة الاختبار</button></p></div>';try{confetti()}catch(e){}}
+box.innerHTML='<div class="pt-res"><div class="em" style="font-size:3.5rem">🎯</div><h2>مستواك المقترح: '+lvl[1]+' <span class="en" dir="ltr">'+lvl[2]+'</span></h2><p class="en" dir="ltr">'+lvl[3]+' · score '+rr+' / '+tt+'</p><p>النتيجة: '+rr+' من '+tt+'. ده اقتراح بس، تقدر تدخل أي مستوى.</p><a class="btn big" href="track-'+lvl[0]+'.html">ادخل مستوى '+lvl[1]+'</a>'+(soon?'<p style="margin-top:10px">مستواك المقترح ('+want[1]+') لسه قريباً. ابدأ من التأسيس دلوقتي.</p>':'')+'<p style="margin-top:10px"><button class="btn ghost" type="button" onclick="location.reload()">إعادة الاختبار</button></p></div>';try{confetti()}catch(e){}}
 show()})();</script>
 </body></html>
