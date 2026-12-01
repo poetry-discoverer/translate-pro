@@ -122,9 +122,9 @@ function playClip(id,card){
     else if(!failed){ failed=true; playWA(id,card); }
   });
 }
-function audioBox(id){
+function audioBox(id,ae){
   if(!hasClip(id)) return '';
-  return '<div class="pl-audio pl-yt"><div class="pl-row"><button class="pl-skip" data-d="-3" aria-label="رجوع ٣ ثواني">⏪ 3</button><button class="pl-play" aria-label="تشغيل">▶</button><button class="pl-skip" data-d="3" aria-label="تقدّم ٣ ثواني">3 ⏩</button><span class="pl-spds">'+[0.5,0.8,1,1.5,2].map(v=>'<button class="pl-spd'+(speed===v?' on':'')+'" data-s="'+v+'">'+v+'×</button>').join('')+'</span><button class="pl-ar" aria-label="روح للنص العربي">عربي ⬇</button></div><div class="pl-seekrow"><span class="pl-t pl-cur">0:00</span><div class="pl-wave pl-track" role="slider" aria-label="شريط الصوت" tabindex="0"><i></i><b class="pl-knob"></b></div><span class="pl-t pl-dur">--:--</span></div></div>';
+  return '<div class="pl-audio pl-yt"><div class="pl-row"><button class="pl-skip" data-d="-3" aria-label="رجوع ٣ ثواني">⏪ 3</button><button class="pl-play" aria-label="تشغيل">▶</button><button class="pl-skip" data-d="3" aria-label="تقدّم ٣ ثواني">3 ⏩</button><span class="pl-spds">'+[0.5,0.8,1,1.5,2].map(v=>'<button class="pl-spd'+(speed===v?' on':'')+'" data-s="'+v+'">'+v+'×</button>').join('')+'</span><button class="pl-ar" aria-label="روح للنص العربي">عربي ⬇</button>'+(hasClip(ae)?'<button class="pl-en" data-ae="'+ae+'" aria-label="Play English audio" style="margin-inline-start:6px;border:1.5px solid #0e9aa7;background:#fff;color:#0a7480;border-radius:999px;padding:6px 12px;font-weight:800;font-size:.95rem">▶ English</button>':'')+'</div><div class="pl-seekrow"><span class="pl-t pl-cur">0:00</span><div class="pl-wave pl-track" role="slider" aria-label="شريط الصوت" tabindex="0"><i></i><b class="pl-knob"></b></div><span class="pl-t pl-dur">--:--</span></div></div>';
 }
 function fmtT(t){ if(!isFinite(t)||t<0) return '--:--'; t=Math.floor(t); return Math.floor(t/60)+':'+String(t%60).padStart(2,'0'); }
 function uiTime(card){ if(!card) return; const id=card._aid; const live=A._id===id&&A.duration&&isFinite(A.duration); const d=live?A.duration:(card._dur||0); const c=live?A.currentTime:0;
@@ -155,6 +155,7 @@ function wireAudio(card,id){
   const b=card.querySelector('.pl-play'); if(!b) return; const card0=card; card._aid=id;
   /* no preload: clips load only after the first press */
   card.querySelectorAll('.pl-skip').forEach(k=>{ k.onclick=()=>{ unlocked=true; const base=(A._id===id)?A.currentTime:0; seekTo(card,id,base+(+k.dataset.d)); }; });
+  const enb=card.querySelector('.pl-en'); if(enb) enb.onclick=()=>{ unlocked=true; ac(); const eid=enb.dataset.ae; if(A._id===eid&&!A.paused&&!A.ended){ A.pause(); enb.textContent='▶ English'; return; } const s0=st(); if(s0.mute){ s0.mute=false; save(s0); } playClip(eid,card); const pb=card.querySelector('.pl-play'); if(pb) pb.textContent='▶'; A.addEventListener('pause',()=>{ enb.textContent='▶ English'; },{once:true}); enb.textContent='⏸ English'; };
   const arb=card.querySelector('.pl-ar'); const tg=arTarget(card);
   if(arb){ if(!tg) arb.style.display='none'; else arb.onclick=()=>{ const tb=card.querySelector('.pl-tab[data-l="ar"]'); if(tb) tb.click(); const tx=card.querySelector('.pl-tabs')||tg; tx.scrollIntoView({behavior:'smooth',block:'center'}); tg.classList.add('pl-flash'); setTimeout(()=>tg.classList.remove('pl-flash'),1600); }; }
   const tr=card.querySelector('.pl-track');
@@ -255,7 +256,7 @@ function render0(){
   let h='<div class="pl-top"><div class="pl-bar"><i style="width:'+pct+'%"></i></div><div class="pl-count" dir="ltr">'+(idx-_pr[0]+1)+' / '+(_pr[1]-_pr[0])+'</div><button class="pl-mute" id="plmute" aria-label="الصوت">'+(soundOn()?'🔊':'🔇')+'</button></div>';
   h+='<div class="pl-card'+(back?' back':'')+(s.t==='section'?' pl-section':'')+(s.t==='end'?' pl-end':'')+'" id="plc">';
   const nxt='<div class="pl-nav">'+(idx>0&&s.t!=='end'?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>';
-  if(s.t==='learn'){ h+=audioBox(s.a)+'<div class="pl-text">'+s.h+'</div>'+nxt; }
+  if(s.t==='learn'){ h+=audioBox(s.a,s.ae)+'<div class="pl-text">'+s.h+'</div>'+nxt; }
   else if(s.t==='section'){ const _t=s.h.replace(/^(<span class="em">.*?<\/span>\s*)+/,''), _r=/تذكّر واكتب/.test(s.h), _p=_t.replace(/<[^>]+>/g,'').trim(), _q=/^(الكويز|اختبر نفسك|Quiz)/i.test(_p);
     h+='<div class="big">'+(((document.querySelector('.lesson-head .emoji .em')||{}).textContent||'').trim()||'📄')+'</div><div class="pl-sec-kick">'+(_r?'تمرين قصير':(_q?'اختبار سريع':'بداية جزء جديد'))+'</div><h2>'+_t+'</h2><p class="pl-sec-sub">'+(_r?'اقفل الصفحة وفكّر: إيه أهم فكرة في الجزء اللي فات؟ اكتبها في دماغك في سطر واحد، وبعدها شوف الإجابة.':(_q?'كام سؤال سريع يتأكدوا إنك فهمت. خد وقتك.':'الجزء ده بيشرح «'+_p+'» على كروت قصيرة. امشي كارت كارت، وفي الآخر سؤال بيتأكد إنك فهمت.'))+'</p>'+nxt.replace('>التالي<','>'+(_r?'شوف الإجابة':(_q?'يلا نختبر':'يلا نبدأ'))+'<'); }
   else if(s.t==='mc'||s.t==='tf'){
