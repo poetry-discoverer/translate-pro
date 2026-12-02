@@ -807,7 +807,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v10-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=20';
     document.head.appendChild(l);
   }
 
@@ -1037,7 +1037,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v11-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=20';
     document.head.appendChild(l);
   }
 
@@ -1228,7 +1228,7 @@ var st=document.createElement('style'); st.textContent='.bi-dup{display:none!imp
 })();
 
 ;if(/\/lessons\//.test(location.pathname)){(function(){function ready(){var r=document.getElementById('plrail'),S=window.STEPS;if(!r||!S||document.getElementById('azg'))return false;
-var d=document.createElement('details');d.id='azg';d.open=true;var n=S.filter(function(x){return x.t!=='end'}).length;d.innerHTML='<summary>🔢 روح لأي كارت ('+n+')</summary><div class="azs"></div>';var g=d.querySelector('.azs');
+var d=document.createElement('details');d.id='azg';d.open=false;var n=S.filter(function(x){return x.t!=='end'}).length;d.innerHTML='<summary>🔢 روح لأي كارت ('+n+')</summary><div class="azs"></div>';var g=d.querySelector('.azs');
 S.forEach(function(x,i){if(x.t==='end')return;var b=document.createElement('button');b.type='button';b.textContent=i+1;b.dataset.i=i;if(x.t==='mc'||x.t==='tf')b.className='q';else if(x.t==='section')b.className='sec';b.onclick=function(){location.hash='#s='+i;location.reload()};g.appendChild(b)});
 r.parentNode.insertBefore(d,r);return true}
 function cur(){var m=document.querySelector('#plmeta .pm-n');var P=window.__parts||[[0,(window.STEPS||[]).length]];if(!m)return;var x=(m.textContent.match(/(\d+)\s+\S+\s+(\d+)/)||[]);if(!x[1])return;var X=+x[1],N=+x[2],st=0;for(var k=0;k<P.length;k++){var _sg=(window.STEPS||[]).slice(P[k][0],P[k][1]);var _n2=_sg.filter(function(x){return x.t!=='end'}).length;if(P[k][1]-P[k][0]===N||_n2===N){st=P[k][0];break}}var i=st+X-1;var a=document.querySelector('#azg .cur');if(a&&+a.dataset.i===i)return;if(a)a.classList.remove('cur');var b=document.querySelector('#azg button[data-i="'+i+'"]');if(b){b.classList.add('cur');var c=b.parentNode;c.scrollLeft=b.offsetLeft-c.clientWidth/2}}
@@ -1471,3 +1471,5 @@ function fix(root){
 var T=null;function run(){T=null;try{document.querySelectorAll('.pl-fb,.fb-t,#qz .pl-q,.pl-why,.pl-text').forEach(fix)}catch(e){}}
 new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.documentElement,{childList:true,subtree:true});
 }catch(e){}})();
+/*a11y19*/ (function(){ function lab(){ try{ var d=document.getElementById('cont'); if(d&&!d.getAttribute('aria-label')) d.setAttribute('aria-label','كمّل من حيث وقفت'); document.querySelectorAll('input:not([aria-label]),select:not([aria-label])').forEach(function(e){ if(!(e.labels&&e.labels.length)) e.setAttribute('aria-label',e.placeholder||e.title||'إدخال') }); document.querySelectorAll('button:not([aria-label]),a:not([aria-label])').forEach(function(e){ if(!e.textContent.trim()&&!e.title&&!e.querySelector('img[alt]:not([alt=""])')) e.setAttribute('aria-label',e.id==='cont'?'كمّل':(e.className&&/mute|snd|sfx/.test(e.className)?'الصوت':'زرار')) }); }catch(x){} } if(document.readyState!=='loading') lab(); else document.addEventListener('DOMContentLoaded',lab); setTimeout(lab,800); setTimeout(lab,2500); })();
+/*floor13*/ (function(){ var busy=0; function fl(){ try{ var els=document.body.querySelectorAll('*'); for(var i=0;i<els.length;i++){ var e=els[i]; if(e.tagName==='SCRIPT'||e.tagName==='STYLE'||e.tagName==='svg'||e.closest&&e.closest('svg')) continue; var has=false; for(var n=e.firstChild;n;n=n.nextSibling){ if(n.nodeType===3&&n.textContent.trim()){has=true;break} } if(!has) continue; var f=parseFloat(getComputedStyle(e).fontSize); if(f>0&&f<13) e.style.setProperty('font-size','13px','important'); } }catch(x){} busy=0 } function sch(){ if(busy) return; busy=1; setTimeout(fl,400) } function init(){ fl(); setTimeout(fl,1200); try{ new MutationObserver(sch).observe(document.body,{childList:true,subtree:true}) }catch(x){} } if(document.readyState!=='loading') init(); else document.addEventListener('DOMContentLoaded',init); })();
