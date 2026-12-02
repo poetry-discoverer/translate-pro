@@ -21,8 +21,8 @@
 .tp-empty{grid-column:1/-1;text-align:center;background:#fff;border:2px dashed var(--line);border-radius:22px;padding:28px 18px;margin:18px 0}
 .tp-empty h2{font-size:1.3rem;margin:6px 0}
 .tp-empty .btn{margin-top:10px}
-#tpwelcome{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 30%,#12b5c3,#0a5a63);animation:tpin .5s}
-#tpwelcome.out{opacity:0;transition:opacity .45s}
+#tpwelcome{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 50% 30%,#12b5c3,#0a5a63)}
+#tpwelcome.out{opacity:0;transition:opacity .45s;pointer-events:none}
 .tpw-card{max-width:420px;width:100%;text-align:center;color:#fff}
 .tpw-card h2{font-size:1.8rem;margin:14px 0 4px}.tpw-card .tpw-s{font-size:1rem;opacity:.92;margin:6px 0}
 .tpw-card .btn{margin-top:18px;background:#f5b82e!important;color:#3a2a00!important;box-shadow:0 4px 0 #d09614!important}
