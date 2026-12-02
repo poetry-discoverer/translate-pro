@@ -17,7 +17,7 @@
 @font-face{font-family:'Inter';src:url('fonts/inter-600.woff2') format('woff2');font-weight:500 600;font-display:swap;unicode-range:U+0020-007E}
 @font-face{font-family:'Inter';src:url('fonts/inter-700.woff2') format('woff2');font-weight:700 900;font-display:swap;unicode-range:U+0020-007E}
 :root{
- --green:#0e9aa7;--green-d:#0a7480;--blue:#0e9aa7;--blue-d:#0a7480;--purple:#e8913a;--purple-d:#c4741f;
+ --green:#0b7a87;--green-d:#0a7480;--blue:#0b7a87;--blue-d:#0a7480;--purple:#e8913a;--purple-d:#c4741f;
  --gold:#f5b82e;--gold-d:#d09614;--red:#e5595f;--ink:#1f3340;--ink-soft:#666;--bg:#f4f9fa;--card:#fff;
  --line:#d8e6ea;--radius:22px;
 }
@@ -147,7 +147,7 @@ img{max-width:100%;height:auto;content-visibility:auto}
 .node.done{animation:none}
 @media (prefers-reduced-motion:reduce){.fade{transform:none}}
 
-.en{font-size:16px;line-height:1.6;color:#5f6b7a;border-inline-start:3px solid #0e9aa7;padding:2px 10px;margin:-2px 0 10px;text-align:left;font-family:inherit;background:#f3f9fd;border-radius:6px}
+.en{font-size:16px;line-height:1.6;color:#5f6b7a;border-inline-start:3px solid #0b7a87;padding:2px 10px;margin:-2px 0 10px;text-align:left;font-family:inherit;background:#f3f9fd;border-radius:6px}
 
 /* narrow-phone fit: long app name must wrap, never push the page wider than the screen */
 html,body{max-width:100%;overflow-x:clip}
@@ -172,7 +172,7 @@ html,body{max-width:100%;overflow-x:clip}
 .lvstrip .lvx{direction:ltr;color:#666;font-size:.8rem}
 
 button.sfxp{font:inherit;color:inherit;cursor:pointer;min-width:44px;min-height:36px}
-button.sfxp:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #0e9aa7;outline-offset:2px}
+button.sfxp:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #0b7a87;outline-offset:2px}
 .lvstrip .ring{flex:none}.lvstrip .lvb{text-decoration:none;color:#7a5600;white-space:nowrap}
 #toasts{position:fixed;left:0;right:0;bottom:84px;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:200;pointer-events:none}
 .toast{background:#1f2937;color:#fff;font-weight:900;padding:10px 18px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.25);animation:toastin .3s ease-out}
@@ -228,7 +228,7 @@ span.en{font-size:inherit;line-height:inherit;color:inherit;border:0;border-radi
 
 /* praise */
 .pill.xp .tgt{font-size:11px;font-weight:800;opacity:.75;margin-inline-start:6px}
-.praise{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(92vw,420px);z-index:9999;background:#fff;border:2px solid #0e9aa7;border-radius:18px;box-shadow:0 8px 0 #0a7480,0 12px 30px rgba(0,0,0,.18);padding:12px 16px 10px;text-align:center;animation:prIn .35s ease-out}
+.praise{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(92vw,420px);z-index:9999;background:#fff;border:2px solid #0b7a87;border-radius:18px;box-shadow:0 8px 0 #0a7480,0 12px 30px rgba(0,0,0,.18);padding:12px 16px 10px;text-align:center;animation:prIn .35s ease-out}
 .praise .px{position:absolute;top:2px;inset-inline-start:6px;border:0;background:none;font-size:22px;line-height:1;color:#999;cursor:pointer;padding:6px}
 .praise .ph{font-weight:900;font-size:20px;color:#0a7480}
 .praise .pm{font-weight:800;margin:2px 0 6px}
