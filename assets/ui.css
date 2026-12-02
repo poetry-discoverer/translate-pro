@@ -1881,3 +1881,4 @@ header.topbar #sfxp,header.topbar #zbtn,header.topbar a.pill,#lvstrip a.lvb,#plm
 #lvstrip a.lvb::after{content:"";position:absolute;inset:-11px -4px}
 #lhead .lh-mute,html body #lhead .lh-mute{background:#0b7a87!important;color:#fff!important}
 .pl-tap{color:#0a5a63!important}
+html body .pl-tap{color:#0a5a63!important}
