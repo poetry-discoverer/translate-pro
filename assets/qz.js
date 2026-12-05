@@ -9,7 +9,7 @@ function addXp(n){ const s=S(); s.xp+=n; sv(s); }
 function srMiss(id){ const s=S(); s.sr[id]={st:0,due:Date.now()}; sv(s); }
 function srRight(id){ const s=S(), r=s.sr[id]; if(!r) return; if(r.st===0){ s.sr[id]={st:1,due:Date.now()+7*DAY}; } else { delete s.sr[id]; s.srm=(s.srm||0)+1; } sv(s); }
 function shuf(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
-function prep(b){ const ms=Array.isArray(b.a); const ix=shuf(b.o.map((_,i)=>i)); if(b.o.length===2||b.type==='tf') ix.sort((x,y)=>x-y); return {b, ix, ms, a:ms?b.a.map(x=>ix.indexOf(x)).sort((x,y)=>x-y):ix.indexOf(b.a)}; }
+function prep(b){ const ms=Array.isArray(b.a); const ix=shuf(b.o.map((_,i)=>i)); return {b, ix, ms, a:ms?b.a.map(x=>ix.indexOf(x)).sort((x,y)=>x-y):ix.indexOf(b.a)}; }
 function el(h){ if(!root) return; root.innerHTML=h; window.scrollTo(0,0); }
 const NAMES={foundation:'التأسيس',builder:'البنّاء',professional:'المحترف',expert:'الخبير',all:'كل الأسئلة'};
 let sfxOn=function(k){ };
