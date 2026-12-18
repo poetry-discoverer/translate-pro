@@ -1485,7 +1485,14 @@ new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.do
   if(sm&&sm.textContent!==txt) sm.textContent=txt;
   var lg=d.querySelector('.azk'); if(lg){ var sp=lg.lastElementChild; if(sp&&/\u0627\u0644\u0646\u0647\u0627\u064A\u0629/.test(sp.textContent)) sp.parentNode.removeChild(sp); }
  }
- var t=0; function sched(){ if(t) return; t=setTimeout(function(){ t=0; try{fixAzg()}catch(e){} },40); }
+ var t=0;
+ function touches(muts){ if(!muts) return true; for(var i=0;i<muts.length;i++){ var m=muts[i], n=m.target;
+   if(n&&n.nodeType===1&&(n.id==='azg'||(n.closest&&n.closest('#azg')))) return true;
+   var a=m.addedNodes||[], r=m.removedNodes||[];
+   for(var j=0;j<a.length;j++){ var x=a[j]; if(x&&x.nodeType===1&&(x.id==='azg'||(x.querySelector&&x.querySelector('#azg')))) return true; }
+   for(var k=0;k<r.length;k++){ var y=r[k]; if(y&&y.nodeType===1&&y.id==='azg') return true; }
+  } return false; }
+ function sched(muts){ if(!touches(muts)) return; if(t) return; t=setTimeout(function(){ t=0; try{fixAzg()}catch(e){} },40); }
  try{ new MutationObserver(sched).observe(document.body,{childList:true,subtree:true}); }catch(e){}
  fixAzg(); setInterval(fixAzg,1000);
 })();}
