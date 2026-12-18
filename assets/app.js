@@ -1473,3 +1473,19 @@ new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.do
 }catch(e){}})();
 /*a11y19*/ (function(){ function lab(){ try{ var d=document.getElementById('cont'); if(d&&!d.getAttribute('aria-label')) d.setAttribute('aria-label','كمّل من حيث وقفت'); document.querySelectorAll('input:not([aria-label]),select:not([aria-label])').forEach(function(e){ if(!(e.labels&&e.labels.length)) e.setAttribute('aria-label',e.placeholder||e.title||'إدخال') }); document.querySelectorAll('button:not([aria-label]),a:not([aria-label])').forEach(function(e){ if(!e.textContent.trim()&&!e.title&&!e.querySelector('img[alt]:not([alt=""])')) e.setAttribute('aria-label',e.id==='cont'?'كمّل':(e.className&&/mute|snd|sfx/.test(e.className)?'الصوت':'زرار')) }); }catch(x){} } if(document.readyState!=='loading') lab(); else document.addEventListener('DOMContentLoaded',lab); setTimeout(lab,800); setTimeout(lab,2500); })();
 /*floor13*/ (function(){ var busy=0; function fl(){ try{ var els=document.body.querySelectorAll('*'); for(var i=0;i<els.length;i++){ var e=els[i]; if(e.tagName==='SCRIPT'||e.tagName==='STYLE'||e.tagName==='svg'||e.closest&&e.closest('svg')) continue; var has=false; for(var n=e.firstChild;n;n=n.nextSibling){ if(n.nodeType===3&&n.textContent.trim()){has=true;break} } if(!has) continue; var f=parseFloat(getComputedStyle(e).fontSize); if(f>0&&f<13) e.style.setProperty('font-size','13px','important'); } }catch(x){} busy=0 } function sch(){ if(busy) return; busy=1; setTimeout(fl,400) } function init(){ fl(); setTimeout(fl,1200); try{ new MutationObserver(sch).observe(document.body,{childList:true,subtree:true}) }catch(x){} } if(document.readyState!=='loading') init(); else document.addEventListener('DOMContentLoaded',init); })();
+
+;/* card-count fix: the end step is not a card (part grid + its count must match the part counter) */
+;if(/\/lessons\//.test(location.pathname)){(function(){
+ function fixAzg(){ var d=document.getElementById('azg'); if(!d) return; var S=window.STEPS||[], g=d.querySelector('.azs'); if(!g) return;
+  var drop=[].filter.call(g.querySelectorAll('button'),function(b){ var s=S[+b.dataset.i]; return s&&s.t==='end'; });
+  if(drop.length) drop.forEach(function(b){ b.parentNode&&b.parentNode.removeChild(b); });
+  var keep=g.querySelectorAll('button').length, sm=d.querySelector('summary');
+  var many=((window.__parts||[]).length>1);
+  var txt='\uD83D\uDD22 \u0631\u0648\u062D \u0644\u0623\u064A \u0643\u0627\u0631\u062A'+(many?' \u0641\u064A \u0627\u0644\u062C\u0632\u0621':'')+' ('+keep+')';
+  if(sm&&sm.textContent!==txt) sm.textContent=txt;
+  var lg=d.querySelector('.azk'); if(lg){ var sp=lg.lastElementChild; if(sp&&/\u0627\u0644\u0646\u0647\u0627\u064A\u0629/.test(sp.textContent)) sp.parentNode.removeChild(sp); }
+ }
+ var t=0; function sched(){ if(t) return; t=setTimeout(function(){ t=0; try{fixAzg()}catch(e){} },40); }
+ try{ new MutationObserver(sched).observe(document.body,{childList:true,subtree:true}); }catch(e){}
+ fixAzg(); setInterval(fixAzg,1000);
+})();}
